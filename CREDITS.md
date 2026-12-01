@@ -2,12 +2,12 @@
 
 ## Imagery
 
-88 görselin **67'si değiştirildi.** Şehir görselleri dışında **kaynağı belirsiz
-veya telifli tek bir dosya kalmadı.** Geriye yalnızca 21 şehir görseli kaldı;
-onların telif sorunu yok, üzerlerinde görünür bir filigran var. Envanter `docs/image-replacement.md`'de, prompt'lar `docs/image-prompts.md`'de.
+**Projedeki her görsel artık bizim ürettiğimiz.** Kaynağı belirsiz, telifli ya
+da filigranlı tek bir dosya kalmadı. Envanter `docs/image-replacement.md`'de,
+prompt'lar `docs/image-prompts.md`'de.
 
 Tamamlananlar: **57 ülke görselinin hepsi**, **8 dönem görselinin hepsi**, ana
-sayfa kapağı ve pasaport kâğıdı — yani şehirler dışındaki 67 dosyanın tamamı.
+sayfa kapağı, pasaport kâğıdı ve **23 şehir görselinin hepsi** — 90 dosya.
 
 ### Yeni görseller — bizim ürettiklerimiz
 
@@ -66,13 +66,33 @@ Kayda geçen üç ayrıntı (hiçbiri kural ihlali değil):
 - `brazil-1.jpg` — yüzsüz başa takılı güneş gözlüğü küçük boyutta göze
   benziyor. Prompt'ta istenmişti.
 
-### Henüz değiştirilmemiş — 21 şehir görseli
+### Şehir görselleri — 23 dosya, hepsi değiştirildi
 
-| Grup | Adet | Ne oldukları | Risk |
+Eski 21 dosyanın **hepsinde gerçek insan yüzü**, çoğunda okunabilir ticari
+tabela (`THIRD WAVE COFFEE`, `NORDSTROM`, Delhi ve Guangzhou dükkân
+tabelaları) ve **her birinde sol altta görünür `AI生成` filigranı** vardı;
+hiçbirinde C2PA, EXIF ya da XMP yoktu. Hepsi değiştirildi, üstüne Paris ve
+Tokyo eklendi.
+
+| Grup | Adet | Nasıl üretildi | Durum |
 | --- | --- | --- | --- |
-| Şehir görselleri `city-*.jpg` | 21 | **Üretilmiş**, ama hepsinde sol altta görünür `AI生成` ("YZ üretimi") filigranı var | Üçüncü taraf telifi yok; filigran uygulamanın içinde görünüyor |
+| Şehir görselleri `city-*.jpg` | 23 | Gemini API (`gemini-2.5-flash-image`), bu oturumdan doğrudan | Filigran yok, okunabilir yazı yok, kurgusal figür |
 
-Projenin ilk sürümüyle (Kimi K3) gelen ve kaynağı gösterilemeyen fotoğrafların
+**Tarz:** manken değil, kurgusal bir insan. Şehir kadrajın öznesi, kombin
+onun içindeki detay. Her prompt figürün **tamamen kurgusal olduğunu ve hiçbir
+gerçek kişiye benzememesi gerektiğini** söylüyor; yüz çoğunlukla profilden ve
+kadrajın küçük bir kısmını kaplıyor.
+
+**Görsel hakkı iddia edilen yapılar kadraj dışında tutuldu:** Sydney Opera
+Binası, Rio'daki Kurtarıcı İsa heykeli (telif 2031'e kadar), Vancouver'da
+totem ve yerli oymaları. Ayasofya, Galata, Yasak Şehir, Mughal anıtları gibi
+yüzyıllık yapılar serbest.
+
+**Açık kalan kontrol:** üretilen yüzlerin tanınabilir gerçek bir kişiye
+benzeyip benzemediği **ters görsel aramayla** doğrulanmalı. Bu oturumun ağ
+erişimi buna izin vermiyor; yayın öncesi elle yapılması gerekiyor.
+
+Projenin ilk sürümüyle gelen ve kaynağı gösterilemeyen fotoğrafların
 **tamamı değiştirildi.** Tersine görsel aramada Vogue'da yayımlanmış bir
 fotoğrafla eşleşen dosya da, yayıncı filigranı taşıyan `nigeria-1` ve `japan-1`
 de artık bizim ürettiklerimizle değişti.

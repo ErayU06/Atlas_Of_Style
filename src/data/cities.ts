@@ -322,7 +322,6 @@ export const cities: City[] = [
       tr: 'Ilıman okyanusal: kış 3-8°C yağmurlu, yaz 25°C; her mevsim yağmur ihtimali var.',
       en: 'Mild oceanic: rainy 3-8°C winters, 25°C summers; rain is possible in any season.',
     },
-    image: '/images/france-1.jpg',
   },
   {
     slug: 'tokyo',
@@ -337,7 +336,6 @@ export const cities: City[] = [
       tr: 'Nemli subtropikal: kış 5-10°C kuru ve güneşli, yaz 32°C bunaltıcı; Haziran yağmur mevsimi.',
       en: 'Humid subtropical: dry sunny 5-10°C winters, stifling 32°C summers; June is the rainy season.',
     },
-    image: '/images/japan-1.jpg',
   },
 ]
 
