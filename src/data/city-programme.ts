@@ -2265,3 +2265,22 @@ export const cityProgrammes: Record<string, CityProgramme> = {
 export function getCityProgramme(slug: string) {
   return cityProgrammes[slug];
 }
+
+// --- Ek diller (zh/hi/es/ar), modül yüklenirken birleştiriliyor ---
+import { programmeExtras1 } from "./city-programme-i18n-1";
+import { programmeExtras2 } from "./city-programme-i18n-2";
+
+const programmeExtras = { ...programmeExtras1, ...programmeExtras2 };
+
+for (const [slug, programme] of Object.entries(cityProgrammes)) {
+  const extra = programmeExtras[slug];
+  if (!extra) continue;
+  for (const section of ["doThere", "food", "places"] as const) {
+    programme[section].forEach((entry, i) => {
+      const ex = extra[section][i];
+      if (!ex) return;
+      Object.assign(entry.name, ex.name);
+      Object.assign(entry.desc, ex.desc);
+    });
+  }
+}
