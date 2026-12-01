@@ -81,8 +81,8 @@ export const guides: CityGuide[] = [
               en: "Turkish designer boutiques",
             },
             desc: {
-              tr: "Les Benjamins, Dice Kayek gibi markaların ve bağımsız tasarımcıların butiklerinde yerel yaratıcılığı keşfet.",
-              en: "Discover local creativity in boutiques of brands like Les Benjamins and Dice Kayek and independent designers.",
+              tr: "Caddenin ara sokaklarındaki bağımsız tasarımcı butiklerinde yerel yaratıcılığı keşfet; çoğu koleksiyon küçük seri.",
+              en: "Discover local creativity in the independent designer boutiques off the avenue; most collections are small runs.",
             },
           },
           {

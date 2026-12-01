@@ -114,10 +114,10 @@ export const guideExtras: Record<string, GuideExtra> = {
               ar: "متاجر المصممين الأتراك",
             },
             desc: {
-              zh: "在 Les Benjamins、Dice Kayek 等品牌和独立设计师的精品店中，探索本土创意。",
-              hi: "Les Benjamins और Dice Kayek जैसे ब्रांडों और स्वतंत्र डिज़ाइनरों की बुटीक में स्थानीय रचनात्मकता खोजें।",
-              es: "Descubre la creatividad local en boutiques de marcas como Les Benjamins y Dice Kayek y de diseñadores independientes.",
-              ar: "اكتشف الإبداع المحلي في متاجر علامات مثل Les Benjamins وDice Kayek والمصممين المستقلين.",
+              zh: "在大街旁小巷的独立设计师精品店中探索本土创意；多数系列为小批量生产。",
+              hi: "एवेन्यू से लगी गलियों की स्वतंत्र डिज़ाइनर बुटीक में स्थानीय रचनात्मकता खोजें; ज़्यादातर कलेक्शन छोटी सीरीज़ में बनते हैं।",
+              es: "Descubre la creatividad local en las boutiques de diseñadores independientes de las calles laterales; la mayoría de las colecciones son series cortas.",
+              ar: "اكتشف الإبداع المحلي في متاجر المصممين المستقلين في الشوارع الجانبية؛ معظم المجموعات تُنتج بأعداد محدودة.",
             },
           },
           {

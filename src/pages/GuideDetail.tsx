@@ -1,6 +1,7 @@
 import { Link, useParams, Navigate } from "react-router";
 import { ChevronLeft, Lock, MapPin } from "lucide-react";
 import { getGuide } from "@/data/guides";
+import { isFreeGuide } from "@/data/free-preview";
 import { pick } from "@/types/country";
 import { useApp } from "@/context/AppContext";
 import { useAuth } from "@/hooks/useAuth";
@@ -16,7 +17,8 @@ export default function GuideDetailPage() {
 
   if (!guide) return <Navigate to="/premium" replace />;
 
-  if (!isAuthenticated && !isLoading) {
+  // Örnek rota giriş duvarının dışında.
+  if (!isAuthenticated && !isLoading && !isFreeGuide(slug)) {
     return (
       <div className="mx-auto flex min-h-[70vh] max-w-md flex-col items-center justify-center px-6 pb-[calc(7rem+var(--safe-bottom))] text-center">
         <div className="flex h-14 w-14 items-center justify-center rounded-full bg-atlas-clay/[0.12] text-atlas-clay">

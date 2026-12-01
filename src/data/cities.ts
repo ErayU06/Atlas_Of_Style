@@ -7,6 +7,11 @@ export interface City {
   tagline: LocalizedText
   description: LocalizedText
   climate: LocalizedText
+  /**
+   * Kapak görseli yolu. Varsayılan `/images/city-<slug>.jpg`; kendi görseli
+   * henüz üretilmemiş şehirler ülke görselini ödünç alsın diye var.
+   */
+  image?: string
 }
 
 export const cities: City[] = [
@@ -304,6 +309,36 @@ export const cities: City[] = [
       en: 'Harsh continental: -15°C winters, 26°C summers.',
     },
   },
+  {
+    slug: 'paris',
+    countrySlug: 'france',
+    name: { tr: 'Paris', en: 'Paris' },
+    tagline: { tr: 'Sade zarafetin başkenti', en: 'The capital of understated elegance' },
+    description: {
+      tr: 'Paris’te şıklık gösterişten değil orantıdan gelir: iyi kesilmiş bir trençkot, düz bir ayakkabı, tek bir aksesuar. Marais’nin dar sokaklarından Palais Royal’in kemerli geçitlerine kadar şehir az ama doğru giyinmeyi öğretir.',
+      en: 'In Paris elegance comes from proportion, not display: a well-cut trench, a flat shoe, one accessory. From the narrow streets of the Marais to the arcades of the Palais Royal, the city teaches you to wear less, but better.',
+    },
+    climate: {
+      tr: 'Ilıman okyanusal: kış 3-8°C yağmurlu, yaz 25°C; her mevsim yağmur ihtimali var.',
+      en: 'Mild oceanic: rainy 3-8°C winters, 25°C summers; rain is possible in any season.',
+    },
+    image: '/images/france-1.jpg',
+  },
+  {
+    slug: 'tokyo',
+    countrySlug: 'japan',
+    name: { tr: 'Tokyo', en: 'Tokyo' },
+    tagline: { tr: 'Katmanın ve kesinliğin şehri', en: 'A city of layering and precision' },
+    description: {
+      tr: 'Tokyo’da iki tarz yan yana yaşar: Omotesandō’nun ölçülü minimalizmi ve Koenji’nin ikinci el cesareti. Ortak noktaları ayrıntıya gösterilen özen — dikiş, oran, kumaş. Şehir yürüyerek gezilir, o yüzden ayakkabı her şeyden önemlidir.',
+      en: 'Two styles live side by side in Tokyo: the measured minimalism of Omotesandō and the second-hand courage of Koenji. What they share is care for detail — seam, proportion, cloth. The city is walked, so shoes matter more than anything.',
+    },
+    climate: {
+      tr: 'Nemli subtropikal: kış 5-10°C kuru ve güneşli, yaz 32°C bunaltıcı; Haziran yağmur mevsimi.',
+      en: 'Humid subtropical: dry sunny 5-10°C winters, stifling 32°C summers; June is the rainy season.',
+    },
+    image: '/images/japan-1.jpg',
+  },
 ]
 
 export function getCity(slug: string) {
@@ -312,6 +347,11 @@ export function getCity(slug: string) {
 
 export function citiesByCountry(countrySlug: string) {
   return cities.filter((c) => c.countrySlug === countrySlug)
+}
+
+/** Şehrin kapak görseli; kendi dosyası yoksa `image` alanındaki yedek. */
+export function cityImage(city: City) {
+  return city.image ?? `/images/city-${city.slug}.jpg`
 }
 
 // --- Extra languages (zh/hi/es/ar), merged at module load ---

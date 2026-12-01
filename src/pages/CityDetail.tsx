@@ -1,6 +1,9 @@
+import { Fragment } from "react";
 import { Link, useParams, Navigate } from "react-router";
-import { ChevronLeft, MapPin, Thermometer } from "lucide-react";
-import { getCity } from "@/data/cities";
+import { ChevronLeft, MapPin, Thermometer, Route } from "lucide-react";
+import { getCity, cityImage } from "@/data/cities";
+import { getGuide } from "@/data/guides";
+import { isFreeCity } from "@/data/free-preview";
 import { countries } from "@/data/countries";
 import { pick } from "@/types/country";
 import { useApp } from "@/context/AppContext";
@@ -13,6 +16,12 @@ export default function CityDetailPage() {
   const { slug } = useParams();
   const { lang } = useApp();
   const city = getCity(slug ?? "");
+  // Bu şehrin gün gün rotası var mı? Varsa sayfadan doğrudan linkleniyor;
+  // daha önce rehberlere yalnızca Premium sayfasından girilebiliyordu.
+  const guide = city ? getGuide(city.slug) : undefined;
+  // Örnek şehir giriş duvarının dışında: kullanıcı neye kaydolduğunu görsün.
+  const free = isFreeCity(slug);
+  const Gate = free ? Fragment : PremiumGate;
   const country = city
     ? countries.find(c => c.slug === city.countrySlug)
     : undefined;
@@ -24,7 +33,7 @@ export default function CityDetailPage() {
       {/* ---- Hero plate -------------------------------------------------- */}
       <div className="relative">
         <SmartImage
-          src={`/images/city-${city.slug}.jpg`}
+          src={cityImage(city)}
           alt={`${city.name.en} everyday street style`}
           ratio="portrait"
           priority
@@ -66,7 +75,7 @@ export default function CityDetailPage() {
         </div>
       </div>
 
-      <PremiumGate>
+      <Gate>
         {/* ---- Standfirst ---------------------------------------------- */}
         <div className="px-6 pt-7">
           <h2 className="font-serif text-[23px] font-semibold leading-snug text-atlas-ink">
@@ -92,6 +101,35 @@ export default function CityDetailPage() {
           </div>
         </div>
 
+        {/* ---- Gün gün rota -------------------------------------------
+            Rehberlere daha önce yalnızca Premium sayfasından girilebiliyordu,
+            yani İstanbul sayfasındaki kullanıcı İstanbul rotasının varlığını
+            göremiyordu. Rotası olan şehirde kart burada duruyor. */}
+        {guide && (
+          <div className="mt-7 px-5">
+            <Link
+              to={`/guides/${guide.slug}`}
+              className="tap group flex items-center gap-3.5 rounded-2xl border border-atlas-clay/25 bg-atlas-clay/[0.07] p-5 shadow-card transition-colors hover:bg-atlas-clay/[0.12]"
+            >
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-atlas-clay text-white">
+                <Route size={18} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-serif text-[17px] font-semibold leading-tight text-atlas-ink">
+                  {t("cityGuideCta", lang)}
+                </span>
+                <span className="mt-0.5 block text-[13px] text-atlas-muted">
+                  {t("cityGuideDesc", lang)}
+                </span>
+              </span>
+              <ChevronLeft
+                size={18}
+                className="shrink-0 rotate-180 text-atlas-clay transition-transform duration-300 group-hover:translate-x-0.5 rtl:rotate-0 rtl:group-hover:-translate-x-0.5"
+              />
+            </Link>
+          </div>
+        )}
+
         {/* ---- Next steps ---------------------------------------------- */}
         <div className="mt-5 space-y-3 px-5">
           <Button asChild variant="atlasSoft" size="pill" className="w-full">
@@ -106,7 +144,7 @@ export default function CityDetailPage() {
             </Link>
           </Button>
         </div>
-      </PremiumGate>
+      </Gate>
     </div>
   );
 }

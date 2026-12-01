@@ -162,4 +162,46 @@ export const cityExtras2: Record<string, CityExtra> = {
       ar: 'قاري قاسٍ: شتاء -15°م، صيف 26°م.',
     },
   },
+  paris: {
+    name: { zh: '巴黎', hi: 'पेरिस', es: 'París', ar: 'باريس' },
+    tagline: {
+      zh: '低调优雅之都',
+      hi: 'सहज शान की राजधानी',
+      es: 'La capital de la elegancia discreta',
+      ar: 'عاصمة الأناقة الهادئة',
+    },
+    description: {
+      zh: '在巴黎，优雅来自比例而非炫耀：一件剪裁得当的风衣、一双平底鞋、一件配饰。从玛黑区的窄巷到皇家宫殿的拱廊，这座城市教你穿得更少，但更好。',
+      hi: 'पेरिस में शान दिखावे से नहीं, अनुपात से आती है: एक अच्छी कटी ट्रेंच, एक फ्लैट जूता, एक ही एक्सेसरी। मारे की संकरी गलियों से लेकर पैले रॉयल के आर्केड तक, यह शहर कम पहनना सिखाता है, पर बेहतर।',
+      es: 'En París la elegancia nace de la proporción, no de la ostentación: una gabardina bien cortada, un zapato plano, un solo accesorio. De las calles estrechas del Marais a los soportales del Palais Royal, la ciudad enseña a vestir menos, pero mejor.',
+      ar: 'في باريس تأتي الأناقة من التناسب لا من المباهاة: معطف مقصوص بعناية، حذاء مسطح، قطعة واحدة مكمّلة. من أزقة الماريه الضيقة إلى أروقة الباليه رويال، تعلّمك المدينة أن ترتدي أقل، لكن أفضل.',
+    },
+    climate: {
+      zh: '温和海洋性：冬季多雨3-8°C，夏季25°C；任何季节都可能下雨。',
+      hi: 'हल्की समुद्री: बारिश वाली 3-8°C सर्दियां, 25°C गर्मियां; किसी भी मौसम में बारिश हो सकती है।',
+      es: 'Oceánico templado: inviernos lluviosos de 3-8°C, veranos de 25°C; puede llover en cualquier estación.',
+      ar: 'محيطي معتدل: شتاء ممطر 3-8°م، صيف 25°م؛ المطر ممكن في أي فصل.',
+    },
+  },
+  tokyo: {
+    name: { zh: '东京', hi: 'टोक्यो', es: 'Tokio', ar: 'طوكيو' },
+    tagline: {
+      zh: '叠穿与精准之城',
+      hi: 'लेयरिंग और सटीकता का शहर',
+      es: 'La ciudad de las capas y la precisión',
+      ar: 'مدينة الطبقات والدقة',
+    },
+    description: {
+      zh: '东京有两种风格并肩而立：表参道克制的极简，与高圆寺二手店的胆识。共通之处是对细节的用心——针脚、比例、布料。这座城市靠走路丈量，所以鞋比什么都重要。',
+      hi: 'टोक्यो में दो स्टाइल साथ-साथ रहते हैं: ओमोतेसांदो का संयमित मिनिमलिज़्म और कोएंजी का सेकंड-हैंड साहस। साझा बात है बारीकी पर ध्यान — सिलाई, अनुपात, कपड़ा। यह शहर पैदल नापा जाता है, इसलिए जूते सबसे ज़्यादा मायने रखते हैं।',
+      es: 'En Tokio conviven dos estilos: el minimalismo medido de Omotesandō y la audacia de segunda mano de Koenji. Los une el cuidado por el detalle: la costura, la proporción, la tela. La ciudad se recorre a pie, así que el calzado importa más que nada.',
+      ar: 'في طوكيو يتجاور أسلوبان: البساطة المدروسة في أوموتيساندو وجرأة الملابس المستعملة في كوينجي. يجمعهما الاهتمام بالتفاصيل: الخياطة والتناسب والقماش. المدينة تُقطع سيراً، لذا الحذاء أهم من كل شيء.',
+    },
+    climate: {
+      zh: '湿润亚热带：冬季干燥晴朗5-10°C，夏季闷热32°C；六月为梅雨季。',
+      hi: 'आर्द्र उपोष्णकटिबंधीय: शुष्क धूप वाली 5-10°C सर्दियां, उमस भरी 32°C गर्मियां; जून बारिश का मौसम है।',
+      es: 'Subtropical húmedo: inviernos secos y soleados de 5-10°C, veranos sofocantes de 32°C; junio es la temporada de lluvias.',
+      ar: 'شبه استوائي رطب: شتاء جاف مشمس 5-10°م، صيف خانق 32°م؛ يونيو موسم الأمطار.',
+    },
+  },
 }

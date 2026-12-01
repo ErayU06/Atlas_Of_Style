@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router";
 import { ArrowRight, Search, Sparkles } from "lucide-react";
 import { countries } from "@/data/countries";
+import { cities, cityImage } from "@/data/cities";
 import { eraOfTheDay } from "@/data/eras";
 import { pick } from "@/types/country";
 import { useApp } from "@/context/AppContext";
@@ -40,6 +41,27 @@ export default function HomePage() {
         c.name.en.toLowerCase().includes(q) ||
         pick(c.tagline, lang).toLowerCase().includes(q);
       return matchesRegion && matchesQuery;
+    });
+  }, [query, region, lang]);
+
+  /**
+   * Arama yalnızca ülkelerde çalışıyordu: kullanıcı "Melbourne" yazınca boş
+   * sonuç alıyordu. Sorgu girildiğinde şehirler de eşleşiyor; bölge filtresi
+   * şehrin bağlı olduğu ülkenin bölgesinden okunuyor.
+   */
+  const matchedCities = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return [];
+    return cities.filter(city => {
+      const country = countries.find(c => c.slug === city.countrySlug);
+      if (!country) return false;
+      if (region !== "all" && country.region !== region) return false;
+      return (
+        city.name.tr.toLowerCase().includes(q) ||
+        city.name.en.toLowerCase().includes(q) ||
+        pick(city.name, lang).toLowerCase().includes(q) ||
+        pick(city.tagline, lang).toLowerCase().includes(q)
+      );
     });
   }, [query, region, lang]);
 
@@ -222,8 +244,36 @@ export default function HomePage() {
           ))}
         </div>
 
+        {matchedCities.length > 0 && (
+          <div className="mt-5">
+            <p className="kicker">{t("citiesLabel", lang)}</p>
+            <div className="mt-2.5 space-y-2.5">
+              {matchedCities.map((city, i) => (
+                <FashionCard
+                  key={city.slug}
+                  variant="row"
+                  to={`/city/${city.slug}`}
+                  image={cityImage(city)}
+                  imageAlt={`${city.name.en} ambiance`}
+                  title={pick(city.name, lang)}
+                  description={pick(city.tagline, lang)}
+                  index={i}
+                />
+              ))}
+            </div>
+          </div>
+        )}
+
+        {filtered.length > 0 && matchedCities.length > 0 && (
+          <p className="kicker mt-6">{t("countriesLabel", lang)}</p>
+        )}
+
         {filtered.length > 0 ? (
-          <div className="mt-4 grid grid-cols-2 gap-3">
+          <div
+            className={`grid grid-cols-2 gap-3 ${
+              matchedCities.length > 0 ? "mt-2.5" : "mt-4"
+            }`}
+          >
             {filtered.map((c, i) => (
               <FashionCard
                 key={c.slug}
@@ -242,7 +292,7 @@ export default function HomePage() {
               />
             ))}
           </div>
-        ) : (
+        ) : matchedCities.length > 0 ? null : (
           <EmptyState
             className="mt-5"
             illustration="search"
