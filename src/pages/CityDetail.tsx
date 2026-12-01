@@ -1,9 +1,17 @@
 import { Fragment } from "react";
 import { Link, useParams, Navigate } from "react-router";
-import { ChevronLeft, MapPin, Thermometer, Route } from "lucide-react";
+import {
+  ChevronLeft,
+  MapPin,
+  Thermometer,
+  Route,
+  Compass,
+  UtensilsCrossed,
+} from "lucide-react";
 import { getCity, cityImage } from "@/data/cities";
 import { getGuide } from "@/data/guides";
 import { isFreeCity } from "@/data/free-preview";
+import { getCityProgramme, type CityEntry } from "@/data/city-programme";
 import { countries } from "@/data/countries";
 import { pick } from "@/types/country";
 import { useApp } from "@/context/AppContext";
@@ -21,6 +29,7 @@ export default function CityDetailPage() {
   const guide = city ? getGuide(city.slug) : undefined;
   // Örnek şehir giriş duvarının dışında: kullanıcı neye kaydolduğunu görsün.
   const free = isFreeCity(slug);
+  const programme = city ? getCityProgramme(city.slug) : undefined;
   const Gate = free ? Fragment : PremiumGate;
   const country = city
     ? countries.find(c => c.slug === city.countrySlug)
@@ -130,6 +139,36 @@ export default function CityDetailPage() {
           </div>
         )}
 
+        {/* ---- Orada ne yapılır / ne yenir / nereye gidilir -------------
+            Pivotun ana vaadi. Veri `city-programme.ts`'te ve orada yazılı
+            yasal sınıra tabi: özel işletme adı yok, yalnızca kamuya açık
+            yerler ve yemeğin kendisi. */}
+        {programme && (
+          <div className="mt-9 space-y-8 px-5">
+            <ProgrammeSection
+              icon={<Compass size={16} />}
+              title={t("doThereTitle", lang)}
+              entries={programme.doThere}
+              lang={lang}
+            />
+            <ProgrammeSection
+              icon={<UtensilsCrossed size={16} />}
+              title={t("foodTitle", lang)}
+              entries={programme.food}
+              lang={lang}
+            />
+            <ProgrammeSection
+              icon={<MapPin size={16} />}
+              title={t("placesTitle", lang)}
+              entries={programme.places}
+              lang={lang}
+            />
+            <p className="px-0.5 text-[11px] leading-relaxed text-atlas-muted">
+              {t("infoMayChange", lang)}
+            </p>
+          </div>
+        )}
+
         {/* ---- Next steps ---------------------------------------------- */}
         <div className="mt-5 space-y-3 px-5">
           <Button asChild variant="atlasSoft" size="pill" className="w-full">
@@ -146,5 +185,51 @@ export default function CityDetailPage() {
         </div>
       </Gate>
     </div>
+  );
+}
+
+/** Numaralı bir liste bölümü: ne yapılır, ne yenir, nereye gidilir. */
+function ProgrammeSection({
+  icon,
+  title,
+  entries,
+  lang,
+}: {
+  icon: React.ReactNode;
+  title: string;
+  entries: CityEntry[];
+  lang: Parameters<typeof pick>[1];
+}) {
+  return (
+    <section>
+      <div className="flex items-center gap-2 text-atlas-clay">
+        {icon}
+        <h2 className="font-serif text-[20px] font-semibold leading-tight text-atlas-ink">
+          {title}
+        </h2>
+      </div>
+      <div className="mt-3 h-px w-full bg-atlas-line" />
+      <ol className="mt-3.5 space-y-2.5">
+        {entries.map((e, i) => (
+          <li
+            key={i}
+            className="animate-fade-up flex gap-3.5 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
+            style={{ animationDelay: `${Math.min(i, 6) * 60}ms` }}
+          >
+            <span className="mt-0.5 shrink-0 font-serif text-sm font-semibold text-atlas-clay">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+            <div className="min-w-0">
+              <h3 className="font-serif text-[16px] font-semibold leading-snug text-atlas-ink">
+                {pick(e.name, lang)}
+              </h3>
+              <p className="mt-1 text-[13px] leading-relaxed text-atlas-body">
+                {pick(e.desc, lang)}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }
