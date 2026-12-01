@@ -24,6 +24,12 @@ export interface StyleSignature {
   /** Kısa dönem etiketi: "1914-18, Batı Cephesi" gibi. */
   era: LocalizedText;
   desc: LocalizedText;
+  /**
+   * `public/images/sig/` altındaki kare görselin dosya adı, uzantısız.
+   * Her imzada yok: ülke başına iki imza görselle anlatılıyor, diğerleri
+   * metin olarak kalıyor.
+   */
+  image?: string;
 }
 
 export const countrySignatures: Record<string, StyleSignature[]> = {
@@ -38,6 +44,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Önden açık, uzun ve bol üst giysi. Sarayda rütbeyi kumaşın ağırlığı ve işlemesi belirlerdi; bugünkü uzun yelek ve kimono-palto kesimlerinin atası sayılır.",
         en: "A long, loose, front-opening robe. At court rank was read from the weight and embroidery of the cloth; today's long waistcoats and kimono-coats descend from it.",
       },
+      image: "turkiye-kaftan",
     },
     {
       name: { tr: "İpek ve pamuk dokuma", en: "Silk and cotton weaving" },
@@ -60,6 +67,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Başörtüsünün kenarına işlenen iğne oyası bir zamanlar mesaj taşırdı: motifi, takanın evli mi dul mu olduğunu söylerdi.",
         en: "The needle lace worked along a headscarf edge once carried a message: the motif said whether the wearer was married or widowed.",
       },
+      image: "turkiye-oya",
     },
     {
       name: { tr: "Katmanlı şehir stili", en: "Layered city dressing" },
@@ -78,13 +86,14 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Donanma 1858'de beyaz zemin üzerine 21 lacivert çizgili bir triko tanımladı; denize düşen denizci kolay görülsün diye. 1920'lerde plaj kıyafetine, oradan günlük gardıroba geçti.",
         en: "In 1858 the navy specified a knit with twenty-one navy stripes on white, so a sailor overboard would be easy to spot. It moved to beachwear in the 1920s and into everyday dress from there.",
       },
+      image: "france-breton",
     },
     {
-      name: { tr: "Trençkot", en: "Trench coat" },
-      era: { tr: "1910'lar", en: "1910s" },
+      name: { tr: "Haute couture", en: "Haute couture" },
+      era: { tr: "1858, Paris", en: "1858, Paris" },
       desc: {
-        tr: "Su geçirmez pamuklu gabardinden yapılan subay paltosu. Omuz pervazı, D halkaları ve arka pelerin savaş alanı detaylarıydı; bugün süs olarak duruyor.",
-        en: "An officer's coat in waterproof cotton gabardine. The shoulder flap, D-rings and back cape were battlefield details; today they are decoration.",
+        tr: "Ölçüye dikilen, tek nüsha ve elde yapılan giysinin bir meslek olarak tanımlanması. Koleksiyonu önce çizip sonra müşteriye sunma fikri burada başladı.",
+        en: "The moment made-to-measure, one-off, hand-built clothing was defined as a profession. The idea of designing a collection first and showing it to clients after began here.",
       },
     },
     {
@@ -96,12 +105,13 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
       },
     },
     {
-      name: { tr: "Marinière ve bere", en: "Marinière and beret" },
+      name: { tr: "Bere", en: "The beret" },
       era: { tr: "19. yy, Pireneler", en: "19th c., the Pyrenees" },
       desc: {
         tr: "Bere Bask çobanlarının keçe başlığıydı; 1930'larda askerî birliklerle yaygınlaştı, sonra entelektüel kimliğin simgesi oldu.",
         en: "The beret was a Basque shepherd's felted cap; military units spread it in the 1930s, after which it became shorthand for the intellectual.",
       },
+      image: "france-beret",
     },
   ],
   italy: [
@@ -112,6 +122,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Vatkasız, astarsız, omuz dikişi büzgülü ceket. Sıcak iklimde Londra ağırlığındaki takımı giyilebilir kılmak için geliştirildi.",
         en: "A jacket with no padding, no lining and a gathered shoulder seam. It was developed to make a London-weight suit wearable in heat.",
       },
+      image: "italy-napoli",
     },
     {
       name: { tr: "Sprezzatura", en: "Sprezzatura" },
@@ -131,6 +142,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Bitkisel tabaklama ve elde dikiş; Arno kıyısındaki atölyelerde kurulan lonca düzeni bugünkü küçük atölye geleneğinin kaynağı.",
         en: "Vegetable tanning and hand stitching; the guild system set up in the workshops along the Arno is the source of today's small-atelier tradition.",
       },
+      image: "italy-leather",
     },
     {
       name: { tr: "Yün ve kaşmir dokuma", en: "Wool and cashmere weaving" },
@@ -149,6 +161,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Siperlerde subay paltosu olarak doğdu. Savaştan sonra sivil gardıroba geçti ve yüz yıldır kesimi neredeyse hiç değişmedi.",
         en: "Born as an officer's coat in the trenches. It crossed into civilian dress after the war and the cut has barely moved in a century.",
       },
+      image: "uk-trench",
     },
     {
       name: { tr: "Savile Row terziliği", en: "Savile Row tailoring" },
@@ -168,6 +181,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "İki renk ipliğin dört-dört dokunmasıyla çıkan kırık kare. Kır kıyafetiydi; 1930'larda şehir modasına taşındı.",
         en: "The broken check that appears when two colours are woven four-and-four. It was country cloth; the 1930s brought it into town.",
       },
+      image: "uk-houndstooth",
     },
     {
       name: { tr: "Punk ve sokak", en: "Punk and the street" },
@@ -197,6 +211,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Dokunduktan sonra dövülerek sıkıştırılan yün; rüzgâr ve yağmuru geçirmez. Dağ köylerinin paltosu, sonra şehir kabanı oldu.",
         en: "Wool fulled after weaving until it is dense; it turns wind and rain. The coat of mountain villages, later a city overcoat.",
       },
+      image: "germany-loden",
     },
     {
       name: { tr: "Athleisure'ın kökü", en: "The roots of athleisure" },
@@ -205,6 +220,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Spor ayakkabı ve eşofmanın gündelik giyime karışması Almanya'daki spor malzemesi geleneğinden beslendi; Berlin sokak stili bunu dünyaya taşıdı.",
         en: "The drift of trainers and tracksuits into daily dress fed on a German sports-equipment tradition; Berlin street style carried it outward.",
       },
+      image: "germany-athleisure",
     },
     {
       name: { tr: "Berlin siyahı", en: "Berlin black" },
@@ -223,6 +239,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Kat kat volanlı etek pazar yerlerinden sahneye geçti. Hareket için tasarlandı: kumaş dansın bir parçası.",
         en: "The tiered flounced skirt moved from the market to the stage. It was made for movement: the cloth is part of the dance.",
       },
+      image: "spain-flamenco",
     },
     {
       name: { tr: "Espadril", en: "Espadrille" },
@@ -231,6 +248,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Jüt halat tabanlı kanvas ayakkabı. Köylü ve askerin ayakkabısıydı; 20. yy ortasında yazlık gardıroba girdi.",
         en: "A canvas shoe on a jute rope sole. It was the shoe of the peasant and the soldier; it entered the summer wardrobe mid-twentieth century.",
       },
+      image: "spain-espadrille",
     },
     {
       name: { tr: "Mantón de Manila", en: "Mantón de Manila" },
@@ -257,6 +275,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "İki renk yünle örülen sekiz köşeli yıldız. On dokuz yaşında bir kızın ördüğü bir çift eldivenle başladı, bölgenin imzası oldu.",
         en: "The eight-pointed star knitted in two colours of wool. It began with a pair of mittens made by a nineteen-year-old and became the region's signature.",
       },
+      image: "norway-selbu",
     },
     {
       name: { tr: "Lusekofte", en: "Lusekofte" },
@@ -265,6 +284,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Siyah-beyaz benekli yün ceket. Benek deseni 'bit' anlamına gelen adını halk mizahından alır; gümüş düğmeleri ailenin varlığını gösterirdi.",
         en: "A black-and-white speckled wool jacket. The speckle gives it a folk-humour name meaning 'lice'; its silver clasps showed the family's standing.",
       },
+      image: "norway-lusekofte",
     },
     {
       name: { tr: "Teknik dış giyim", en: "Technical outerwear" },
@@ -291,6 +311,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Kapüşonlu, bol, uzun kollu üst giysi. Kapüşon çöl güneşine ve kum rüzgârına karşı; kesim havalanmayı sağlıyor.",
         en: "A hooded, loose, long-sleeved robe. The hood answers desert sun and blown sand; the cut lets air move.",
       },
+      image: "morocco-djellaba",
     },
     {
       name: { tr: "Babuş", en: "Babouche" },
@@ -299,6 +320,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Arkası basık, burnu sivri deri terlik. Fes'in tabakhanelerinde bitkisel tabaklanan deriden elde dikilir.",
         en: "A backless leather slipper with a pointed toe. It is hand-sewn from leather vegetable-tanned in the Fez tanneries.",
       },
+      image: "morocco-babouche",
     },
     {
       name: { tr: "Zellige geometrisi", en: "Zellige geometry" },
@@ -325,6 +347,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Çivit rezerve boyama. Kumaş bağlanır, dikilir ya da kassava nişastasıyla kapatılır; boyadan çıkınca desen beyaz kalır.",
         en: "Indigo resist dyeing. The cloth is tied, stitched or painted with cassava starch; where it resists the dye, the pattern stays pale.",
       },
+      image: "nigeria-adire",
     },
     {
       name: { tr: "Aso oke", en: "Aso oke" },
@@ -341,6 +364,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Sert kumaştan katlanarak kurulan başlık. Bağlama biçimi ustalığı gösterir; tören ne kadar büyükse yapı o kadar iddialı.",
         en: "A headwrap built by folding a stiffened cloth. The tie shows skill; the bigger the occasion, the bolder the structure.",
       },
+      image: "nigeria-gele",
     },
     {
       name: { tr: "Lagos sokak stili", en: "Lagos street style" },
@@ -359,6 +383,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Asitle baskılanan, çivit ya da kahve zeminli küçük geometrik desenli pamuklu. Sertliği yıkandıkça açılır.",
         en: "A cotton printed with acid on an indigo or brown ground in small geometric motifs. Its stiffness softens with washing.",
       },
+      image: "south-africa-shweshwe",
     },
     {
       name: { tr: "Ndebele renk geometrisi", en: "Ndebele colour geometry" },
@@ -375,6 +400,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Renk ve dizilim mesaj taşır: yaş, evlilik durumu ve bağlılık boncuğun dilinde yazılır.",
         en: "Colour and sequence carry a message: age, marital status and allegiance are written in the language of the bead.",
       },
+      image: "south-africa-beadwork",
     },
     {
       name: { tr: "Madiba gömleği", en: "The Madiba shirt" },
@@ -393,6 +419,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Perçinle güçlendirilmiş pamuklu denim iş pantolonu. Madencinin cebi yırtılmasın diye patentlendi; yüz yıl sonra dünyanın ortak kıyafeti oldu.",
         en: "A cotton denim work trouser strengthened with rivets. Patented so a miner's pocket would not tear; a century later, the world's common garment.",
       },
+      image: "us-jeans",
     },
     {
       name: { tr: "Bomber ceket", en: "Bomber jacket" },
@@ -401,6 +428,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Kokpitte ısıtma olmadığı için deri ve koyun postundan yapıldı; sonra naylon ve lastik bel geldi, ceket sokağa indi.",
         en: "Made in leather and shearling because cockpits had no heating; nylon and a ribbed waist came later and took the jacket to the street.",
       },
+      image: "us-bomber",
     },
     {
       name: { tr: "Chino", en: "Chinos" },
@@ -433,6 +461,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Kalın yün battaniyeden dikilen kaban. Kenarındaki kısa çizgiler battaniyenin ağırlığını gösterirdi, ticarette ölçü birimiydi.",
         en: "A coat cut from a heavy wool blanket. The short bars woven at the edge marked its weight and served as a unit in trade.",
       },
+      image: "canada-blanket",
     },
     {
       name: { tr: "Kanada smokini", en: "The Canadian tuxedo" },
@@ -452,6 +481,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Yumuşak tabanlı, dikişi suya dayanıklı kış ayakkabısı. Kar üstünde sessiz yürümek için tasarlandı.",
         en: "A soft-soled winter boot with water-resistant seams, designed for walking silently on snow.",
       },
+      image: "canada-mukluk",
     },
     {
       name: { tr: "Kat kat kış", en: "Layering for real winter" },
@@ -470,6 +500,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Uzun dokuma şal. Omuzda örtü, belde kuşak, sırtta bebek taşıyıcı — tek parça, birçok iş.",
         en: "A long woven shawl. A wrap on the shoulder, a sash at the waist, a sling on the back: one piece, many jobs.",
       },
+      image: "mexico-rebozo",
     },
     {
       name: { tr: "Huipil", en: "Huipil" },
@@ -478,6 +509,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Dikdörtgen dokumaların birleştirilmesiyle yapılan bol bluz. İşlemesi giyenin köyünü ve medeni hâlini söyler.",
         en: "A loose blouse made by joining rectangular weaves. Its embroidery says which village the wearer is from and whether she is married.",
       },
+      image: "mexico-huipil",
     },
     {
       name: { tr: "Guayabera", en: "Guayabera" },
@@ -512,6 +544,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Japon tatami sandaletinden uyarlanan kauçuk terlik; ucuzluğu ve dayanıklılığıyla ulusal ayakkabı oldu.",
         en: "A rubber sandal adapted from the Japanese tatami sandal; cheap and durable, it became the national shoe.",
       },
+      image: "brazil-flipflop",
     },
     {
       name: { tr: "Tropikalizm renkleri", en: "Tropicália colour" },
@@ -528,6 +561,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Mahalle atölyelerinde yıl boyu süren kostüm üretimi; boncuk, tüy ve işlemede ciddi bir zanaat birikimi oluşturdu.",
         en: "Costume made year-round in neighbourhood workshops; it built a serious body of skill in beadwork, feather and embroidery.",
       },
+      image: "brazil-carnival",
     },
   ],
   japan: [
@@ -541,6 +575,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Düz dikdörtgen parçalardan kurulan, bedene göre kesilmeyen giysi. Kumaş israf edilmez; beden kumaşa uyar.",
         en: "A garment built from flat rectangles and never cut to the body. No cloth is wasted; the body fits the cloth.",
       },
+      image: "japan-kimono",
     },
     {
       name: { tr: "Haori", en: "Haori" },
@@ -557,6 +592,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Onarım dikişinin süse dönüşmesi. Yıpranan kumaş atılmaz, üst üste dikilerek güçlendirilir; desen bu tamirden doğar.",
         en: "Repair stitching turned into decoration. Worn cloth is not thrown away but layered and strengthened; the pattern comes out of the mending.",
       },
+      image: "japan-sashiko",
     },
     {
       name: { tr: "Selvedge denim", en: "Selvedge denim" },
@@ -575,6 +611,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Kısa üst (jeogori) ve yüksek belli geniş etek (chima). Silüet vücudu değil, hareketi ve çizgiyi önceler.",
         en: "A short jacket (jeogori) over a high-waisted full skirt (chima). The silhouette follows movement and line, not the body.",
       },
+      image: "south-korea-hanbok",
     },
     {
       name: { tr: "Bojagi", en: "Bojagi" },
@@ -583,6 +620,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Artan kumaş parçalarının birleştirilmesiyle yapılan sarma bezi. İsraf etmeme mantığının estetiğe dönüşmesi.",
         en: "A wrapping cloth pieced from leftover fabric: thrift turned into an aesthetic.",
       },
+      image: "south-korea-bojagi",
     },
     {
       name: { tr: "Katmanlı minimalizm", en: "Layered minimalism" },
@@ -609,6 +647,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Mançu cübbesinden türeyen, vücudu saran dik yakalı elbise. Şanghay'da modernleşen kadının kıyafeti oldu.",
         en: "A high-collared, body-skimming dress derived from a Manchu robe. In Shanghai it became the dress of the modernising woman.",
       },
+      image: "china-qipao",
     },
     {
       name: { tr: "İpek ve brokar", en: "Silk and brocade" },
@@ -617,6 +656,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "İpek böcekçiliği binlerce yıl devlet sırrıydı. Dokuma tezgâhında altın ipliğin desene girmesi brokarı doğurdu.",
         en: "Sericulture was a state secret for millennia. Running gold thread into the pattern on the loom produced brocade.",
       },
+      image: "china-brocade",
     },
     {
       name: { tr: "Düğüm ve kurbağa ilik", en: "Frog fastening" },
@@ -643,6 +683,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Dikişsiz, beş-dokuz metrelik tek parça kumaş. Bağlama biçimi bölgeye göre değişir; yüzden fazla yöntem kayıtlı.",
         en: "A single unstitched length of five to nine metres. How it is draped changes by region; more than a hundred methods are recorded.",
       },
+      image: "india-sari",
     },
     {
       name: { tr: "Paisley (buta)", en: "Paisley (buta)" },
@@ -651,6 +692,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Kıvrık uçlu damla motifi. Keşmir şallarıyla Avrupa'ya gitti; İskoçya'da kopyalandığı kasabanın adıyla anılır oldu.",
         en: "A teardrop with a curled tip. It travelled to Europe on Kashmir shawls and took the name of the Scottish town that copied it.",
       },
+      image: "india-paisley",
     },
     {
       name: { tr: "Nehru yaka", en: "The Nehru collar" },
@@ -677,6 +719,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Keten ya da pamuğun bezir yağıyla doyurulmasıyla yapılan su geçirmez kaban; çiftlikten şehre geçti.",
         en: "A waterproof coat made by saturating linen or cotton with oil; it came from the station to the city.",
       },
+      image: "australia-oilskin",
     },
     {
       name: { tr: "Geniş kenarlı şapka", en: "The broad-brim hat" },
@@ -685,6 +728,7 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Güneşten korunma aracı. Keçeleştirilmiş tavşan kılından yapılır, kenarı yağmuru omzun dışına atacak açıdadır.",
         en: "Protection from the sun. Made of felted rabbit fur, the brim is angled to throw rain clear of the shoulder.",
       },
+      image: "australia-hat",
     },
     {
       name: { tr: "Koyun derisi bot", en: "The sheepskin boot" },

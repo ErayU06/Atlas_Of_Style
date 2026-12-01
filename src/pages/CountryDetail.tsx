@@ -180,20 +180,28 @@ export default function CountryDetailPage() {
             {signatures.map((sig, i) => (
               <li
                 key={i}
-                className="animate-fade-up rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
+                className="animate-fade-up flex gap-3.5 rounded-2xl border border-atlas-line bg-atlas-surface p-3.5 shadow-card"
                 style={{ animationDelay: `${Math.min(i, 6) * 60}ms` }}
               >
-                <div className="flex items-baseline justify-between gap-3">
+                {sig.image && (
+                  <SmartImage
+                    src={`/images/sig/${sig.image}.jpg`}
+                    alt={pick(sig.name, lang)}
+                    ratio="square"
+                    className="w-[78px] shrink-0 rounded-xl"
+                  />
+                )}
+                <div className="min-w-0 flex-1">
                   <h3 className="font-serif text-[17px] font-semibold leading-snug text-atlas-ink">
                     {pick(sig.name, lang)}
                   </h3>
-                  <span className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.14em] text-atlas-clay">
+                  <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-atlas-clay">
                     {pick(sig.era, lang)}
-                  </span>
+                  </p>
+                  <p className="mt-1.5 text-[13px] leading-relaxed text-atlas-body">
+                    {pick(sig.desc, lang)}
+                  </p>
                 </div>
-                <p className="mt-1.5 text-[13px] leading-relaxed text-atlas-body">
-                  {pick(sig.desc, lang)}
-                </p>
               </li>
             ))}
           </ol>
