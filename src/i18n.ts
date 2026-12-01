@@ -88,6 +88,22 @@ export const ui = {
     es: 'Qué ver, día a día',
     ar: 'أين تذهب، يوماً بيوم',
   },
+  signaturesTitle: {
+    tr: 'Stil imzaları',
+    en: 'Style signatures',
+    zh: '风格标志',
+    hi: 'स्टाइल पहचान',
+    es: 'Señas de estilo',
+    ar: 'بصمات الأسلوب',
+  },
+  signaturesSub: {
+    tr: 'Bu ülkeyle özdeşleşmiş giysi, kesim ve desenler',
+    en: 'The garments, cuts and patterns this country is known for',
+    zh: '这个国家为人熟知的服装、剪裁与纹样',
+    hi: 'वे कपड़े, कट और पैटर्न जिनके लिए यह देश जाना जाता है',
+    es: 'Las prendas, cortes y estampados por los que se conoce este país',
+    ar: 'الملابس والقصّات والنقوش التي تشتهر بها هذه البلاد',
+  },
   doThereTitle: {
     tr: 'Orada ne yapılır',
     en: 'What to do there',

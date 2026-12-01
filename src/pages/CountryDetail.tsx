@@ -2,6 +2,7 @@ import { useEffect, useMemo } from "react";
 import { Link, useParams, Navigate } from "react-router";
 import { ChevronLeft, Camera, ArrowRight } from "lucide-react";
 import { countries } from "@/data/countries";
+import { getCountrySignatures } from "@/data/country-signatures";
 import { citiesByCountry } from "@/data/cities";
 import { eras } from "@/data/eras";
 import { pick } from "@/types/country";
@@ -34,6 +35,7 @@ export default function CountryDetailPage() {
 
   const others = countries.filter(c => c.slug !== country.slug).slice(0, 6);
   const countryCities = citiesByCountry(country.slug);
+  const signatures = getCountrySignatures(country.slug);
 
   const img = (n: number) => `/images/${country.slug}-${n}.jpg`;
   const imgAlt = `${country.name.en} everyday street style`;
@@ -161,6 +163,40 @@ export default function CountryDetailPage() {
               ))}
             </div>
           </PremiumGate>
+        </section>
+      )}
+
+      {/* ---- Stil imzaları ----------------------------------------------
+          Uygulamanın adı Atlas of Style; bu bölüm o adı karşılıyor. Veri
+          `country-signatures.ts`'te ve oradaki yasal sınıra tabi: marka adı
+          yok, yalnızca giysi ve dokuma türleri. */}
+      {signatures && signatures.length > 0 && (
+        <section className="mt-10 px-5">
+          <SectionHeading
+            kicker={t("signaturesSub", lang)}
+            title={t("signaturesTitle", lang)}
+          />
+          <ol className="mt-1 space-y-2.5">
+            {signatures.map((sig, i) => (
+              <li
+                key={i}
+                className="animate-fade-up rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
+                style={{ animationDelay: `${Math.min(i, 6) * 60}ms` }}
+              >
+                <div className="flex items-baseline justify-between gap-3">
+                  <h3 className="font-serif text-[17px] font-semibold leading-snug text-atlas-ink">
+                    {pick(sig.name, lang)}
+                  </h3>
+                  <span className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.14em] text-atlas-clay">
+                    {pick(sig.era, lang)}
+                  </span>
+                </div>
+                <p className="mt-1.5 text-[13px] leading-relaxed text-atlas-body">
+                  {pick(sig.desc, lang)}
+                </p>
+              </li>
+            ))}
+          </ol>
         </section>
       )}
 
