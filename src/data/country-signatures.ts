@@ -15,8 +15,8 @@ import type { LocalizedText } from "@/types/country";
  * - Tarihler doğrulanabilir olanlarla sınırlı; kesin olmayan yerlerde yüzyıl
  *   ya da dönem adı veriliyor.
  *
- * Diller: tr ve en. LocalizedText diğer dördünü opsiyonel tutup İngilizce'ye
- * düştüğü için zh/hi/es/ar sonraki geçişte eklenebilir.
+ * Diller: tr ve en burada; zh/hi/es/ar `country-signatures-i18n-1.ts` ve
+ * `-2.ts` dosyalarında, modül yüklenirken sıraya göre birleştiriliyor.
  */
 
 export interface StyleSignature {
@@ -831,4 +831,22 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
 /** Ülkenin stil imzaları; yazılmamışsa undefined. */
 export function getCountrySignatures(slug: string) {
   return countrySignatures[slug];
+}
+
+// --- Ek diller (zh/hi/es/ar), modül yüklenirken birleştiriliyor ---
+import { signatureExtras1 } from "./country-signatures-i18n-1";
+import { signatureExtras2 } from "./country-signatures-i18n-2";
+
+const signatureExtras = { ...signatureExtras1, ...signatureExtras2 };
+
+for (const [slug, signatures] of Object.entries(countrySignatures)) {
+  const extra = signatureExtras[slug];
+  if (!extra) continue;
+  signatures.forEach((signature, i) => {
+    const ex = extra[i];
+    if (!ex) return;
+    Object.assign(signature.name, ex.name);
+    Object.assign(signature.era, ex.era);
+    Object.assign(signature.desc, ex.desc);
+  });
 }
