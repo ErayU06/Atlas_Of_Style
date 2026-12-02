@@ -28,6 +28,12 @@ interface SmartImageProps {
   imgClassName?: string
   /** Rendered above the photo (gradients, captions, badges). */
   children?: React.ReactNode
+  /**
+   * Shown instead of the default monogram when the photo is missing. Use it
+   * where a blank plate would read as broken rather than as a placeholder —
+   * a country that has not been photographed yet, for instance.
+   */
+  fallback?: React.ReactNode
 }
 
 /**
@@ -44,6 +50,7 @@ export default function SmartImage({
   className,
   imgClassName,
   children,
+  fallback,
 }: SmartImageProps) {
   const [state, setState] = useState<'loading' | 'ready' | 'failed'>('loading')
 
@@ -75,14 +82,16 @@ export default function SmartImage({
           )}
         />
       )}
-      {placeholder && state === 'failed' && (
-        <div
-          className="absolute inset-0 flex items-center justify-center bg-atlas-soft"
-          aria-hidden
-        >
-          <span className="font-serif text-2xl text-atlas-muted/60">AS</span>
-        </div>
-      )}
+      {placeholder &&
+        state === 'failed' &&
+        (fallback ?? (
+          <div
+            className="absolute inset-0 flex items-center justify-center bg-atlas-soft"
+            aria-hidden
+          >
+            <span className="font-serif text-2xl text-atlas-muted/60">AS</span>
+          </div>
+        ))}
       {children}
     </div>
   )

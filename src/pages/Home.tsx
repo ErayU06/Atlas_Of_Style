@@ -2,9 +2,10 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router";
 import { ArrowRight, Search, Sparkles } from "lucide-react";
 import { countries } from "@/data/countries";
+import { hasCountryPhotos } from "@/data/country-photos";
 import { cities, cityImage } from "@/data/cities";
 import { eraOfTheDay } from "@/data/eras";
-import { pick } from "@/types/country";
+import { pick, type Country } from "@/types/country";
 import { useApp } from "@/context/AppContext";
 import { t, regions, regionLabel } from "@/i18n";
 import FashionCard from "@/components/FashionCard";
@@ -25,6 +26,23 @@ const WEEK_MS = 7 * 24 * 3600 * 1000;
 const STORY_OF_THE_WEEK =
   countries[Math.floor(Date.now() / WEEK_MS) % countries.length];
 const ERA_OF_THE_DAY = eraOfTheDay();
+
+/**
+ * Henüz fotoğraflanmamış ülkenin kartı boş kalmasın: "AS" monogramı yerine
+ * bayrağın durduğu kil tonlu bir panel. Fotoğrafı olan ülkede undefined
+ * döner, yani kart hiç değişmez.
+ */
+function flagPlate(c: Country) {
+  if (hasCountryPhotos(c.slug)) return undefined;
+  return (
+    <div
+      className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-atlas-clay/25 via-atlas-soft to-atlas-surface"
+      aria-hidden
+    >
+      <span className="text-[34px] leading-none opacity-85">{c.flag}</span>
+    </div>
+  );
+}
 
 export default function HomePage() {
   const { lang, favorites, discovery } = useApp();
@@ -194,6 +212,7 @@ export default function HomePage() {
                 to={`/country/${c.slug}`}
                 overhang
                 image={`/images/${c.slug}-1.jpg`}
+                imageFallback={flagPlate(c)}
                 imageAlt={`${c.name.en} everyday street style`}
                 size="sm"
                 ratio="portrait"
@@ -280,6 +299,7 @@ export default function HomePage() {
                 to={`/country/${c.slug}`}
                 overhang
                 image={`/images/${c.slug}-1.jpg`}
+                imageFallback={flagPlate(c)}
                 imageAlt={`${c.name.en} everyday street style`}
                 size="sm"
                 ratio="editorial"
@@ -333,6 +353,7 @@ export default function HomePage() {
                 to={`/country/${c.slug}`}
                 overhang
                 image={`/images/${c.slug}-1.jpg`}
+                imageFallback={flagPlate(c)}
                 imageAlt={`${c.name.en} everyday street style`}
                 size="sm"
                 ratio="portrait"

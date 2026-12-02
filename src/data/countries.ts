@@ -1079,6 +1079,210 @@ const baseCountries: Country[] = [
       },
     ],
   },
+  {
+    slug: 'greece',
+    flag: '🇬🇷',
+    region: 'europe',
+    name: { tr: 'Yunanistan', en: 'Greece' },
+    tagline: {
+      tr: 'Işığın rengi sildiği yer',
+      en: 'Where the light bleaches the colour',
+    },
+    intro: {
+      tr: 'Keten, beyaz ve gölge üzerine kurulu bir giyinme biçimi; kumaş bedeni sarar, kesmez.',
+      en: 'A way of dressing built on linen, white and shade; cloth wraps the body rather than cutting it.',
+    },
+    sections: [
+      {
+        key: 'climate',
+        text: {
+          tr: 'Uzun, kuru yaz ve dik güneş paleti kendiliğinden açar: beyaz, kum ve soluk mavi ısıyı geri verir. Keten ve pamuk bol kesilir, çünkü teni serin tutan şey kumaş değil aradaki havadır.',
+          en: 'A long dry summer and a vertical sun open the palette on their own: white, sand and faded blue throw the heat back. Linen and cotton are cut loose, because what cools the skin is not the cloth but the air between.',
+        },
+      },
+      {
+        key: 'culture',
+        text: {
+          tr: 'Ada ile anakara aynı ülkede iki ayrı gardırop demek. Adada beyaz ve hafif, dağ köyünde koyu ve ağır giyilir; yaşlı kadının baştan ayağa siyahı hâlâ bir dil, süs değil.',
+          en: 'Island and mainland mean two wardrobes in one country. The island wears white and light, the mountain village dark and heavy; an older woman in black head to foot is still a language, not an ornament.',
+        },
+      },
+      {
+        key: 'history',
+        text: {
+          tr: 'Antik khiton dikilmiş bir giysi değildi: dikdörtgen kumaş iğne ve kuşakla bedene tutturulurdu. Drapaj mantığı, yani kumaşı kesmeden biçimlendirme fikri, buradan çıkıp moda tarihinin ortak dili oldu.',
+          en: 'The ancient chiton was not a sewn garment: a rectangle of cloth was pinned and belted onto the body. The logic of drapery, shaping cloth without cutting it, left here and became a shared language of dress.',
+        },
+      },
+      {
+        key: 'economy',
+        text: {
+          tr: 'Kastorya ve çevresi yüzyıllardır kürk işçiliğiyle anılır; Atina ve adalarda el yapımı deri sandalet hâlâ ölçüyle kesilir. İkisi de küçük atölye ölçeğinde ayakta kalmış zanaatlar.',
+          en: 'Kastoria and its region have been known for fur work for centuries; in Athens and on the islands leather sandals are still cut to measure by hand. Both are crafts that survived at small-workshop scale.',
+        },
+      },
+      {
+        key: 'trends',
+        text: {
+          tr: 'Ada estetiği son yirmi yılda uluslararası tatil gardırobunun şablonu oldu: bol keten gömlek, düz sandalet, tek renk. Yerelde bunun karşılığı bir trend değil, yazın nasıl giyinileceğine dair eski bir bilgi.',
+          en: 'Over the last twenty years the island look became the template for the international holiday wardrobe: a loose linen shirt, a flat sandal, one colour. Locally it is not a trend but old knowledge about how to dress for summer.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'portugal',
+    flag: '🇵🇹',
+    region: 'europe',
+    name: { tr: 'Portekiz', en: 'Portugal' },
+    tagline: {
+      tr: 'Atlantik’in terbiye ettiği zanaat',
+      en: 'A craft schooled by the Atlantic',
+    },
+    intro: {
+      tr: 'Okyanus rüzgârına göre ayarlanmış yün, keten ve deri; gösterişten çok dayanıklılık.',
+      en: 'Wool, linen and leather tuned to an ocean wind; durability before display.',
+    },
+    sections: [
+      {
+        key: 'climate',
+        text: {
+          tr: 'Okyanus kışı ılık ama ıslak, yaz akşamı beklenenden serin geçer. Bu yüzden gardırop tek bir ağır parçaya değil, gün içinde açılıp kapanan ince katmanlara yaslanır.',
+          en: 'The ocean winter is mild but wet, and a summer evening turns cooler than expected. So the wardrobe leans on thin layers that open and close through the day rather than one heavy piece.',
+        },
+      },
+      {
+        key: 'culture',
+        text: {
+          tr: 'Kuzeyde işleme hâlâ mesaj taşır: Minho’nun işlemeli mendili bir zamanlar sevgiliye yazılan mektubun yerine geçerdi. Balıkçı kasabalarında kat kat etek giyme geleneği soğuğa ve ağır işe verilmiş pratik bir cevaptı.',
+          en: 'In the north, embroidery still carries a message: a stitched handkerchief from the Minho once stood in for a letter to a sweetheart. In the fishing towns, wearing skirts in layers was a practical answer to cold and heavy work.',
+        },
+      },
+      {
+        key: 'history',
+        text: {
+          tr: 'Deniz yolları ülkeye kumaş, boya ve desen getirdi; mavi-beyaz karo geometrisi de bu alışverişin içinde oturdu. Dışarıdan gelen bir fikrin yerlileşip ulusal bir yüzeye dönüşmesinin net bir örneği.',
+          en: 'The sea routes brought cloth, dye and pattern into the country; the blue-and-white tile geometry settled in through that same exchange. It is a clear case of an idea arriving from outside and becoming a national surface.',
+        },
+      },
+      {
+        key: 'economy',
+        text: {
+          tr: 'Porto çevresi Avrupa’nın hâlâ üreten tekstil ve ayakkabı bölgelerinden biri. Mantar meşesinin kabuğu ise son yıllarda deri yerine kullanılan bir malzemeye dönüştü; ağaç kesilmeden, kabuk soyularak alınıyor.',
+          en: 'The region around Porto is one of the parts of Europe that still manufactures textiles and shoes. Cork oak bark, meanwhile, has become a material used in place of leather; it is stripped from the tree without felling it.',
+        },
+      },
+      {
+        key: 'trends',
+        text: {
+          tr: 'Yeni kuşak tasarımcılar dağ yününü ve işlemeyi folklor vitrininden çıkarıp günlük parçalara taşıyor. Yön, nostalji değil: aynı malzemeyi daha az israfla kullanmak.',
+          en: 'A new generation of designers is moving mountain wool and embroidery out of the folklore cabinet and into everyday pieces. The direction is not nostalgia: it is using the same material with less waste.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'vietnam',
+    flag: '🇻🇳',
+    region: 'asia',
+    name: { tr: 'Vietnam', en: 'Vietnam' },
+    tagline: {
+      tr: 'Sıcağın ince dokuma istediği yer',
+      en: 'Where heat asks for a thin weave',
+    },
+    intro: {
+      tr: 'Nemde nefes alan kumaş, gövdeyi örten ama sıkmayan kesim.',
+      en: 'Cloth that breathes in humidity, and a cut that covers the body without gripping it.',
+    },
+    sections: [
+      {
+        key: 'climate',
+        text: {
+          tr: 'Tropik nemde kalın kumaş değil, ince ve açık renk olan kazanır. Giysi tenden biraz uzak durur, hava dolaşır; muson yağmuru da hızlı kuruyan dokumayı zorunlu kılar.',
+          en: 'In tropical humidity it is the thin, pale cloth that wins, not the thick one. The garment stands a little away from the skin so air can move; monsoon rain makes a fast-drying weave necessary too.',
+        },
+      },
+      {
+        key: 'culture',
+        text: {
+          tr: 'Áo dài hem okul üniforması hem tören giysisi olabiliyor; aynı kesim bağlama göre gündelikle resmî arasında gidip geliyor. Konik hasır şapka ise hâlâ tarlada ve pazarda işlevsel bir eşya.',
+          en: 'The ao dai can be a school uniform and a ceremonial dress at once; the same cut moves between everyday and formal depending on context. The conical straw hat, meanwhile, is still a working object in the field and the market.',
+        },
+      },
+      {
+        key: 'history',
+        text: {
+          tr: 'On sekizinci yüzyılda bir saray fermanı bugünkü áo dài’nin atasını tarif etti; giysi 1930’larda daha dar ve uzun bir biçime kavuştu. Çin yakası ile Fransız terziliğinin izi aynı dikişte okunabiliyor.',
+          en: 'In the eighteenth century a court decree described the ancestor of today’s ao dai; the garment took its narrower, longer shape in the 1930s. The trace of a Chinese collar and of French tailoring can be read in the same seam.',
+        },
+      },
+      {
+        key: 'economy',
+        text: {
+          tr: 'Ülke dünyanın en büyük hazır giyim üreticilerinden biri; kıyafetin nerede dikildiğine bakan herkes bu adı sık görür. Hanoi yakınındaki ipek köyleri ise aynı anda çok daha küçük ölçekte, tezgâh başında çalışmayı sürdürüyor.',
+          en: 'The country is among the world’s largest garment manufacturers; anyone who checks where clothing is sewn sees this name often. The silk villages near Hanoi, meanwhile, keep working at a far smaller scale, at the loom.',
+        },
+      },
+      {
+        key: 'trends',
+        text: {
+          tr: 'Genç tasarımcılar áo dài’yi kot ve spor ayakkabıyla eşleştirip törensel ağırlığından kurtarıyor. Tartışma da bu: giysi gündelikleşince taşıdığı anlamın ne kadarı kalıyor.',
+          en: 'Young designers pair the ao dai with jeans and trainers, lifting it out of its ceremonial weight. That is also the argument: how much of its meaning survives once a garment becomes everyday.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'argentina',
+    flag: '🇦🇷',
+    region: 'south-america',
+    name: { tr: 'Arjantin', en: 'Argentina' },
+    tagline: {
+      tr: 'Deri ve adımın dili',
+      en: 'The language of leather and the step',
+    },
+    intro: {
+      tr: 'Ovanın iş kıyafetiyle şehrin terziliği aynı gardıropta duruyor.',
+      en: 'The workwear of the plain and the tailoring of the city share one wardrobe.',
+    },
+    sections: [
+      {
+        key: 'climate',
+        text: {
+          tr: 'Ülke kuzeyde yarı tropik, güneyde rüzgârlı ve soğuk; tek bir iklim yok. Buenos Aires’in nemli yazıyla serin kışı arasındaki fark da katmanı bir alışkanlık hâline getirmiş.',
+          en: 'The country is subtropical in the north and windy and cold in the south; there is no single climate. The gap between a humid summer and a cool winter in Buenos Aires has made layering a habit too.',
+        },
+      },
+      {
+        key: 'culture',
+        text: {
+          tr: 'Tango salonunun giyime etkisi kıyafetten çok harekete bağlı: dönmeye izin veren etek boyu, ayağı tutan bir bant, ağırlığı taşıyan bir topuk. Giysi burada görünmek için değil, hareketi mümkün kılmak için seçiliyor.',
+          en: 'The tango hall shaped dress through movement more than through costume: a skirt length that allows a turn, a strap that holds the foot, a heel that carries the weight. Clothing here is chosen to make the movement possible, not to be looked at.',
+        },
+      },
+      {
+        key: 'history',
+        text: {
+          tr: 'Ovada çalışan atlının kıyafeti pratikten doğdu: bol kesilip bilekte daralan pantolon, beli kavrayan geniş deri kemer, tek parça dokuma pelerin. Hepsi at üstünde uzun gün geçirmeye göre tasarlanmış.',
+          en: 'The clothing of the horseman on the plain came out of practice: trousers cut full and tapered at the ankle, a wide leather belt gripping the waist, a one-piece woven cape. All of it designed for a long day in the saddle.',
+        },
+      },
+      {
+        key: 'economy',
+        text: {
+          tr: 'Deri işçiliği ülkenin en eski ihracat kalemlerinden; el dikişi ayakkabı ve eyer geleneği buradan geliyor. Güneyde Patagonya yünü ince ve uzun lifiyle ayrı bir kol oluşturuyor.',
+          en: 'Leather work is one of the country’s oldest exports; the tradition of hand-stitched shoes and saddlery comes from it. In the south, Patagonian wool forms a separate branch with its fine, long fibre.',
+        },
+      },
+      {
+        key: 'trends',
+        text: {
+          tr: 'Buenos Aires terziliği Avrupa kesimiyle yerel malzemeyi aynı cümlede kullanıyor: İtalyan omuz oranı, Arjantin derisi. Sonuç ne tam Avrupalı ne tam bölgesel, kendi aksanı olan bir dil.',
+          en: 'Buenos Aires tailoring puts a European cut and a local material in the same sentence: an Italian shoulder proportion, Argentine leather. The result is neither quite European nor quite regional, a language with its own accent.',
+        },
+      },
+    ],
+  },
 ]
 
 export const countries: Country[] = baseCountries.map((c) => {

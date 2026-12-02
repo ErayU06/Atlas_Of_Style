@@ -26,6 +26,8 @@ interface FashionCardProps {
   badge?: ReactNode;
   /** Actions pinned to the top-right — usually a FavoriteButton. */
   action?: ReactNode;
+  /** Shown in place of the photo when there is none. See SmartImage. */
+  imageFallback?: ReactNode;
   /**
    * Başlığı görselin alt kenarına bindirir: yarısı fotoğrafın üstünde, yarısı
    * zeminde. İsme fotoğrafı karartmadan daha fazla yer açıyor. Kartın altında
@@ -58,6 +60,7 @@ export default function FashionCard({
   badge,
   overhang = false,
   action,
+  imageFallback,
   index = 0,
   className,
 }: FashionCardProps) {
@@ -131,6 +134,7 @@ export default function FashionCard({
           alt={imageAlt}
           ratio={ratio}
           priority={priority}
+          fallback={imageFallback}
           imgClassName="transition-transform duration-700 ease-out group-hover:scale-[1.04]"
         >
           {/* Scrim tuned so overlaid text keeps AA contrast on any photo.

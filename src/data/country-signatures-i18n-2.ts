@@ -762,4 +762,302 @@ export const signatureExtras2: Record<string, SignatureExtra[]> = {
       },
     },
   ],
+  greece: [
+    {
+      name: {
+        zh: "希顿与垂坠",
+        hi: "काइटन और ड्रेपरी",
+        es: "Quitón y drapeado",
+        ar: "الخيتون والإسدال",
+      },
+      era: {
+        zh: "古代",
+        hi: "प्राचीन काल",
+        es: "Antigüedad",
+        ar: "العصور القديمة",
+      },
+      desc: {
+        zh: "长方形的布不加裁剪，用别针和腰带固定在身上。塑形的不是纸样，而是布料自身的重量。",
+        hi: "आयताकार कपड़ा बिना काटे, पिन और कमरबंद से शरीर पर टिकाया जाता है। परिधान को साँचा नहीं, कपड़े का अपना वज़न आकार देता है।",
+        es: "Un rectángulo de tela fijado al cuerpo con alfileres y un cinturón, sin cortarlo nunca. A la prenda la moldea el peso de la tela, no un patrón.",
+        ar: "مستطيل من القماش يُثبَّت على الجسد بدبابيس وحزام دون قَصّ. يشكّله ثقل القماش نفسه لا قالب.",
+      },
+    },
+    {
+      name: {
+        zh: "皮凉鞋",
+        hi: "चमड़े की सैंडल",
+        es: "La sandalia de cuero",
+        ar: "الصندل الجلدي",
+      },
+      era: {
+        zh: "自古以来",
+        hi: "प्राचीन काल से",
+        es: "Desde la antigüedad",
+        ar: "منذ العصور القديمة",
+      },
+      desc: {
+        zh: "由一整块皮革裁切编结而成、不用楦头的鞋。它随时间贴合脚形；越穿越好是设计的一部分。",
+        hi: "एक ही चमड़े के टुकड़े से काटकर गूँथा गया, बिना साँचे का जूता। यह समय के साथ पैर पर बैठ जाता है; घिसने के साथ बेहतर होना इसकी डिज़ाइन का हिस्सा है।",
+        es: "Un zapato cortado y trenzado de una sola pieza de cuero, sin horma. Se asienta al pie con el tiempo; mejorar al gastarse forma parte del diseño.",
+        ar: "حذاء يُقصّ ويُضفَر من قطعة جلد واحدة بلا قالب. يستقرّ على القدم مع الوقت؛ وتحسّنه بالاستعمال جزء من تصميمه.",
+      },
+    },
+    {
+      name: {
+        zh: "褶裙（fustanella）",
+        hi: "फ़ुस्तानेला",
+        es: "Fustanela",
+        ar: "الفوستانيلا",
+      },
+      era: {
+        zh: "19世纪",
+        hi: "19वीं सदी",
+        es: "Siglo XIX",
+        ar: "القرن التاسع عشر",
+      },
+      desc: {
+        zh: "多褶的白色及膝短裙。原是山地战士的衣着，独立之后成为民族服装。",
+        hi: "घनी चुन्नटों वाला सफ़ेद, घुटने तक का घाघरा। पहले यह पहाड़ी लड़ाकों का पहनावा था, स्वतंत्रता के बाद राष्ट्रीय पोशाक बन गया।",
+        es: "Una falda blanca muy plisada que llega a la rodilla. La llevaban los combatientes de la montaña y tras la independencia pasó a ser traje nacional.",
+        ar: "تنورة بيضاء كثيرة الكسرات تنتهي عند الركبة. كان يلبسها مقاتلو الجبل، ثم صارت لباسًا وطنيًا بعد الاستقلال.",
+      },
+    },
+    {
+      name: {
+        zh: "海岛白",
+        hi: "द्वीप का सफ़ेद",
+        es: "El blanco isleño",
+        ar: "الأبيض الجزري",
+      },
+      era: {
+        zh: "传统",
+        hi: "पारंपरिक",
+        es: "Tradicional",
+        ar: "تقليدي",
+      },
+      desc: {
+        zh: "一种从石灰粉刷走进衣服的颜色选择。白色把热反射回去；在岛上，看起来像审美的东西，起初是为了凉快。",
+        hi: "चूने की पुताई से कपड़ों तक पहुँचा एक रंग-चुनाव। सफ़ेद गर्मी लौटा देता है; द्वीप पर जो सौंदर्यबोध लगता है, वह पहले ठंडक का मामला था।",
+        es: "Una elección de color que pasó de la cal a la ropa. El blanco devuelve el calor; en la isla, lo que parece estética fue primero una cuestión de frescor.",
+        ar: "اختيار لوني انتقل من طلاء الجير إلى اللباس. الأبيض يردّ الحرارة؛ وما يبدو في الجزيرة ذوقًا كان أولًا مسألة برودة.",
+      },
+    },
+  ],
+  portugal: [
+    {
+      name: {
+        zh: "瓷砖几何",
+        hi: "अज़ुलेजो ज्यामिति",
+        es: "Geometría del azulejo",
+        ar: "هندسة الأزوليجو",
+      },
+      era: {
+        zh: "16世纪以来",
+        hi: "16वीं सदी से",
+        es: "Desde el siglo XVI",
+        ar: "منذ القرن السادس عشر",
+      },
+      desc: {
+        zh: "蓝白瓷砖表面不断重复的几何。它从墙走到布上；同一个模块在印花里也能无限延展。",
+        hi: "नीली-सफ़ेद टाइल की सतह की दोहराती ज्यामिति। यह दीवार से कपड़े तक आई; वही मॉड्यूल छपाई में भी अनंत तक खिंच सकता है।",
+        es: "La geometría que se repite en una superficie de azulejo azul y blanco. Pasó del muro a la tela; el mismo módulo se extiende sin fin también en estampado.",
+        ar: "الهندسة المتكرّرة على سطح القيشاني الأزرق والأبيض. انتقلت من الجدار إلى القماش؛ والوحدة نفسها تمتدّ بلا نهاية في الطباعة أيضًا.",
+      },
+    },
+    {
+      name: {
+        zh: "布雷尔山地羊毛",
+        hi: "बुरेल ऊन",
+        es: "Lana burel",
+        ar: "صوف البوريل",
+      },
+      era: {
+        zh: "埃什特雷拉山脉，传统",
+        hi: "सेरा दा एस्त्रेला, पारंपरिक",
+        es: "Serra da Estrela, tradicional",
+        ar: "سييرا دا إستريلا، تقليدي",
+      },
+      desc: {
+        zh: "织后捶打成毡的厚实山地羊毛。它挡风，也能挡一阵雨；这是牧羊人的布。",
+        hi: "बुनाई के बाद कूटकर फेल्ट बनाया गया मोटा पहाड़ी ऊन। यह हवा काटता है और कुछ देर बारिश भी रोकता है; यह चरवाहे का कपड़ा था।",
+        es: "Lana gruesa de montaña abatanada hasta volverse fieltro tras el tejido. Corta el viento y aguanta la lluvia un rato; era el paño del pastor.",
+        ar: "صوف جبلي سميك يُلبَّد بعد النسج. يصدّ الريح ويحجز المطر بعض الوقت؛ كان قماش الراعي.",
+      },
+    },
+    {
+      name: {
+        zh: "维亚纳刺绣",
+        hi: "वियाना कढ़ाई",
+        es: "Bordado de Viana",
+        ar: "تطريز فيانا",
+      },
+      era: {
+        zh: "19世纪，米尼奥",
+        hi: "19वीं सदी, मिन्यो",
+        es: "Siglo XIX, el Miño",
+        ar: "القرن التاسع عشر، مينيو",
+      },
+      desc: {
+        zh: "深色底上用密实彩线绣出的民间针法。一方绣花手帕曾代替一封写不出来的信。",
+        hi: "गहरे आधार पर घने रंगीन धागे से की गई लोक-कढ़ाई। एक कढ़ा रूमाल कभी उस चिट्ठी की जगह लेता था जो लिखी न जा सकी।",
+        es: "Labor de aguja popular en hilo de color denso sobre fondo oscuro. Un pañuelo bordado sustituía antes a una carta que no se podía escribir.",
+        ar: "تطريز شعبي بخيط ملوّن كثيف على أرضية داكنة. كان المنديل المطرّز ينوب عن رسالة تعذّرت كتابتها.",
+      },
+    },
+    {
+      name: {
+        zh: "软木材料",
+        hi: "कॉर्क सामग्री",
+        es: "El corcho como material",
+        ar: "الفلّين مادةً",
+      },
+      era: {
+        zh: "20世纪末",
+        hi: "20वीं सदी का अंत",
+        es: "Finales del siglo XX",
+        ar: "أواخر القرن العشرين",
+      },
+      desc: {
+        zh: "由软木栎树皮制成、当皮革使用的轻质薄片。树皮是剥下来的，树不必砍；九年后重新长回。",
+        hi: "कॉर्क ओक की छाल से बनी, चमड़े की तरह इस्तेमाल होने वाली हल्की परत। छाल उतारी जाती है, पेड़ काटा नहीं जाता; नौ साल में वह फिर उग आती है।",
+        es: "Una lámina ligera hecha con corteza de alcornoque y usada como cuero. La corteza se saca sin talar el árbol; vuelve a crecer en nueve años.",
+        ar: "صفيحة خفيفة تُصنع من لحاء بلّوط الفلّين وتُستعمل كالجلد. يُقشَّر اللحاء دون قطع الشجرة؛ ويعود للنمو خلال تسع سنوات.",
+      },
+    },
+  ],
+  vietnam: [
+    {
+      name: { zh: "奥黛", hi: "आओ दाई", es: "Ao dai", ar: "الآو داي" },
+      era: {
+        zh: "18世纪宫廷；今貌成于1930年代",
+        hi: "18वीं सदी का दरबार; वर्तमान रूप 1930 का दशक",
+        es: "Corte del siglo XVIII; forma actual en los años treinta",
+        ar: "بلاط القرن الثامن عشر؛ شكله الحالي في الثلاثينيات",
+      },
+      desc: {
+        zh: "两侧自腰部开衩的长衫，配宽松长裤。它完全覆盖身体，却丝毫不妨碍动作。",
+        hi: "कमर से दोनों ओर चिरा हुआ लंबा कुर्ता, नीचे चौड़ी पतलून। यह शरीर को पूरी तरह ढकता है पर गति को ज़रा भी नहीं रोकता।",
+        es: "Una túnica larga abierta a ambos lados desde la cintura, sobre pantalón ancho. Cubre el cuerpo por completo y sin embargo no limita el movimiento.",
+        ar: "تونك طويل مشقوق من الجانبين ابتداءً من الخصر، يُلبس فوق بنطال واسع. يغطّي الجسد تمامًا دون أن يقيّد الحركة.",
+      },
+    },
+    {
+      name: { zh: "斗笠", hi: "नोन ला", es: "Non la", ar: "النون لا" },
+      era: {
+        zh: "传统",
+        hi: "पारंपरिक",
+        es: "Tradicional",
+        ar: "تقليدي",
+      },
+      desc: {
+        zh: "在竹骨上缝棕榈叶做成的锥形帽。它挡太阳也挡雨；倒过来就是一只篮子。",
+        hi: "बाँस के ढाँचे पर ताड़ के पत्ते सिलकर बनी शंक्वाकार टोपी। यह धूप भी रोकती है और बारिश भी; उलट दो तो टोकरी बन जाती है।",
+        es: "Un sombrero cónico de hoja de palma cosida sobre una armazón de bambú. Detiene el sol y la lluvia; del revés se vuelve una cesta.",
+        ar: "قبعة مخروطية من ورق النخيل مخيط على هيكل خيزران. تصدّ الشمس والمطر؛ وإذا قُلبت صارت سلّة.",
+      },
+    },
+    {
+      name: { zh: "奥芭芭衫", hi: "आओ बा बा", es: "Ao ba ba", ar: "الآو با با" },
+      era: {
+        zh: "19世纪，湄公河三角洲",
+        hi: "19वीं सदी, मेकॉन्ग डेल्टा",
+        es: "Siglo XIX, el delta del Mekong",
+        ar: "القرن التاسع عشر، دلتا الميكونغ",
+      },
+      desc: {
+        zh: "前襟扣合、两侧开衩的素面上衣。这是三角洲劳动者的衣服：没有装饰，只有便利。",
+        hi: "सामने बटन वाली, किनारों पर चिरी हुई सादा क़मीज़। यह डेल्टा में काम करने वाले का पहनावा है: कोई सजावट नहीं, बस सहूलियत।",
+        es: "Una camisa lisa abotonada al frente y con aberturas en los costados. Es la prenda de trabajo del delta: sin adorno, solo comodidad.",
+        ar: "قميص سادة بأزرار أمامية وشقوق جانبية. إنه ثوب العامل في الدلتا: بلا زخرفة، بل يُسر فقط.",
+      },
+    },
+    {
+      name: {
+        zh: "万福丝绸",
+        hi: "वान फुक रेशम",
+        es: "Seda de Van Phuc",
+        ar: "حرير فان فوك",
+      },
+      era: {
+        zh: "河内近郊，数百年来",
+        hi: "हनोई के पास, सदियों से",
+        es: "Cerca de Hanói, desde hace siglos",
+        ar: "قرب هانوي، منذ قرون",
+      },
+      desc: {
+        zh: "在村中织机上织出的细丝。纹样来自织法而非染色：换一个线向，光也跟着变。",
+        hi: "गाँव के करघों पर बुना बारीक रेशम। नमूना रंग से नहीं, बुनाई से आता है: धागे की दिशा बदलो तो रोशनी भी बदल जाती है।",
+        es: "Seda fina tejida en telares de aldea. El dibujo viene del tejido y no del tinte: cambia la dirección del hilo y cambia la luz con ella.",
+        ar: "حرير رفيع يُنسج على أنوال القرية. النقش يأتي من النسج لا من الصبغ: غيّر اتجاه الخيط يتغيّر الضوء معه.",
+      },
+    },
+  ],
+  argentina: [
+    {
+      name: { zh: "宽松马裤", hi: "बोम्बाचा", es: "Bombacha", ar: "البومباتشا" },
+      era: {
+        zh: "19世纪，潘帕斯",
+        hi: "19वीं सदी, पम्पास",
+        es: "Siglo XIX, la Pampa",
+        ar: "القرن التاسع عشر، البامبا",
+      },
+      desc: {
+        zh: "裁得宽松、在脚踝收紧的骑马裤。宽松是马鞍上的舒适，收窄的脚踝是为了能塞进靴子。",
+        hi: "ढीली कटी और टख़ने पर सिकुड़ी घुड़सवारी की पतलून। ढीलापन ज़ीन पर आराम है; सँकरा टख़ना इसलिए कि वह बूट में घुस सके।",
+        es: "Un pantalón de montar cortado amplio y ceñido al tobillo. La amplitud es comodidad en la montura; el tobillo estrecho, para que entre en la bota.",
+        ar: "بنطال ركوب واسع القَصّة ضيّق عند الكاحل. السعة راحة على السرج، والكاحل الضيّق ليدخل في الحذاء.",
+      },
+    },
+    {
+      name: { zh: "钱币腰带", hi: "रास्त्रा", es: "Rastra", ar: "الراسترا" },
+      era: {
+        zh: "19世纪",
+        hi: "19वीं सदी",
+        es: "Siglo XIX",
+        ar: "القرن التاسع عشر",
+      },
+      desc: {
+        zh: "表面镶满钱币的宽皮带。它既支撑腰背，也是男人把积蓄随身带着的方式。",
+        hi: "सिक्कों से मढ़ी चौड़ी चमड़े की पेटी। यह कमर को सहारा देती थी और आदमी के अपनी बचत साथ रखने का तरीक़ा भी थी।",
+        es: "Un cinturón ancho de cuero cubierto de monedas. Sostiene la espalda y era además la manera en que un hombre llevaba encima sus ahorros.",
+        ar: "حزام جلدي عريض مكسوّ بالنقود. يسند الظهر، وكان أيضًا طريقة الرجل في حمل مدّخراته معه.",
+      },
+    },
+    {
+      name: { zh: "斗篷（poncho）", hi: "पोंचो", es: "Poncho", ar: "البونتشو" },
+      era: {
+        zh: "前哥伦布时期；19世纪成为平原衣着",
+        hi: "कोलंबस-पूर्व; 19वीं सदी तक मैदानी पहनावा",
+        es: "Precolombino; vestimenta de la llanura en el siglo XIX",
+        ar: "ما قبل كولومبوس؛ وصار لباس السهل في القرن التاسع عشر",
+      },
+      desc: {
+        zh: "中间开口供头穿过的一整片织物。它不束缚手臂，所以可以在马背上穿。",
+        hi: "बीच में सिर निकालने भर को चिरा हुआ एक ही बुना टुकड़ा। यह बाँहों को नहीं बाँधता, इसीलिए इसे घोड़े पर पहना जा सकता है।",
+        es: "Una sola pieza tejida con una abertura central para la cabeza. Deja los brazos libres, y por eso puede llevarse a caballo.",
+        ar: "قطعة منسوجة واحدة مشقوقة في الوسط لمرور الرأس. تترك الذراعين حرّتين، ولذلك يمكن ارتداؤها على ظهر الفرس.",
+      },
+    },
+    {
+      name: {
+        zh: "探戈舞鞋",
+        hi: "टैंगो का जूता",
+        es: "El zapato de tango",
+        ar: "حذاء التانغو",
+      },
+      era: {
+        zh: "20世纪初，布宜诺斯艾利斯",
+        hi: "20वीं सदी की शुरुआत, ब्यूनस आयर्स",
+        es: "Principios del siglo XX, Buenos Aires",
+        ar: "أوائل القرن العشرين، بوينس آيرس",
+      },
+      desc: {
+        zh: "用脚踝绊带固定、鞋底滑到足以完成旋转的高跟鞋。是舞蹈的需求决定了它的形状。",
+        hi: "टख़ने की पट्टी से थमा हुआ ऊँची एड़ी का जूता, जिसका तला घूमने भर को चिकना होता है। आकार नृत्य की ज़रूरत ने तय किया।",
+        es: "Un zapato de tacón sujeto con una tira al tobillo y con una suela lo bastante lisa para permitir el giro. La exigencia del baile fijó la forma.",
+        ar: "حذاء بكعب يثبته شريط عند الكاحل، ونعله أملس بما يكفي للدوران. متطلّب الرقصة هو الذي حدّد شكله.",
+      },
+    },
+  ],
 };

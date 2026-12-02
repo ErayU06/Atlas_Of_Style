@@ -826,6 +826,142 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
       },
     },
   ],
+  greece: [
+    {
+      name: { tr: "Khiton ve drapaj", en: "Chiton and drapery" },
+      era: { tr: "Antik dönem", en: "Antiquity" },
+      desc: {
+        tr: "Dikdörtgen kumaşın kesilmeden, iğne ve kuşakla bedene tutturulması. Giysiyi kalıp değil, kumaşın kendi ağırlığı biçimlendirir.",
+        en: "A rectangle of cloth fixed to the body with pins and a belt, never cut. The garment is shaped by the weight of the cloth, not by a pattern.",
+      },
+    },
+    {
+      name: { tr: "Deri sandalet", en: "The leather sandal" },
+      era: { tr: "Antik dönemden beri", en: "Since antiquity" },
+      desc: {
+        tr: "Tek parça deriden kesilip örülen, kalıpsız ayakkabı. Ayağa zamanla oturur; eskidikçe daha iyi olması tasarımın parçasıdır.",
+        en: "A shoe cut and woven from one piece of leather, with no last. It settles onto the foot over time; getting better as it wears is part of the design.",
+      },
+    },
+    {
+      name: { tr: "Fustanella", en: "Fustanella" },
+      era: { tr: "19. yy", en: "19th c." },
+      desc: {
+        tr: "Çok pileli, dizde biten beyaz etek. Dağ birliklerinin giysisiyken bağımsızlık sonrası ulusal kıyafet hâline geldi.",
+        en: "A heavily pleated white skirt ending at the knee. Worn by mountain fighters, it became national dress after independence.",
+      },
+    },
+    {
+      name: { tr: "Ada beyazı", en: "Island white" },
+      era: { tr: "Geleneksel", en: "Traditional" },
+      desc: {
+        tr: "Kireç badanadan giysiye geçen bir renk tercihi. Beyaz ısıyı geri verir; adada estetik olan şey önce serinlikti.",
+        en: "A colour choice that passed from lime wash to clothing. White throws the heat back; on the island what reads as aesthetic was first about staying cool.",
+      },
+    },
+  ],
+  portugal: [
+    {
+      name: { tr: "Azulejo geometrisi", en: "Azulejo geometry" },
+      era: { tr: "16. yy'dan beri", en: "Since the 16th c." },
+      desc: {
+        tr: "Mavi-beyaz karo yüzeyin tekrar eden geometrisi. Duvardan kumaşa geçti; aynı modül baskıda da sonsuza kadar uzatılabiliyor.",
+        en: "The repeating geometry of a blue-and-white tiled surface. It moved from wall to cloth; the same module extends forever in print as well.",
+      },
+    },
+    {
+      name: { tr: "Burel yünü", en: "Burel wool" },
+      era: { tr: "Serra da Estrela, geleneksel", en: "Serra da Estrela, traditional" },
+      desc: {
+        tr: "Dokunduktan sonra dövülüp keçeleştirilen kalın dağ yünü. Rüzgârı keser, yağmuru bir süre tutar; çoban kumaşıydı.",
+        en: "Thick mountain wool fulled into felt after weaving. It cuts the wind and holds off rain for a while; it was the shepherd's cloth.",
+      },
+    },
+    {
+      name: { tr: "Viana işlemesi", en: "Viana embroidery" },
+      era: { tr: "19. yy, Minho", en: "19th c., the Minho" },
+      desc: {
+        tr: "Koyu zemin üzerine yoğun renkli iplikle işlenen halk nakışı. Bir zamanlar işlenen mendil, yazılamayan mektubun yerini tutardı.",
+        en: "Folk needlework in dense coloured thread on a dark ground. An embroidered handkerchief once stood in for a letter that could not be written.",
+      },
+    },
+    {
+      name: { tr: "Mantar malzemesi", en: "Cork as material" },
+      era: { tr: "20. yy sonu", en: "Late 20th c." },
+      desc: {
+        tr: "Mantar meşesinin kabuğundan elde edilen, deri gibi kullanılan hafif tabaka. Kabuk soyulur, ağaç kesilmez; dokuz yılda yeniden oluşur.",
+        en: "A light sheet made from cork oak bark and used like leather. The bark is stripped, the tree is not felled; it grows back over nine years.",
+      },
+    },
+  ],
+  vietnam: [
+    {
+      name: { tr: "Áo dài", en: "Ao dai" },
+      era: { tr: "18. yy saray; bugünkü hâli 1930'lar", en: "18th-c. court; present form 1930s" },
+      desc: {
+        tr: "Yanlardan belden aşağı yırtmaçlı uzun tunik ve altına geniş pantolon. Gövdeyi tamamen örter ama hareketi hiç kısıtlamaz.",
+        en: "A long tunic slit up both sides from the waist, worn over wide trousers. It covers the body completely yet never restricts movement.",
+      },
+    },
+    {
+      name: { tr: "Nón lá", en: "Non la" },
+      era: { tr: "Geleneksel", en: "Traditional" },
+      desc: {
+        tr: "Bambu kasnak üzerine dikilen palmiye yaprağından konik şapka. Güneşi de yağmuru da keser; ters çevrilince sepet olur.",
+        en: "A conical hat of palm leaf stitched over a bamboo frame. It turns both sun and rain; upside down it becomes a basket.",
+      },
+    },
+    {
+      name: { tr: "Áo bà ba", en: "Ao ba ba" },
+      era: { tr: "19. yy, Mekong deltası", en: "19th c., the Mekong delta" },
+      desc: {
+        tr: "Önden düğmeli, yanları yırtmaçlı sade gömlek. Deltada çalışanın kıyafeti; süsü yok, kolaylığı var.",
+        en: "A plain front-buttoned shirt with slits at the sides. The working garment of the delta: no ornament, only ease.",
+      },
+    },
+    {
+      name: { tr: "Vạn Phúc ipeği", en: "Van Phuc silk" },
+      era: { tr: "Hanoi yakını, yüzyıllardır", en: "Near Hanoi, for centuries" },
+      desc: {
+        tr: "Köy tezgâhlarında dokunan ince ipek. Deseni boya değil dokuma verir: ipliğin yönü değişince ışık da değişir.",
+        en: "Fine silk woven on village looms. The pattern comes from the weave, not from dye: change the direction of the thread and the light changes with it.",
+      },
+    },
+  ],
+  argentina: [
+    {
+      name: { tr: "Bombacha", en: "Bombacha" },
+      era: { tr: "19. yy, Pampa", en: "19th c., the Pampas" },
+      desc: {
+        tr: "Bol kesilip bilekte daralan binici pantolonu. Bolluk eyerde rahatlık, dar bilek ise çizmeye girebilmek içindir.",
+        en: "A riding trouser cut full and tapered at the ankle. The fullness is comfort in the saddle; the narrow ankle is so it enters the boot.",
+      },
+    },
+    {
+      name: { tr: "Rastra", en: "Rastra" },
+      era: { tr: "19. yy", en: "19th c." },
+      desc: {
+        tr: "Madenî paralarla kaplanmış geniş deri kemer. Hem beli destekler hem de sahibinin birikimini üzerinde taşımasının yoluydu.",
+        en: "A wide leather belt faced with coins. It supports the back and was also how a man carried his savings on him.",
+      },
+    },
+    {
+      name: { tr: "Poncho", en: "Poncho" },
+      era: { tr: "Kolomb öncesi; 19. yy'da ova kıyafeti", en: "Pre-Columbian; plains dress by the 19th c." },
+      desc: {
+        tr: "Ortasından baş geçecek kadar yırtılmış tek parça dokuma. Kolu bağlamaz, bu yüzden at üstünde giyilebilir.",
+        en: "A single woven piece slit at the centre for the head. It leaves the arms free, which is why it can be worn on horseback.",
+      },
+    },
+    {
+      name: { tr: "Tango ayakkabısı", en: "The tango shoe" },
+      era: { tr: "20. yy başı, Buenos Aires", en: "Early 20th c., Buenos Aires" },
+      desc: {
+        tr: "Bilekten bantla tutturulan, tabanı dönmeye izin verecek kadar kaygan topuklu ayakkabı. Dansın gereği kalıbı belirlemiş.",
+        en: "A heeled shoe held by an ankle strap, with a sole slick enough to allow a pivot. The demand of the dance set the shape.",
+      },
+    },
+  ],
 };
 
 /** Ülkenin stil imzaları; yazılmamışsa undefined. */

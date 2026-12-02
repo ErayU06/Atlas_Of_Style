@@ -3,6 +3,7 @@ import { Link, useParams, Navigate } from "react-router";
 import { ChevronLeft, Camera, ArrowRight } from "lucide-react";
 import { countries } from "@/data/countries";
 import { getCountrySignatures } from "@/data/country-signatures";
+import { hasCountryPhotos } from "@/data/country-photos";
 import { citiesByCountry } from "@/data/cities";
 import { eras } from "@/data/eras";
 import { pick } from "@/types/country";
@@ -39,6 +40,11 @@ export default function CountryDetailPage() {
 
   const img = (n: number) => `/images/${country.slug}-${n}.jpg`;
   const imgAlt = `${country.name.en} everyday street style`;
+  /**
+   * Henüz fotoğraflanmamış ülkeler boş gri kutu göstermez: kahraman alan
+   * tipografik bir panele düşer ve metin arasındaki iki levha atlanır.
+   */
+  const photographed = hasCountryPhotos(country.slug);
 
   /** A full-bleed photographic plate, the way a museum breaks up wall text. */
   const Plate = ({ n }: { n: number }) => (
@@ -55,12 +61,21 @@ export default function CountryDetailPage() {
     <div className="mx-auto max-w-md pb-[calc(7rem+var(--safe-bottom))]">
       {/* ---- Hero plate -------------------------------------------------- */}
       <div className="relative">
-        <SmartImage src={img(1)} alt={imgAlt} ratio="portrait" priority>
+        {photographed ? (
+          <SmartImage src={img(1)} alt={imgAlt} ratio="portrait" priority>
+            <div
+              className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-black/25"
+              aria-hidden
+            />
+          </SmartImage>
+        ) : (
           <div
-            className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-black/25"
+            className="aspect-[5/4] bg-atlas-soft bg-gradient-to-br from-atlas-clay/25 via-atlas-soft to-atlas-surface"
             aria-hidden
-          />
-        </SmartImage>
+          >
+            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/20" />
+          </div>
+        )}
 
         <div className="absolute inset-x-5 top-[calc(1.25rem+var(--safe-top))] flex items-center justify-between">
           <Link
@@ -238,11 +253,12 @@ export default function CountryDetailPage() {
                   {pick(s.text, lang)}
                 </p>
               </section>
-              {i === 1 && <Plate n={2} />}
-              {i === 3 && <Plate n={3} />}
-              {i !== 1 && i !== 3 && i < country.sections.length - 1 && (
-                <div className="mx-6 h-px bg-atlas-line" />
-              )}
+              {photographed && i === 1 && <Plate n={2} />}
+              {photographed && i === 3 && <Plate n={3} />}
+              {(!photographed || (i !== 1 && i !== 3)) &&
+                i < country.sections.length - 1 && (
+                  <div className="mx-6 h-px bg-atlas-line" />
+                )}
             </div>
           );
         })}
