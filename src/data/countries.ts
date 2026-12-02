@@ -977,6 +977,108 @@ const baseCountries: Country[] = [
       },
     ],
   },
+  {
+    slug: 'scotland',
+    flag: '🏴󠁧󠁢󠁳󠁣󠁴󠁿',
+    region: 'europe',
+    name: { tr: 'İskoçya', en: 'Scotland' },
+    tagline: {
+      tr: 'Dokumanın kimliğe dönüştüğü yer',
+      en: 'Where weaving became identity',
+    },
+    intro: {
+      tr: 'Sert hava, ağır yün ve desenin bir soyadı kadar anlam taşıdığı bir gelenek.',
+      en: 'Hard weather, heavy wool, and a tradition where a pattern carries as much meaning as a surname.',
+    },
+    sections: [
+      {
+        key: 'climate',
+        text: {
+          tr: 'Rüzgâr, yağmur ve ani sıcaklık düşüşü aynı yürüyüşe sığar. Bu yüzden gardırobun temeli ağır yün, sık dokuma ve rüzgâr kesen bir dış katmandır; şıklık sıcak kalmanın yan ürünüdür.',
+          en: 'Wind, rain and a sudden drop in temperature fit inside one walk. So the wardrobe rests on heavy wool, a dense weave and a windproof outer layer; elegance is a by-product of staying warm.',
+        },
+      },
+      {
+        key: 'culture',
+        text: {
+          tr: 'Desen burada süs değil kayıt: bir tartanın renk sırası aileyi, bölgeyi ya da alayı gösterir. Düğünde ve cenazede ne giyileceği bu kayda bakılarak bilinir.',
+          en: 'Pattern here is record, not ornament: the colour sequence of a tartan names a family, a district or a regiment. What to wear at a wedding or a funeral is read off that record.',
+        },
+      },
+      {
+        key: 'history',
+        text: {
+          tr: '1746\u2019da yayımlanan yasak kiltin ve tartanın giyilmesini otuz yılı aşkın süre suç saydı. Yasak kalkınca desen eski hâline dönmedi; bir direniş simgesi olarak geri geldi.',
+          en: 'An act passed in 1746 made wearing the kilt and tartan a crime for more than thirty years. When the ban lifted the pattern did not simply return; it came back as a sign of defiance.',
+        },
+      },
+      {
+        key: 'economy',
+        text: {
+          tr: 'Dış Hebrid adalarında tweed hâlâ dokumacının kendi evinde, ayakla çalışan tezgâhta üretiliyor. Üretimi yasayla korunan nadir kumaşlardan biri.',
+          en: 'In the Outer Hebrides tweed is still woven at the weaver\u2019s own home on a treadle loom. It is one of the few cloths whose making is protected by law.',
+        },
+      },
+      {
+        key: 'trends',
+        text: {
+          tr: 'Tartan punk\u2019tan bu yana isyanın da kumaşı. Aynı desen bir törende köklülüğü, bir sahnede karşı duruşu anlatabiliyor \u2014 bağlam neyse o.',
+          en: 'Since punk, tartan has also been the cloth of revolt. The same pattern can say lineage at a ceremony and opposition on a stage: it means whatever the context means.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'ireland',
+    flag: '🇮🇪',
+    region: 'europe',
+    name: { tr: 'İrlanda', en: 'Ireland' },
+    tagline: {
+      tr: 'Yağmurun örgüye dönüştüğü ada',
+      en: 'The island where rain turned into knitting',
+    },
+    intro: {
+      tr: 'Nemli yeşil bir iklimde doğan ağır örgü, keten ve yumuşak tweed geleneği.',
+      en: 'A tradition of heavy knitting, linen and soft tweed born in a damp green climate.',
+    },
+    sections: [
+      {
+        key: 'climate',
+        text: {
+          tr: 'Yıl boyu ılıman ama sürekli nemli. Yün burada ıslanınca bile ısıtır; lanolini korunmuş iplik suyu iter. Katman sayısı değil, kumaşın cinsi belirleyicidir.',
+          en: 'Mild all year but never dry. Wool here warms even when wet; yarn that keeps its lanolin sheds water. What matters is not how many layers but what the cloth is.',
+        },
+      },
+      {
+        key: 'culture',
+        text: {
+          tr: 'Örgü motifleri bir zamanlar aile içinde aktarılırdı. Halat, baklava ve sepet örgüsü gibi desenlerin anlamı bölgeye göre değişir; kesin bir sözlüğü olduğu iddiası sonradan uydurulmuştur.',
+          en: 'Knitting motifs were once passed down inside a family. Cable, diamond and basket stitch mean different things in different districts; the claim that they form a fixed dictionary was invented later.',
+        },
+      },
+      {
+        key: 'history',
+        text: {
+          tr: 'Keten dokumacılığı 18. yüzyılda adanın en büyük sanayisiydi. Belfast bir dönem dünyanın en çok keten üreten şehriydi; bugünkü ince keten gömlek geleneği oradan kalma.',
+          en: 'Linen weaving was the island\u2019s largest industry in the eighteenth century. Belfast was for a time the world\u2019s biggest producer; today\u2019s fine linen shirting descends from it.',
+        },
+      },
+      {
+        key: 'economy',
+        text: {
+          tr: 'Donegal\u2019da tweed hâlâ küçük atölyelerde dokunuyor. Kumaşın içine serpiştirilen renkli düğümler, boyanmış yün parçalarının harmana katılmasıyla oluşuyor.',
+          en: 'In Donegal tweed is still woven in small workshops. The coloured flecks scattered through the cloth come from dyed wool mixed into the blend.',
+        },
+      },
+      {
+        key: 'trends',
+        text: {
+          tr: 'Ağır örgü ve yumuşak tweed, teknik dış giyimin yanında ikinci bir yol olarak yeniden değer kazandı: onarılabilir, uzun ömürlü ve yerel.',
+          en: 'Heavy knitting and soft tweed have regained value as a second path beside technical outerwear: repairable, long-lived and local.',
+        },
+      },
+    ],
+  },
 ]
 
 export const countries: Country[] = baseCountries.map((c) => {

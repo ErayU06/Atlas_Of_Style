@@ -170,18 +170,15 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
         tr: "Göğüs kanvası elle şekillendirilen, omzu doğal, beli belirgin ceket. Ölçüye dikilen takımın kuralları burada yazıldı.",
         en: "A jacket with a hand-shaped chest canvas, a natural shoulder and a defined waist. The rules of the bespoke suit were written here.",
       },
+      image: "uk-savile",
     },
     {
-      name: { tr: "Kaz ayağı", en: "Houndstooth" },
-      era: {
-        tr: "1800'ler, İskoç Sınır Bölgesi",
-        en: "1800s, the Scottish Borders",
-      },
+      name: { tr: "Bowler şapka", en: "The bowler hat" },
+      era: { tr: "1849, Londra", en: "1849, London" },
       desc: {
-        tr: "İki renk ipliğin dört-dört dokunmasıyla çıkan kırık kare. Kır kıyafetiydi; 1930'larda şehir modasına taşındı.",
-        en: "The broken check that appears when two colours are woven four-and-four. It was country cloth; the 1930s brought it into town.",
+        tr: "Sert keçeden, yuvarlak kalıplı, alçak şapka. Av bekçilerinin başını alçak dallardan korusun diye ısmarlandı; sonra şehirde memurun başlığı oldu.",
+        en: "A low, round-crowned hat in hard felt. It was commissioned to protect gamekeepers' heads from low branches, then became the city clerk's hat.",
       },
-      image: "uk-houndstooth",
     },
     {
       name: { tr: "Punk ve sokak", en: "Punk and the street" },
@@ -744,6 +741,88 @@ export const countrySignatures: Record<string, StyleSignature[]> = {
       desc: {
         tr: "Kıyı ile iş merkezinin aynı gün içinde yaşanması; keten gömlek ile düzgün pantolonun yan yana durmasının sebebi bu.",
         en: "Coast and business district lived in the same day; that is why a linen shirt sits beside a proper trouser here.",
+      },
+    },
+  ],
+  scotland: [
+    {
+      name: { tr: "Tartan", en: "Tartan" },
+      era: {
+        tr: "Antik; klan kaydı 19. yy",
+        en: "Ancient; clan record 19th c.",
+      },
+      desc: {
+        tr: "Aynı renk dizisinin hem atkıda hem çözgüde tekrarlanmasıyla çıkan kare. Önce bölgesel bir dokumaydı; klanla eşleştirilmesi on dokuzuncu yüzyılda yazıya geçti.",
+        en: "A check that appears when the same colour sequence repeats in both warp and weft. It was regional cloth first; the pairing with clans was written down in the nineteenth century.",
+      },
+      image: "scotland-tartan",
+    },
+    {
+      name: { tr: "Tweed", en: "Tweed" },
+      era: { tr: "19. yy, Dış Hebridler", en: "19th c., the Outer Hebrides" },
+      desc: {
+        tr: "Ada yününün evde, ayakla çalışan tezgâhta dokunması. Sık ve tüylü yüzeyi rüzgârı keser; üretim biçimi yasayla korunuyor.",
+        en: "Island wool woven at home on a treadle loom. Its dense, hairy surface breaks the wind, and the way it is made is protected by law.",
+      },
+      image: "scotland-tweed",
+    },
+    {
+      name: { tr: "Kaz ayağı", en: "Houndstooth" },
+      era: {
+        tr: "1800'ler, İskoç Sınır Bölgesi",
+        en: "1800s, the Scottish Borders",
+      },
+      desc: {
+        tr: "İki renk ipliğin dört-dört dokunmasıyla çıkan kırık kare. Kır kıyafetiydi; 1930'larda şehir modasına taşındı.",
+        en: "The broken check that appears when two colours are woven four-and-four. It was country cloth; the 1930s brought it into town.",
+      },
+      image: "uk-houndstooth",
+    },
+    {
+      name: { tr: "Fair Isle örgüsü", en: "Fair Isle knitting" },
+      era: { tr: "19. yy, Shetland", en: "19th c., Shetland" },
+      desc: {
+        tr: "Sıra sıra, her sırada en çok iki renk kullanılan desenli örgü. Arkada taşınan iplik ikinci bir kat oluşturur, bu yüzden daha sıcak tutar.",
+        en: "Patterned knitting worked in bands, never more than two colours in a row. The yarn carried behind makes a second layer, which is why it holds more warmth.",
+      },
+    },
+  ],
+  ireland: [
+    {
+      name: { tr: "Aran kazağı", en: "The Aran sweater" },
+      era: {
+        tr: "20. yy başı, Aran Adaları",
+        en: "Early 20th c., the Aran Islands",
+      },
+      desc: {
+        tr: "Halat, baklava ve sepet örgüsünün kabartma hâlinde çalışıldığı ağır yün kazak. Motiflerin sabit bir anlam sözlüğü olduğu iddiası sonradan uyduruldu.",
+        en: "A heavy wool sweater worked in raised cable, diamond and basket stitch. The claim that the motifs form a fixed dictionary of meanings was invented later.",
+      },
+      image: "ireland-aran",
+    },
+    {
+      name: { tr: "Donegal tweed", en: "Donegal tweed" },
+      era: { tr: "19. yy, Donegal", en: "19th c., Donegal" },
+      desc: {
+        tr: "Harmana boyalı yün parçaları katılarak dokunan, yüzeyine renkli düğümler serpilmiş kumaş. Uzaktan tek renk, yakından benekli görünür.",
+        en: "Cloth woven from a blend with dyed wool mixed in, leaving coloured flecks across the surface. One colour from a distance, speckled up close.",
+      },
+      image: "ireland-donegal",
+    },
+    {
+      name: { tr: "İrlanda keteni", en: "Irish linen" },
+      era: { tr: "18. yy, Belfast", en: "18th c., Belfast" },
+      desc: {
+        tr: "Keten bitkisinin lifinden eğrilen, yıkandıkça yumuşayan kumaş. Ada bir dönem dünyanın en büyük üreticisiydi; ince gömleklik geleneği oradan kaldı.",
+        en: "Cloth spun from flax fibre that softens with every wash. The island was once the world's largest producer, and the fine shirting tradition remains from it.",
+      },
+    },
+    {
+      name: { tr: "Claddagh", en: "The Claddagh" },
+      era: { tr: "17. yy, Galway", en: "17th c., Galway" },
+      desc: {
+        tr: "İki elin taçlı bir kalbi tuttuğu yüzük. Takılış yönü nişanlı mı evli mi olunduğunu söyler; mücevherin kıyafet gibi bilgi taşıması.",
+        en: "A ring of two hands holding a crowned heart. Which way it is worn says whether the wearer is engaged or married: jewellery carrying information the way clothing does.",
       },
     },
   ],
