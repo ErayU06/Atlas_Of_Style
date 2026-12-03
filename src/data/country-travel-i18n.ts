@@ -539,7 +539,7 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
         name: { zh: "炸肉排", hi: "मिलानेसा", es: "Milanesa", ar: "الميلانيسا" },
         desc: {
           zh: "裹面包糠炸的薄牛肉。加上番茄酱与奶酪，就叫 napolitana。",
-          hi: "ब्रेडक्रम्ब में लपेटकर तला गया पतला गोमांस। ऊपर टमाटर की चटनी और पनीर आ जाए तो नाम नापोलितана हो जाता है।",
+          hi: "ब्रेडक्रम्ब में लपेटकर तला गया पतला गोमांस। ऊपर टमाटर की चटनी और पनीर आ जाए तो नाम नापोलिताना हो जाता है।",
           es: "Carne fina empanada y frita. Con salsa de tomate y queso encima pasa a llamarse napolitana.",
           ar: "لحم بقري رفيع مغطّى بالبقسماط ومقليّ. وبإضافة صلصة الطماطم والجبن فوقه يصير اسمه نابوليتانا.",
         },
@@ -669,6 +669,1554 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "उत्तर की एक घाटी जिसकी चट्टानी परतें अलग-अलग रंगों में पढ़ी जाती हैं, और जिसके साथ ऊँचे गाँव बिखरे हैं।",
           es: "Un valle del norte cuyos estratos se leen en distintos colores, con pueblos de altura repartidos a lo largo.",
           ar: "وادٍ في الشمال تُقرأ طبقاته بألوان مختلفة، وتتناثر على امتداده قرى مرتفعة.",
+        },
+      },
+    ],
+  },
+  italy: {
+    whenNote: {
+      zh: "四月到五月、九月到十月最稳妥。八月是这个国家自己放假的月份：城里许多店铺拉下卷帘，海边却挤满了人。七八月罗马以南和内陆会超过三十五度，北部的湖区还算凉爽。",
+      hi: "अप्रैल-मई और सितंबर-अक्टूबर सबसे संतुलित हैं। अगस्त में देश ख़ुद छुट्टी पर चला जाता है: शहरों में कई दुकानें बंद हो जाती हैं और तट भर जाता है। जुलाई-अगस्त में रोम के दक्षिण और भीतरी इलाक़े 35 डिग्री पार कर जाते हैं, जबकि उत्तर की झीलें ठंडी रहती हैं।",
+      es: "Abril-mayo y septiembre-octubre son lo más estable. En agosto el país se va de vacaciones: en las ciudades bajan muchas persianas y la costa se llena. Julio y agosto empujan el sur de Roma y el interior por encima de 35°C, aunque los lagos del norte siguen frescos.",
+      ar: "أبريل-مايو وسبتمبر-أكتوبر أكثر الفترات اتزانًا. وفي أغسطس تذهب البلاد نفسها في إجازة: تُغلق محال كثيرة في المدن بينما يمتلئ الساحل. ويدفع يوليو وأغسطس جنوبَ روما والداخل فوق 35 درجة، بينما تبقى بحيرات الشمال باردة.",
+    },
+    food: [
+      {
+        name: { zh: "那不勒斯披萨", hi: "नेपल्स पिज़्ज़ा", es: "Pizza napolitana", ar: "بيتزا نابولي" },
+        desc: {
+          zh: "中间薄、边缘鼓起，柴火炉里九十秒出炉。用叉子吃不算失礼，把边折起来也不算。",
+          hi: "बीच से पतला, किनारे से फूला हुआ, और लकड़ी के ओवन में नब्बे सेकंड। काँटे से खाना गुनाह नहीं, और किनारा मोड़ना भी नहीं।",
+          es: "Definida por un centro fino, un borde hinchado y noventa segundos en horno de leña. Comerla con tenedor no es pecado, ni doblarla tampoco.",
+          ar: "يحدّدها وسط رقيق وحافة منتفخة وتسعون ثانية في فرن الحطب. أكلها بالشوكة ليس عيبًا، ولا طيّها كذلك.",
+        },
+      },
+      {
+        name: { zh: "鲜面与肉酱", hi: "ताज़ा पास्ता और रागू", es: "Pasta fresca y ragú", ar: "معكرونة طازجة وراغو" },
+        desc: {
+          zh: "北方手擀蛋面的传统。肉酱在小火上炖几个小时，挂在宽面条上。",
+          hi: "अंडे के आटे को हाथ से बेलने की उत्तरी परंपरा। रागू घंटों धीमी आँच पर रहता है और चौड़ी पट्टियों वाले पास्ता से चिपकता है।",
+          es: "La tradición norteña de la masa al huevo estirada a mano. El ragú pasa horas a fuego bajo y se agarra a las cintas anchas.",
+          ar: "تقليد الشمال في فرد عجين البيض باليد. ويبقى الراغو ساعات على نار هادئة فيتعلّق بشرائط المعكرونة العريضة.",
+        },
+      },
+      {
+        name: { zh: "烩饭", hi: "रिसोत्तो", es: "Risotto", ar: "الريزوتو" },
+        desc: {
+          zh: "慢慢把淀粉逼出来的短粒米。它应当是流动的，落在盘上会微微摊开。",
+          hi: "छोटे दाने वाला चावल जिसका स्टार्च धीरे-धीरे निकाला जाता है। यह बहता हुआ रहना चाहिए और प्लेट में रखते ही थोड़ा फैल जाता है।",
+          es: "Arroz de grano corto al que se le saca el almidón despacio. Debe quedar fluido y extenderse un poco al posarse en el plato.",
+          ar: "أرز قصير الحبّة يُستخرَج نشاه ببطء. يجب أن يبقى سائلًا وينتشر قليلًا حين يستقرّ في الطبق.",
+        },
+      },
+      {
+        name: { zh: "奶酪黑椒面", hi: "काचो ए पेपे", es: "Cacio e pepe", ar: "كاتشو إي بيبي" },
+        desc: {
+          zh: "三样东西：面、羊奶酪、黑胡椒。酱汁靠煮面水的淀粉成形，难处正在这里。",
+          hi: "तीन चीज़ें: पास्ता, भेड़ का पनीर, काली मिर्च। चटनी पकाने के पानी के स्टार्च से बनती है, और कठिनाई भी वहीं है।",
+          es: "Tres ingredientes: pasta, queso de oveja, pimienta negra. La salsa se construye con el almidón del agua de cocción, y ahí está la dificultad.",
+          ar: "ثلاثة مكوّنات: معكرونة وجبن غنم وفلفل أسود. تُبنى الصلصة من نشا ماء السلق، وهنا تكمن الصعوبة.",
+        },
+      },
+      {
+        name: { zh: "意式冰淇淋", hi: "जेलातो", es: "Gelato", ar: "الجيلاتو" },
+        desc: {
+          zh: "比冰淇淋含气少、脂肪低，出品温度也更高。所以味道读起来更浓。",
+          hi: "आइसक्रीम से कम हवा, कम वसा और ज़्यादा तापमान पर परोसा जाता है। इसीलिए स्वाद ज़्यादा गाढ़ा लगता है।",
+          es: "Menos aire que el helado, menos grasa y servido más templado. Por eso el sabor se percibe más intenso.",
+          ar: "هواء أقلّ من الآيس كريم، ودهن أقلّ، ويُقدَّم أدفأ. ولهذا يُقرأ طعمه أقوى.",
+        },
+      },
+      {
+        name: { zh: "开胃时刻", hi: "अपेरितिवो", es: "Aperitivo", ar: "الأبيريتيفو" },
+        desc: {
+          zh: "傍晚的一杯苦味酒，以及随之而来的小碟。不是一餐，而是走向一餐的仪式。",
+          hi: "शाम ढले एक कड़वा पेय और उसके साथ आने वाली छोटी प्लेटें। यह भोजन नहीं, भोजन की ओर बढ़ने की रस्म है।",
+          es: "Una copa amarga a primera hora de la tarde y los platillos que la acompañan. No es una comida sino el rito de ir hacia una.",
+          ar: "مشروب مرّ في أول المساء والأطباق الصغيرة التي تأتي معه. ليس وجبة بل طقس الانتقال إليها.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "罗马的古代中心", hi: "रोम का प्राचीन केंद्र", es: "El centro antiguo de Roma", ar: "المركز القديم في روما" },
+        desc: {
+          zh: "古罗马广场、斗兽场与万神殿都在步行距离内。万神殿穹顶上的开口至今仍是它唯一的光源。",
+          hi: "फ़ोरम, कोलोसियम और पांथियोन पैदल दूरी पर हैं। पांथियोन के गुंबद का छेद आज भी उसका इकलौता प्रकाश-स्रोत है।",
+          es: "El Foro, el Coliseo y el Panteón están a distancia de paseo. La abertura de la cúpula del Panteón sigue siendo su única fuente de luz.",
+          ar: "المنتدى والكولوسيوم والبانثيون على مسافة مشي. وما زالت فتحة قبّة البانثيون مصدر ضوئه الوحيد.",
+        },
+      },
+      {
+        name: { zh: "佛罗伦萨的乌菲齐与主教座堂", hi: "फ़्लोरेंस में उफ़्फ़ित्ज़ी और दुओमो", es: "Los Uffizi y el Duomo en Florencia", ar: "الأوفيتزي والدومو في فلورنسا" },
+        desc: {
+          zh: "文艺复兴绘画的核心收藏，以及一座不用模架立起的穹顶。登顶的通道狭窄而多阶。",
+          hi: "पुनर्जागरण चित्रकला का मुख्य संग्रह और बिना ढाँचे के उठाया गया गुंबद। उसके भीतर की चढ़ाई सँकरी और सीढ़ीदार है।",
+          es: "La colección central de la pintura renacentista y una cúpula levantada sin cimbra. La subida por dentro es estrecha y escalonada.",
+          ar: "المجموعة الأساسية لرسم عصر النهضة، وقبّة أُقيمت دون هيكل مساند. والصعود داخلها ضيّق ومدرّج.",
+        },
+      },
+      {
+        name: { zh: "威尼斯的清晨", hi: "वेनिस में सुबह-सुबह", es: "Venecia a primera hora", ar: "البواكير في البندقية" },
+        desc: {
+          zh: "当日往返的游客到来前的两个小时，呈现的是另一座城市。清晨的水上巴士班次稀疏而安静。",
+          hi: "एक-दिनी सैलानियों के आने से पहले के दो घंटे एक अलग शहर दिखाते हैं। सुबह वापोरेत्तो कम और शांत चलता है।",
+          es: "Las dos horas antes de que lleguen los visitantes del día muestran otra ciudad. El vaporetto va escaso y silencioso por la mañana.",
+          ar: "الساعتان قبل وصول زوّار اليوم الواحد تُظهران مدينة أخرى. ويسير الفابوريتو صباحًا متباعدًا وهادئًا.",
+        },
+      },
+      {
+        name: { zh: "庞贝", hi: "पोम्पेई", es: "Pompeya", ar: "بومبي" },
+        desc: {
+          zh: "被火山灰保存下来的街道、店铺柜台与墙上的涂写。几乎没有阴凉，要早去并带水。",
+          hi: "राख के नीचे सुरक्षित रहीं गलियाँ, दुकानों के काउंटर और दीवारों पर लिखावट। छाया नहीं है, इसलिए जल्दी जाएँ और पानी रखें।",
+          es: "Calles, mostradores de tienda y escritura mural conservados bajo la ceniza. Hay poca sombra: ve temprano y lleva agua.",
+          ar: "شوارع وطاولات حوانيت وكتابات جدارية حفظها الرماد. لا ظلّ يُذكر، فاذهب مبكرًا واحمل الماء.",
+        },
+      },
+      {
+        name: { zh: "阿马尔菲海岸公路", hi: "आमाल्फ़ी तट की सड़क", es: "La carretera de la costa amalfitana", ar: "طريق ساحل أمالفي" },
+        desc: {
+          zh: "凿进崖壁的盘山路，以及要走台阶才能到的小镇。坐巴士比自己开车省心，停车位几乎没有。",
+          hi: "चट्टान में काटी गई घुमावदार सड़क और सीढ़ियों से पहुँचे जाने वाले क़स्बे। बस चलाने से आसान है; पार्किंग लगभग नहीं है।",
+          es: "Una carretera sinuosa tallada en el acantilado y pueblos a los que se llega por escaleras. El autobús es más cómodo que conducir; aparcar casi no existe.",
+          ar: "طريق متعرّج محفور في الجرف وبلدات يُوصل إليها بالدرج. الحافلة أيسر من القيادة، ومواقف السيارات تكاد تكون معدومة.",
+        },
+      },
+      {
+        name: { zh: "托斯卡纳的山城", hi: "तोस्काना के पहाड़ी क़स्बे", es: "Los pueblos de colina de la Toscana", ar: "بلدات التلال في توسكانا" },
+        desc: {
+          zh: "锡耶纳、圣吉米尼亚诺及周边：围墙广场与塔楼构成的天际线。它们之间的路本身就是风景。",
+          hi: "सिएना, सान जिमिन्यानो और आसपास: दीवारों से घिरे चौक और मीनारों की रेखा। इनके बीच का रास्ता ही नज़ारा है।",
+          es: "Siena, San Gimignano y su entorno: plazas amuralladas y perfiles de torres. La carretera entre ellos es la vista misma.",
+          ar: "سيينا وسان جيمينيانو وما حولهما: ساحات مسوّرة وأفق من الأبراج. والطريق بينها هو المشهد نفسه.",
+        },
+      },
+      {
+        name: { zh: "米兰的布雷拉", hi: "मिलान में ब्रेरा", es: "Brera en Milán", ar: "بريرا في ميلانو" },
+        desc: {
+          zh: "设计与出版聚集的街区：窄巷、庭院和一座美术馆。四月的设计周会挤满整座城市。",
+          hi: "वह मोहल्ला जहाँ डिज़ाइन और प्रकाशन इकट्ठा हैं: तंग गलियाँ, आँगन और चित्र-दीर्घा। अप्रैल में डिज़ाइन वीक पूरे शहर को भर देता है।",
+          es: "El barrio donde se juntan el diseño y la edición: calles estrechas, patios y la pinacoteca. En abril la semana del diseño llena la ciudad.",
+          ar: "الحيّ الذي يجتمع فيه التصميم والنشر: أزقّة وأفنية ومعرض للرسم. وفي أبريل يملأ أسبوع التصميم المدينة.",
+        },
+      },
+    ],
+  },
+  germany: {
+    whenNote: {
+      zh: "五月到六月与九月最舒服：白天长、气温二十度上下、花园开放。十一月是全年最阴沉的月份，天四点就黑。十二月摆起圣诞市集，那是唯一值得为之忍受寒冷的冬季理由。",
+      hi: "मई-जून और सितंबर सबसे आरामदेह हैं: दिन लंबे, तापमान 20 डिग्री के आसपास, बग़ीचे खुले। नवंबर साल का सबसे उदास महीना है, रोशनी जल्दी चली जाती है। दिसंबर में क्रिसमस बाज़ार लगते हैं — ठंड झेलने लायक़ इकलौती सर्दियों की वजह।",
+      es: "Mayo-junio y septiembre son lo más cómodo: días largos, unos 20°C, jardines abiertos. Noviembre es el mes más gris y la luz se va temprano. En diciembre aparecen los mercados navideños, la única razón de invierno por la que vale la pena pasar frío.",
+      ar: "مايو-يونيو وسبتمبر أكثر الفترات راحة: أيام طويلة، وحرارة حول 20 درجة، وحدائق مفتوحة. ونوفمبر أكثر الشهور كآبة، إذ يذهب الضوء باكرًا. وفي ديسمبر تُقام أسواق الميلاد، وهي السبب الشتوي الوحيد الذي يستحقّ احتمال البرد.",
+    },
+    food: [
+      {
+        name: { zh: "面包的种类", hi: "रोटी की विविधता", es: "La variedad del pan", ar: "تنوّع الخبز" },
+        desc: {
+          zh: "登记在册的面包有三百多种，多数是黑麦与酸种。在许多家庭，晚餐就是一桌冷面包。",
+          hi: "तीन सौ से अधिक दर्ज क़िस्में हैं, जिनमें अधिकतर राई और खट्टे ख़मीर की हैं। कई घरों में शाम का खाना ठंडी रोटी की मेज़ ही है।",
+          es: "Hay más de trescientas clases registradas, la mayoría de centeno y masa madre. En muchas casas la cena es una mesa fría de pan.",
+          ar: "أكثر من ثلاثمئة نوع مسجَّل، معظمها من الجاودار والعجين المخمَّر. وفي بيوت كثيرة يكون العشاء مائدة خبز باردة.",
+        },
+      },
+      {
+        name: { zh: "烤肠", hi: "ब्रातवुर्स्ट", es: "Bratwurst", ar: "براتفورست" },
+        desc: {
+          zh: "尺寸与香料随地区变化的烤香肠。纽伦堡的只有手指大，图林根的则很长。",
+          hi: "भुना सॉसेज जिसका आकार और मसाला क्षेत्र के साथ बदलता है। नूरेम्बर्ग का उँगली जितना, थ्यूरिंगिया का लंबा।",
+          es: "Una salchicha a la parrilla cuyo tamaño y especiado cambian según la región. La de Núremberg es del tamaño de un dedo; la de Turingia, larga.",
+          ar: "سجق مشوي يختلف حجمه وتوابله بحسب المنطقة. سجق نورمبرغ بحجم الإصبع، وسجق تورينغيا طويل.",
+        },
+      },
+      {
+        name: { zh: "炸肉排", hi: "श्निट्सेल", es: "Schnitzel", ar: "الشنيتسل" },
+        desc: {
+          zh: "捶薄后裹粉油炸的肉；外壳稍稍脱离肉身，被视为做得好的标志。",
+          hi: "पतला कूटकर ब्रेडक्रम्ब में लपेटा गया मांस; परत का मांस से थोड़ा अलग खड़ा होना अच्छे श्निट्सेल की पहचान माना जाता है।",
+          es: "Carne batida fina y empanada; que la costra se separe un poco de la carne se considera señal de que está bien hecho.",
+          ar: "لحم يُدقّ رفيعًا ويُغطّى بالبقسماط؛ وابتعاد القشرة قليلًا عن اللحم يُعدّ علامة الإتقان.",
+        },
+      },
+      {
+        name: { zh: "施佩茨勒面疙瘩", hi: "श्पेत्स्ले", es: "Spätzle", ar: "شبيتسله" },
+        desc: {
+          zh: "西南部的鸡蛋面，从木板上刮进沸水。加奶酪的那一种本身就是一顿饭。",
+          hi: "दक्षिण-पश्चिम की अंडे वाली सेवई, जो तख़्ते से खौलते पानी में खुरची जाती है। पनीर वाला रूप अपने आप में पूरा भोजन है।",
+          es: "El fideo al huevo del suroeste, raspado de una tabla al agua hirviendo. La versión con queso es una comida en sí misma.",
+          ar: "شعيرية البيض في الجنوب الغربي، تُكشط من لوح إلى الماء المغلي. ونسختها بالجبن وجبة قائمة بذاتها.",
+        },
+      },
+      {
+        name: { zh: "土豆沙拉", hi: "आलू का सलाद", es: "Ensalada de patata", ar: "سلطة البطاطس" },
+        desc: {
+          zh: "北方用蛋黄酱，南方用高汤和醋。两种做法之间的边界，是这个国家自己的笑话。",
+          hi: "उत्तर में मेयोनीज़, दक्षिण में शोरबा और सिरका। दोनों विधियों के बीच की सीमा इस देश का अपना चुटकुला है।",
+          es: "Mayonesa en el norte, caldo y vinagre en el sur. La frontera entre ambas recetas es uno de los chistes propios del país.",
+          ar: "مايونيز في الشمال، ومرق وخلّ في الجنوب. والحدّ بين الوصفتين إحدى نكات البلد عن نفسه.",
+        },
+      },
+      {
+        name: { zh: "咖喱香肠", hi: "करीवुर्स्ट", es: "Currywurst", ar: "كاريفورست" },
+        desc: {
+          zh: "切片香肠浇上番茄酱与咖喱粉。战后柏林诞生的街头小吃。",
+          hi: "कटे हुए सॉसेज पर टमाटर की चटनी और करी पाउडर। युद्ध के बाद बर्लिन में जन्मा सड़क का खाना।",
+          es: "Salchicha en rodajas bajo salsa de tomate y curry en polvo. Un plato de calle nacido en el Berlín de posguerra.",
+          ar: "سجق مقطّع تحت صلصة الطماطم ومسحوق الكاري. طبق شارع وُلد في برلين بعد الحرب.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "柏林的博物馆岛", hi: "बर्लिन में म्यूज़ियम द्वीप", es: "La Isla de los Museos en Berlín", ar: "جزيرة المتاحف في برلين" },
+        desc: {
+          zh: "施普雷河中一座岛上并排五座博物馆。附近留存的那几段柏林墙可以走着看。",
+          hi: "श्प्रे नदी के एक टापू पर पाँच संग्रहालय अग़ल-बग़ल। पास छोड़े गए दीवार के हिस्सों तक पैदल जाया जा सकता है।",
+          es: "Cinco museos uno junto a otro en una isla del Spree. Los tramos del Muro que quedan en pie cerca se pueden recorrer a pie.",
+          ar: "خمسة متاحف متجاورة على جزيرة في نهر الشبريه. ويمكن المشي على ما بقي قائمًا من الجدار قربها.",
+        },
+      },
+      {
+        name: { zh: "德绍的包豪斯建筑", hi: "देसाउ की बाउहाउस इमारतें", es: "Los edificios de la Bauhaus en Dessau", ar: "مباني الباوهاوس في ديساو" },
+        desc: {
+          zh: "学校自己的校舍与教师住宅，正是本应用那条德国风格标志的来处。可以进去看。",
+          hi: "स्कूल की अपनी इमारत और उस्तादों के घर, जहाँ से इस ऐप की जर्मन पहचान आई। भीतर जाया जा सकता है।",
+          es: "El edificio de la propia escuela y las casas de los maestros, de donde salió la seña alemana de esta app. Se puede entrar.",
+          ar: "مبنى المدرسة نفسه وبيوت الأساتذة، ومنها جاءت بصمة ألمانيا في هذا التطبيق. ويمكن الدخول إليها.",
+        },
+      },
+      {
+        name: { zh: "莱茵河谷", hi: "राइन घाटी", es: "El valle del Rin", ar: "وادي الراين" },
+        desc: {
+          zh: "俯临河面的梯田葡萄园与山脊上的城堡。可以乘船，也可以坐沿岸的火车。",
+          hi: "नदी के ऊपर सीढ़ीदार अंगूर-बाग़ और कगारों पर क़िले। नाव से भी जाया जा सकता है और किनारे-किनारे चलती ट्रेन से भी।",
+          es: "Viñedos en terrazas sobre el río y castillos en las crestas. Se puede hacer en barco o en el tren que sigue la orilla.",
+          ar: "كروم مدرّجة فوق النهر وقلاع على القمم. يمكن قطعه بالقارب أو بالقطار الذي يحاذي الضفة.",
+        },
+      },
+      {
+        name: { zh: "慕尼黑的英国花园", hi: "म्यूनिख का इंग्लिश गार्डन", es: "El Jardín Inglés de Múnich", ar: "الحديقة الإنجليزية في ميونخ" },
+        desc: {
+          zh: "市中心的大公园，园中一道定点波浪上有人冲浪。夏夜里满是露天长桌。",
+          hi: "शहर के बीच बड़ा पार्क, जिसमें एक स्थिर लहर पर लोग सर्फ़ करते हैं। गर्मियों की शामों में यह बाग़ की मेज़ों से भर जाता है।",
+          es: "Un gran parque en el centro con una ola fija donde la gente surfea. Las tardes de verano se llena de mesas al aire libre.",
+          ar: "حديقة واسعة في وسط المدينة فيها موجة ثابتة يركبها الناس. وفي أمسيات الصيف تمتلئ بطاولات الهواء الطلق.",
+        },
+      },
+      {
+        name: { zh: "在黑森林徒步", hi: "ब्लैक फ़ॉरेस्ट में पैदल", es: "Caminar por la Selva Negra", ar: "المشي في الغابة السوداء" },
+        desc: {
+          zh: "数百公里有标记的步道，可以一村接一村地走。雾气与针叶林的覆盖解释了它的名字。",
+          hi: "सैकड़ों किलोमीटर चिह्नित पगडंडियाँ, गाँव-दर-गाँव। कोहरा और चीड़ का आवरण इसका नाम समझा देते हैं।",
+          es: "Cientos de kilómetros de sendero señalizado, de pueblo en pueblo. La niebla y la cubierta de coníferas explican el nombre.",
+          ar: "مئات الكيلومترات من الدروب المعلَّمة، من قرية إلى قرية. والضباب وغطاء الصنوبر يفسّران الاسم.",
+        },
+      },
+      {
+        name: { zh: "汉堡的仓库城", hi: "हैम्बर्ग का गोदाम मोहल्ला", es: "El barrio de almacenes de Hamburgo", ar: "حيّ المخازن في هامبورغ" },
+        desc: {
+          zh: "建在运河上的砖砌仓库与桥。港口仍在运作，早班渡轮正好穿过其中。",
+          hi: "नहरों पर बने ईंट के गोदाम और पुल। बंदरगाह आज भी चालू है, और सुबह की फ़ेरी ठीक उसी के बीच से गुज़रती है।",
+          es: "Almacenes de ladrillo y puentes construidos sobre canales. El puerto sigue activo y el ferri de la mañana lo atraviesa.",
+          ar: "مخازن من الطوب وجسور بُنيت فوق القنوات. وما زال الميناء يعمل، وتمرّ عبّارة الصباح من داخله.",
+        },
+      },
+      {
+        name: { zh: "撒克逊瑞士", hi: "सैक्सन स्विट्ज़रलैंड", es: "La Suiza Sajona", ar: "سويسرا السكسونية" },
+        desc: {
+          zh: "德累斯顿附近的砂岩石柱，中间架着一座桥。攀岩与徒步的路线彼此交错。",
+          hi: "ड्रेसडेन के पास बलुआ पत्थर की मीनारें और उनके बीच टँगा एक पुल। चढ़ाई और पैदल मार्ग आपस में गुँथे हुए हैं।",
+          es: "Torres de arenisca cerca de Dresde con un puente tendido entre ellas. Las rutas de escalada y de senderismo se entrecruzan.",
+          ar: "أبراج من الحجر الرملي قرب دريسدن وجسر ممدود بينها. وتتشابك مسارات التسلّق والمشي.",
+        },
+      },
+    ],
+  },
+  spain: {
+    whenNote: {
+      zh: "四月到五月、九月到十月最稳。七八月内陆与南部能到四十度，城市在正午到傍晚之间空掉。北部海岸即使夏天也凉而多雨；这个国家其实有两种气候。",
+      hi: "अप्रैल-मई और सितंबर-अक्टूबर सबसे संतुलित हैं। जुलाई-अगस्त में भीतरी इलाक़ा और दक्षिण 40 डिग्री छू लेते हैं, और दोपहर से शाम तक शहर ख़ाली हो जाते हैं। उत्तरी तट गर्मियों में भी ठंडा और बरसाती रहता है; असल में देश में दो जलवायु हैं।",
+      es: "Abril-mayo y septiembre-octubre son lo más estable. En julio y agosto el interior y el sur llegan a 40°C y las ciudades se vacían entre el mediodía y la tarde. La costa norte sigue fresca y lluviosa incluso en verano: el país tiene en realidad dos climas.",
+      ar: "أبريل-مايو وسبتمبر-أكتوبر أكثر الفترات اتزانًا. وفي يوليو وأغسطس يبلغ الداخل والجنوب 40 درجة، وتفرغ المدن بين الظهيرة والمساء. أما الساحل الشمالي فيبقى باردًا ممطرًا حتى في الصيف؛ فللبلد في الحقيقة مناخان.",
+    },
+    food: [
+      {
+        name: { zh: "伊比利亚火腿", hi: "इबेरिको हैम", es: "Jamón ibérico", ar: "خامون إيبيريكو" },
+        desc: {
+          zh: "风干数年后切成纸一样薄。来自吃橡实的猪，脂肪在室温下就会融化。",
+          hi: "वर्षों सुखाया गया हैम, काग़ज़ जितना पतला काटा जाता है। बलूत खाए सूअर से आता है, और इसकी चर्बी कमरे के तापमान पर पिघल जाती है।",
+          es: "Jamón curado durante años y cortado fino como el papel. De cerdos de bellota, su grasa se funde a temperatura ambiente.",
+          ar: "لحم مقدَّد لسنوات ويُقطَّع رقيقًا كالورق. من خنازير تتغذّى على البلّوط، ويذوب شحمه في حرارة الغرفة.",
+        },
+      },
+      {
+        name: { zh: "西班牙土豆饼", hi: "स्पैनिश तोर्तिया", es: "Tortilla española", ar: "التورتيا الإسبانية" },
+        desc: {
+          zh: "土豆与鸡蛋做的厚蛋饼。中心该流动还是该凝固，是分裂全国的争论。",
+          hi: "आलू और अंडे का मोटा ऑमलेट। बीच का हिस्सा बहता रहे या जम जाए, यह बहस पूरे देश को बाँट देती है।",
+          es: "Una tortilla gruesa de patata y huevo. Si el centro debe quedar jugoso o cuajado es una discusión que divide al país.",
+          ar: "عجّة سميكة من البطاطس والبيض. وهل يبقى وسطها سائلًا أم متماسكًا؟ جدال يقسم البلاد.",
+        },
+      },
+      {
+        name: { zh: "海鲜饭", hi: "पाएया", es: "Paella", ar: "البايلا" },
+        desc: {
+          zh: "源自瓦伦西亚，在宽而浅的平底锅里煮的米。锅底结的那层焦脆才是大家要的，而且是午餐菜，不是晚餐。",
+          hi: "वालेंसिया से आया चावल, चौड़े और उथले पैन में पकता है। तले में जमी कुरकुरी परत ही असली चीज़ है, और यह दोपहर का खाना है, रात का नहीं।",
+          es: "Arroz valenciano hecho en una paellera ancha y baja. El socarrat del fondo es lo que la gente busca, y se come al mediodía, no de noche.",
+          ar: "أرز من فالنسيا يُطهى في مقلاة عريضة ضحلة. والقشرة التي تلتصق في القاع هي المطلوبة، ويُؤكل ظهرًا لا مساءً.",
+        },
+      },
+      {
+        name: { zh: "冷番茄汤", hi: "गास्पाचो", es: "Gazpacho", ar: "الغازباتشو" },
+        desc: {
+          zh: "生番茄、黄瓜、彩椒与面包打成的冷汤。对安达卢西亚暑热的一个务实回答。",
+          hi: "कच्चे टमाटर, खीरे, शिमला मिर्च और रोटी से बना ठंडा सूप। अंडालुसिया की गर्मी का व्यावहारिक जवाब।",
+          es: "Una sopa fría de tomate crudo, pepino, pimiento y pan. Una respuesta práctica al calor andaluz.",
+          ar: "شوربة باردة من الطماطم النيّئة والخيار والفلفل والخبز. جواب عملي على حرّ الأندلس.",
+        },
+      },
+      {
+        name: { zh: "加利西亚章鱼", hi: "गालिसियन ऑक्टोपस", es: "Pulpo a la gallega", ar: "أخطبوط غاليسيا" },
+        desc: {
+          zh: "章鱼煮熟切片，盛在木盘上，撒粗盐与甜椒粉。加利西亚的集市菜。",
+          hi: "ऑक्टोपस उबालकर काटा जाता है, लकड़ी की थाली में मोटे नमक और पापरिका के साथ। गालिसिया का बाज़ारी खाना।",
+          es: "Pulpo cocido y cortado, servido en plato de madera con sal gruesa y pimentón. El plato de feria de Galicia.",
+          ar: "أخطبوط يُسلق ويُقطَّع، ويُقدَّم في طبق خشبي مع ملح خشن وبابريكا. طبق أسواق غاليسيا.",
+        },
+      },
+      {
+        name: { zh: "油条配热巧克力", hi: "चुर्रोस और गरम चॉकलेट", es: "Churros con chocolate", ar: "تشوروس مع شوكولاتة ساخنة" },
+        desc: {
+          zh: "炸面棍与一杯浓巧克力。既是早餐，也常在深夜之后出现。",
+          hi: "तली हुई आटे की छड़ें और कप में गाढ़ी चॉकलेट। नाश्ते में भी और आधी रात के बाद भी।",
+          es: "Palos de masa frita y chocolate espeso en taza. Se toman en el desayuno y también bien pasada la medianoche.",
+          ar: "أصابع عجين مقلية وشوكولاتة ثخينة في كوب. تُؤكل في الفطور وبعد منتصف الليل أيضًا.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "格拉纳达的阿尔罕布拉", hi: "ग्रेनाडा में अलहम्ब्रा", es: "La Alhambra en Granada", ar: "قصر الحمراء في غرناطة" },
+        desc: {
+          zh: "庭院、水渠与雕花灰泥。与本应用里的几何标志同属一族；门票必须提前买。",
+          hi: "आँगन, पानी की नालियाँ और तराशा हुआ प्लास्टर। इस ऐप की ज्यामिति-पहचानों का ही परिवार; टिकट पहले से लेना पड़ता है।",
+          es: "Patios, canales de agua y yeso tallado. La misma familia que las señas geométricas de esta app; la entrada se compra con antelación.",
+          ar: "أفنية وقنوات ماء وجصّ محفور. من عائلة البصمات الهندسية نفسها في هذا التطبيق؛ وتُحجز التذكرة مسبقًا.",
+        },
+      },
+      {
+        name: { zh: "科尔多瓦的清真寺主教座堂", hi: "कोर्दोबा में मेज़्किता", es: "La Mezquita de Córdoba", ar: "مسجد قرطبة" },
+        desc: {
+          zh: "双层拱券像森林一样排开的建筑。旁边的庭院种着成排的橘树。",
+          hi: "दो-मंज़िला मेहराबों का जंगल-सा फैलाव। बग़ल के आँगन में संतरे के पेड़ क़तारों में लगे हैं।",
+          es: "Un edificio donde los arcos de doble nivel se alinean como un bosque. El patio contiguo está plantado de naranjos en hileras.",
+          ar: "بناء تصطفّ فيه العقود المزدوجة كغابة. والفناء المجاور مغروس بصفوف من أشجار البرتقال.",
+        },
+      },
+      {
+        name: { zh: "巴塞罗那的哥特区", hi: "बार्सिलोना का गोथिक क्वार्टर", es: "El Barrio Gótico de Barcelona", ar: "الحيّ القوطي في برشلونة" },
+        desc: {
+          zh: "窄巷、小广场与罗马城墙的残迹。再往上，居尔公园能同时看见城市与海。",
+          hi: "तंग गलियाँ, छोटे चौक और रोमन दीवार के अवशेष। ऊपर पार्क गुएल से शहर और समंदर एक साथ दिखते हैं।",
+          es: "Callejuelas, plazas pequeñas y restos de la muralla romana. Más arriba, el Park Güell enseña la ciudad y el mar a la vez.",
+          ar: "أزقّة ضيّقة وساحات صغيرة وبقايا السور الروماني. وأعلى منها يُظهر بارك غويل المدينة والبحر معًا.",
+        },
+      },
+      {
+        name: { zh: "马德里的普拉多与丽池", hi: "मैड्रिड में प्राडो और रेतिरो", es: "El Prado y el Retiro en Madrid", ar: "البرادو والريتيرو في مدريد" },
+        desc: {
+          zh: "从收藏走到公园只要十分钟。丽池里有划船湖和一座玻璃宫。",
+          hi: "संग्रह से पार्क तक दस मिनट। रेतिरो में नाव वाली झील और एक काँच का मंडप है।",
+          es: "Diez minutos de la colección al parque. El Retiro tiene un estanque de barcas y un palacio de cristal.",
+          ar: "عشر دقائق من المجموعة إلى الحديقة. وفي الريتيرو بحيرة للقوارب وجناح زجاجي.",
+        },
+      },
+      {
+        name: { zh: "走一段朝圣之路", hi: "कामिनो का एक चरण", es: "Una etapa del Camino", ar: "مرحلة من طريق القدّيس يعقوب" },
+        desc: {
+          zh: "不必走完全程；一段标好的路程正好一天。黄色箭头标示方向。",
+          hi: "पूरा रास्ता चलना ज़रूरी नहीं; चिह्नित एक चरण एक दिन में पूरा होता है। पीले तीर रास्ता बताते हैं।",
+          es: "No hace falta hacer el camino entero; una etapa señalizada cabe en un día. Las flechas amarillas marcan la ruta.",
+          ar: "لا يلزم قطع الطريق كلّه؛ فمرحلة واحدة معلَّمة تكفي يومًا. والأسهم الصفراء تدلّ على المسار.",
+        },
+      },
+      {
+        name: { zh: "塞维利亚的王宫", hi: "सेविया में अल्कासार", es: "El Alcázar de Sevilla", ar: "قصر إشبيلية" },
+        desc: {
+          zh: "一座仍在使用的宫殿，以及它身后的花园。墙上的瓷砖与摩洛哥说着同一种几何语言。",
+          hi: "आज भी इस्तेमाल में आने वाला महल और उसके पीछे के बाग़। इसकी टाइल वाली सतहें मोरक्को की ही ज्यामितीय भाषा बोलती हैं।",
+          es: "Un palacio todavía en uso y los jardines que tiene detrás. Sus superficies de azulejo hablan la misma lengua geométrica que las de Marruecos.",
+          ar: "قصر ما زال مستعمَلًا وحدائقه خلفه. وأسطحه المزيّنة بالقيشاني تتكلّم اللغة الهندسية نفسها التي في المغرب.",
+        },
+      },
+      {
+        name: { zh: "圣塞瓦斯蒂安的小食巡游", hi: "सान सेबास्तियान में पिंचो-सैर", es: "Una ruta de pintxos en San Sebastián", ar: "جولة بينتشو في سان سباستيان" },
+        desc: {
+          zh: "在老城一家家柜台走过去，站着吃一口就走。不坐下，一直往前。",
+          hi: "पुराने शहर में एक काउंटर से दूसरे तक जाते हुए खड़े-खड़े एक कौर खाना। कहीं जमकर नहीं बैठते, आगे बढ़ते रहते हैं।",
+          es: "Ir de barra en barra por la parte vieja comiendo un bocado de pie. No te instalas en ningún sitio: sigues.",
+          ar: "الانتقال من منضدة إلى أخرى في البلدة القديمة وأكل لقمة واقفًا. لا تستقرّ في مكان، بل تمضي.",
+        },
+      },
+    ],
+  },
+  "united-kingdom": {
+    whenNote: {
+      zh: "五月和六月是全年最干、白昼最长的一段，花园也在那时开放。九月是第二个窗口。十一月到二月四点天就黑，雨不停。防水外套不分季节都该在包里。",
+      hi: "मई और जून साल के सबसे सूखे और सबसे लंबे दिनों वाले हैं, और बग़ीचे भी तभी खुलते हैं। सितंबर दूसरा अच्छा समय है। नवंबर से फ़रवरी तक चार बजे अँधेरा हो जाता है और बारिश लगातार रहती है। बरसाती हर मौसम में बैग में रहनी चाहिए।",
+      es: "Mayo y junio son el tramo más seco y el de días más largos, y los jardines abren entonces. Septiembre es la segunda ventana. De noviembre a febrero la luz se va a las cuatro y la lluvia es constante. El impermeable se queda en la mochila sea la estación que sea.",
+      ar: "مايو ويونيو أجفّ فترات السنة وأطولها نهارًا، وفيهما تُفتح الحدائق. وسبتمبر النافذة الثانية. ومن نوفمبر إلى فبراير يذهب الضوء عند الرابعة ويستمرّ المطر. ويبقى المعطف الواقي في الحقيبة في أي فصل.",
+    },
+    food: [
+      {
+        name: { zh: "周日烤肉", hi: "संडे रोस्ट", es: "El asado del domingo", ar: "شواء الأحد" },
+        desc: {
+          zh: "周日午后的烤肉、烤土豆和约克郡布丁。与其说是一道菜，不如说是每周一次的聚会。",
+          hi: "रविवार दोपहर भुना मांस, भुने आलू और यॉर्कशायर पुडिंग। किसी व्यंजन से ज़्यादा यह साप्ताहिक जमावड़ा है।",
+          es: "Carne y patatas al horno y pudin de Yorkshire un domingo por la tarde. Más una reunión semanal que un plato.",
+          ar: "لحم وبطاطس في الفرن وبودينغ يوركشاير بعد ظهر الأحد. لقاء أسبوعي أكثر منه طبقًا.",
+        },
+      },
+      {
+        name: { zh: "炸鱼薯条", hi: "फ़िश एंड चिप्स", es: "Fish and chips", ar: "السمك والبطاطس" },
+        desc: {
+          zh: "裹糊炸的白身鱼配粗切薯条。照规矩要从纸里吃，浇上醋。",
+          hi: "घोल में लपेटकर तली सफ़ेद मछली और मोटे कटे चिप्स। रिवाज है काग़ज़ से खाना और ऊपर सिरका डालना।",
+          es: "Pescado blanco rebozado con patatas de corte grueso. La costumbre es comerlo del papel con vinagre por encima.",
+          ar: "سمك أبيض مغمور بالعجين مع بطاطس غليظة التقطيع. والعادة أن يُؤكل من الورق مع رشّ الخلّ.",
+        },
+      },
+      {
+        name: { zh: "全套早餐", hi: "फ़ुल ब्रेकफ़ास्ट", es: "El desayuno completo", ar: "الفطور الكامل" },
+        desc: {
+          zh: "鸡蛋、香肠、培根、豆子、番茄与蘑菇同在一盘。设计之初就是当天唯一的一餐。",
+          hi: "अंडा, सॉसेज, बेकन, बीन्स, टमाटर और मशरूम एक ही प्लेट में। इसे दिन का इकलौता भोजन मानकर ही बनाया गया था।",
+          es: "Huevo, salchicha, bacon, alubias, tomate y champiñón en un plato. Pensado como la única comida del día.",
+          ar: "بيض وسجق ولحم مقدَّد وفاصولياء وطماطم وفطر في طبق واحد. صُمّم ليكون وجبة اليوم الوحيدة.",
+        },
+      },
+      {
+        name: { zh: "下午茶", hi: "दोपहर की चाय", es: "El té de la tarde", ar: "شاي العصر" },
+        desc: {
+          zh: "茶配司康、凝脂奶油与果酱。先抹奶油还是先抹果酱，是一桩地区性的分歧。",
+          hi: "चाय के साथ स्कोन, मलाई और जैम। पहले मलाई लगे या जैम, यह क्षेत्रीय असहमति है।",
+          es: "Té con scones, nata cuajada y mermelada. Si va antes la nata o la mermelada es un desacuerdo regional.",
+          ar: "شاي مع السكون والقشدة والمربّى. وأيّهما يُدهن أولًا، القشدة أم المربّى، خلاف إقليمي.",
+        },
+      },
+      {
+        name: { zh: "咸味派", hi: "नमकीन पाई", es: "Pastel salado", ar: "فطيرة مالحة" },
+        desc: {
+          zh: "酥皮里慢炖的肉与肉汁，馅料常用啤酒调成。冬天的酒馆菜。",
+          hi: "पेस्ट्री में धीमे पकाया मांस और ग्रेवी, भरावन अक्सर एल से बनता है। सर्दियों का पब-खाना।",
+          es: "Carne guisada despacio y salsa dentro de hojaldre, el relleno hecho a menudo con cerveza. El plato de pub en invierno.",
+          ar: "لحم مطهوّ ببطء ومرقه داخل عجين، وغالبًا تُبنى الحشوة بالجعة. طبق الحانة في الشتاء.",
+        },
+      },
+      {
+        name: { zh: "咖喱", hi: "करी", es: "Curry", ar: "الكاري" },
+        desc: {
+          zh: "本地化了的南亚菜，有些配方干脆就是在这些岛上发明的。周五晚上的习惯。",
+          hi: "स्थानीय रूप ले चुका दक्षिण एशियाई खाना, जिसकी कुछ विधियाँ सीधे इन्हीं द्वीपों पर बनीं। शुक्रवार रात की आदत।",
+          es: "Cocina del sur de Asia localizada, con recetas inventadas directamente en estas islas. Una costumbre de los viernes por la noche.",
+          ar: "مطبخ جنوب آسيا بعد توطّنه، وبعض وصفاته ابتُكرت في هذه الجزر نفسها. عادة ليلة الجمعة.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "伦敦的免费博物馆", hi: "लंदन के मुफ़्त संग्रहालय", es: "Los museos gratuitos de Londres", ar: "متاحف لندن المجانية" },
+        desc: {
+          zh: "大收藏多数免费入场。与其想一天看完，不如挑两个展厅。",
+          hi: "बड़े संग्रहों में प्रवेश अधिकतर मुफ़्त है। एक दिन में सब निपटाने की कोशिश से बेहतर है दो कमरे चुन लेना।",
+          es: "La mayoría de las grandes colecciones son de entrada libre. Elegir dos salas funciona mejor que intentar acabar una en un día.",
+          ar: "معظم المجموعات الكبرى مجانية الدخول. واختيار قاعتين أجدى من محاولة إنهاء واحدة في يوم.",
+        },
+      },
+      {
+        name: { zh: "在湖区徒步", hi: "लेक डिस्ट्रिक्ट में पैदल", es: "Caminar por el Distrito de los Lagos", ar: "المشي في منطقة البحيرات" },
+        desc: {
+          zh: "湖畔与山脊的路线彼此交错，小径被石墙分隔。天气一小时一变。",
+          hi: "झील-किनारे और कगार के रास्ते आपस में मिलते हैं, पगडंडियाँ पत्थर की दीवारों से बँटी हैं। मौसम घंटे-घंटे बदलता है।",
+          es: "Las rutas de orilla y de cresta se cruzan, con los senderos divididos por muros de piedra. El tiempo cambia cada hora.",
+          ar: "تتقاطع دروب ضفاف البحيرات ودروب القمم، وتفصل الجدران الحجرية بين المسارات. ويتبدّل الطقس كل ساعة.",
+        },
+      },
+      {
+        name: { zh: "科茨沃尔德的村庄", hi: "कॉट्सवोल्ड्स के गाँव", es: "Los pueblos de los Cotswolds", ar: "قرى الكوتسوولدز" },
+        desc: {
+          zh: "黄色石灰岩的房子与穿过田野的标记步道。村与村之间近到可以走路。",
+          hi: "पीले चूना-पत्थर के घर और खेतों से गुज़रती चिह्नित पगडंडियाँ। गाँव इतने पास हैं कि पैदल जाया जा सकता है।",
+          es: "Casas de piedra caliza amarilla y senderos señalizados por los campos. Los pueblos están lo bastante cerca para ir a pie.",
+          ar: "بيوت من الحجر الجيري الأصفر ودروب معلَّمة عبر الحقول. والقرى قريبة بما يكفي للمشي بينها.",
+        },
+      },
+      {
+        name: { zh: "斯诺多尼亚", hi: "स्नोडोनिया", es: "Snowdonia", ar: "سنودونيا" },
+        desc: {
+          zh: "威尔士北部的冰川谷与采石场小镇。也有一列齿轨火车直达山顶。",
+          hi: "उत्तरी वेल्स की हिमनद घाटियाँ और खदान-क़स्बे। चोटी तक एक रैक रेलवे भी जाती है।",
+          es: "Valles glaciares y pueblos de cantera en el norte de Gales. Un tren cremallera sube también a la cima.",
+          ar: "أودية جليدية وبلدات محاجر في شمال ويلز. ويصعد قطار مسنّن إلى القمة أيضًا.",
+        },
+      },
+      {
+        name: { zh: "巴斯的罗马浴场", hi: "बाथ में रोमन स्नानागार", es: "Las termas romanas de Bath", ar: "حمّامات باث الرومانية" },
+        desc: {
+          zh: "建在一处至今仍涌热水的泉眼之上。周围整座城市都由同一种石头砌成。",
+          hi: "एक ऐसे स्रोत पर बना परिसर जो आज भी गरम पानी देता है। चारों ओर का पूरा शहर एक ही पत्थर से बना है।",
+          es: "Un complejo levantado sobre un manantial que todavía mana caliente. La ciudad que lo rodea es toda de la misma piedra.",
+          ar: "مجمّع بُني فوق نبع ما زال يتدفّق ساخنًا. والمدينة حوله كلّها من حجر واحد.",
+        },
+      },
+      {
+        name: { zh: "康沃尔海岸步道", hi: "कॉर्नवॉल तट पथ", es: "El sendero costero de Cornualles", ar: "درب ساحل كورنوال" },
+        desc: {
+          zh: "沿崖不断的步行线，下到海湾又爬上来。风向决定这一天有多难走。",
+          hi: "चट्टानों के साथ अटूट पैदल रेखा, जो खाड़ियों में उतरती और फिर चढ़ती है। हवा की दिशा तय करती है दिन कितना कठिन होगा।",
+          es: "Una línea de marcha ininterrumpida por los acantilados, que baja a las calas y vuelve a subir. La dirección del viento decide lo dura que será la jornada.",
+          ar: "خطّ مشي متّصل على الجروف، يهبط إلى الخلجان ويصعد منها. واتجاه الريح يقرّر مدى صعوبة اليوم.",
+        },
+      },
+      {
+        name: { zh: "约克城墙", hi: "यॉर्क की दीवारें", es: "Las murallas de York", ar: "أسوار يورك" },
+        desc: {
+          zh: "环城的城墙可以在上面走一圈，约两小时。墙内是狭窄的中世纪街巷。",
+          hi: "शहर को घेरती दीवार पर ऊपर से चला जा सकता है, लगभग दो घंटे का चक्कर। भीतर मध्यकालीन तंग गलियाँ हैं।",
+          es: "La muralla que rodea la ciudad se puede recorrer por arriba, un circuito de unas dos horas. Dentro hay callejuelas medievales.",
+          ar: "يمكن المشي فوق السور المحيط بالمدينة في دورة نحو ساعتين. وفي داخله أزقّة ضيّقة من العصور الوسطى.",
+        },
+      },
+    ],
+  },
+  scotland: {
+    whenNote: {
+      zh: "五月和九月最好：白昼长、雨相对少，小蠓虫要么还没出来，要么已经结束。从六月底到八月，高地的傍晚会被蠓虫弄得难以忍受，不过有风的地方没事。八月的爱丁堡被各种节日填满，住处很早就订光。",
+      hi: "मई और सितंबर सबसे अच्छे हैं: दिन लंबे, बारिश अपेक्षाकृत कम, और मिज या तो अभी निकले नहीं होते या ख़त्म हो चुके होते हैं। जून के अंत से अगस्त तक हाइलैंड्स की शामें मिज के कारण असहनीय हो सकती हैं, हालाँकि हवादार जगहें साफ़ रहती हैं। अगस्त में एडिनबरा त्योहारों से भर जाता है और ठहरने की जगह जल्दी ख़त्म हो जाती है।",
+      es: "Mayo y septiembre son lo mejor: días largos, relativamente poca lluvia y los mosquitos enanos aún sin salir o ya terminados. De finales de junio a agosto el midge puede hacer insoportables las tardes en las Highlands, aunque los sitios ventosos quedan libres. En agosto Edimburgo se llena de festivales y las camas se agotan pronto.",
+      ar: "مايو وسبتمبر الأفضل: نهار طويل، ومطر أقلّ نسبيًا، والبعوض الصغير إمّا لم يخرج بعد أو انتهى موسمه. ومن أواخر يونيو إلى أغسطس قد يجعل هذا البعوض أمسيات المرتفعات لا تُحتمل، غير أن الأماكن المكشوفة للريح تبقى خالية منه. وفي أغسطس تمتلئ إدنبرة بالمهرجانات وتنفد أماكن الإقامة مبكرًا.",
+    },
+    food: [
+      {
+        name: { zh: "哈吉斯配芜菁与土豆", hi: "हैगिस, नीप्स और टैटीज़", es: "Haggis con nabo y patata", ar: "الهاغيس مع اللفت والبطاطس" },
+        desc: {
+          zh: "内脏与燕麦、香料混合，配芜菁泥和土豆泥。味道比人们想象的温和。",
+          hi: "जई और मसालों के साथ बाँधी गई कलेजी, साथ में शलजम और आलू का भरता। स्वाद लोगों की अपेक्षा से हल्का है।",
+          es: "Casquería ligada con avena y especias, servida con puré de nabo y de patata. Más suave de lo que la gente espera.",
+          ar: "أحشاء ممزوجة بالشوفان والتوابل، تُقدَّم مع مهروس اللفت والبطاطس. وطعمها أخفّ ممّا يتوقّع الناس.",
+        },
+      },
+      {
+        name: { zh: "烟熏黑线鳕浓汤", hi: "कलेन स्किंक", es: "Cullen skink", ar: "كولن سكينك" },
+        desc: {
+          zh: "烟熏黑线鳕、土豆与牛奶做的浓汤。东北海岸的渔家菜。",
+          hi: "धुएँ में पकी हैडॉक, आलू और दूध का गाढ़ा सूप। उत्तर-पूर्वी तट का मछुआरा खाना।",
+          es: "Una sopa espesa de eglefino ahumado, patata y leche. El plato pesquero de la costa nordeste.",
+          ar: "شوربة ثخينة من سمك الحدّوق المدخَّن والبطاطس والحليب. طبق الصيادين في الساحل الشمالي الشرقي.",
+        },
+      },
+      {
+        name: { zh: "烟熏三文鱼", hi: "स्मोक्ड सैल्मन", es: "Salmón ahumado", ar: "السلمون المدخَّن" },
+        desc: {
+          zh: "冷熏的传统已有几百年。切成薄片，配酸种面包吃。",
+          hi: "ठंडे धुएँ की परंपरा सदियों पुरानी है। पतला काटकर खट्टे ख़मीर की रोटी के साथ खाया जाता है।",
+          es: "Una tradición de ahumado en frío de siglos. Se corta fino y se come con pan de masa madre.",
+          ar: "تقليد تدخين بارد عمره قرون. يُقطَّع رقيقًا ويُؤكل مع خبز العجين المخمَّر.",
+        },
+      },
+      {
+        name: { zh: "苏格兰浓汤", hi: "स्कॉच ब्रॉथ", es: "Scotch broth", ar: "مرق سكوتش" },
+        desc: {
+          zh: "大麦、根茎菜与羊肉长时间慢炖。属于整个冬天都搁在炉上的那种锅。",
+          hi: "जौ, जड़-सब्ज़ियाँ और भेड़ का मांस देर तक उबाला जाता है। यह उस तरह का बर्तन है जो पूरी सर्दी चूल्हे पर रहता है।",
+          es: "Cebada, raíces y cordero a fuego lento durante horas. De esas ollas que se quedan en el fogón todo el invierno.",
+          ar: "شعير وخضار جذرية ولحم ضأن تُطهى طويلًا. من القدور التي تبقى على الموقد طوال الشتاء.",
+        },
+      },
+      {
+        name: { zh: "黄油酥饼", hi: "शॉर्टब्रेड", es: "Shortbread", ar: "شورتبريد" },
+        desc: {
+          zh: "只用面粉、黄油和糖做成的厚饼干，比例是三比二比一。",
+          hi: "सिर्फ़ आटा, मक्खन और चीनी से बना मोटा बिस्किट, अनुपात तीन-दो-एक।",
+          es: "Una galleta gruesa de nada más que harina, mantequilla y azúcar, en proporción tres a dos a uno.",
+          ar: "بسكويت سميك من الدقيق والزبدة والسكر فقط، بنسبة ثلاثة إلى اثنين إلى واحد.",
+        },
+      },
+      {
+        name: { zh: "燕麦粥", hi: "दलिया", es: "Porridge", ar: "عصيدة الشوفان" },
+        desc: {
+          zh: "加盐煮的燕麦；加糖吃是比较晚近的习惯。寒冷早晨的燃料。",
+          hi: "नमक के साथ पकाई गई जई; मीठा खाना अपेक्षाकृत नई आदत है। ठंडी सुबह का ईंधन।",
+          es: "Avena cocida con sal; tomarla dulce es una costumbre relativamente reciente. Combustible para una mañana fría.",
+          ar: "شوفان يُطهى بالملح؛ وأكله حلوًا عادة حديثة نسبيًا. وقود صباح بارد.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "爱丁堡的老城与亚瑟王座", hi: "एडिनबरा का ओल्ड टाउन और आर्थर्स सीट", es: "El casco viejo de Edimburgo y Arthur's Seat", ar: "البلدة القديمة في إدنبرة وآرثرز سيت" },
+        desc: {
+          zh: "自城堡而下的一道山脊，两旁岔出狭窄的小巷。城中那座死火山约一小时可以登顶。",
+          hi: "क़िले से नीचे उतरती एक कगार और उसके दोनों ओर खुलती तंग गलियाँ। शहर के भीतर का बुझा ज्वालामुखी लगभग एक घंटे में चढ़ा जाता है।",
+          es: "Una cresta que baja desde el castillo con callejones estrechos a los lados. El volcán extinto dentro de la ciudad se sube en una hora.",
+          ar: "حافّة تنحدر من القلعة وتتفرّع عنها أزقّة ضيّقة. ويُصعَد البركان الخامد داخل المدينة في نحو ساعة.",
+        },
+      },
+      {
+        name: { zh: "斯凯岛", hi: "आइल ऑफ़ स्काई", es: "La isla de Skye", ar: "جزيرة سكاي" },
+        desc: {
+          zh: "锯齿状的山脊、海崖与说来就来的雾。道路是单车道，要在会车处排队等。",
+          hi: "दाँतेदार कगारें, समुद्री चट्टानें और अचानक आता कोहरा। सड़कें एकल-लेन हैं, इसलिए पासिंग प्लेस में अपनी बारी का इंतज़ार करना पड़ता है।",
+          es: "Crestas dentadas, acantilados marinos y niebla repentina. Las carreteras son de un solo carril: esperas tu turno en los apartaderos.",
+          ar: "حوافّ مسنّنة وجروف بحرية وضباب مفاجئ. والطرق بمسرب واحد، فتنتظر دورك في جيوب التجاوز.",
+        },
+      },
+      {
+        name: { zh: "格伦科", hi: "ग्लेनको", es: "Glencoe", ar: "غلينكو" },
+        desc: {
+          zh: "冰川凿出的宽谷，两侧山体朝路面压过来。徒步路线就从路边开始。",
+          hi: "हिमनद की तराशी चौड़ी घाटी जहाँ पहाड़ दोनों ओर से सिमट आते हैं। पैदल रास्ते सड़क के किनारे से ही शुरू होते हैं।",
+          es: "Un valle glaciar ancho donde las montañas se cierran por ambos lados. Las rutas a pie empiezan al borde de la carretera.",
+          ar: "وادٍ جليدي عريض تنغلق عليه الجبال من الجانبين. وتبدأ مسارات المشي من حافّة الطريق.",
+        },
+      },
+      {
+        name: { zh: "西部高地路", hi: "वेस्ट हाइलैंड वे", es: "La West Highland Way", ar: "درب المرتفعات الغربية" },
+        desc: {
+          zh: "一条约一周的标记路线。不必走完，也可以只走一天或两天的某一段。",
+          hi: "लगभग एक हफ़्ते का चिह्नित मार्ग। पूरा किए बिना एक या दो दिन के चरण भी चले जा सकते हैं।",
+          es: "Una ruta señalizada de aproximadamente una semana. Se pueden hacer etapas de uno o dos días sin recorrerla entera.",
+          ar: "مسار معلَّم يستغرق نحو أسبوع. ويمكن قطع مرحلة من يوم أو يومين دون إتمامه كلّه.",
+        },
+      },
+      {
+        name: { zh: "奥克尼的新石器遗址", hi: "ऑर्कनी के नवपाषाण स्थल", es: "Los yacimientos neolíticos de Orkney", ar: "مواقع العصر الحجري في أوركني" },
+        desc: {
+          zh: "比金字塔还古老的石砌聚落与石圈。岛上多风无树，距离都不远。",
+          hi: "पिरामिडों से भी पुरानी पत्थर की बस्तियाँ और वृत्त। द्वीप हवादार और वृक्षहीन हैं, और दूरियाँ कम।",
+          es: "Asentamientos y círculos de piedra más antiguos que las pirámides. Las islas son ventosas y sin árboles, y las distancias cortas.",
+          ar: "مستوطنات ودوائر حجرية أقدم من الأهرامات. والجزر عاصفة بلا أشجار، والمسافات قصيرة.",
+        },
+      },
+      {
+        name: { zh: "洛蒙德湖", hi: "लॉक लोमंड", es: "Loch Lomond", ar: "بحيرة لوموند" },
+        desc: {
+          zh: "离格拉斯哥最近的大湖，有环湖路和岛屿。坐火车到了再步行很方便。",
+          hi: "ग्लासगो के सबसे नज़दीक की बड़ी झील, किनारे की सड़क और टापुओं के साथ। ट्रेन से पहुँचकर पैदल आगे बढ़ना आसान है।",
+          es: "El lago grande más cercano a Glasgow, con carretera de orilla e islas. Fácil de alcanzar en tren y seguir a pie.",
+          ar: "أكبر بحيرة قريبة من غلاسكو، بطريق على الضفّة وجزر. يسهل الوصول إليها بالقطار ومتابعة الطريق سيرًا.",
+        },
+      },
+      {
+        name: { zh: "哈里斯与刘易斯", hi: "हैरिस और लुइस", es: "Harris y Lewis", ar: "هاريس ولويس" },
+        desc: {
+          zh: "织工至今仍在自家织机前干活的岛屿，正是本应用那条粗花呢标志的来源。沙滩的颜色浅得出人意料。",
+          hi: "वे द्वीप जहाँ बुनकर आज भी अपने घरों में करघे पर काम करते हैं, और जहाँ से इस ऐप की ट्वीड पहचान आई। यहाँ के समुद्र-तट अप्रत्याशित रूप से हल्के रंग के हैं।",
+          es: "Islas donde los tejedores aún trabajan al telar en sus propias casas, origen de la seña de tweed de esta app. Las playas son de un color inesperadamente pálido.",
+          ar: "جزر ما زال النسّاجون يعملون فيها على أنوال في بيوتهم، ومنها جاءت بصمة التويد في هذا التطبيق. وشواطئها فاتحة اللون على غير المتوقَّع.",
+        },
+      },
+    ],
+  },
+  ireland: {
+    whenNote: {
+      zh: "五月和六月是全年最干、白昼最长的一段；六月里晚上十点天还亮着。九月是第二个窗口。冬天的雨不停，却不算严酷，气温很少降到零下。西海岸的天气一天要变好几回。",
+      hi: "मई और जून सबसे सूखे और सबसे लंबे दिनों वाले हैं; जून में रात दस बजे भी उजाला रहता है। सितंबर दूसरा अच्छा समय है। सर्दियों की बारिश लगातार होती है पर कठोर नहीं, और तापमान शायद ही शून्य से नीचे जाता है। पश्चिमी तट पर मौसम दिन में कई बार पलटता है।",
+      es: "Mayo y junio son el tramo más seco y con los días más largos; en junio aún hay luz a las diez de la noche. Septiembre es la segunda ventana. La lluvia de invierno es constante pero no dura, y la temperatura rara vez baja de cero. En la costa oeste el tiempo cambia varias veces al día.",
+      ar: "مايو ويونيو أجفّ الفترات وأطولها نهارًا؛ وفي يونيو يبقى الضوء حتى العاشرة مساءً. وسبتمبر النافذة الثانية. ومطر الشتاء مستمرّ لكنه غير قاسٍ، ونادرًا ما تهبط الحرارة تحت الصفر. وعلى الساحل الغربي يتبدّل الطقس مرات في اليوم.",
+    },
+    food: [
+      {
+        name: { zh: "爱尔兰炖肉", hi: "आयरिश स्ट्यू", es: "Estofado irlandés", ar: "يخنة أيرلندية" },
+        desc: {
+          zh: "羊肉、土豆、洋葱与胡萝卜长时间同煮。调味很少，时间很多。",
+          hi: "भेड़ का मांस, आलू, प्याज़ और गाजर देर तक पकाए जाते हैं। मसाला कम, समय ज़्यादा।",
+          es: "Cordero, patata, cebolla y zanahoria cocidos largo rato. Poco condimento y mucho tiempo.",
+          ar: "ضأن وبطاطس وبصل وجزر تُطهى طويلًا. توابل قليلة ووقت كثير.",
+        },
+      },
+      {
+        name: { zh: "苏打面包", hi: "सोडा ब्रेड", es: "Pan de soda", ar: "خبز الصودا" },
+        desc: {
+          zh: "不用酵母，用小苏打和酸奶发起来的面包。不必揉，而且做出来就要当天吃。",
+          hi: "ख़मीर नहीं, बेकिंग सोडा और खट्टे दूध से उठने वाली रोटी। गूँधने की ज़रूरत नहीं और उसी दिन खाने के लिए बनती है।",
+          es: "Pan levantado con bicarbonato y leche agria en lugar de levadura. No se amasa y está hecho para comerse el mismo día.",
+          ar: "خبز يختمر ببيكربونات الصودا والحليب الحامض بدل الخميرة. لا يحتاج عجنًا ويُصنع ليُؤكل في يومه.",
+        },
+      },
+      {
+        name: { zh: "海鲜奶油浓汤", hi: "सीफ़ूड चाउडर", es: "Chowder de marisco", ar: "شوربة المأكولات البحرية" },
+        desc: {
+          zh: "以牛奶为底的浓汤，里面有贻贝、鱼和土豆。西海岸每个港口都有自己的配比。",
+          hi: "दूध पर आधारित गाढ़ा सूप, जिसमें सीपियाँ, मछली और आलू होते हैं। पश्चिमी तट के हर बंदरगाह का अपना अनुपात है।",
+          es: "Una sopa espesa a base de leche con mejillones, pescado y patata. Cada puerto de la costa oeste tiene sus proporciones.",
+          ar: "شوربة ثخينة قوامها الحليب مع بلح البحر والسمك والبطاطس. ولكل ميناء على الساحل الغربي نسبه الخاصة.",
+        },
+      },
+      {
+        name: { zh: "土豆煎饼", hi: "बॉक्सटी", es: "Boxty", ar: "البوكستي" },
+        desc: {
+          zh: "用擦丝土豆和煮土豆一起做的平底锅饼。北部的早餐项目。",
+          hi: "कद्दूकस किए और उबले, दोनों तरह के आलू से बनी तवे की रोटी। उत्तर में नाश्ते का हिस्सा।",
+          es: "Un pan de sartén hecho con patata rallada y cocida a la vez. Un clásico del desayuno en el norte.",
+          ar: "خبز مقلاة يُصنع من البطاطس المبشورة والمسلوقة معًا. من أصناف الفطور في الشمال.",
+        },
+      },
+      {
+        name: { zh: "生蚝", hi: "सीप", es: "Ostras", ar: "المحار" },
+        desc: {
+          zh: "来自西海岸的冷水，九月开季。配黑面包和柠檬吃。",
+          hi: "पश्चिमी तट के ठंडे पानी से, और मौसम सितंबर में खुलता है। भूरी रोटी और नींबू के साथ।",
+          es: "Del agua fría de la costa oeste, con la temporada abriéndose en septiembre. Se comen con pan moreno y limón.",
+          ar: "من مياه الساحل الغربي الباردة، ويُفتَح موسمها في سبتمبر. تُؤكل مع الخبز الأسمر والليمون.",
+        },
+      },
+      {
+        name: { zh: "全套爱尔兰早餐", hi: "फ़ुल आयरिश", es: "El desayuno irlandés completo", ar: "الفطور الأيرلندي الكامل" },
+        desc: {
+          zh: "鸡蛋、香肠、培根和两种布丁同在一盘。能撑到下午。",
+          hi: "अंडा, सॉसेज, बेकन और दो तरह के पुडिंग एक ही प्लेट में। दोपहर तक चल जाता है।",
+          es: "Huevo, salchicha, bacon y dos clases de morcilla en un plato. Aguanta hasta la tarde.",
+          ar: "بيض وسجق ولحم مقدَّد ونوعان من البودينغ في طبق واحد. يكفي حتى بعد الظهر.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "都柏林的图书馆与运河", hi: "डबलिन में पुस्तकालय और नहर", es: "La biblioteca y el canal en Dublín", ar: "المكتبة والقناة في دبلن" },
+        desc: {
+          zh: "大学的长厅与手稿藏品，之后沿运河散步。城市小到可以走着穿过。",
+          hi: "विश्वविद्यालय का लंबा कक्ष और उसका पांडुलिपि संग्रह, फिर नहर के किनारे टहलना। शहर इतना छोटा है कि पैदल पार हो जाता है।",
+          es: "La sala larga de la universidad y su colección de manuscritos, y luego un paseo junto al canal. La ciudad es bastante pequeña para cruzarla a pie.",
+          ar: "القاعة الطويلة في الجامعة ومجموعة مخطوطاتها، ثم تمشية على القناة. والمدينة صغيرة بما يكفي لعبورها سيرًا.",
+        },
+      },
+      {
+        name: { zh: "狂野大西洋之路", hi: "वाइल्ड अटलांटिक वे", es: "La Wild Atlantic Way", ar: "درب الأطلسي البرّي" },
+        desc: {
+          zh: "沿整条西海岸的标记路线，约两千五百公里。挑一段来走更合理。",
+          hi: "पूरे पश्चिमी तट के साथ चलता चिह्नित मार्ग, लगभग ढाई हज़ार किलोमीटर। एक हिस्सा चुन लेना ज़्यादा समझदारी है।",
+          es: "Una ruta señalizada a lo largo de toda la costa oeste, unos dos mil quinientos kilómetros. Elegir un tramo tiene más sentido.",
+          ar: "مسار معلَّم على طول الساحل الغربي كلّه، نحو ألفين وخمسمئة كيلومتر. واختيار مقطع واحد أجدى.",
+        },
+      },
+      {
+        name: { zh: "莫赫悬崖", hi: "क्लिफ़्स ऑफ़ मोहर", es: "Los acantilados de Moher", ar: "جروف موهر" },
+        desc: {
+          zh: "直落海面两百米的海岸。风很强，不要越过标示线。",
+          hi: "समुद्र तक सीधे दो सौ मीटर गिरता तट। हवा तेज़ है और चिह्नित रेखा के भीतर ही रहना होता है।",
+          es: "Una costa que cae doscientos metros en vertical hasta el océano. El viento es fuerte y no se pasa de la línea marcada.",
+          ar: "ساحل يهبط مئتي متر عموديًا إلى المحيط. الريح قوية، ويُلتزَم داخل الخطّ المعلَّم.",
+        },
+      },
+      {
+        name: { zh: "康尼马拉", hi: "कोनेमारा", es: "Connemara", ar: "كونيمارا" },
+        desc: {
+          zh: "泥炭地、湖泊与石墙分割的土地。这里日常生活中仍在讲爱尔兰语。",
+          hi: "दलदली ज़मीन, झीलें और पत्थर की दीवारों से बँटी भूमि। यहाँ आज भी रोज़मर्रा में आयरिश बोली जाती है।",
+          es: "Turbera, lagos y tierra dividida por muros de piedra. Aquí todavía se habla irlandés en la vida diaria.",
+          ar: "أراضٍ خثّية وبحيرات وأرض تقسمها الجدران الحجرية. وما زالت الأيرلندية تُتكلَّم هنا في الحياة اليومية.",
+        },
+      },
+      {
+        name: { zh: "阿伦群岛", hi: "आरन द्वीप", es: "Las islas Aran", ar: "جزر آران" },
+        desc: {
+          zh: "坐渡轮抵达的三座岛，骑自行车转。本应用那件阿伦毛衣标志就来自这里。",
+          hi: "फ़ेरी से पहुँचे जाने वाले तीन द्वीप, साइकिल से घूमे जाते हैं। इस ऐप की आरन स्वेटर पहचान यहीं से आई।",
+          es: "Tres islas a las que se llega en ferri y que se recorren en bicicleta. De aquí viene la seña del jersey de Aran de esta app.",
+          ar: "ثلاث جزر يُوصل إليها بالعبّارة وتُجال بالدرّاجة. ومنها جاءت بصمة كنزة آران في هذا التطبيق.",
+        },
+      },
+      {
+        name: { zh: "凯里之环", hi: "रिंग ऑफ़ केरी", es: "El Anillo de Kerry", ar: "حلقة كيري" },
+        desc: {
+          zh: "环绕半岛的环形路，山口与海岸轮番出现。大巴走顺时针，所以反方向开更轻松。",
+          hi: "प्रायद्वीप के चारों ओर घूमती सड़क, जहाँ पहाड़ी दर्रा और तट बारी-बारी आते हैं। बसें घड़ी की दिशा में चलती हैं, इसलिए उल्टी दिशा में चलाना आसान है।",
+          es: "Una carretera circular alrededor de la península, con puerto de montaña y costa por turnos. Los autocares van en sentido horario, así que conducir al revés es más cómodo.",
+          ar: "طريق دائري حول شبه الجزيرة، يتناوب فيه ممرّ الجبل والساحل. تسير الحافلات باتجاه عقارب الساعة، فالقيادة عكسها أيسر.",
+        },
+      },
+      {
+        name: { zh: "多尼戈尔", hi: "डनिगॉल", es: "Donegal", ar: "دونيغال" },
+        desc: {
+          zh: "西北部的悬崖、沙丘与织造作坊。本应用那条多尼戈尔粗花呢标志的所在地。",
+          hi: "उत्तर-पश्चिम की चट्टानें, रेत के टीले और बुनाई की कार्यशालाएँ। इस ऐप की डनिगॉल ट्वीड पहचान की जगह।",
+          es: "Acantilados, dunas y talleres de tejido en el noroeste. El lugar detrás de la seña de tweed de Donegal de esta app.",
+          ar: "جروف وكثبان وورش نسيج في الشمال الغربي. المكان الذي تقف خلفه بصمة تويد دونيغال في هذا التطبيق.",
+        },
+      },
+    ],
+  },
+  norway: {
+    whenNote: {
+      zh: "峡湾看六月到八月：六月开始有午夜太阳，道路打开，又还没到七月那么挤。北极光从九月底持续到三月，要在北部、要遇上晴夜。四五月和十、十一月是过渡季，多数山路关闭。",
+      hi: "फ़्योर्ड के लिए जून से अगस्त: जून में आधी रात का सूरज शुरू होता है, रास्ते खुलते हैं, और भीड़ जुलाई जितनी नहीं होती। उत्तरी ज्योति सितंबर के अंत से मार्च तक रहती है, उत्तर में और साफ़ रातों में। अप्रैल-मई और अक्टूबर-नवंबर संक्रमण का मौसम है, जब अधिकतर पहाड़ी सड़कें बंद रहती हैं।",
+      es: "De junio a agosto para los fiordos: en junio empieza el sol de medianoche, se abren las carreteras y aún no hay el gentío de julio. La aurora va de finales de septiembre a marzo, en el norte y en noches despejadas. Abril-mayo y octubre-noviembre son temporada de paso, con la mayoría de las carreteras de montaña cerradas.",
+      ar: "من يونيو إلى أغسطس للمضايق: في يونيو تبدأ شمس منتصف الليل وتُفتح الطرق ولم يأتِ زحام يوليو بعد. أما الشفق القطبي فمن أواخر سبتمبر إلى مارس، في الشمال وفي الليالي الصافية. وأبريل-مايو وأكتوبر-نوفمبر موسم انتقالي تُغلق فيه معظم طرق الجبال.",
+    },
+    food: [
+      {
+        name: { zh: "腌三文鱼", hi: "ग्रावलाक्स", es: "Gravlaks", ar: "غرافلاكس" },
+        desc: {
+          zh: "用盐、糖与莳萝腌渍的三文鱼，从不加热。切薄片配芥末酱吃。",
+          hi: "नमक, चीनी और सोआ में सहेजा गया सैल्मन, कभी पकाया नहीं जाता। पतले टुकड़ों में सरसों की चटनी के साथ।",
+          es: "Salmón curado con sal, azúcar y eneldo, nunca cocinado. Se come en lonchas finas con salsa de mostaza.",
+          ar: "سلمون يُعالَج بالملح والسكر والشبت، ولا يُطهى أبدًا. يُؤكل شرائح رقيقة مع صلصة الخردل.",
+        },
+      },
+      {
+        name: { zh: "棕色奶酪", hi: "ब्रूनुस्त", es: "Brunost", ar: "البرونوست" },
+        desc: {
+          zh: "把乳清熬到焦糖化做成的棕色奶酪。咸甜并存，要用刨刀削成薄片。",
+          hi: "मट्ठे को कैरेमल होने तक उबालकर बनाया गया भूरा पनीर। नमकीन और मीठा एक साथ, और इसे छीलनी से पतला काटा जाता है।",
+          es: "Un queso marrón hecho hirviendo el suero hasta que caramelice. Salado y dulce a la vez, se saca en láminas finas con una pala.",
+          ar: "جبن بنّي يُصنع بغلي مصل اللبن حتى يتكرمل. مالح وحلو معًا، ويُقشَّر رقيقًا بمبشرة خاصة.",
+        },
+      },
+      {
+        name: { zh: "羊肉炖白菜", hi: "फ़ोरिकول", es: "Fårikål", ar: "فوريكول" },
+        desc: {
+          zh: "羊肉与卷心菜一层层码上整粒黑胡椒，长时间炖煮。被当作秋天的官方菜。",
+          hi: "भेड़ का मांस और पत्तागोभी साबुत काली मिर्च के साथ परतों में रखकर देर तक पकाए जाते हैं। इसे पतझड़ का आधिकारिक व्यंजन माना जाता है।",
+          es: "Cordero y col en capas con granos de pimienta enteros, cocidos largo rato. Se considera el plato oficial del otoño.",
+          ar: "ضأن وملفوف يُرصّان بطبقات مع حبّات فلفل كاملة ويُطهيان طويلًا. ويُعدّ طبق الخريف الرسمي.",
+        },
+      },
+      {
+        name: { zh: "肉饼", hi: "शॉट्काके", es: "Kjøttkaker", ar: "كيوتكاكر" },
+        desc: {
+          zh: "厚肉饼配褐酱与豌豆。家常菜的代名词，食堂里也一样。",
+          hi: "मोटी मांस की टिक्कियाँ, भूरी ग्रेवी और मटर। घर के खाने का पर्याय, और कैंटीनों में भी वही।",
+          es: "Albóndigas planas y gruesas con salsa oscura y guisantes. Sinónimo de comida de casa, y lo mismo en los comedores.",
+          ar: "أقراص لحم سميكة مع صلصة بنّية وبازلاء. مرادف لطعام البيت، والأمر نفسه في المطاعم الشعبية.",
+        },
+      },
+      {
+        name: { zh: "心形华夫饼", hi: "दिल के आकार का वैफ़ल", es: "Gofre en forma de corazón", ar: "وافل على شكل قلوب" },
+        desc: {
+          zh: "薄而软、几颗心连在一起，配酸奶油和果酱。咖啡时间少不了它。",
+          hi: "पतला, नरम और जुड़े हुए दिलों के आकार में, खट्टी मलाई और जैम के साथ। कॉफ़ी-ब्रेक से अलग नहीं किया जा सकता।",
+          es: "Fino, blando y en corazones unidos, con nata agria y mermelada. Inseparable de la pausa del café.",
+          ar: "رقيق وطريّ على شكل قلوب متّصلة، مع قشدة حامضة ومربّى. لا ينفصل عن استراحة القهوة.",
+        },
+      },
+      {
+        name: { zh: "小虾", hi: "झींगा", es: "Gambas", ar: "الروبيان" },
+        desc: {
+          zh: "在船上煮好、按桶在码头卖的小虾。在露天剥壳，配面包、蛋黄酱和柠檬。",
+          hi: "नाव पर उबाले गए और घाट पर बाल्टी से बिकने वाले छोटे झींगे। खुले में छीलकर रोटी, मेयोनीज़ और नींबू के साथ खाए जाते हैं।",
+          es: "Gambas pequeñas cocidas en el barco y vendidas por cubos en el muelle. Se pelan al aire libre y se comen con pan, mayonesa y limón.",
+          ar: "روبيان صغير يُسلق على القارب ويُباع بالدلو على الرصيف. يُقشَّر في الهواء الطلق ويُؤكل مع الخبز والمايونيز والليمون.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "盖朗厄尔与纳柔依峡湾", hi: "गाइरांगर और नैरोय फ़्योर्ड", es: "Los fiordos de Geiranger y Nærøy", ar: "مضيقا غايرانغر ونايروي" },
+        desc: {
+          zh: "两条又窄又陡又深的峡湾，瀑布顺着崖壁落下。坐渡轮看比开车看好。",
+          hi: "दो सँकरे, खड़े और गहरे फ़्योर्ड जिनकी दीवारों से झरने गिरते हैं। गाड़ी से बेहतर इन्हें फ़ेरी से देखना है।",
+          es: "Dos fiordos estrechos, verticales y profundos, con cascadas bajando por las paredes. Se ven mejor desde el ferri que desde el coche.",
+          ar: "مضيقان ضيّقان شديدا الانحدار وعميقان، تنزل الشلالات على جدرانهما. ورؤيتهما من العبّارة أفضل من السيارة.",
+        },
+      },
+      {
+        name: { zh: "卑尔根的布吕根", hi: "बर्गन में ब्रीगन", es: "Bryggen en Bergen", ar: "بريغن في بيرغن" },
+        desc: {
+          zh: "码头上一排木制商行，后面是狭窄的通道。这座城市一年里有三分之二在下雨。",
+          hi: "घाट पर लकड़ी के व्यापारिक घरों की क़तार और उनके पीछे तंग गलियाँ। यह शहर साल के दो-तिहाई हिस्से में भीगा रहता है।",
+          es: "Una hilera de casas comerciales de madera en el muelle con pasajes estrechos detrás. La ciudad está mojada dos tercios del año.",
+          ar: "صفّ من بيوت التجارة الخشبية على الرصيف وخلفها ممرّات ضيّقة. والمدينة ممطرة ثلثي السنة.",
+        },
+      },
+      {
+        name: { zh: "罗弗敦群岛", hi: "लोफ़ोतेन द्वीप", es: "Las islas Lofoten", ar: "جزر لوفوتن" },
+        desc: {
+          zh: "直接从海里升起的花岗岩墙、渔人小屋与晾鱼架。夏天没有夜晚。",
+          hi: "समुद्र से सीधे उठती ग्रेनाइट दीवारें, मछुआरों की कुटिया और सुखाने के ढाँचे। गर्मियों में रात आती ही नहीं।",
+          es: "Paredes de granito que salen directas del mar, cabañas de pescadores y secaderos. En verano la noche no llega.",
+          ar: "جدران غرانيتية تنهض من البحر مباشرة، وأكواخ صيّادين ومصاطب تجفيف. وفي الصيف لا يأتي الليل.",
+        },
+      },
+      {
+        name: { zh: "徒步到布道台", hi: "प्रायकेस्तोलन तक पैदल", es: "La subida a Preikestolen", ar: "المشي إلى بريكستولن" },
+        desc: {
+          zh: "一块高出峡湾六百米的平坦岩台。往返四小时，没有护栏。",
+          hi: "फ़्योर्ड से छह सौ मीटर ऊपर एक सपाट चट्टानी मंच। आने-जाने में चार घंटे, और कोई रेलिंग नहीं।",
+          es: "Una plataforma de roca plana a seiscientos metros sobre el fiordo. Cuatro horas ida y vuelta, sin barandilla.",
+          ar: "منصّة صخرية مسطّحة على ارتفاع ستمئة متر فوق المضيق. أربع ساعات ذهابًا وإيابًا، بلا حاجز.",
+        },
+      },
+      {
+        name: { zh: "特罗姆瑟的极光", hi: "त्रोम्सो में उत्तरी ज्योति", es: "Auroras en Tromsø", ar: "الشفق القطبي في ترومسو" },
+        desc: {
+          zh: "在北极圈以北，这意味着离开城市、走进黑暗。云层比极光本身更能决定结果。",
+          hi: "आर्कटिक वृत्त के ऊपर, यानी शहर छोड़कर अँधेरे में जाना। नतीजा ऑरोरा से ज़्यादा बादल तय करते हैं।",
+          es: "Por encima del Círculo Polar, lo que significa salir de la ciudad hacia la oscuridad. La nubosidad decide más que la propia aurora.",
+          ar: "فوق الدائرة القطبية، أي مغادرة المدينة نحو العتمة. والغيوم تقرّر أكثر ممّا يقرّر الشفق نفسه.",
+        },
+      },
+      {
+        name: { zh: "奥斯陆的雕塑公园与岛屿", hi: "ओस्लो में मूर्ति उद्यान और टापू", es: "El parque de esculturas y las islas de Oslo", ar: "حديقة المنحوتات والجزر في أوسلو" },
+        desc: {
+          zh: "一座免费的露天公园，以及开往峡湾岛屿的市内渡轮。两样能安排在同一天。",
+          hi: "एक मुफ़्त खुला पार्क और फ़्योर्ड के टापुओं तक जाती शहरी फ़ेरी। दोनों एक ही दिन में समा जाते हैं।",
+          es: "Un parque al aire libre y gratuito y el ferri urbano a las islas del fiordo. Las dos cosas caben en un día.",
+          ar: "حديقة مفتوحة مجانية وعبّارة المدينة إلى جزر المضيق. ويتّسع لهما يوم واحد.",
+        },
+      },
+      {
+        name: { zh: "大西洋之路", hi: "अटलांटिक रोड", es: "La Carretera del Atlántico", ar: "طريق الأطلسي" },
+        desc: {
+          zh: "由一座座桥连起小岛的海岸公路。风暴天里浪会直接扑上路面。",
+          hi: "पुलों से टापुओं को जोड़ती तटीय सड़क। तूफ़ानी दिनों में लहरें इसके ऊपर से गुज़र जाती हैं।",
+          es: "Una carretera costera de puentes que enlazan islotes. En días de tormenta las olas pasan por encima.",
+          ar: "طريق ساحلي من جسور تربط جزرًا صغيرة. وفي الأيام العاصفة تعبره الأمواج.",
+        },
+      },
+    ],
+  },
+  morocco: {
+    whenNote: {
+      zh: "三月到五月、十月到十一月最稳。七八月马拉喀什和沙漠能到四十五度，同样的日子里大西洋沿岸却凉而多风。冬天阿特拉斯山覆雪，沙漠夜里降到零度。斋月期间营业时间与用餐节奏都会变。",
+      hi: "मार्च-मई और अक्टूबर-नवंबर सबसे संतुलित हैं। जुलाई-अगस्त में मराकेश और रेगिस्तान 45 डिग्री तक पहुँच सकते हैं, जबकि उन्हीं दिनों अटलांटिक तट ठंडा और हवादार रहता है। सर्दियों में एटलस बर्फ़ के नीचे होता है और रेगिस्तान की रातें शून्य तक गिरती हैं। रमज़ान में खुलने के समय और खाने की लय बदल जाती है।",
+      es: "Marzo-mayo y octubre-noviembre son lo más estable. En julio y agosto Marrakech y el desierto pueden alcanzar 45°C, mientras la costa atlántica se mantiene fresca y ventosa esos mismos días. En invierno el Atlas está nevado y las noches del desierto bajan a cero. Durante el Ramadán cambian los horarios y el ritmo de las comidas.",
+      ar: "مارس-مايو وأكتوبر-نوفمبر أكثر الفترات اتزانًا. وفي يوليو وأغسطس قد تبلغ مراكش والصحراء 45 درجة، بينما يبقى الساحل الأطلسي باردًا عاصفًا في الأيام نفسها. وفي الشتاء يكسو الثلج الأطلس وتهبط ليالي الصحراء إلى الصفر. وفي رمضان تتغيّر ساعات العمل وإيقاع الطعام.",
+    },
+    food: [
+      {
+        name: { zh: "塔吉锅", hi: "ताजीन", es: "Tayín", ar: "الطاجين" },
+        desc: {
+          zh: "在锥形盖的陶锅里把蒸汽留住来慢煮。肉、干果与香料要在一起待上几个小时。",
+          hi: "शंक्वाकार ढक्कन वाले मिट्टी के बर्तन में भाप रोककर पकाया जाने वाला खाना। मांस, सूखे मेवे और मसाले घंटों साथ रहते हैं।",
+          es: "Un guiso cocinado bajo una tapa cónica de barro que retiene el vapor. Carne, fruta seca y especias pasan horas juntas.",
+          ar: "طبق يُطهى تحت غطاء فخّاري مخروطي يحبس البخار. يبقى اللحم والفاكهة المجفّفة والتوابل ساعات معًا.",
+        },
+      },
+      {
+        name: { zh: "库斯库斯", hi: "कूसकूस", es: "Cuscús", ar: "الكسكس" },
+        desc: {
+          zh: "蒸三遍的粗麦粉，上面摆蔬菜和肉。按传统在星期五吃。",
+          hi: "तीन बार भाप में पकाया सूजी का दाना, ऊपर सब्ज़ियाँ और मांस। परंपरा के अनुसार शुक्रवार को खाया जाता है।",
+          es: "Sémola cocida al vapor tres veces, con verduras y carne encima. Tradicionalmente se come en viernes.",
+          ar: "سميد يُبخَّر ثلاث مرات وفوقه خضار ولحم. ويُؤكل تقليديًا يوم الجمعة.",
+        },
+      },
+      {
+        name: { zh: "哈里拉汤", hi: "हरीरा", es: "Harira", ar: "الحريرة" },
+        desc: {
+          zh: "番茄、扁豆与鹰嘴豆熬成的浓汤。在斋月里，它是一天中的第一勺。",
+          hi: "टमाटर, मसूर और चने का गाढ़ा सूप। रोज़े के महीने में यही शाम का पहला चम्मच होता है।",
+          es: "Una sopa espesa de tomate, lenteja y garbanzo. En el mes de ayuno es la primera cucharada de la tarde.",
+          ar: "شوربة ثخينة من الطماطم والعدس والحمّص. وفي شهر الصيام هي أول ملعقة في المساء.",
+        },
+      },
+      {
+        name: { zh: "帕斯蒂拉馅饼", hi: "पास्तिया", es: "Pastela", ar: "البسطيلة" },
+        desc: {
+          zh: "薄酥皮里包肉馅，表面撒糖粉与肉桂。甜与咸同在一盘，常让人意外。",
+          hi: "पतली परतों में मांस का भरावन, ऊपर से पिसी चीनी और दालचीनी। मीठा और नमकीन एक ही थाली में, जो चौंकाता है।",
+          es: "Relleno de carne en masa fina, espolvoreado con azúcar glas y canela. Dulce y salado en un mismo plato, lo que sorprende.",
+          ar: "حشوة لحم في عجين رقيق، تُرشّ بالسكر الناعم والقرفة. حلو ومالح في طبق واحد، وهو ما يفاجئ.",
+        },
+      },
+      {
+        name: { zh: "薄荷茶", hi: "पुदीने की चाय", es: "Té a la menta", ar: "شاي النعناع" },
+        desc: {
+          zh: "绿茶、鲜薄荷与大量糖，高高地倒下去起泡。递过来的茶不会被拒绝。",
+          hi: "हरी चाय, ताज़ा पुदीना और ख़ूब चीनी, ऊँचाई से डालकर झाग बनाया जाता है। पेशकश ठुकराई नहीं जाती।",
+          es: "Té verde, menta fresca y mucho azúcar, vertido desde lo alto para que haga espuma. La invitación no se rechaza.",
+          ar: "شاي أخضر ونعناع طازج وسكر كثير، يُصبّ من علوّ ليرغي. والعرض لا يُردّ.",
+        },
+      },
+      {
+        name: { zh: "千层饼与蜂窝饼", hi: "म्समेन और बग़रीर", es: "Msemen y baghrir", ar: "المسمّن والبغرير" },
+        desc: {
+          zh: "一种层层分明的煎饼，一种布满气孔的薄饼。早餐时都配黄油和蜂蜜。",
+          hi: "एक परतदार तवा-रोटी और एक छेदों से भरी क्रेप। दोनों नाश्ते में मक्खन और शहद के साथ।",
+          es: "Un pan de sartén hojaldrado y una crepe llena de agujeros. Los dos con mantequilla y miel, en el desayuno.",
+          ar: "خبز مقلاة بطبقات وفطيرة مليئة بالثقوب. كلاهما مع الزبدة والعسل في الفطور.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "马拉喀什的老城", hi: "मराकेश का मदीना", es: "La medina de Marrakech", ar: "مدينة مراكش القديمة" },
+        desc: {
+          zh: "带城墙的旧城，以及傍晚才真正活过来的大广场。巷子对不上地图，迷路本身就是路线的一部分。",
+          hi: "दीवारों से घिरा पुराना शहर और वह बड़ा चौक जो देर दोपहर जीवित होता है। गलियाँ नक़्शे से मेल नहीं खातीं; खो जाना भी रास्ते का हिस्सा है।",
+          es: "Una ciudad vieja amurallada y la gran plaza que cobra vida al caer la tarde. Las callejas no coinciden con el mapa; perderse es parte del recorrido.",
+          ar: "مدينة قديمة مسوَّرة وساحة كبرى تدبّ فيها الحياة عند العصر. والأزقّة لا تطابق الخريطة، والتيه جزء من المسار.",
+        },
+      },
+      {
+        name: { zh: "非斯的皮革染坊", hi: "फ़ेज़ की चर्मशालाएँ", es: "Las tenerías de Fez", ar: "مدابغ فاس" },
+        desc: {
+          zh: "在石槽里用几百年未变的方法鞣制皮革。本应用那条巴布什拖鞋标志的来源，气味很冲。",
+          hi: "पत्थर के हौज़ों में सदियों से उसी तरीक़े से चमड़ा पकाया जाता है। इस ऐप की बाबूश पहचान का स्रोत, और गंध तीखी है।",
+          es: "Cuero trabajado en cubas de piedra con el mismo método desde hace siglos. El origen de la seña de la babucha de esta app; el olor es fuerte.",
+          ar: "جلد يُدبَغ في أحواض حجرية بالطريقة نفسها منذ قرون. مصدر بصمة البلغة في هذا التطبيق، والرائحة نفّاذة.",
+        },
+      },
+      {
+        name: { zh: "舍夫沙万", hi: "शेफ़शाउएन", es: "Chefchaouen", ar: "شفشاون" },
+        desc: {
+          zh: "里夫山里一座把墙刷成蓝色的小城。坡很陡，而巷子里最好的是清晨的光。",
+          hi: "रिफ़ पहाड़ों में एक क़स्बा जिसकी दीवारें नीली रंगी हैं। चढ़ाई तेज़ है, और गलियों में सबसे अच्छी चीज़ सुबह की रोशनी है।",
+          es: "Un pueblo del Rif con los muros pintados de azul. Es empinado, y lo mejor son las callejas con la luz de la mañana.",
+          ar: "بلدة في جبال الريف جدرانها مطليّة بالأزرق. شديدة الانحدار، وأجمل ما فيها ضوء الصباح في أزقّتها.",
+        },
+      },
+      {
+        name: { zh: "切比沙丘", hi: "एर्ग शेब्बी के टीले", es: "Las dunas de Erg Chebbi", ar: "كثبان عرق الشبي" },
+        desc: {
+          zh: "撒哈拉边缘高达一百五十米的沙丘。白天热、夜里冷，要带可以叠穿的衣服。",
+          hi: "सहारा के किनारे डेढ़ सौ मीटर तक ऊँचे रेत के टीले। दिन में गर्म और रात में ठंडा, इसलिए परतें साथ रखें।",
+          es: "Dunas de hasta ciento cincuenta metros al borde del Sáhara. Calor de día y frío de noche: lleva capas.",
+          ar: "كثبان تبلغ مئة وخمسين مترًا على حافة الصحراء. حارّ نهارًا وبارد ليلًا، فاحمل طبقات.",
+        },
+      },
+      {
+        name: { zh: "阿伊特本哈杜", hi: "आइत बेन हद्दू", es: "Ait Ben Haddou", ar: "آيت بن حدّو" },
+        desc: {
+          zh: "一座用夯土筑成、沿山坡向上攀的设防聚落。每场雨之后都要修补。",
+          hi: "कूटी हुई मिट्टी से बनी, पहाड़ी पर चढ़ती किलेबंद बस्ती। हर बारिश के बाद इसकी मरम्मत होती है।",
+          es: "Un poblado fortificado de tierra apisonada que trepa por la ladera. Se repara después de cada lluvia.",
+          ar: "قرية محصَّنة من التراب المدكوك تتسلّق سفح التلّ. وتُرمَّم بعد كل مطر.",
+        },
+      },
+      {
+        name: { zh: "索维拉", hi: "एसाउइरा", es: "Essaouira", ar: "الصويرة" },
+        desc: {
+          zh: "常年有风的大西洋港口：城墙、渔船与冲浪。夏天内陆的人往这里躲。",
+          hi: "लगातार हवा वाला अटलांटिक बंदरगाह: दीवारें, मछली की नावें और सर्फ़िंग। गर्मियों में भीतरी इलाक़े के लोग यहीं भागते हैं।",
+          es: "Un puerto atlántico siempre con viento: murallas, barcas de pesca y surf. En verano la gente huye aquí del interior.",
+          ar: "ميناء أطلسي في رياح دائمة: أسوار وقوارب صيد وركوب أمواج. وفي الصيف يهرب إليه أهل الداخل.",
+        },
+      },
+      {
+        name: { zh: "托德拉峡谷", hi: "तोद्रा घाटी", es: "La garganta del Todra", ar: "مضيق تودغا" },
+        desc: {
+          zh: "两百米高的岩壁之间一道狭窄的山谷，谷底有水和棕榈。",
+          hi: "दो सौ मीटर ऊँची चट्टानी दीवारों के बीच एक सँकरी घाटी, जिसके तल में पानी और खजूर हैं।",
+          es: "Un valle estrecho entre paredes de roca de doscientos metros, con agua y palmeras en el fondo.",
+          ar: "وادٍ ضيّق بين جدران صخرية بارتفاع مئتي متر، وفي قاعه ماء ونخيل.",
+        },
+      },
+    ],
+  },
+  nigeria: {
+    whenNote: {
+      zh: "十一月到二月是旱季，也是唯一合理的出行窗口。十二月和一月，从撒哈拉吹来的哈麦丹风把空气弄得灰蒙蒙，却也把气温压了下来。四月到十月是雨季，南部的路难走，北部则干一些。十二月也是侨民返乡的月份，城市因此热闹而拥挤。",
+      hi: "नवंबर से फ़रवरी सूखा मौसम है और जाने की इकलौती समझदार खिड़की। दिसंबर-जनवरी में सहारा से आती हरमत्तान की धूल हवा को धुँधला कर देती है पर तापमान गिरा देती है। अप्रैल से अक्टूबर बारिश है, जब दक्षिण की सड़कें मुश्किल होती हैं और उत्तर अपेक्षाकृत सूखा रहता है। दिसंबर वह महीना भी है जब प्रवासी लौटते हैं, इसलिए शहर भरे और जीवंत रहते हैं।",
+      es: "De noviembre a febrero es la estación seca y la única ventana sensata. En diciembre y enero el polvo del harmatán venido del Sáhara enturbia el aire pero baja la temperatura. De abril a octubre llueve, y las carreteras del sur lo sufren mientras el norte se mantiene más seco. Diciembre es además el mes en que vuelve la diáspora, así que las ciudades están llenas y animadas.",
+      ar: "من نوفمبر إلى فبراير موسم الجفاف، وهو النافذة المعقولة الوحيدة. وفي ديسمبر ويناير يُعكّر غبار الهرمتان الآتي من الصحراء الهواء لكنه يخفض الحرارة. ومن أبريل إلى أكتوبر تهطل الأمطار، فتتعثّر طرق الجنوب بينما يبقى الشمال أجفّ. وديسمبر أيضًا شهر عودة المغتربين، فتزدحم المدن وتنبض.",
+    },
+    food: [
+      {
+        name: { zh: "乔洛夫饭", hi: "जोलोफ़ चावल", es: "Arroz jollof", ar: "أرز الجولوف" },
+        desc: {
+          zh: "在番茄、辣椒与洋葱打底的汤汁里煮成的米饭。谁家做得最好，是西非最古老的争论。",
+          hi: "टमाटर, मिर्च और प्याज़ के आधार में पकाया चावल। कौन-सा देश इसे बेहतर बनाता है, यह पश्चिम अफ़्रीका की सबसे पुरानी बहस है।",
+          es: "Arroz cocido en una base de tomate, pimiento y cebolla. Qué país lo hace mejor es la discusión más antigua de África Occidental.",
+          ar: "أرز يُطهى في قاعدة من الطماطم والفلفل والبصل. وأيّ بلد يصنعه أفضل؟ أقدم جدال في غرب أفريقيا.",
+        },
+      },
+      {
+        name: { zh: "埃古西汤", hi: "एगुसी सूप", es: "Sopa de egusi", ar: "شوربة الإيغوسي" },
+        desc: {
+          zh: "用磨碎的瓜籽勾浓、满是绿叶的炖菜。配捣碎的山药，用手吃。",
+          hi: "पिसे खरबूज़े के बीजों से गाढ़ा किया गया, हरी पत्तियों से भरा सालन। कुटे हुए याम के साथ हाथ से खाया जाता है।",
+          es: "Un guiso espesado con semilla de melón molida y lleno de verduras de hoja. Se come con ñame majado, con la mano.",
+          ar: "يخنة تُثخَّن ببذور البطيخ المطحونة ومليئة بالخضار الورقية. تُؤكل باليد مع اليام المهروس.",
+        },
+      },
+      {
+        name: { zh: "苏亚烤肉", hi: "सूया", es: "Suya", ar: "السويا" },
+        desc: {
+          zh: "薄肉片抹上花生与香料的混合粉，再上炭火串烤。夜市摊上的主角。",
+          hi: "पतले मांस पर मूँगफली और मसालों का मिश्रण मलकर सीख पर भुना जाता है। शाम के ठेले का खाना।",
+          es: "Carne fina frotada con una mezcla de cacahuete y especias y asada en brocheta. La comida del puesto callejero de la noche.",
+          ar: "لحم رقيق يُفرك بخليط الفول السوداني والتوابل ويُشوى على أسياخ. طعام بسطة المساء.",
+        },
+      },
+      {
+        name: { zh: "莫因莫因", hi: "मोइन मोइन", es: "Moin moin", ar: "موين موين" },
+        desc: {
+          zh: "豆子打成糊、裹进叶子蒸熟。早餐出现，当配菜也出现。",
+          hi: "फलियों को पीसकर पत्तों में लपेटकर भाप में पकाया जाता है। नाश्ते में भी आता है और साइड डिश के रूप में भी।",
+          es: "Alubias trituradas, envueltas en hojas y cocidas al vapor. Aparece en el desayuno y como guarnición por igual.",
+          ar: "فاصولياء تُطحَن وتُلفّ في أوراق وتُطهى بالبخار. تظهر في الفطور وكطبق جانبي على السواء.",
+        },
+      },
+      {
+        name: { zh: "炸面团球", hi: "पफ़-पफ़", es: "Puff-puff", ar: "البف بف" },
+        desc: {
+          zh: "发酵面团炸成的圆球，外脆而微甜。每场庆典上都摆着一盘。",
+          hi: "ख़मीरी आटे के तले हुए गोले, बाहर से कुरकुरे और हल्के मीठे। हर जश्न में इनकी एक थाली रखी रहती है।",
+          es: "Bolas de masa fermentada y frita, crujientes por fuera y algo dulces. En cada celebración hay una bandeja.",
+          ar: "كرات من العجين المخمَّر تُقلى، مقرمشة من الخارج وحلوة قليلًا. وفي كل احتفال صينية منها.",
+        },
+      },
+      {
+        name: { zh: "胡椒汤", hi: "पेपर सूप", es: "Pepper soup", ar: "شوربة الفلفل" },
+        desc: {
+          zh: "清澈却极辣的肉汤或鱼汤。给病人喝，也在深夜里喝。",
+          hi: "साफ़ पर बेहद तीखा मांस या मछली का शोरबा। बीमार को भी दिया जाता है और देर रात भी पिया जाता है।",
+          es: "Un caldo claro pero ferozmente picante de carne o pescado. Se da a los enfermos y se toma de madrugada.",
+          ar: "مرق صافٍ لكنه حارّ جدًا من اللحم أو السمك. يُعطى للمريض ويُشرب في جوف الليل.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "拉各斯的艺术与音乐现场", hi: "लागोस का कला और संगीत परिदृश्य", es: "La escena de arte y música de Lagos", ar: "مشهد الفن والموسيقى في لاغوس" },
+        desc: {
+          zh: "画廊、录音室与设计工作室分散在潟湖两岸。堵车比距离更要紧，要挑好时间。",
+          hi: "गैलरियाँ, रिकॉर्डिंग स्टूडियो और डिज़ाइन कार्यशालाएँ लैगून के दोनों किनारों पर फैली हैं। दूरी से ज़्यादा ट्रैफ़िक मायने रखता है, इसलिए समय सोचकर चुनें।",
+          es: "Galerías, estudios de grabación y talleres de diseño repartidos a ambos lados de la laguna. El tráfico importa más que la distancia: elige bien la hora.",
+          ar: "صالات عرض واستوديوهات تسجيل وورش تصميم موزّعة على ضفّتي البحيرة. والازدحام أهمّ من المسافة، فاختر ساعتك.",
+        },
+      },
+      {
+        name: { zh: "奥孙-奥索博圣林", hi: "ओसुन-ओशोग्बो पवित्र उपवन", es: "El bosque sagrado de Osun-Osogbo", ar: "غابة أوسون-أوشوغبو المقدّسة" },
+        desc: {
+          zh: "沿河的森林，里面立着雕塑，已列入世界遗产。这是礼拜之地，安静与许可最重要。",
+          hi: "नदी के साथ फैला जंगल और उसके भीतर मूर्तियाँ, विश्व धरोहर सूची में शामिल। यह उपासना का स्थान है, इसलिए शांति और अनुमति पहले आती है।",
+          es: "Bosque a lo largo del río con esculturas dentro, en la lista del patrimonio mundial. Es un lugar de culto: el silencio y el permiso van primero.",
+          ar: "غابة على النهر تتخلّلها منحوتات، مدرجة في قائمة التراث العالمي. وهي مكان عبادة، فالصمت والإذن أولًا.",
+        },
+      },
+      {
+        name: { zh: "扬卡里国家公园", hi: "यांकारी राष्ट्रीय उद्यान", es: "El parque nacional de Yankari", ar: "منتزه يانكاري الوطني" },
+        desc: {
+          zh: "全国最大的野生动物保护区，有象群与一处温泉。旱季里动物会下到水边。",
+          hi: "देश का सबसे बड़ा वन्यजीव अभयारण्य, जहाँ हाथियों के झुंड और एक गरम सोता है। सूखे मौसम में जानवर पानी तक उतर आते हैं।",
+          es: "La mayor reserva de fauna del país, con manadas de elefantes y un manantial templado. En la estación seca los animales bajan al agua.",
+          ar: "أكبر محمية حياة برّية في البلاد، فيها قطعان أفيال ونبع دافئ. وفي موسم الجفاف تنزل الحيوانات إلى الماء.",
+        },
+      },
+      {
+        name: { zh: "祖马巨岩", hi: "ज़ूमा चट्टान", es: "La roca Zuma", ar: "صخرة زوما" },
+        desc: {
+          zh: "阿布贾附近从平原上独自拔起的三百米整块岩石。从路边观看；不开放攀登。",
+          hi: "अबुजा के पास मैदान से अकेली उठती तीन सौ मीटर की चट्टान। सड़क किनारे से देखी जाती है; चढ़ाई खुली नहीं है।",
+          es: "Un monolito de trescientos metros que se alza solo en la llanura cerca de Abuya. Se ve desde la carretera; la escalada no está abierta.",
+          ar: "كتلة صخرية بارتفاع ثلاثمئة متر تنهض وحدها في السهل قرب أبوجا. تُشاهَد من الطريق، والتسلّق غير مُتاح.",
+        },
+      },
+      {
+        name: { zh: "阿贝奥库塔的奥卢莫岩", hi: "अबेओकुता में ओलुमो चट्टान", es: "La roca Olumo en Abeokuta", ar: "صخرة أولومو في أبيوكوتا" },
+        desc: {
+          zh: "战时曾用作掩蔽的岩体。有台阶通到顶上，整座城镇尽收眼底。",
+          hi: "युद्ध के समय आश्रय के रूप में इस्तेमाल हुई चट्टान। सीढ़ियाँ ऊपर तक जाती हैं, जहाँ से पूरा क़स्बा दिखता है।",
+          es: "Una formación rocosa usada antaño como refugio en tiempos de guerra. Unas escaleras llevan arriba, desde donde se ve todo el pueblo.",
+          ar: "تشكيل صخري استُخدم ملجأً في زمن الحرب. وتصعد إليه أدراج يُرى منها كامل البلدة.",
+        },
+      },
+      {
+        name: { zh: "伊丹雷山丘", hi: "इदानरे पहाड़ियाँ", es: "Las colinas de Idanre", ar: "تلال إيدانري" },
+        desc: {
+          zh: "要爬六百多级台阶才到的山上，有一处被废弃的旧聚落。趁清晨凉快时上去。",
+          hi: "छह सौ से अधिक सीढ़ियाँ चढ़कर पहुँची जाने वाली पहाड़ियों पर एक परित्यक्त पुरानी बस्ती। सुबह की ठंडक में चढ़ें।",
+          es: "Un viejo asentamiento abandonado en unas colinas a las que se llega por más de seiscientos escalones. Sube con el fresco de la mañana.",
+          ar: "مستوطنة قديمة مهجورة على تلال يُصعد إليها بأكثر من ستمئة درجة. اصعدها في برودة الصباح.",
+        },
+      },
+      {
+        name: { zh: "十二月的卡拉巴尔狂欢节", hi: "दिसंबर में कैलाबार कार्निवल", es: "El carnaval de Calabar en diciembre", ar: "كرنفال كالابار في ديسمبر" },
+        desc: {
+          zh: "长达一个月的街头游行，其服装作坊全年无休。本应用里的纺织标志，走到了街上。",
+          hi: "एक महीने चलने वाला सड़क जुलूस, जिसकी पोशाक कार्यशालाएँ साल भर चलती हैं। इस ऐप की वस्त्र-पहचानें, सड़क पर।",
+          es: "Un desfile callejero de un mes entero cuyos talleres de vestuario trabajan todo el año. Las señas textiles de esta app, sacadas a la calle.",
+          ar: "موكب شوارع يمتدّ شهرًا كاملًا وورش أزيائه تعمل طوال العام. بصمات النسيج في هذا التطبيق، خارجةً إلى الشارع.",
+        },
+      },
+    ],
+  },
+  "south-africa": {
+    whenNote: {
+      zh: "南半球，季节相反。国土辽阔，实际上跑着两套日历：开普地区的夏天是十一月到三月，而看野生动物则以五月到九月的旱季更好，因为灌木变稀、动物聚到水边。九月到十月两头都能兼顾，西开普的野花也在那时开放。十二月是本地的假期，价格与人潮都到顶。",
+      hi: "दक्षिणी गोलार्ध, इसलिए मौसम उलटे हैं। देश बड़ा है और सचमुच दो कैलेंडर पर चलता है: केप में गर्मी नवंबर से मार्च तक है, जबकि सफ़ारी के लिए मई से सितंबर का सूखा मौसम बेहतर है, क्योंकि झाड़ियाँ पतली हो जाती हैं और जानवर पानी पर इकट्ठा होते हैं। सितंबर-अक्टूबर दोनों को साध लेता है, और तभी पश्चिमी केप के जंगली फूल खिलते हैं। दिसंबर स्थानीय छुट्टियों का मौसम है, जब क़ीमतें और भीड़ चरम पर होती हैं।",
+      es: "Hemisferio sur, así que las estaciones se invierten. El país es grande y en realidad lleva dos calendarios: el verano del Cabo va de noviembre a marzo, mientras que para safari es mejor la estación seca de mayo a septiembre, porque el matorral se aclara y los animales se juntan en el agua. Septiembre-octubre atrapa las dos cosas, y es cuando abren las flores silvestres del Cabo Occidental. Diciembre es la temporada de vacaciones local, con precios y gentío en su punto más alto.",
+      ar: "نصف الكرة الجنوبي، فتنقلب الفصول. والبلد واسع ويسير فعليًا على تقويمين: صيف الكاب من نوفمبر إلى مارس، أما للسفاري فموسم الجفاف من مايو إلى سبتمبر أفضل، لأن الأدغال تخفّ وتتجمّع الحيوانات عند الماء. وسبتمبر-أكتوبر يلتقط الاثنين معًا، وفيه تتفتّح أزهار الكاب الغربية البرّية. وديسمبر موسم العطلات المحلّي، وفيه تبلغ الأسعار والزحام ذروتها.",
+    },
+    food: [
+      {
+        name: { zh: "braai 柴火烤肉", hi: "ब्राई", es: "Braai", ar: "البراي" },
+        desc: {
+          zh: "在柴火上烤肉，与一般烧烤的区别在燃料和时间。它不是一道菜，而是邀请本身。",
+          hi: "लकड़ी की आग पर पकाया मांस; बारबेक्यू से फ़र्क़ ईंधन और समय का है। यह व्यंजन नहीं, न्योता ही है।",
+          es: "Carne hecha sobre leña, distinta de una barbacoa por el combustible y por el tiempo. No es un plato sino la invitación misma.",
+          ar: "لحم يُطهى على حطب، ويختلف عن الشواء بالوقود وبالوقت. ليس طبقًا بل هو الدعوة نفسها.",
+        },
+      },
+      {
+        name: { zh: "博博蒂烤肉糜", hi: "बोबोटी", es: "Bobotie", ar: "البوبوتي" },
+        desc: {
+          zh: "加香料的肉糜上盖一层烤蛋液，里面还有干果。甜与香料同在。",
+          hi: "मसालेदार क़ीमे के ऊपर अंडे की पकी परत, और भीतर सूखे मेवे। मीठा और मसालेदार साथ-साथ।",
+          es: "Carne picada especiada bajo una capa de huevo al horno, con fruta seca dentro. Dulce y especiado a la vez.",
+          ar: "لحم مفروم متبّل تحت طبقة بيض مخبوزة، وفي داخله فاكهة مجفّفة. حلو ومتبّل معًا.",
+        },
+      },
+      {
+        name: { zh: "布尔香肠", hi: "बूरवोर्स", es: "Boerewors", ar: "البوريفورس" },
+        desc: {
+          zh: "以芫荽与香料调味、盘成螺旋的长香肠。braai 炉火上的固定成员。",
+          hi: "धनिया और मसालों से बना, गोल लपेटा गया लंबा सॉसेज। ब्राई की आग का स्थायी हिस्सा।",
+          es: "Una salchicha larga especiada con cilantro y enrollada en espiral. Un fijo en el fuego del braai.",
+          ar: "سجق طويل متبّل بالكزبرة وملفوف حلزونيًا. عنصر ثابت على نار البراي.",
+        },
+      },
+      {
+        name: { zh: "邦尼乔咖喱面包", hi: "बनी चाउ", es: "Bunny chow", ar: "باني تشاو" },
+        desc: {
+          zh: "挖空的面包里填满咖喱。源自德班印度裔社区的街头小吃。",
+          hi: "रोटी का बीच खोखला करके करी से भरा जाता है। डरबन के भारतीय समुदाय से निकला सड़क का खाना।",
+          es: "Un pan vaciado y relleno de curry. Un plato de calle que salió de la comunidad india de Durban.",
+          ar: "رغيف يُفرَّغ ويُملأ بالكاري. طبق شارع خرج من الجالية الهندية في ديربان.",
+        },
+      },
+      {
+        name: { zh: "风干肉条", hi: "बिल्टॉन्ग", es: "Biltong", ar: "البيلتونغ" },
+        desc: {
+          zh: "用醋与芫荽腌过再风干的肉。它不是 jerky：既不煮也不熏。",
+          hi: "सिरके और धनिये में सहेजकर हवा में सुखाया गया मांस। यह जर्की नहीं है: न पकाया जाता है, न धुएँ में रखा जाता है।",
+          es: "Carne curada con vinagre y cilantro y secada al aire. No es jerky: ni se cuece ni se ahúma.",
+          ar: "لحم يُعالَج بالخلّ والكزبرة ويُجفَّف بالهواء. ليس جيركي: لا يُطهى ولا يُدخَّن.",
+        },
+      },
+      {
+        name: { zh: "马尔瓦布丁", hi: "माल्वा पुडिंग", es: "Pudin malva", ar: "بودينغ المالفا" },
+        desc: {
+          zh: "温热的杏酱海绵蛋糕，浇上奶油酱。braai 之后的甜点。",
+          hi: "खुबानी के जैम वाला गरम स्पंज केक, ऊपर क्रीम सॉस। ब्राई के बाद की मिठाई।",
+          es: "Un bizcocho tibio de mermelada de albaricoque con salsa de nata por encima. El postre después de un braai.",
+          ar: "كعكة إسفنجية دافئة بمربّى المشمش وفوقها صلصة قشدة. حلوى ما بعد البراي.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "开普敦的桌山", hi: "केप टाउन में टेबल माउंटेन", es: "Table Mountain en Ciudad del Cabo", ar: "جبل الطاولة في كيب تاون" },
+        desc: {
+          zh: "城市背后一座平顶山，徒步或缆车都能上去。大风常让缆车停运，计划要留余地。",
+          hi: "शहर के पीछे चपटी चोटी वाला पहाड़, जहाँ पैदल या केबल कार से जाया जा सकता है। हवा अक्सर केबल कार बंद करा देती है, इसलिए योजना ढीली रखें।",
+          es: "Una montaña de cima plana detrás de la ciudad, a la que se sube a pie o en teleférico. El viento cierra el teleférico a menudo: deja el plan flexible.",
+          ar: "جبل مسطّح القمّة خلف المدينة، يُصعَد سيرًا أو بالتلفريك. والريح تغلق التلفريك كثيرًا، فاترك خطّتك مرنة.",
+        },
+      },
+      {
+        name: { zh: "好望角与海岸公路", hi: "केप ऑफ़ गुड होप और तटीय सड़क", es: "El Cabo de Buena Esperanza y la carretera costera", ar: "رأس الرجاء الصالح والطريق الساحلي" },
+        desc: {
+          zh: "沿半岛凿在崖上的公路、一处企鹅栖地，以及海角本身。一天就能走完。",
+          hi: "प्रायद्वीप के साथ चट्टान में काटी गई सड़क, एक पेंगुइन बस्ती और ख़ुद वह अंतरीप। एक दिन में पूरा हो जाता है।",
+          es: "Una carretera tallada en el acantilado a lo largo de la península, una colonia de pingüinos y el cabo en sí. Cabe en un día.",
+          ar: "طريق محفور في الجرف على امتداد شبه الجزيرة، ومستعمرة بطاريق، والرأس نفسه. يتّسع له يوم واحد.",
+        },
+      },
+      {
+        name: { zh: "克鲁格国家公园", hi: "क्रूगर राष्ट्रीय उद्यान", es: "El parque nacional Kruger", ar: "منتزه كروغر الوطني" },
+        desc: {
+          zh: "可以自己开车进入的大公园，道路有标识、营地有围栏。清晨与傍晚动物最活跃。",
+          hi: "बड़ा उद्यान जिसमें आप ख़ुद गाड़ी चला सकते हैं; रास्ते चिह्नित और शिविर घिरे हुए हैं। जानवर सुबह जल्दी और देर शाम सबसे सक्रिय रहते हैं।",
+          es: "Un parque grande que puedes recorrer conduciendo tú mismo, con caminos señalizados y campamentos vallados. Los animales están más activos temprano y al atardecer.",
+          ar: "منتزه كبير يمكنك قيادة سيارتك فيه، بطرق معلَّمة ومخيّمات مسيَّجة. والحيوانات أنشط باكرًا وعند الغروب.",
+        },
+      },
+      {
+        name: { zh: "花园大道", hi: "गार्डन रूट", es: "La Garden Route", ar: "طريق الحدائق" },
+        desc: {
+          zh: "沿海的森林、潟湖与沙丘。没有车很难完成的一条路线。",
+          hi: "तट के साथ जंगल, लैगून और रेत के टीले। बिना गाड़ी के यह रास्ता मुश्किल है।",
+          es: "Bosque, laguna y duna a lo largo de la costa. Una ruta difícil de hacer sin coche.",
+          ar: "غابات وبحيرات شاطئية وكثبان على طول الساحل. مسار يصعب قطعه دون سيارة.",
+        },
+      },
+      {
+        name: { zh: "在德拉肯斯堡徒步", hi: "ड्रेकन्सबर्ग में पैदल", es: "Caminar por los Drakensberg", ar: "المشي في جبال دراكنزبرغ" },
+        desc: {
+          zh: "玄武岩崖壁、瀑布与岩画。夏天午后会突然来暴雨，要早点出发。",
+          hi: "बेसाल्ट की दीवारें, झरने और शैलचित्र। गर्मियों की दोपहरों में अचानक तूफ़ान आते हैं, इसलिए सुबह जल्दी निकलें।",
+          es: "Paredes de basalto, cascadas y pinturas rupestres. Las tardes de verano traen tormentas repentinas: camina temprano.",
+          ar: "جدران بازلتية وشلالات ورسوم صخرية. وتجلب أصائل الصيف عواصف مفاجئة، فامشِ باكرًا.",
+        },
+      },
+      {
+        name: { zh: "罗本岛", hi: "रॉबेन द्वीप", es: "Robben Island", ar: "جزيرة روبن" },
+        desc: {
+          zh: "开普敦外海一座被改成监狱的岛。靠渡轮前往，要看天气。",
+          hi: "केप टाउन के सामने समुद्र में एक द्वीप, जिसे जेल में बदला गया था। फ़ेरी से जाया जाता है और मौसम पर निर्भर है।",
+          es: "Una isla frente a Ciudad del Cabo convertida en prisión. Se llega en ferri y depende del tiempo.",
+          ar: "جزيرة قبالة كيب تاون حُوّلت إلى سجن. يُوصل إليها بالعبّارة وتبعًا للطقس.",
+        },
+      },
+      {
+        name: { zh: "纳马夸兰的野花", hi: "नामाक्वालैंड के जंगली फूल", es: "Las flores silvestres de Namaqualand", ar: "أزهار ناماكوالاند البرّية" },
+        desc: {
+          zh: "八九月间，半沙漠会有几个星期从头到尾开满花。花要见到太阳才张开，所以接近中午去。",
+          hi: "अगस्त-सितंबर में अर्ध-रेगिस्तान कुछ हफ़्तों के लिए छोर से छोर तक खिल उठता है। फूल धूप पड़ने पर खुलते हैं, इसलिए दोपहर के आसपास जाएँ।",
+          es: "En agosto y septiembre el semidesierto florece de punta a punta durante unas semanas. Las flores se abren con el sol, así que ve hacia el mediodía.",
+          ar: "في أغسطس وسبتمبر تُزهر شبه الصحراء من طرفها إلى طرفها أسابيع. وتتفتّح الأزهار مع الشمس، فاذهب قرب الظهيرة.",
+        },
+      },
+    ],
+  },
+  mexico: {
+    whenNote: {
+      zh: "十一月到四月是旱季。亡灵节落在十月底与十一月初，墓园和广场整夜开放，所以十一月在天气和日历两头都最好。五月到十月是雨季，加勒比沿岸八月到十月还有飓风窗口。内陆在海拔两千米以上，就算夏天夜里也凉；只有海岸一直热。",
+      hi: "नवंबर से अप्रैल सूखा मौसम है। मृतकों का दिन अक्टूबर के अंत और नवंबर की शुरुआत में पड़ता है, जब क़ब्रिस्तान और चौक रात भर खुले रहते हैं — इसलिए मौसम और कैलेंडर दोनों के लिहाज़ से नवंबर सबसे अच्छा है। मई से अक्टूबर बारिश है, और कैरिबियन तट पर अगस्त से अक्टूबर तक तूफ़ान की खिड़की रहती है। भीतरी इलाक़ा दो हज़ार मीटर से ऊपर है, इसलिए गर्मियों में भी शामें ठंडी रहती हैं; सिर्फ़ तट लगातार गर्म है।",
+      es: "De noviembre a abril es la estación seca. El Día de Muertos cae a finales de octubre y principios de noviembre, con panteones y plazas abiertos toda la noche, lo que hace de noviembre el mejor mes por clima y por calendario. De mayo a octubre llueve, y la costa del Caribe tiene ventana de huracanes de agosto a octubre. El interior está por encima de los dos mil metros, así que las noches son frescas incluso en verano; solo la costa es calurosa todo el tiempo.",
+      ar: "من نوفمبر إلى أبريل موسم الجفاف. ويقع يوم الموتى في أواخر أكتوبر وأوائل نوفمبر، حيث تبقى المقابر والساحات مفتوحة طوال الليل، ما يجعل نوفمبر الأفضل مناخًا وتقويمًا. ومن مايو إلى أكتوبر تهطل الأمطار، ولساحل الكاريبي نافذة أعاصير من أغسطس إلى أكتوبر. والداخل فوق ألفي متر، فتبقى أمسياته باردة حتى في الصيف؛ والساحل وحده حارّ على الدوام.",
+    },
+    food: [
+      {
+        name: { zh: "牧人塔可", hi: "ताको आल पास्तोर", es: "Taco al pastor", ar: "تاكو آل باستور" },
+        desc: {
+          zh: "立式烤架上的香料猪肉，连同菠萝一起削到小玉米饼上。黎巴嫩移民带来的旋转烤肉技法，在这里本地化了。",
+          hi: "खड़े भुन्ने से उतरता मसालेदार सूअर का मांस, अनानास के साथ छोटे मक्के के तोर्तिया पर। लेबनानी प्रवासियों के लाए शावर्मा तरीक़े का स्थानीय रूप।",
+          es: "Cerdo adobado del trompo, rebanado junto con piña sobre tortillas pequeñas de maíz. Una versión local de la técnica del asador vertical que trajeron los migrantes libaneses.",
+          ar: "لحم خنزير متبّل من سيخ عمودي، يُقشَّر مع الأناناس على خبز ذرة صغير. صيغة محلية لتقنية السيخ الدوّار التي جلبها المهاجرون اللبنانيون.",
+        },
+      },
+      {
+        name: { zh: "普埃布拉摩尔酱", hi: "मोले पोब्लानो", es: "Mole poblano", ar: "مولي بوبلانو" },
+        desc: {
+          zh: "二十多种材料做成的深色酱，其中有辣椒、香料和巧克力。做一次要花掉大半天。",
+          hi: "बीस से अधिक सामग्रियों से बनी गहरी चटनी, जिसमें मिर्च, मसाले और चॉकलेट शामिल हैं। इसे बनाने में आधा दिन से ज़्यादा लगता है।",
+          es: "Una salsa oscura de más de veinte ingredientes, entre ellos chile, especias y chocolate. Prepararlo lleva casi un día entero.",
+          ar: "صلصة داكنة من أكثر من عشرين مكوّنًا، منها الفلفل والتوابل والشوكولاتة. ويستغرق إعدادها معظم اليوم.",
+        },
+      },
+      {
+        name: { zh: "玉米粽", hi: "तामाले", es: "Tamales", ar: "التامالي" },
+        desc: {
+          zh: "玉米面团裹进叶子里蒸熟。清早的摊子上有卖；叶子不吃。",
+          hi: "मक्के का आटा पत्ते में लपेटकर भाप में पकाया जाता है। सुबह-सुबह ठेलों पर मिलता है; पत्ता खाया नहीं जाता।",
+          es: "Masa de maíz envuelta en hoja y cocida al vapor. Se vende en puestos desde muy temprano; la hoja no se come.",
+          ar: "عجين ذرة يُلفّ في ورقة ويُطهى بالبخار. يُباع من بسطات الصباح الباكر، والورقة لا تُؤكل.",
+        },
+      },
+      {
+        name: { zh: "波索雷汤", hi: "पोसोले", es: "Pozole", ar: "البوزولي" },
+        desc: {
+          zh: "用大颗玉米粒煮的汤，上桌后自己加萝卜、生菜和青柠。属于庆典菜。",
+          hi: "बड़े मक्के के दानों से बना सूप, जिसे मेज़ पर मूली, सलाद और नींबू के साथ अपने हिसाब से बनाया जाता है। यह जश्न का खाना है।",
+          es: "Una sopa de granos grandes de maíz que se termina en la mesa con rábano, lechuga y limón. Es un plato de fiesta.",
+          ar: "شوربة من حبّات ذرة كبيرة تُكمَّل على المائدة بالفجل والخسّ والليمون. طبق احتفالي.",
+        },
+      },
+      {
+        name: { zh: "核桃酱酿辣椒", hi: "चिलेस एन नोगादा", es: "Chiles en nogada", ar: "فلفل بصلصة الجوز" },
+        desc: {
+          zh: "填馅辣椒浇上核桃酱，再撒石榴籽。只在八九月做，因为那时材料才同时上市。",
+          hi: "भरी हुई मिर्च पर अखरोट की चटनी और अनार के दाने। यह सिर्फ़ अगस्त-सितंबर में बनता है, जब सामग्री एक साथ मिलती है।",
+          es: "Un chile relleno bajo salsa de nuez y granada. Solo se hace en agosto y septiembre, cuando coinciden los ingredientes.",
+          ar: "فلفل محشوّ تحت صلصة الجوز وحبّ الرمّان. لا يُصنع إلا في أغسطس وسبتمبر حين تتوافر مكوّناته معًا.",
+        },
+      },
+      {
+        name: { zh: "尤卡坦焖猪肉", hi: "कोचिनिता पिबिल", es: "Cochinita pibil", ar: "كوتشينيتا بيبيل" },
+        desc: {
+          zh: "用胭脂树红与酸橙腌过的猪肉，裹香蕉叶埋在地下烤熟。尤卡坦的菜。",
+          hi: "अनात्तो और खट्टे संतरे में मैरिनेट किया सूअर का मांस, केले के पत्ते में ज़मीन के नीचे पकाया जाता है। युकातान का व्यंजन।",
+          es: "Cerdo marinado en achiote y naranja agria, cocido bajo tierra en hoja de plátano. El plato de Yucatán.",
+          ar: "لحم خنزير منقوع بالأناتو والبرتقال الحامض، يُطهى تحت الأرض في ورق الموز. طبق يوكاتان.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "墨西哥城的人类学博物馆", hi: "मेक्सिको सिटी में मानवविज्ञान संग्रहालय", es: "El Museo de Antropología en Ciudad de México", ar: "متحف الأنثروبولوجيا في مكسيكو سيتي" },
+        desc: {
+          zh: "前哥伦布文化的主要收藏，就在查普特佩克公园里。要留出半天。",
+          hi: "कोलंबस-पूर्व संस्कृतियों का मुख्य संग्रह, चापुल्तेपेक पार्क के भीतर। आधा दिन रखें।",
+          es: "La colección principal de culturas precolombinas, dentro del parque de Chapultepec. Reserva medio día.",
+          ar: "المجموعة الأساسية لثقافات ما قبل كولومبوس، داخل حديقة تشابولتيبيك. خصّص نصف يوم.",
+        },
+      },
+      {
+        name: { zh: "特奥蒂瓦坎", hi: "तेओतिउआकान", es: "Teotihuacán", ar: "تيوتيهواكان" },
+        desc: {
+          zh: "城北的两座大金字塔与它们之间宽阔的大道。没有遮荫，要早去并戴帽子。",
+          hi: "शहर के उत्तर में दो बड़े पिरामिड और उनके बीच चौड़ा मार्ग। छाया नहीं है, इसलिए जल्दी जाएँ और टोपी पहनें।",
+          es: "Dos grandes pirámides y la ancha calzada entre ellas, al norte de la ciudad. No hay sombra: ve temprano y con sombrero.",
+          ar: "هرمان كبيران والجادّة العريضة بينهما، شمال المدينة. لا ظلّ هناك، فاذهب باكرًا والبس قبّعة.",
+        },
+      },
+      {
+        name: { zh: "瓦哈卡周边的手工艺村", hi: "ओआहाका के शिल्प गाँव", es: "Los pueblos artesanos de Oaxaca", ar: "قرى الحرف حول واهاكا" },
+        desc: {
+          zh: "织造、陶器与木雕按村分工，每个村只做一样。本应用里 rebozo 与 huipil 标志的故乡。",
+          hi: "बुनाई, मिट्टी के बर्तन और लकड़ी की नक़्क़ाशी गाँव-दर-गाँव बँटी है, हर गाँव एक ही काम करता है। इस ऐप की रेबोसो और विपिल पहचानों का घर।",
+          es: "Tejido, cerámica y talla en madera repartidos pueblo por pueblo, cada uno con un solo oficio. La casa de las señas de rebozo y huipil de esta app.",
+          ar: "النسيج والفخّار ونحت الخشب موزّعة قرية بقرية، لكلٍّ حرفة واحدة. موطن بصمتَي الريبوسو والويبيل في هذا التطبيق.",
+        },
+      },
+      {
+        name: { zh: "奇琴伊察与天然井", hi: "चिचेन इत्ज़ा और सेनोते", es: "Chichén Itzá y los cenotes", ar: "تشيتشن إيتزا والسينوتات" },
+        desc: {
+          zh: "金字塔，以及它周围天然形成的地下水洞。上午先去遗址、再趁热下水，是合理的顺序。",
+          hi: "पिरामिड और उसके आसपास के प्राकृतिक भूमिगत जलकुंड। दोपहर से पहले जाकर फिर गर्मी में पानी में उतरना समझदारी का क्रम है।",
+          es: "La pirámide y los pozos naturales a su alrededor. Ir antes del mediodía y luego meterse al agua con el calor es el orden sensato.",
+          ar: "الهرم والآبار الطبيعية حوله. والذهاب قبل الظهر ثم النزول إلى الماء في الحرّ هو الترتيب المعقول.",
+        },
+      },
+      {
+        name: { zh: "瓜纳华托的街巷", hi: "गुआनाहुआतो की गलियाँ", es: "Las calles de Guanajuato", ar: "شوارع غواناخواتو" },
+        desc: {
+          zh: "一座建在峡谷里的彩色陡城，部分车流走地下隧道。走路就意味着爬楼梯。",
+          hi: "खड्ड में बसा रंगीन और खड़ा शहर, जिसका कुछ ट्रैफ़िक नीचे सुरंगों से गुज़रता है। यहाँ चलने का मतलब सीढ़ियाँ हैं।",
+          es: "Una ciudad empinada y de colores metida en una cañada, con parte del tráfico por túneles subterráneos. Caminar aquí significa escaleras.",
+          ar: "مدينة ملوّنة شديدة الانحدار داخل واد، وجزء من حركة سيّاراتها يمرّ في أنفاق تحتها. والمشي فيها يعني الدرج.",
+        },
+      },
+      {
+        name: { zh: "铜峡谷火车", hi: "कॉपर कैन्यन ट्रेन", es: "El tren de las Barrancas del Cobre", ar: "قطار وادي النحاس" },
+        desc: {
+          zh: "穿越马德雷山脉的铁路，一整天都是桥梁与隧道。这片峡谷系统比大峡谷还宽。",
+          hi: "सिएरा मादरे को पार करती रेल लाइन, पूरा दिन पुलों और सुरंगों का। यह कैन्यन तंत्र ग्रैंड कैन्यन से चौड़ा है।",
+          es: "Una línea que cruza la Sierra Madre, un día entero de puentes y túneles. El sistema de cañones es más ancho que el Gran Cañón.",
+          ar: "خطّ يعبر سييرا مادري، يوم كامل من الجسور والأنفاق. ومنظومة الأودية هذه أعرض من الغراند كانيون.",
+        },
+      },
+      {
+        name: { zh: "帝王蝶越冬林", hi: "मोनार्क तितली के जंगल", es: "Los bosques de la mariposa monarca", ar: "غابات فراشة المونارك" },
+        desc: {
+          zh: "十一月到三月，数百万只蝴蝶落进冷杉林，把树枝压弯。在那里要保持安静。",
+          hi: "नवंबर से मार्च तक लाखों तितलियाँ देवदार के जंगल में बैठती हैं और अपने भार से डालियाँ झुका देती हैं। वहाँ चुप रहना होता है।",
+          es: "De noviembre a marzo millones de mariposas se posan en el bosque de oyamel y doblan las ramas con su peso. Allí se guarda silencio.",
+          ar: "من نوفمبر إلى مارس تحطّ ملايين الفراشات في غابة التنّوب فتُحني الأغصان بثقلها. وهناك يُلتزَم الصمت.",
+        },
+      },
+    ],
+  },
+  "south-korea": {
+    whenNote: {
+      zh: "四月到五月、十月到十一月。四月里樱花以一周为间隔自南向北推进；十月天空是一年中最清澈的，山也开始转色。六月底到七月是梅雨，八月又湿又三十三度。冬天干燥却严酷，北部能到零下十度。",
+      hi: "अप्रैल-मई और अक्टूबर-नवंबर। अप्रैल में चेरी के फूल हफ़्ते-हफ़्ते उत्तर की ओर बढ़ते हैं; अक्टूबर में आसमान साल का सबसे साफ़ होता है और पहाड़ रंग बदलते हैं। जून के अंत और जुलाई में मानसून रहता है, और अगस्त 33 डिग्री पर उमस भरा होता है। सर्दी सूखी पर कठोर है, उत्तर में शून्य से दस नीचे तक।",
+      es: "Abril-mayo y octubre-noviembre. En abril el cerezo avanza hacia el norte de semana en semana; en octubre el cielo está en su punto más limpio del año y la montaña cambia de color. Finales de junio y julio son el monzón, y agosto es húmedo a 33°C. El invierno es seco pero duro, hasta diez bajo cero en el norte.",
+      ar: "أبريل-مايو وأكتوبر-نوفمبر. في أبريل يتقدّم أزهار الكرز شمالًا أسبوعًا بأسبوع؛ وفي أكتوبر تكون السماء أصفى ما تكون في السنة وتتبدّل ألوان الجبال. وأواخر يونيو ويوليو موسم الأمطار، وأغسطس رطب عند 33 درجة. والشتاء جافّ لكنه قاسٍ، ويبلغ عشر درجات تحت الصفر في الشمال.",
+    },
+    food: [
+      {
+        name: { zh: "泡菜", hi: "किमची", es: "Kimchi", ar: "الكيمتشي" },
+        desc: {
+          zh: "腌渍、加香料后发酵的蔬菜，有数百种做法。每餐都在桌上，不算一道菜。",
+          hi: "नमक और मसालों के साथ किण्वित की गई सब्ज़ियाँ, सैकड़ों रूपों में। हर भोजन में मेज़ पर रहती है और इसे व्यंजन नहीं गिना जाता।",
+          es: "Verduras saladas, especiadas y fermentadas, en cientos de versiones. Está en la mesa en cada comida y no cuenta como plato.",
+          ar: "خضار تُملَّح وتُتبَّل وتُخمَّر، بمئات الأشكال. توجد على المائدة في كل وجبة ولا تُحسَب طبقًا.",
+        },
+      },
+      {
+        name: { zh: "拌饭", hi: "बिबिमबाप", es: "Bibimbap", ar: "بيبيمباب" },
+        desc: {
+          zh: "蔬菜、肉与鸡蛋分别摆在米饭上，再用辣椒酱拌开。用石锅时，底下会结出锅巴。",
+          hi: "सब्ज़ियाँ, मांस और अंडा चावल पर अलग-अलग सजाए जाते हैं और मिर्च की चटनी के साथ मिलाए जाते हैं। पत्थर के कटोरे में तली की परत कुरकुरी हो जाती है।",
+          es: "Verduras, carne y huevo dispuestos por separado sobre arroz y mezclados con pasta de chile. En cuenco de piedra, el fondo se tuesta.",
+          ar: "خضار ولحم وبيض تُرتَّب منفصلة فوق الأرز وتُخلَط بمعجون الفلفل. وفي الوعاء الحجري تتقرمش القاعدة.",
+        },
+      },
+      {
+        name: { zh: "烤肉与排骨", hi: "बुल्गोगी और गाल्बी", es: "Bulgogi y galbi", ar: "البولغوغي والغالبي" },
+        desc: {
+          zh: "在嵌进餐桌的炉子上烤的腌肉。照规矩要用生菜叶包着，加蒜和酱。",
+          hi: "मेज़ में लगे ग्रिल पर पकाया गया मैरिनेट मांस। रिवाज है इसे सलाद-पत्ते में लहसुन और चटनी के साथ लपेटना।",
+          es: "Carne marinada hecha en una parrilla empotrada en la mesa. La costumbre es envolverla en hoja de lechuga con ajo y pasta.",
+          ar: "لحم منقوع يُشوى على شوّاية مثبّتة في المائدة. والعادة لفّه في ورقة خسّ مع الثوم والمعجون.",
+        },
+      },
+      {
+        name: { zh: "辣炒年糕", hi: "त्तोकबोक्की", es: "Tteokbokki", ar: "التوكبوكي" },
+        desc: {
+          zh: "圆柱形年糕在甜辣酱里慢煮。街头摊子上最常见的一盘。",
+          hi: "बेलनाकार चावल-केक मीठी-तीखी चटनी में पकाए जाते हैं। सड़क के ठेलों की सबसे आम थाली।",
+          es: "Cilindros de pastel de arroz guisados en una salsa dulce y picante. El plato más común del puesto callejero.",
+          ar: "أسطوانات كعك الأرز تُطهى في صلصة حلوة حارّة. أشهر أطباق بسطات الشارع.",
+        },
+      },
+      {
+        name: { zh: "参鸡汤", hi: "सामगयेतांग", es: "Samgyetang", ar: "سامغيتانغ" },
+        desc: {
+          zh: "整只童子鸡塞进人参与米，煮成汤。在夏天最热的日子里喝，道理是以热制热。",
+          hi: "जिनसेंग और चावल से भरा पूरा मुर्ग़ा, शोरबे में। गर्मियों के सबसे गरम दिनों में खाया जाता है, तर्क यह कि गर्मी का जवाब गर्मी से।",
+          es: "Un pollo joven entero relleno de ginseng y arroz, en caldo. Se toma en los días más calurosos del verano, con la lógica de combatir el calor con calor.",
+          ar: "دجاجة صغيرة كاملة محشوّة بالجينسنغ والأرز في مرق. تُؤكل في أشدّ أيام الصيف حرًّا، بمنطق مواجهة الحرّ بالحرّ.",
+        },
+      },
+      {
+        name: { zh: "小菜", hi: "बानचान", es: "Banchan", ar: "البانتشان" },
+        desc: {
+          zh: "随主菜一起上桌的小碟，免费而且常常续。碟数多少，看得出这桌有多认真。",
+          hi: "मुख्य व्यंजन के साथ आने वाली छोटी तश्तरियाँ, मुफ़्त और अक्सर फिर से भरी जाने वाली। इनकी संख्या बताती है कि मेज़ कितनी गंभीर है।",
+          es: "Los platillos que acompañan al principal, gratuitos y a menudo repuestos. Cuántos hay dice lo seria que es la mesa.",
+          ar: "الأطباق الصغيرة التي تأتي مع الطبق الرئيسي، مجانية وتُملأ مرارًا. وعددها يدلّ على جدّية المائدة.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { zh: "首尔的北村与宫殿", hi: "सियोल में बुकचोन और महल", es: "Bukchon y los palacios en Seúl", ar: "بوكتشون والقصور في سيول" },
+        desc: {
+          zh: "一片沿坡而建的传统韩屋街区，就在宫殿旁边。穿韩服的人可以免费入宫。",
+          hi: "पारंपरिक हानोक घरों का ढलान पर बसा मोहल्ला, महल के परिसर से सटा हुआ। हानबोक पहनने वालों को महल में मुफ़्त प्रवेश मिलता है।",
+          es: "Un barrio en cuesta de casas hanok tradicionales junto al recinto del palacio. Quien va en hanbok entra gratis al palacio.",
+          ar: "حيّ منحدر من بيوت الهانوك التقليدية بجوار حرم القصر. ومن يرتدي الهانبوك يدخل القصر مجانًا.",
+        },
+      },
+      {
+        name: { zh: "庆州", hi: "ग्योंगजू", es: "Gyeongju", ar: "غيونغجو" },
+        desc: {
+          zh: "旧都，封土墓、湖与寺院散落在城中。像一座没有围墙的露天博物馆。",
+          hi: "पुरानी राजधानी, जहाँ टीला-क़ब्रें, झील और मंदिर शहर भर में बिखरे हैं। जैसे बिना दीवारों का खुला संग्रहालय।",
+          es: "La antigua capital, con túmulos funerarios, un lago y templos repartidos por la ciudad. Como un museo al aire libre sin muros.",
+          ar: "العاصمة القديمة، وفيها أضرحة مرتفعة وبحيرة ومعابد منتشرة في المدينة. كأنها متحف مفتوح بلا أسوار.",
+        },
+      },
+      {
+        name: { zh: "济州岛与汉拿山", hi: "जेजू द्वीप और हल्लासान", es: "La isla de Jeju y el Hallasan", ar: "جزيرة جيجو وهالّاسان" },
+        desc: {
+          zh: "一座火山岛，有沿岸步道和中央那座死火山口。海女潜水的传统仍在延续。",
+          hi: "ज्वालामुखीय द्वीप, जिसमें तटीय पैदल मार्ग और बीच में बुझा हुआ क्रेटर है। समुद्र में गोता लगाने वाली महिलाओं की परंपरा आज भी चलती है।",
+          es: "Una isla volcánica con rutas costeras a pie y un cráter apagado en el centro. La tradición de las mujeres buceadoras continúa.",
+          ar: "جزيرة بركانية فيها مسارات مشي ساحلية وفوّهة خامدة في وسطها. وما زال تقليد الغوّاصات قائمًا.",
+        },
+      },
+      {
+        name: { zh: "釜山的甘川与海岸", hi: "बुसान में गमचेओन और तट", es: "Gamcheon y la costa en Busan", ar: "غامتشون والساحل في بوسان" },
+        desc: {
+          zh: "沿山坡层层而上的彩色街区，下面就是鱼市。这座城市挤在山与海之间。",
+          hi: "पहाड़ी ढलान पर सीढ़ीदार चढ़ता रंगीन मोहल्ला और नीचे मछली बाज़ार। शहर पहाड़ और समुद्र के बीच दबा हुआ है।",
+          es: "Un barrio de colores escalonado por la ladera con la lonja de pescado abajo. La ciudad está encajada entre la montaña y el mar.",
+          ar: "حيّ ملوّن يتدرّج على سفح التلّ وتحته سوق السمك. والمدينة محشورة بين الجبل والبحر.",
+        },
+      },
+      {
+        name: { zh: "雪岳山国立公园", hi: "सेओराक्सान राष्ट्रीय उद्यान", es: "El parque nacional Seoraksan", ar: "منتزه سيوراكسان الوطني" },
+        desc: {
+          zh: "花岗岩峰与寺院，十月里叶子自北向南转色。周末步道会很挤。",
+          hi: "ग्रेनाइट की चोटियाँ और मंदिर, और अक्टूबर में पत्ते उत्तर से दक्षिण की ओर रंग बदलते हैं। सप्ताहांत पर रास्ते भीड़ भरे रहते हैं।",
+          es: "Picos de granito y templos, con las hojas cambiando de norte a sur en octubre. Los senderos se llenan los fines de semana.",
+          ar: "قمم غرانيتية ومعابد، وتتبدّل ألوان الأوراق من الشمال إلى الجنوب في أكتوبر. وتزدحم الدروب في عطلات الأسبوع.",
+        },
+      },
+      {
+        name: { zh: "安东的传统村落", hi: "आंदोंग का पारंपरिक गाँव", es: "La aldea tradicional de Andong", ar: "قرية أندونغ التقليدية" },
+        desc: {
+          zh: "一座至今仍有人居住的古村，木屋建在河湾上。假面舞的传统出自这里。",
+          hi: "आज भी बसा हुआ ऐतिहासिक गाँव, नदी के मोड़ पर लकड़ी के घर। मुखौटा-नृत्य की परंपरा यहीं से आती है।",
+          es: "Una aldea histórica todavía habitada, de casas de madera en un recodo del río. De aquí viene la tradición de la danza de máscaras.",
+          ar: "قرية تاريخية ما زالت مأهولة، ببيوت خشبية على منعطف النهر. ومنها جاء تقليد رقصة الأقنعة.",
+        },
+      },
+      {
+        name: { zh: "边境地带参访", hi: "सीमा क्षेत्र का दौरा", es: "Una visita a la zona fronteriza", ar: "جولة في المنطقة الحدودية" },
+        desc: {
+          zh: "非军事区，从首尔出发半天。必须带身份证件，路线与拍照规定都很严。",
+          hi: "असैन्यीकृत पट्टी, सियोल से आधे दिन की दूरी पर। पहचान-पत्र अनिवार्य है और रास्ते तथा तस्वीरों के नियम सख़्त हैं।",
+          es: "La franja desmilitarizada, a medio día de Seúl. Hace falta identificación y las normas de ruta y fotografía son estrictas.",
+          ar: "الشريط المنزوع السلاح، على بعد نصف يوم من سيول. الهوية إلزامية، وقواعد المسار والتصوير صارمة.",
         },
       },
     ],
