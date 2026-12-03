@@ -7,8 +7,9 @@ export interface TravelEntryExtra {
 
 export interface CountryTravelExtra {
   whenNote: T4;
-  food: TravelEntryExtra[];
-  doThere: TravelEntryExtra[];
+  /** Temel dosyadaki gibi opsiyonel: ay şeridi yazılıp gerisi atlanabiliyor. */
+  food?: TravelEntryExtra[];
+  doThere?: TravelEntryExtra[];
 }
 
 /**
@@ -2220,5 +2221,78 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
         },
       },
     ],
+  },
+  // --- Şehri olan dokuz ülke: yalnızca ay şeridi metni -----------------
+  turkiye: {
+    whenNote: {
+      zh: "四月到五月、九月到十月最稳。七八月的海岸把三十五度和人潮一起带来，同样的日子里中部安纳托利亚是干热。东部的冬天很硬，卡帕多奇亚在雪下像是另一个地方。伊斯坦布尔任何月份都能走，只是十一月到三月多雨多风。",
+      hi: "अप्रैल-मई और सितंबर-अक्टूबर सबसे संतुलित हैं। जुलाई-अगस्त में तट 35 डिग्री और भीड़ दोनों एक साथ लाता है, जबकि उन्हीं दिनों मध्य अनातोलिया सूखा-गर्म रहता है। पूर्व में सर्दी कठोर होती है, और कपादोकिया बर्फ़ के नीचे बिलकुल दूसरी जगह लगता है। इस्तांबुल किसी भी महीने में चलता है, बस नवंबर से मार्च तक बरसाती और हवादार रहता है।",
+      es: "Abril-mayo y septiembre-octubre son lo más estable. En julio y agosto la costa trae a la vez 35°C y la multitud, mientras que Anatolia central es calor seco esos mismos días. El invierno es duro en el este y Capadocia parece otro lugar bajo la nieve. Estambul funciona cualquier mes, aunque de noviembre a marzo es lluvioso y ventoso.",
+      ar: "أبريل-مايو وسبتمبر-أكتوبر أكثر الفترات اتزانًا. وفي يوليو وأغسطس يجلب الساحل 35 درجة والزحام معًا، بينما يكون وسط الأناضول حارًّا جافًّا في الأيام نفسها. والشتاء قاسٍ في الشرق، وتبدو كابادوكيا مكانًا آخر تحت الثلج. وإسطنبول تصلح في أي شهر، غير أن ما بين نوفمبر ومارس ممطر وعاصف.",
+    },
+  },
+  france: {
+    whenNote: {
+      zh: "五月到六月与九月。八月巴黎人把城市腾空：多数小店关门，海边却正相反，挤得满满当当。九月开始采收葡萄，天气仍然温和，博物馆的队伍也短了。十二月东部摆起圣诞市集；除此之外，冬天灰暗而白昼短促。",
+      hi: "मई-जून और सितंबर। अगस्त में पेरिस के लोग शहर ख़ाली कर देते हैं: अधिकतर छोटी दुकानें बंद रहती हैं जबकि तट इसके उलट भरा रहता है। सितंबर में अंगूर की फ़सल शुरू होती है, हवा अब भी नरम रहती है और संग्रहालयों की क़तारें छोटी हो जाती हैं। दिसंबर में पूर्व में क्रिसमस बाज़ार लगते हैं; बाक़ी सर्दी धूसर और छोटे दिनों वाली है।",
+      es: "Mayo-junio y septiembre. En agosto los parisinos vacían la ciudad: la mayoría de los comercios pequeños cierran mientras la costa va al revés, abarrotada. Septiembre trae la vendimia, el aire sigue templado y las colas de los museos se acortan. En diciembre aparecen los mercados navideños en el este; por lo demás el invierno es gris y de días cortos.",
+      ar: "مايو-يونيو وسبتمبر. في أغسطس يُفرغ الباريسيون مدينتهم: تُغلق معظم المحال الصغيرة بينما يفعل الساحل العكس فيمتلئ. وفي سبتمبر يبدأ قطاف العنب، ويبقى الجوّ معتدلًا وتقصر طوابير المتاحف. وفي ديسمبر تُقام أسواق الميلاد في الشرق؛ وما عدا ذلك فالشتاء رمادي قصير النهار.",
+    },
+  },
+  japan: {
+    whenNote: {
+      zh: "三月底到四月看樱花，十一月看红枫。两段都是最美也最挤的时候；十一月略微安静，天空也更清。六月是梅雨，八月湿热三十五度，九月有台风的可能。四月底到五月初的黄金周里，国内交通与住宿都会满。",
+      hi: "मार्च के अंत और अप्रैल में चेरी के फूल, नवंबर में लाल मेपल। दोनों सबसे सुंदर और सबसे भीड़भाड़ वाले हैं; नवंबर थोड़ा शांत रहता है और आसमान ज़्यादा साफ़। जून त्सुयु की बारिश है, अगस्त 35 डिग्री पर उमस भरा, और सितंबर में तूफ़ान का ख़तरा रहता है। अप्रैल के अंत और मई की शुरुआत के गोल्डन वीक में घरेलू यात्रा और ठहरने की जगह भर जाती है।",
+      es: "Finales de marzo y abril para los cerezos, noviembre para el arce rojo. Ambos son lo más bonito y lo más concurrido; noviembre está algo más tranquilo y el cielo más limpio. Junio es la lluvia tsuyu, agosto es húmedo a 35°C y septiembre trae riesgo de tifón. Durante la Golden Week de finales de abril y principios de mayo, el transporte interno y el alojamiento se llenan.",
+      ar: "أواخر مارس وأبريل لأزهار الكرز، ونوفمبر للقيقب الأحمر. وكلاهما الأجمل والأكثر ازدحامًا؛ ونوفمبر أهدأ قليلًا وسماؤه أصفى. ويونيو موسم أمطار التسويو، وأغسطس رطب عند 35 درجة، وسبتمبر يحمل احتمال الأعاصير. وفي الأسبوع الذهبي بين أواخر أبريل وأوائل مايو يمتلئ النقل الداخلي وأماكن الإقامة.",
+    },
+  },
+  china: {
+    whenNote: {
+      zh: "四月到五月、九月到十月。十月一日到七日的国庆假期里，火车和知名景点在全国范围内爆满，要避开那一周；一月或二月的春节同理。国土是大陆性的：北方冬天到零下二十度，南方夏天湿热三十五度。",
+      hi: "अप्रैल-मई और सितंबर-अक्टूबर। 1 से 7 अक्टूबर के राष्ट्रीय अवकाश में ट्रेनें और प्रसिद्ध स्थल पूरे देश में भर जाते हैं, इसलिए उस हफ़्ते से बचें; जनवरी या फ़रवरी के वसंत उत्सव पर भी यही लागू होता है। देश महाद्वीपीय है: उत्तर में सर्दी शून्य से बीस नीचे जाती है, जबकि दक्षिण की गर्मी 35 डिग्री पर उमस भरी रहती है।",
+      es: "Abril-mayo y septiembre-octubre. En la fiesta nacional del 1 al 7 de octubre los trenes y los sitios conocidos se llenan en todo el país, así que conviene evitar esa semana; lo mismo con la Fiesta de la Primavera en enero o febrero. El país es continental: el invierno baja a veinte bajo cero en el norte mientras los veranos del sur son húmedos a 35°C.",
+      ar: "أبريل-مايو وسبتمبر-أكتوبر. وفي العطلة الوطنية من 1 إلى 7 أكتوبر تمتلئ القطارات والمواقع المشهورة في عموم البلاد، فتجنّب ذلك الأسبوع؛ والأمر نفسه في عيد الربيع في يناير أو فبراير. والبلد قارّي: ينزل الشتاء إلى عشرين تحت الصفر في الشمال، بينما صيف الجنوب رطب عند 35 درجة.",
+    },
+  },
+  india: {
+    whenNote: {
+      zh: "十一月到二月在北方与平原上最舒服。四月到六月季风前的暑热能到四十五度，六月到九月是季风。南部与喀拉拉的季风日程不同，那里十月到三月更稳妥。十月底或十一月的排灯节期间城市亮起来，但交通会满。",
+      hi: "नवंबर से फ़रवरी उत्तर और मैदानों में सबसे आरामदेह है। अप्रैल से जून के बीच मानसून-पूर्व की गर्मी 45 डिग्री तक पहुँच सकती है, और जून से सितंबर मानसून रहता है। दक्षिण और केरल का मानसून कैलेंडर अलग है, वहाँ अक्टूबर से मार्च ज़्यादा सुरक्षित है। अक्टूबर के अंत या नवंबर में दिवाली पर शहर जगमगा उठते हैं पर यातायात भर जाता है।",
+      es: "De noviembre a febrero es lo más cómodo en el norte y en las llanuras. Entre abril y junio el calor previo al monzón puede llegar a 45°C, y de junio a septiembre llueve el monzón. El sur y Kerala van con otro calendario monzónico, donde de octubre a marzo es más seguro. En Diwali, a finales de octubre o en noviembre, las ciudades se iluminan pero el transporte se llena.",
+      ar: "من نوفمبر إلى فبراير الأيسر في الشمال والسهول. وبين أبريل ويونيو قد يبلغ حرّ ما قبل الموسم 45 درجة، ومن يونيو إلى سبتمبر تهطل الأمطار الموسمية. أما الجنوب وكيرالا فلهما تقويم موسمي آخر، وفيهما أكتوبر إلى مارس أكثر أمانًا. وفي ديوالي أواخر أكتوبر أو في نوفمبر تتلألأ المدن لكن يمتلئ النقل.",
+    },
+  },
+  brazil: {
+    whenNote: {
+      zh: "南半球，季节相反，而且国土有一个大洲那么大。里约与南部的夏天是十二月到三月：炎热、潮湿、人最多，狂欢节落在二月或三月。四月到五月、九月到十月更稳。亚马逊全年有雨，六月到十一月相对干。东北海岸几乎每个月都暖。",
+      hi: "दक्षिणी गोलार्ध, मौसम उलटे हैं, और देश एक महाद्वीप जितना बड़ा है। रियो और दक्षिण में गर्मी दिसंबर से मार्च तक रहती है: गरम, उमस भरी और सबसे भीड़ वाली, और कार्निवल फ़रवरी या मार्च में पड़ता है। अप्रैल-मई और सितंबर-अक्टूबर ज़्यादा संतुलित हैं। अमेज़न में साल भर बारिश होती है, जून से नवंबर अपेक्षाकृत सूखा। उत्तर-पूर्वी तट लगभग हर महीने गरम रहता है।",
+      es: "Hemisferio sur, estaciones invertidas, y un país del tamaño de un continente. En Río y el sur el verano va de diciembre a marzo: caluroso, húmedo y el más concurrido, con el carnaval en febrero o marzo. Abril-mayo y septiembre-octubre son más estables. En la Amazonia llueve todo el año, con junio a noviembre relativamente seco. La costa nordeste es cálida casi cualquier mes.",
+      ar: "نصف الكرة الجنوبي، فتنقلب الفصول، والبلد بحجم قارّة. في ريو والجنوب يمتدّ الصيف من ديسمبر إلى مارس: حارّ ورطب وأكثر ازدحامًا، ويقع الكرنفال في فبراير أو مارس. وأبريل-مايو وسبتمبر-أكتوبر أكثر اتزانًا. وفي الأمازون يمطر طوال العام، ويونيو إلى نوفمبر أجفّ نسبيًا. أما الساحل الشمالي الشرقي فدافئ في كل شهر تقريبًا.",
+    },
+  },
+  "united-states": {
+    whenNote: {
+      zh: "国土本身就是一个大洲，没有统一答案。东北与中西部看五月到六月、九月到十月，十月有秋色。西南与沙漠是冬天去的，夏天能到四十五度。佛罗里达与墨西哥湾沿岸六月到十一月是飓风季。七月初与十一月底的假期里，哪里都贵、哪里都满。",
+      hi: "देश ख़ुद एक महाद्वीप है; कोई एक उत्तर नहीं। उत्तर-पूर्व और मध्य-पश्चिम के लिए मई-जून और सितंबर-अक्टूबर, और अक्टूबर में पतझड़ के रंग। दक्षिण-पश्चिम और रेगिस्तान सर्दियों की यात्रा हैं, गर्मियों में वहाँ 45 डिग्री हो जाता है। फ़्लोरिडा और खाड़ी तट पर जून से नवंबर तक तूफ़ान का मौसम रहता है। जुलाई की शुरुआत और नवंबर के अंत की छुट्टियों में हर जगह महँगी और भरी रहती है।",
+      es: "El país es un continente en sí mismo; no hay una sola respuesta. Para el noreste y el medio oeste, mayo-junio y septiembre-octubre, con el color del otoño en octubre. El suroeste y el desierto son viaje de invierno y llegan a 45°C en verano. Florida y la costa del Golfo tienen temporada de huracanes de junio a noviembre. En las fiestas de principios de julio y finales de noviembre, todo está caro y lleno.",
+      ar: "البلد قارّة بذاته؛ فلا جواب واحد. للشمال الشرقي والغرب الأوسط: مايو-يونيو وسبتمبر-أكتوبر، وألوان الخريف في أكتوبر. أما الجنوب الغربي والصحراء فسفر شتوي، ويبلغان 45 درجة في الصيف. ولفلوريدا وساحل الخليج موسم أعاصير من يونيو إلى نوفمبر. وفي عطلات أوائل يوليو وأواخر نوفمبر يصير كل مكان غاليًا وممتلئًا.",
+    },
+  },
+  canada: {
+    whenNote: {
+      zh: "六月到九月是这个国家敞开的时段；九月蚊子结束、秋色开始、人潮散去。从十月底到四月，许多山路与公园关闭。一月到三月适合冬季运动与极光，但得为零下二十度做准备。三四月与十一月是过渡期：既没有雪，也没有绿。",
+      hi: "जून से सितंबर वह समय है जब देश खुला रहता है; सितंबर में मच्छर ख़त्म होते हैं, रंग शुरू होते हैं और भीड़ छँट जाती है। अक्टूबर के अंत से अप्रैल तक कई पहाड़ी सड़कें और उद्यान बंद रहते हैं। जनवरी से मार्च शीतकालीन खेलों और उत्तरी ज्योति के लिए ठीक है, पर शून्य से बीस नीचे की तैयारी ज़रूरी है। मार्च-अप्रैल और नवंबर बीच का समय है: न बर्फ़, न हरियाली।",
+      es: "De junio a septiembre es cuando el país está abierto; en septiembre se acaban los mosquitos, empieza el color y se dispersa el gentío. De finales de octubre a abril hay muchas carreteras de montaña y parques cerrados. De enero a marzo va bien para el deporte de invierno y las auroras, pero hay que venir preparado para veinte bajo cero. Marzo-abril y noviembre son el intermedio: ni nieve ni verde.",
+      ar: "من يونيو إلى سبتمبر تكون البلاد مفتوحة؛ وفي سبتمبر ينتهي البعوض ويبدأ اللون وتتفرّق الحشود. ومن أواخر أكتوبر إلى أبريل تُغلق طرق جبلية ومنتزهات كثيرة. ويناسب يناير-مارس الرياضات الشتوية والشفق القطبي، لكن يلزم الاستعداد لعشرين تحت الصفر. ومارس-أبريل ونوفمبر هي الفترة البينية: لا ثلج ولا خُضرة.",
+    },
+  },
+  australia: {
+    whenNote: {
+      zh: "南半球。南部，也就是悉尼与墨尔本一带，九月到十一月的春天与三月到五月的秋天最稳。北部属热带：十一月到四月是雨季与湿气，五月到十月才干爽可行。也就是说南北几乎跑着相反的日历。十二月与一月是本地假期，内陆会超过四十度。",
+      hi: "दक्षिणी गोलार्ध। दक्षिण में, यानी सिडनी और मेलबर्न के आसपास, सितंबर-नवंबर का वसंत और मार्च-मई का पतझड़ सबसे संतुलित हैं। उत्तर उष्णकटिबंधीय है: नवंबर से अप्रैल बारिश और उमस का मौसम, और मई से अक्टूबर सूखा तथा घूमने लायक़। यानी उत्तर और दक्षिण लगभग उलटे कैलेंडर पर चलते हैं। दिसंबर-जनवरी स्थानीय छुट्टियाँ हैं, और भीतरी इलाक़ा 40 डिग्री पार कर जाता है।",
+      es: "Hemisferio sur. En el sur, alrededor de Sídney y Melbourne, la primavera de septiembre a noviembre y el otoño de marzo a mayo son lo más estable. El norte es tropical: de noviembre a abril es la estación húmeda, y de mayo a octubre está seco y se puede recorrer. Es decir, norte y sur van con calendarios casi opuestos. Diciembre y enero son las vacaciones locales, y el interior pasa de 40°C.",
+      ar: "نصف الكرة الجنوبي. في الجنوب، حول سيدني وملبورن، الربيع من سبتمبر إلى نوفمبر والخريف من مارس إلى مايو أكثر الفترات اتزانًا. أما الشمال فمداري: من نوفمبر إلى أبريل موسم المطر والرطوبة، ومن مايو إلى أكتوبر جافّ وصالح للتنقّل. أي أن الشمال والجنوب يسيران على تقويمين متعاكسين تقريبًا. وديسمبر ويناير عطلات محلية، ويتجاوز الداخل 40 درجة.",
+    },
   },
 };

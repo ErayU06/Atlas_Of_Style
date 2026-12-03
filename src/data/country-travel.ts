@@ -32,8 +32,13 @@ export interface CountryTravel {
   bestMonth: number;
   /** Ay şeridinin altındaki iki üç cümlelik gerekçe. */
   whenNote: LocalizedText;
-  food: TravelEntry[];
-  doThere: TravelEntry[];
+  /**
+   * Yemek ve duraklar yalnızca şehri olmayan ülkelerde yazılıyor. Şehri olan
+   * dokuz ülkede bu iş `city-programme.ts` üzerinden şehir şehir yapıldığı
+   * için burada yalnızca ay şeridi var; iki alan da o yüzden opsiyonel.
+   */
+  food?: TravelEntry[];
+  doThere?: TravelEntry[];
 }
 
 const I = "ideal" as const;
@@ -1689,6 +1694,80 @@ export const countryTravel: Record<string, CountryTravel> = {
       },
     ],
   },
+  // --- Şehri olan dokuz ülke: yalnızca ay şeridi -----------------------
+  // Yemek ve duraklar burada tekrarlanmıyor; onlar şehir programında.
+  turkiye: {
+    months: [A, A, O, I, I, O, A, A, I, I, O, A],
+    bestMonth: 4,
+    whenNote: {
+      tr: "Nisan-Mayıs ve Eylül-Ekim en dengeli dönem. Temmuz-Ağustos'ta kıyı hem 35 dereceyi hem kalabalığı birlikte getiriyor; İç Anadolu aynı günlerde kuru sıcak. Doğu'da kış sert geçiyor, Kapadokya karla bambaşka görünüyor. İstanbul her ay gezilebilir ama Kasım-Mart arası yağmurlu ve rüzgârlı.",
+      en: "April-May and September-October are the steadiest. In July and August the coast brings 35°C and the crowds together, while central Anatolia is dry-hot on the same days. Winter is hard in the east, and Cappadocia looks like another place under snow. Istanbul works in any month, though November to March is wet and windy.",
+    },
+  },
+  france: {
+    months: [A, A, O, O, I, I, O, A, I, O, A, O],
+    bestMonth: 8,
+    whenNote: {
+      tr: "Mayıs-Haziran ve Eylül. Ağustos'ta Parisliler şehri boşaltıyor: küçük esnafın çoğu kapalı, kıyı ise tam tersi dolu. Eylül'de bağ bozumu başlıyor, hava hâlâ ılık ve müze sıraları kısalıyor. Aralık'ta doğuda Noel pazarları kuruluyor; kış bunun dışında gri ve kısa günlü.",
+      en: "May-June and September. In August Parisians empty the city: most small shops are shut while the coast is the opposite, packed. September brings the grape harvest, the air is still mild and the museum queues shorten. In December the Christmas markets appear in the east; otherwise winter is grey and short on daylight.",
+    },
+  },
+  japan: {
+    months: [O, O, I, I, I, A, A, A, O, I, I, O],
+    bestMonth: 10,
+    whenNote: {
+      tr: "Mart sonu-Nisan kiraz çiçeği, Kasım kırmızı akçaağaç. İkisi de en güzel ve en kalabalık dönem; Kasım biraz daha sakin ve gökyüzü daha berrak oluyor. Haziran tsuyu yağmur mevsimi, Ağustos nemli ve 35 derece, Eylül tayfun ihtimali taşıyor. Nisan sonu ile Mayıs başındaki Altın Hafta'da ülke içi ulaşım ve konaklama doluyor.",
+      en: "Late March and April for cherry blossom, November for red maple. Both are the finest and the busiest; November is a little quieter and the sky is clearer. June is the tsuyu rains, August is humid at 35°C and September carries a typhoon risk. Over Golden Week at the end of April and start of May, domestic transport and rooms fill up.",
+    },
+  },
+  china: {
+    months: [A, A, O, I, I, O, A, A, I, I, O, A],
+    bestMonth: 8,
+    whenNote: {
+      tr: "Nisan-Mayıs ve Eylül-Ekim. 1-7 Ekim'deki ulusal tatilde trenler ve tanınmış yerler ülke ölçeğinde doluyor; o haftadan kaçınmak gerekiyor, aynısı Ocak ya da Şubat'taki Bahar Bayramı için de geçerli. Ülke kıtasal: kuzeyde kış eksi yirmiye iniyor, güneyde yaz nemli ve 35 derece oluyor.",
+      en: "April-May and September-October. During the national holiday from 1 to 7 October, trains and the well-known sites fill up nationwide, so avoid that week; the same goes for Spring Festival in January or February. The country is continental: winter drops to minus twenty in the north while southern summers are humid at 35°C.",
+    },
+  },
+  india: {
+    months: [I, I, O, A, A, A, A, A, A, O, I, I],
+    bestMonth: 10,
+    whenNote: {
+      tr: "Kasım-Şubat kuzeyde ve ovalarda en rahat dönem. Nisan-Haziran arasında muson öncesi sıcaklar 45 dereceyi bulabiliyor; Haziran-Eylül muson. Güneyde ve Kerala'da muson takvimi farklı işliyor, orada Ekim-Mart daha güvenli. Ekim sonu ya da Kasım'daki Diwali'de şehirler aydınlanıyor ama ulaşım doluyor.",
+      en: "November to February is the easiest in the north and on the plains. Between April and June the pre-monsoon heat can reach 45°C, and June to September is the monsoon. The south and Kerala run on a different monsoon calendar, where October to March is safer. At Diwali in late October or November the cities light up but transport fills.",
+    },
+  },
+  brazil: {
+    months: [O, O, O, I, I, O, O, O, I, I, O, O],
+    bestMonth: 8,
+    whenNote: {
+      tr: "Güney yarımküre, mevsimler ters ve ülke kıta büyüklüğünde. Rio ve güneyde yaz Aralık-Mart: sıcak, nemli ve en kalabalık dönem; karnaval Şubat ya da Mart'ta oluyor. Nisan-Mayıs ile Eylül-Ekim daha dengeli. Amazon'da yağmur yıl boyu var, Haziran-Kasım görece kuru. Kuzeydoğu kıyısı neredeyse her ay sıcak.",
+      en: "Southern hemisphere, so the seasons invert, and the country is the size of a continent. In Rio and the south, summer runs December to March: hot, humid and the busiest, with carnival falling in February or March. April-May and September-October are steadier. In the Amazon it rains all year, with June to November relatively dry. The north-east coast is warm in almost any month.",
+    },
+  },
+  "united-states": {
+    months: [A, A, O, O, I, O, A, A, I, I, O, A],
+    bestMonth: 8,
+    whenNote: {
+      tr: "Ülke bir kıta; tek bir cevap yok. Kuzeydoğu ve Ortabatı için Mayıs-Haziran ile Eylül-Ekim, Ekim'de sonbahar rengi. Güneybatı ve çöl kışın geziliyor, yazın 45 dereceyi buluyor. Florida ve Körfez kıyısında Haziran-Kasım kasırga mevsimi. Temmuz başındaki ve Kasım sonundaki tatillerde her yer pahalı ve dolu.",
+      en: "The country is a continent; there is no single answer. For the north-east and midwest, May-June and September-October, with autumn colour in October. The south-west and the desert are winter travel and reach 45°C in summer. Florida and the Gulf coast have a hurricane season from June to November. Around the holidays in early July and late November, everywhere is expensive and full.",
+    },
+  },
+  canada: {
+    months: [O, O, A, A, O, I, I, I, I, O, A, O],
+    bestMonth: 8,
+    whenNote: {
+      tr: "Haziran-Eylül ülkenin açık olduğu dönem; Eylül'de sivrisinek bitiyor, sonbahar rengi başlıyor ve kalabalık dağılıyor. Ekim sonundan Nisan'a kadar pek çok dağ yolu ve park kapalı. Kış sporu ve kuzey ışığı için Ocak-Mart uygun ama eksi yirmiye hazırlık şart. Mart-Nisan ile Kasım ara mevsim: ne kar ne yeşil.",
+      en: "June to September is when the country is open; in September the mosquitoes finish, the colour starts and the crowds thin. From late October to April many mountain roads and parks are closed. January to March suits winter sport and the northern lights, but you have to be ready for minus twenty. March-April and November are the in-between: neither snow nor green.",
+    },
+  },
+  australia: {
+    months: [A, A, I, I, I, O, O, O, I, I, O, A],
+    bestMonth: 9,
+    whenNote: {
+      tr: "Güney yarımküre. Güneyde, yani Sydney ve Melbourne çevresinde ilkbahar Eylül-Kasım ile sonbahar Mart-Mayıs en dengeli dönem. Kuzey ise tropik: Kasım-Nisan yağmur ve nem mevsimi, Mayıs-Ekim kuru ve gezilebilir. Yani kuzey ile güney neredeyse zıt takvimle çalışıyor. Aralık-Ocak yerli tatil sezonu; iç bölgede sıcaklık 40 dereceyi aşıyor.",
+      en: "Southern hemisphere. In the south, around Sydney and Melbourne, spring from September to November and autumn from March to May are the steadiest. The north is tropical: November to April is the wet and the humidity, May to October is dry and travellable. North and south therefore run on nearly opposite calendars. December and January are the local holidays, and the interior passes 40°C.",
+    },
+  },
 };
 
 export function getCountryTravel(slug: string) {
@@ -1707,8 +1786,11 @@ for (const [slug, travel] of Object.entries(countryTravel)) {
   if (!extra) continue;
   Object.assign(travel.whenNote, extra.whenNote);
   for (const section of ["food", "doThere"] as const) {
-    travel[section].forEach((entry, i) => {
-      const ex = extra[section][i];
+    const entries = travel[section];
+    const exEntries = extra[section];
+    if (!entries || !exEntries) continue;
+    entries.forEach((entry, i) => {
+      const ex = exEntries[i];
       if (!ex) return;
       Object.assign(entry.name, ex.name);
       Object.assign(entry.desc, ex.desc);

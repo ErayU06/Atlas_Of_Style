@@ -1,6 +1,13 @@
 import { Link, useParams, Navigate } from "react-router";
-import { ChevronLeft, UtensilsCrossed, Compass, CalendarDays } from "lucide-react";
+import {
+  ChevronLeft,
+  UtensilsCrossed,
+  Compass,
+  CalendarDays,
+  ArrowRight,
+} from "lucide-react";
 import { countries } from "@/data/countries";
+import { citiesByCountry } from "@/data/cities";
 import {
   getCountryTravel,
   type MonthRating,
@@ -32,6 +39,13 @@ export default function CountryTravelPage() {
   if (!travel) return <Navigate to={`/country/${country.slug}`} replace />;
 
   const months = monthNames[lang];
+  /**
+   * Şehri olan ülkelerde yemek ve duraklar burada değil, şehir
+   * programında. Sayfa bu yüzden kısa kalıyor; başlık ve alttaki not
+   * bunun eksiklik değil tercih olduğunu söylüyor.
+   */
+  const detailed = Boolean(travel.food?.length || travel.doThere?.length);
+  const cityCount = citiesByCountry(country.slug).length;
 
   return (
     <div className="mx-auto max-w-md pb-[calc(7rem+var(--safe-bottom))]">
@@ -47,7 +61,7 @@ export default function CountryTravelPage() {
 
         <p className="mt-5 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-atlas-muted">
           <span className="inline-block h-[2px] w-5 shrink-0 rounded-full bg-atlas-clay" />
-          {t("travelKicker", lang)}
+          {detailed ? t("travelKicker", lang) : t("travelKickerSeason", lang)}
         </p>
         <h1 className="mt-2 flex items-start gap-2.5 font-serif text-[34px] font-semibold leading-[1.05] text-atlas-ink">
           <span className="mt-0.5 shrink-0 text-xl leading-none">
@@ -123,25 +137,51 @@ export default function CountryTravelPage() {
         </Link>
       </section>
 
-      {/* ---- Ne yenir ---------------------------------------------------- */}
-      <div className="mt-10 px-5">
-        <TravelSection
-          icon={<UtensilsCrossed size={17} />}
-          title={t("foodTitle", lang)}
-          entries={travel.food}
-          lang={lang}
-        />
-      </div>
+      {/* ---- Ne yenir ----------------------------------------------------
+          Şehri olan ülkelerde bu iki bölüm yok: orada yemek ve duraklar
+          şehir programında, şehir şehir anlatılıyor. */}
+      {travel.food && travel.food.length > 0 && (
+        <div className="mt-10 px-5">
+          <TravelSection
+            icon={<UtensilsCrossed size={17} />}
+            title={t("foodTitle", lang)}
+            entries={travel.food}
+            lang={lang}
+          />
+        </div>
+      )}
 
       {/* ---- Ne yapılır -------------------------------------------------- */}
-      <div className="mt-10 px-5">
-        <TravelSection
-          icon={<Compass size={17} />}
-          title={t("doThereTitle", lang)}
-          entries={travel.doThere}
-          lang={lang}
-        />
-      </div>
+      {travel.doThere && travel.doThere.length > 0 && (
+        <div className="mt-10 px-5">
+          <TravelSection
+            icon={<Compass size={17} />}
+            title={t("doThereTitle", lang)}
+            entries={travel.doThere}
+            lang={lang}
+          />
+        </div>
+      )}
+
+      {/* ---- Şehre yönlendirme ------------------------------------------
+          Sayfanın neden burada bittiğini söyler; şehir listesini burada
+          tekrarlamaz, ülke sayfasındaki bölüme gönderir. */}
+      {!detailed && cityCount > 0 && (
+        <section className="mt-8 px-5">
+          <Link
+            to={`/country/${country.slug}`}
+            className="tap flex items-center gap-3 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
+          >
+            <span className="min-w-0 flex-1 text-[14px] leading-relaxed text-atlas-body">
+              {t("cityProgrammeNote", lang)}
+            </span>
+            <span className="flex shrink-0 items-center gap-1 text-[13px] font-semibold text-atlas-clay">
+              {t("seeCities", lang)}
+              <ArrowRight size={15} className="rtl:rotate-180" />
+            </span>
+          </Link>
+        </section>
+      )}
     </div>
   );
 }
