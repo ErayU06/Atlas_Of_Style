@@ -12,6 +12,7 @@ import { pick } from "@/types/country";
 import { useApp } from "@/context/AppContext";
 import { t, regionLabel } from "@/i18n";
 import SectionHeading from "@/components/SectionHeading";
+import GeoStampButton from "@/components/GeoStampButton";
 import { cn } from "@/lib/utils";
 
 /**
@@ -136,6 +137,11 @@ export default function WorldMapPage() {
             </p>
           )}
         </div>
+      </div>
+
+      {/* ---- Buradayım --------------------------------------------------- */}
+      <div className="mt-6 px-5">
+        <GeoStampButton />
       </div>
 
       {/* ---- Sayaç ve liste ---------------------------------------------- */}

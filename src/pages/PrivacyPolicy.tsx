@@ -28,6 +28,10 @@ const sections: { title: UiKey; body: UiKey[] }[] = [
     ],
   },
   {
+    title: 'ppLocationT',
+    body: ['ppLocation1', 'ppLocation2', 'ppLocation3'],
+  },
+  {
     title: 'ppDeviceT',
     body: ['ppDevice1', 'ppDevice2', 'ppDevice3', 'ppDevice4'],
   },

@@ -6,6 +6,7 @@ import {
   ChevronRight,
   Hourglass,
   Map as MapIcon,
+  NotebookPen,
 } from 'lucide-react'
 import { useApp } from '@/context/AppContext'
 import { t } from '@/i18n'
@@ -20,6 +21,12 @@ export default function ToolsPage() {
       icon: MapIcon,
       title: t('mapCard', lang),
       desc: t('mapStandfirst', lang),
+    },
+    {
+      to: '/journal',
+      icon: NotebookPen,
+      title: t('journalCard', lang),
+      desc: t('journalStandfirst', lang),
     },
     {
       to: '/packing',

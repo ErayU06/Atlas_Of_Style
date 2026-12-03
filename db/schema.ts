@@ -113,3 +113,30 @@ export const discoveries = pgTable(
 );
 
 export type Discovery = typeof discoveries.$inferSelect;
+
+/**
+ * Seyahat günlüğü: bir ülke için tarihli, birden çok kayıt.
+ *
+ * `tripNotes` ile karışmasın: orada ülke başına tek ve üzerine yazılan bir
+ * not var — "Japonya'ya gidersem şunu al" türü. Burası ise günlük:
+ * aynı ülkeye birden çok kayıt girilebiliyor ve hiçbiri ötekinin üstüne
+ * yazmıyor. İkisi ayrı tablo, çünkü ayrı şeyler; notlar olduğu gibi
+ * çalışmaya devam ediyor.
+ *
+ * Konum verisi burada yok ve olmayacak. Coğrafi damga cihazda hesaplanıp
+ * yalnızca sonucu (ülke ve tarih) saklıyor; koordinat sunucuya hiç
+ * gelmiyor.
+ */
+export const journalEntries = pgTable("journal_entries", {
+  id: serial("id").primaryKey(),
+  userId: bigint("userId", { mode: "number" }).notNull(),
+  countrySlug: varchar("countrySlug", { length: 64 }).notNull(),
+  body: text("body").notNull(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt")
+    .defaultNow()
+    .notNull()
+    .$onUpdate(() => new Date()),
+});
+
+export type JournalEntry = typeof journalEntries.$inferSelect;

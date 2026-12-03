@@ -16,6 +16,7 @@ import HomePage from "@/pages/Home";
 const CountryDetailPage = lazy(() => import("@/pages/CountryDetail"));
 const CountryTravelPage = lazy(() => import("@/pages/CountryTravelPage"));
 const WorldMapPage = lazy(() => import("@/pages/WorldMap"));
+const JournalPage = lazy(() => import("@/pages/Journal"));
 const CityDetailPage = lazy(() => import("@/pages/CityDetail"));
 const TimeTravelPage = lazy(() => import("@/pages/TimeTravel"));
 const FavoritesPage = lazy(() => import("@/pages/Favorites"));
@@ -70,6 +71,7 @@ export default function App() {
               <Route path="/favorites" element={<FavoritesPage />} />
               <Route path="/tools" element={<ToolsPage />} />
               <Route path="/map" element={<WorldMapPage />} />
+              <Route path="/journal" element={<JournalPage />} />
               <Route path="/packing" element={<PackingPage />} />
               <Route path="/packing/:slug" element={<PackingPage />} />
               <Route path="/quiz" element={<QuizPage />} />

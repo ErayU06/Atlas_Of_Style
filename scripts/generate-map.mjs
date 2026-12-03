@@ -86,3 +86,8 @@ ${Object.entries(pts).map(([s, [x, y]]) => `  ${/-/.test(s) ? `"${s}"` : s}: [${
 writeFileSync('src/data/map-data.ts', out);
 console.log('landPath uzunluğu:', landPath.length, 'karakter');
 console.log('nokta sayısı:', Object.keys(pts).length);
+
+// --- country-shapes.ts --------------------------------------------------
+// Aynı kaynaktan ikinci bir çıktı: konumun hangi ülkeye düştüğünü cihazda
+// bulmak için kullanılan kaba dış halkalar. Üretimi scripts/ içindeki
+// generate-shapes.mjs ile aynı; ayrıntı için o dosyanın başlığına bakın.

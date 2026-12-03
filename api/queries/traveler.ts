@@ -1,6 +1,11 @@
 import { getDb } from "./connection";
-import { discoveries, favorites, tripNotes } from "@db/schema";
-import { and, eq, sql } from "drizzle-orm";
+import {
+  discoveries,
+  favorites,
+  journalEntries,
+  tripNotes,
+} from "@db/schema";
+import { and, desc, eq, sql } from "drizzle-orm";
 
 export async function findFavoritesByUser(userId: number) {
   const rows = await getDb()
@@ -126,4 +131,56 @@ export async function mergeDiscoveries(
     .onConflictDoNothing({
       target: [discoveries.userId, discoveries.kind, discoveries.slug],
     });
+}
+
+/**
+ * Seyahat günlüğü kayıtları, en yenisi başta.
+ *
+ * Notlardan farkı burada görünüyor: aynı ülkeye birden çok satır düşüyor,
+ * hiçbiri ötekinin üstüne yazmıyor.
+ */
+export async function findJournalByUser(userId: number) {
+  return getDb()
+    .select({
+      id: journalEntries.id,
+      countrySlug: journalEntries.countrySlug,
+      body: journalEntries.body,
+      createdAt: journalEntries.createdAt,
+    })
+    .from(journalEntries)
+    .where(eq(journalEntries.userId, userId))
+    .orderBy(desc(journalEntries.createdAt));
+}
+
+export async function addJournalEntry(
+  userId: number,
+  countrySlug: string,
+  body: string,
+) {
+  const [row] = await getDb()
+    .insert(journalEntries)
+    .values({ userId, countrySlug, body })
+    .returning({ id: journalEntries.id });
+  return row.id;
+}
+
+/**
+ * Kaydı siler. `userId` koşulu şart: id tahmin edilebilir bir sayı, o yüzden
+ * sahiplik sorgunun kendisinde kontrol ediliyor.
+ */
+export async function removeJournalEntry(userId: number, id: number) {
+  await getDb()
+    .delete(journalEntries)
+    .where(and(eq(journalEntries.userId, userId), eq(journalEntries.id, id)));
+}
+
+export async function updateJournalEntry(
+  userId: number,
+  id: number,
+  body: string,
+) {
+  await getDb()
+    .update(journalEntries)
+    .set({ body })
+    .where(and(eq(journalEntries.userId, userId), eq(journalEntries.id, id)));
 }

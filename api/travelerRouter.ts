@@ -11,10 +11,17 @@ import {
   findDiscoveriesByUser,
   addDiscovery,
   mergeDiscoveries,
+  findJournalByUser,
+  addJournalEntry,
+  removeJournalEntry,
+  updateJournalEntry,
 } from "./queries/traveler";
 
 /** Far above every country and era the app can stamp, and still bounded. */
 const MAX_STAMPS = 500;
+
+/** Long enough for an entry worth writing, short enough to bound a row. */
+const MAX_JOURNAL = 4000;
 
 export const travelerRouter = createRouter({
   favorites: authedQuery.query(({ ctx }) => findFavoritesByUser(ctx.user.id)),
@@ -46,6 +53,46 @@ export const travelerRouter = createRouter({
     .mutation(async ({ ctx, input }) => {
       await setUserGender(ctx.user.id, input.gender);
       return { gender: input.gender };
+    }),
+
+  /**
+   * Seyahat günlüğü. Notlardan ayrı tutuluyor: not ülke başına tek ve
+   * üzerine yazılıyor, günlük ise tarihli ve birikiyor.
+   *
+   * Hiçbir uç konum almıyor ve saklamıyor. Coğrafi damga cihazda
+   * hesaplanıp yalnızca sonucu pasaporta yazıyor.
+   */
+  journal: authedQuery.query(({ ctx }) => findJournalByUser(ctx.user.id)),
+
+  addJournalEntry: authedQuery
+    .input(
+      z.object({
+        slug: z.string().min(1).max(64),
+        body: z.string().trim().min(1).max(MAX_JOURNAL),
+      }),
+    )
+    .mutation(async ({ ctx, input }) => {
+      await addJournalEntry(ctx.user.id, input.slug, input.body);
+      return findJournalByUser(ctx.user.id);
+    }),
+
+  updateJournalEntry: authedQuery
+    .input(
+      z.object({
+        id: z.number().int().positive(),
+        body: z.string().trim().min(1).max(MAX_JOURNAL),
+      }),
+    )
+    .mutation(async ({ ctx, input }) => {
+      await updateJournalEntry(ctx.user.id, input.id, input.body);
+      return findJournalByUser(ctx.user.id);
+    }),
+
+  removeJournalEntry: authedQuery
+    .input(z.object({ id: z.number().int().positive() }))
+    .mutation(async ({ ctx, input }) => {
+      await removeJournalEntry(ctx.user.id, input.id);
+      return findJournalByUser(ctx.user.id);
     }),
 
   notes: authedQuery.query(({ ctx }) => findNotesByUser(ctx.user.id)),

@@ -36,6 +36,13 @@
       "when": 1793924955277,
       "tag": "0004_add_token_version",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796341090407,
+      "tag": "0005_add_journal_entries",
+      "breakpoints": true
     }
   ]
 }
