@@ -14,6 +14,7 @@ import HomePage from "@/pages/Home";
  * each — that most sessions never open.
  */
 const CountryDetailPage = lazy(() => import("@/pages/CountryDetail"));
+const CountryTravelPage = lazy(() => import("@/pages/CountryTravelPage"));
 const CityDetailPage = lazy(() => import("@/pages/CityDetail"));
 const TimeTravelPage = lazy(() => import("@/pages/TimeTravel"));
 const FavoritesPage = lazy(() => import("@/pages/Favorites"));
@@ -58,6 +59,10 @@ export default function App() {
               <Route path="/demo" element={<DemoHomePage />} />
               <Route path="/demo-titles" element={<DemoTitlesPage />} />
               <Route path="/country/:slug" element={<CountryDetailPage />} />
+              <Route
+                path="/country/:slug/travel"
+                element={<CountryTravelPage />}
+              />
               <Route path="/city/:slug" element={<CityDetailPage />} />
               <Route path="/time-travel" element={<TimeTravelPage />} />
               <Route path="/time-travel/:eraId" element={<TimeTravelPage />} />

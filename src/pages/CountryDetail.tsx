@@ -4,6 +4,7 @@ import { ChevronLeft, Camera, ArrowRight } from "lucide-react";
 import { countries } from "@/data/countries";
 import { getCountrySignatures } from "@/data/country-signatures";
 import { hasCountryPhotos } from "@/data/country-photos";
+import { hasCountryTravel } from "@/data/country-travel";
 import { citiesByCountry } from "@/data/cities";
 import { eras } from "@/data/eras";
 import { pick } from "@/types/country";
@@ -12,6 +13,7 @@ import { t, regionLabel, sectionMeta } from "@/i18n";
 import PremiumGate from "@/components/PremiumGate";
 import SmartImage from "@/components/SmartImage";
 import SectionHeading from "@/components/SectionHeading";
+import CountryTabs from "@/components/CountryTabs";
 import FashionCard from "@/components/FashionCard";
 import FavoriteButton from "@/components/FavoriteButton";
 import { Button } from "@/components/ui/button";
@@ -108,6 +110,10 @@ export default function CountryDetailPage() {
           </h1>
         </div>
       </div>
+
+      {hasCountryTravel(country.slug) && (
+        <CountryTabs slug={country.slug} active="style" lang={lang} />
+      )}
 
       {/* ---- Standfirst: full-width, no card ---------------------------- */}
       <div className="px-6 pt-7">
