@@ -1,5 +1,12 @@
 import { Link } from 'react-router'
-import { Luggage, Sparkles, Crown, ChevronRight, Hourglass } from 'lucide-react'
+import {
+  Luggage,
+  Sparkles,
+  Crown,
+  ChevronRight,
+  Hourglass,
+  Map as MapIcon,
+} from 'lucide-react'
 import { useApp } from '@/context/AppContext'
 import { t } from '@/i18n'
 import SectionHeading from '@/components/SectionHeading'
@@ -8,6 +15,12 @@ export default function ToolsPage() {
   const { lang } = useApp()
 
   const items = [
+    {
+      to: '/map',
+      icon: MapIcon,
+      title: t('mapCard', lang),
+      desc: t('mapStandfirst', lang),
+    },
     {
       to: '/packing',
       icon: Luggage,

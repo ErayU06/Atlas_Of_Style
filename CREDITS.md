@@ -134,3 +134,19 @@ the page: `.font-serif` is declared in `@layer base`, which Tailwind hoists
 above its own utility of the same name, so the utility won and headings have
 always resolved to `ui-serif` — New York on iOS. It was being downloaded on
 every launch and discarded. The dead rule and the font are both gone.
+
+## Harita verisi
+
+`src/data/map-data.ts` içindeki kara sınırları **Natural Earth** 1:110m
+veri setinden üretildi. Natural Earth kamu malıdır (public domain) ve atıf
+zorunlu değildir; yine de buraya yazıyoruz.
+
+Veri, [`world-atlas`](https://github.com/topojson/world-atlas) paketinin
+2.0.2 sürümü üzerinden alındı (ISC lisansı, telif 2013-2019 Michael
+Bostock). Yollar `scripts/generate-map.mjs` ile bir kez üretilip depoya
+konuldu; derlemede ne paket ne de ağ gerekiyor.
+
+**Döşeme (tile) sunucusu kullanılmıyor.** Harita tamamen uygulamanın
+içinde çizildiği için OpenStreetMap'in döşeme kullanım sözleşmesi ya da
+ticari bir harita sağlayıcısının API anahtarı söz konusu değil; harita
+çevrimdışı da açılır.
