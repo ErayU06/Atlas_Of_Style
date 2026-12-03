@@ -5,6 +5,7 @@ import {
   Compass,
   CalendarDays,
   ArrowRight,
+  Handshake,
 } from "lucide-react";
 import { countries } from "@/data/countries";
 import { citiesByCountry } from "@/data/cities";
@@ -136,6 +137,20 @@ export default function CountryTravelPage() {
           {t("packForMonth", lang)}
         </Link>
       </section>
+
+      {/* ---- Kültür ve görgü ---------------------------------------------
+          Ay şeridinden hemen sonra, çünkü ikisi de gitmeden önce bilinmesi
+          gereken şeyler. Yemek ve duraklar ondan sonra geliyor. */}
+      {travel.etiquette && travel.etiquette.length > 0 && (
+        <div className="mt-10 px-5">
+          <TravelSection
+            icon={<Handshake size={17} />}
+            title={t("etiquetteTitle", lang)}
+            entries={travel.etiquette}
+            lang={lang}
+          />
+        </div>
+      )}
 
       {/* ---- Ne yenir ----------------------------------------------------
           Şehri olan ülkelerde bu iki bölüm yok: orada yemek ve duraklar

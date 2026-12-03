@@ -10,6 +10,7 @@ export interface CountryTravelExtra {
   /** Temel dosyadaki gibi opsiyonel: ay şeridi yazılıp gerisi atlanabiliyor. */
   food?: TravelEntryExtra[];
   doThere?: TravelEntryExtra[];
+  etiquette?: TravelEntryExtra[];
 }
 
 /**
@@ -25,6 +26,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De mediados de mayo a mediados de junio, y de septiembre a principios de octubre, son las ventanas más estables. En septiembre el mar sigue templado, la multitud se ha disuelto y la luz se ha suavizado. Julio y agosto suman al calor el viento meltemi; cuando sopla fuerte, los ferris se cancelan. De noviembre a marzo buena parte de las islas está cerrada.",
       ar: "من منتصف مايو إلى منتصف يونيو، ومن سبتمبر إلى أوائل أكتوبر، أكثر الفترات اتزانًا. في سبتمبر يبقى البحر دافئًا، وتتفرّق الحشود، ويلين الضوء. ويضيف يوليو وأغسطس رياح الميلتيمي إلى الحر؛ وحين تشتدّ تُلغى العبّارات. ومن نوفمبر إلى مارس تُغلق معظم مرافق الجزر.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "修道院里的穿着",
+          hi: "मठ में पहनावा",
+          es: "Vestir en un monasterio",
+          ar: "اللباس في الدير",
+        },
+        desc: {
+          zh: "肩膀或膝盖裸露不让进；女性被要求穿裙子而不是长裤，门口会借给你。修道院比教堂管得更严。",
+          hi: "कंधे या घुटने खुले हों तो प्रवेश नहीं; महिलाओं से पतलून के बजाय घाघरा माँगा जाता है, जो द्वार पर उधार मिलता है। मठों में नियम गिरजाघरों से सख़्त है।",
+          es: "No te dejan entrar con hombros o rodillas al aire, y a las mujeres se les pide falda en lugar de pantalón, que prestan en la puerta. En los monasterios la regla es más estricta que en las iglesias.",
+          ar: "لا يُسمح بالدخول بكتفين أو ركبتين مكشوفتين، ويُطلب من النساء تنورة بدل البنطال تُعار عند البوابة. والقاعدة في الأديرة أشدّ منها في الكنائس.",
+        },
+      },
+      {
+        name: {
+          zh: "摊开的手掌",
+          hi: "खुली हथेली",
+          es: "La palma abierta",
+          ar: "الكفّ المفتوحة",
+        },
+        desc: {
+          zh: "五指张开把手掌朝向别人是一种侮辱。挥手时把掌心转向自己更稳妥。",
+          hi: "पाँचों उँगलियाँ फैलाकर हथेली किसी की ओर करना अपमान है। हाथ हिलाते समय हथेली अपनी ओर रखना सुरक्षित है।",
+          es: "Mostrar la palma abierta con los dedos extendidos hacia alguien es un insulto. Saludar con la palma vuelta hacia uno mismo es más seguro.",
+          ar: "مدّ الكفّ المفتوحة بأصابع مفرودة نحو أحد إهانة. والتلويح بالكفّ موجّهًا إلى نفسك أسلم.",
+        },
+      },
+      {
+        name: {
+          zh: "分食",
+          hi: "मिल-बाँटकर खाना",
+          es: "Compartir en la mesa",
+          ar: "المشاركة على المائدة",
+        },
+        desc: {
+          zh: "菜端到中间，大家从同一些盘子里取；点自己那一份并不是常态。账也常常不分摊。",
+          hi: "व्यंजन बीच में आते हैं और सब एक ही थालियों से खाते हैं; अपनी अलग प्लेट मँगाना अपेक्षित नहीं। बिल भी अक्सर बाँटा नहीं जाता।",
+          es: "Los platos llegan al centro y todos comen de ellos; pedir tu propia ración no es lo esperado. La cuenta también suele pagarse entera.",
+          ar: "تصل الأطباق إلى الوسط ويأكل الجميع منها؛ وطلب حصّتك الخاصة ليس المتوقَّع. والفاتورة غالبًا تُدفع كاملة دون تقسيم.",
+        },
+      },
+      {
+        name: {
+          zh: "午后的停顿",
+          hi: "दोपहर का विराम",
+          es: "La pausa de la tarde",
+          ar: "استراحة العصر",
+        },
+        desc: {
+          zh: "下午三点到五点之间小店可能关门，这个时段也不打电话。行程按这个安排比较好。",
+          hi: "दोपहर तीन से पाँच के बीच छोटी दुकानें बंद हो सकती हैं और इस समय फ़ोन नहीं किया जाता। कार्यक्रम इसी हिसाब से बनाना बेहतर है।",
+          es: "Entre las tres y las cinco de la tarde las tiendas pequeñas pueden estar cerradas y no se llama por teléfono. Conviene planificar alrededor de eso.",
+          ar: "بين الثالثة والخامسة بعد الظهر قد تُغلق المحال الصغيرة ولا تُجرى المكالمات. ويُستحسن ترتيب البرنامج حول ذلك.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "乡村沙拉", hi: "होरियातिकी", es: "Horiatiki", ar: "الحورياتيكي" },
@@ -189,6 +248,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De abril a junio y de septiembre a octubre son los tramos más cómodos; en mayo el verde sigue fresco, aún no hay multitudes y se está a 20-25°C. A mediados de junio hay fiestas de calle en Lisboa, y es también la temporada de la sardina asada. Las olas grandes de Nazaré van al revés: de octubre a marzo.",
       ar: "أبريل إلى يونيو وسبتمبر إلى أكتوبر أكثر الفترات راحة؛ في مايو يبقى الأخضر طريًا، ولم تتكوّن الحشود بعد، والحرارة بين 20 و25 درجة. وفي منتصف يونيو تقام احتفالات الشوارع في لشبونة، وهو أيضًا موسم السردين المشوي. أما أمواج نازاريه الضخمة فتسير عكس ذلك: من أكتوبر إلى مارس.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "桌上自己来的那几碟",
+          hi: "बिन माँगे आई थालियाँ",
+          es: "Lo que llega sin pedirlo",
+          ar: "ما يصل دون طلب",
+        },
+        desc: {
+          zh: "没点就送上来的面包、橄榄和奶酪是要收费的；不动就不算账。不想要，退回去很正常。",
+          hi: "बिना ऑर्डर आई रोटी, ज़ैतून और पनीर का पैसा लगता है; न छुएँ तो बिल से हट जाता है। न चाहिए तो लौटा देना बिलकुल सामान्य है।",
+          es: "El pan, las aceitunas y el queso que llegan sin pedirlos se cobran; si no los tocas, salen de la cuenta. Devolverlos es de lo más normal.",
+          ar: "الخبز والزيتون والجبن التي تصل دون طلب تُحتسب؛ وإن لم تُمسّ تُرفع من الفاتورة. وردّها أمر عادي تمامًا.",
+        },
+      },
+      {
+        name: {
+          zh: "说西班牙语",
+          hi: "स्पेनिश बोलना",
+          es: "Hablar español",
+          ar: "التحدّث بالإسبانية",
+        },
+        desc: {
+          zh: "不会葡萄牙语的话，试英语比讲西班牙语更受欢迎。把两种语言当成一回事，不是受欢迎的假设。",
+          hi: "पुर्तगाली न आती हो तो अंग्रेज़ी आज़माना स्पेनिश बोलने से बेहतर लगता है। दोनों भाषाओं को एक मान लेना स्वागतयोग्य धारणा नहीं है।",
+          es: "Si no sabes portugués, probar en inglés cae mejor que hablar español. Tratar las dos lenguas como intercambiables no es una suposición bien recibida.",
+          ar: "إن لم تعرف البرتغالية فتجربة الإنجليزية أفضل من التحدّث بالإسبانية. واعتبار اللغتين واحدة افتراض غير مرحَّب به.",
+        },
+      },
+      {
+        name: {
+          zh: "法朵响起的时候",
+          hi: "जब फ़ादो बजता है",
+          es: "Mientras suena el fado",
+          ar: "أثناء الفادو",
+        },
+        desc: {
+          zh: "歌一开口，谈话就停，也不拍照。掌声留到唱完。",
+          hi: "गाना शुरू होते ही बातचीत रुक जाती है और तस्वीरें नहीं ली जातीं। तालियाँ टुकड़ा ख़त्म होने पर बजती हैं।",
+          es: "Cuando empieza el canto, la conversación se detiene y no se hacen fotos. El aplauso llega al final de la pieza.",
+          ar: "حين يبدأ الغناء يتوقّف الحديث ولا تُلتقط الصور. والتصفيق في نهاية المقطوعة.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "百分之五到十，或者干脆凑整就够。咖啡配点心留些零钱。",
+          hi: "पाँच से दस प्रतिशत, या बस रक़म पूरी कर देना काफ़ी है। कॉफ़ी और पेस्ट्री के लिए छुट्टे छोड़े जाते हैं।",
+          es: "Entre un cinco y un diez por ciento, o simplemente redondear, es suficiente. Para un café con un pastel se dejan monedas.",
+          ar: "من خمسة إلى عشرة بالمئة، أو مجرّد تقريب المبلغ، يكفي. وتُترك الفكّة للقهوة والمعجّنات.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "腌鳕鱼", hi: "बकाल्याउ", es: "Bacalhau", ar: "باكالياو" },
@@ -353,6 +470,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "El país mide 1.650 km, así que no hay una sola respuesta: el norte de octubre a abril, el centro de febrero a mayo, el sur seco de diciembre a abril. Si quieres las tres regiones en un viaje, marzo es prácticamente el único mes. De septiembre a noviembre es temporada de inundaciones en el centro; de junio a agosto hace calor y llueve en todo el país.",
       ar: "يمتدّ البلد 1650 كيلومترًا، فلا جواب واحد: الشمال من أكتوبر إلى أبريل، والوسط من فبراير إلى مايو، والجنوب جافّ من ديسمبر إلى أبريل. وإن أردت المناطق الثلاث في رحلة واحدة فمارس هو الشهر الوحيد تقريبًا. ومن سبتمبر إلى نوفمبر موسم الفيضان في الوسط؛ ومن يونيو إلى أغسطس حارّ وممطر في عموم البلاد.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "寺庙与家里",
+          hi: "मंदिर और घर",
+          es: "Templo y casa",
+          ar: "المعبد والبيت",
+        },
+        desc: {
+          zh: "进寺庙和进家门都要脱鞋，寺庙里肩膀和膝盖要遮住。不背对着神坛坐。",
+          hi: "मंदिर और घर में घुसते समय जूते उतरते हैं, और मंदिर के भीतर कंधे तथा घुटने ढके रहते हैं। वेदी की ओर पीठ करके बैठने से बचा जाता है।",
+          es: "Los zapatos se quitan en un templo y en una casa, y dentro del templo hombros y rodillas van cubiertos. Se evita sentarse de espaldas al altar.",
+          ar: "تُخلع الأحذية في المعبد والبيت، ويبقى الكتفان والركبتان مغطّيين داخل المعبد. ويُتجنّب الجلوس مُديرًا ظهرك للمذبح.",
+        },
+      },
+      {
+        name: {
+          zh: "碰头",
+          hi: "सिर छूना",
+          es: "Tocar la cabeza",
+          ar: "لمس الرأس",
+        },
+        desc: {
+          zh: "不碰任何人的头，小孩也一样；头被认为是身体最受尊重的部位。用脚指东西同样不受欢迎。",
+          hi: "किसी के सिर को नहीं छुआ जाता, बच्चे के भी नहीं; सिर शरीर का सबसे आदरणीय हिस्सा माना जाता है। पैर से किसी चीज़ की ओर इशारा करना भी पसंद नहीं किया जाता।",
+          es: "No se toca la cabeza de nadie, tampoco la de un niño; se considera la parte más respetada del cuerpo. Señalar algo con el pie tampoco está bien visto.",
+          ar: "لا يُلمس رأس أحد، ولا رأس طفل؛ فالرأس أكرم ما في الجسد. والإشارة إلى شيء بالقدم غير مستحبّة أيضًا.",
+        },
+      },
+      {
+        name: {
+          zh: "用双手",
+          hi: "दोनों हाथों से",
+          es: "Con las dos manos",
+          ar: "بكلتا اليدين",
+        },
+        desc: {
+          zh: "钱、礼物和名片都用双手递。对年长的人更要如此。",
+          hi: "पैसा, उपहार और कार्ड दोनों हाथों से दिए जाते हैं। बुज़ुर्ग के साथ यह और ज़्यादा मायने रखता है।",
+          es: "El dinero, los regalos y las tarjetas se pasan con las dos manos. Con alguien mayor importa más.",
+          ar: "يُمرَّر المال والهدايا والبطاقات بكلتا اليدين. ومع من هو أكبر سنًّا يزداد الأمر أهمية.",
+        },
+      },
+      {
+        name: {
+          zh: "讲价",
+          hi: "मोल-भाव",
+          es: "Regatear",
+          ar: "المساومة",
+        },
+        desc: {
+          zh: "在街市和纪念品摊上讲价很正常，但在明码标价的店里不这样。讲价要带着笑，不施压。",
+          hi: "सड़क बाज़ार और सोवेनियर ठेले पर मोल-भाव सामान्य है, पर क़ीमत लिखी दुकान में नहीं। यह मुस्कराकर और बिना दबाव के किया जाता है।",
+          es: "Regatear es normal en un mercado callejero y en un puesto de recuerdos, pero no en una tienda con precios marcados. Se hace con una sonrisa y sin presionar.",
+          ar: "المساومة عادية في سوق الشارع وبسطة التذكارات، لا في محلّ بأسعار معلَنة. وتجري بابتسامة ودون إلحاح.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "河粉", hi: "फ़ो", es: "Pho", ar: "الفو" },
@@ -517,6 +692,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Hemisferio sur, así que las estaciones se invierten. Las ventanas más estables son octubre-noviembre y marzo-abril. En noviembre Buenos Aires se pone violeta de jacarandás, la temporada patagónica ya abrió y el calor no ha llegado. La Patagonia solo está realmente abierta de noviembre a marzo; las ballenas, de junio a diciembre. En enero y febrero Buenos Aires está muy caliente y vacía, porque la ciudad se va de vacaciones.",
       ar: "نصف الكرة الجنوبي، لذا تنقلب الفصول. أكثر الفترات اتزانًا أكتوبر-نوفمبر ومارس-أبريل. في نوفمبر تتحوّل بوينس آيرس إلى البنفسجي بأشجار الجاكاراندا، ويكون موسم باتاغونيا قد فُتح ولم يصل الحرّ بعد. وباتاغونيا مفتوحة فعليًا من نوفمبر إلى مارس فقط؛ والحيتان من يونيو إلى ديسمبر. وفي يناير وفبراير تكون بوينس آيرس حارّة جدًا وفارغة، لأن أهلها في إجازة.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "马黛茶的规矩",
+          hi: "माते के नियम",
+          es: "Las reglas del mate",
+          ar: "قواعد المتة",
+        },
+        desc: {
+          zh: "吸管不搅动，葫芦按顺序传。递到你手上时说谢谢，意思是你退出这一轮。",
+          hi: "नली हिलाई नहीं जाती और लौकी क्रम से घूमती है। जब आपके पास आए और आप शुक्रिया कह दें, तो इसका अर्थ है कि आप इस दौर से बाहर हैं।",
+          es: "La bombilla no se revuelve y el mate va en orden. Decir gracias cuando te llega significa que te sales de la ronda.",
+          ar: "لا تُحرَّك الماصّة وتدور القرعة بالترتيب. وقول شكرًا حين تصلك يعني أنك خرجت من الجولة.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "贴面一下很平常，男人之间也是。见面与告辞时对每个人都要做。",
+          hi: "गाल पर एक चुंबन सामान्य है और पुरुषों के बीच भी चलता है। आते और जाते समय हर व्यक्ति के साथ किया जाता है।",
+          es: "Un beso en la mejilla es corriente y vale también entre hombres. Se hace con cada persona al llegar y al irse.",
+          ar: "قبلة واحدة على الخدّ أمر عادي وتسري بين الرجال أيضًا. وتُؤدّى مع كل شخص عند الوصول والمغادرة.",
+        },
+      },
+      {
+        name: {
+          zh: "晚饭的时间",
+          hi: "रात के खाने का वक़्त",
+          es: "La hora de cenar",
+          ar: "ساعة العشاء",
+        },
+        desc: {
+          zh: "晚饭九点半到十点才开始，八点的餐厅通常是空的。按整点到人家家里算早到。",
+          hi: "रात का खाना साढ़े नौ से दस के बीच शुरू होता है, और आठ बजे भोजनालय अक्सर ख़ाली रहते हैं। निमंत्रण पर ठीक समय पर पहुँचना जल्दी माना जाता है।",
+          es: "La cena empieza entre las nueve y media y las diez, y a las ocho un comedor suele estar vacío. Llegar a una invitación en punto se considera temprano.",
+          ar: "يبدأ العشاء بين التاسعة والنصف والعاشرة، وفي الثامنة تكون الصالة فارغة غالبًا. والوصول إلى دعوة في الموعد تمامًا يُعدّ مبكرًا.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "一成现金，因为很多地方没法加在卡上。账单上还可能有一项叫 cubierto 的座位费。",
+          hi: "दस प्रतिशत नक़द, क्योंकि कई जगह कार्ड में जोड़ना मुमकिन नहीं। बिल में cubierto नाम का अलग मेज़-शुल्क भी आ सकता है।",
+          es: "Un diez por ciento en efectivo, porque añadirlo a la tarjeta muchas veces no se puede. La cuenta puede traer además un cubierto aparte.",
+          ar: "عشرة بالمئة نقدًا، لأن إضافتها إلى البطاقة غالبًا غير ممكنة. وقد تحمل الفاتورة أيضًا رسم طاولة باسم cubierto.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "阿萨多烤肉", hi: "असादो", es: "Asado", ar: "الأسادو" },
@@ -681,6 +914,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Abril-mayo y septiembre-octubre son lo más estable. En agosto el país se va de vacaciones: en las ciudades bajan muchas persianas y la costa se llena. Julio y agosto empujan el sur de Roma y el interior por encima de 35°C, aunque los lagos del norte siguen frescos.",
       ar: "أبريل-مايو وسبتمبر-أكتوبر أكثر الفترات اتزانًا. وفي أغسطس تذهب البلاد نفسها في إجازة: تُغلق محال كثيرة في المدن بينما يمتلئ الساحل. ويدفع يوليو وأغسطس جنوبَ روما والداخل فوق 35 درجة، بينما تبقى بحيرات الشمال باردة.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "进教堂",
+          hi: "चर्च में प्रवेश",
+          es: "Entrar en una iglesia",
+          ar: "دخول الكنيسة",
+        },
+        desc: {
+          zh: "肩膀或膝盖裸露不让进，大教堂门口都贴着告示。随身带条围巾最实用。",
+          hi: "कंधे या घुटने खुले हों तो भीतर नहीं जाने देते, और बड़े गिरजाघरों में दरवाज़े पर यह लिखा रहता है। एक दुपट्टा साथ रखना सबसे व्यावहारिक हल है।",
+          es: "No te dejan entrar con hombros o rodillas al aire, y las iglesias grandes lo avisan en la puerta. Llevar un pañuelo es la solución práctica.",
+          ar: "لا يُسمح بالدخول بكتفين أو ركبتين مكشوفتين، والكنائس الكبرى تعلن ذلك على الباب. وحمل وشاح هو الحلّ العملي.",
+        },
+      },
+      {
+        name: {
+          zh: "什么时候喝咖啡",
+          hi: "कॉफ़ी का समय",
+          es: "Cuándo se toma café",
+          ar: "وقت القهوة",
+        },
+        desc: {
+          zh: "加奶的咖啡算早餐饮品，午饭后喝的是浓缩。站在吧台喝比坐下便宜。",
+          hi: "दूध वाली कॉफ़ी सुबह का पेय मानी जाती है; दोपहर के बाद एस्प्रेसो पिया जाता है। बार पर खड़े होकर पीना बैठने से सस्ता पड़ता है।",
+          es: "El café con leche es bebida de mañana; después de comer se toma espresso. De pie en la barra cuesta menos que sentado.",
+          ar: "القهوة بالحليب مشروب صباحي؛ وبعد الغداء يُشرب الإسبريسو. والشرب واقفًا عند البار أرخص من الجلوس.",
+        },
+      },
+      {
+        name: {
+          zh: "座位费",
+          hi: "मेज़ का शुल्क",
+          es: "El cubierto",
+          ar: "رسم الطاولة",
+        },
+        desc: {
+          zh: "账单上可能有一项 coperto，是座位费而不是小费。不必在上面再加。",
+          hi: "बिल में coperto नाम का मेज़-शुल्क आ सकता है; यह टिप नहीं है। इसके ऊपर कुछ और देने की ज़रूरत नहीं।",
+          es: "En la cuenta puede aparecer el coperto, un cargo por cubierto más que una propina. No hace falta añadir nada encima.",
+          ar: "قد يظهر في الفاتورة بند coperto، وهو رسم طاولة لا بقشيش. ولا يلزم إضافة شيء فوقه.",
+        },
+      },
+      {
+        name: {
+          zh: "上菜的顺序",
+          hi: "खाने का क्रम",
+          es: "El orden de la comida",
+          ar: "ترتيب الوجبة",
+        },
+        desc: {
+          zh: "意面不是主菜，而是主菜之前单独的一道，也不配面包一起吃。",
+          hi: "पास्ता मुख्य व्यंजन नहीं, उससे पहले का एक अलग चरण है, और इसे रोटी के साथ नहीं खाया जाता।",
+          es: "La pasta no es el plato principal sino una fase aparte antes de él, y no se come con pan al lado.",
+          ar: "المعكرونة ليست الطبق الرئيسي بل مرحلة منفصلة قبله، ولا تُؤكل مع الخبز.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "那不勒斯披萨", hi: "नेपल्स पिज़्ज़ा", es: "Pizza napolitana", ar: "بيتزا نابولي" },
@@ -810,6 +1101,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Mayo-junio y septiembre son lo más cómodo: días largos, unos 20°C, jardines abiertos. Noviembre es el mes más gris y la luz se va temprano. En diciembre aparecen los mercados navideños, la única razón de invierno por la que vale la pena pasar frío.",
       ar: "مايو-يونيو وسبتمبر أكثر الفترات راحة: أيام طويلة، وحرارة حول 20 درجة، وحدائق مفتوحة. ونوفمبر أكثر الشهور كآبة، إذ يذهب الضوء باكرًا. وفي ديسمبر تُقام أسواق الميلاد، وهي السبب الشتوي الوحيد الذي يستحقّ احتمال البرد.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "准时",
+          hi: "समय की पाबंदी",
+          es: "Puntualidad",
+          ar: "الالتزام بالوقت",
+        },
+        desc: {
+          zh: "约好几点就几点到，不管是约会还是邀请；迟到十分钟就需要解释。火车和公交也按同一套逻辑走。",
+          hi: "अपॉइंटमेंट हो या निमंत्रण, बताए गए समय पर पहुँचा जाता है; दस मिनट की देरी पर सफ़ाई देनी पड़ती है। ट्रेन और बस भी इसी तर्क पर चलती हैं।",
+          es: "Se llega a la hora dada, sea una cita o una invitación; diez minutos tarde piden explicación. Los trenes y los autobuses van con la misma lógica.",
+          ar: "تصل في الساعة المحدّدة، في موعد أو دعوة؛ وتأخّر عشر دقائق يستدعي اعتذارًا. والقطارات والحافلات تسير بالمنطق نفسه.",
+        },
+      },
+      {
+        name: {
+          zh: "星期日的安静",
+          hi: "रविवार की ख़ामोशी",
+          es: "El silencio del domingo",
+          ar: "هدوء الأحد",
+        },
+        desc: {
+          zh: "星期日超市和多数商店关门，公寓里打孔、洗衣和大声都不受欢迎。买东西要提前到星期六。",
+          hi: "रविवार को सुपरमार्केट और अधिकतर दुकानें बंद रहती हैं, और इमारत में ड्रिल, कपड़े धोना या तेज़ आवाज़ पसंद नहीं की जाती। ख़रीदारी शनिवार को कर लेनी होती है।",
+          es: "El domingo los supermercados y casi todas las tiendas cierran, y taladrar, lavar o hacer ruido en un bloque no se tolera. Se compra el sábado.",
+          ar: "يوم الأحد تُغلق المتاجر ومعظم المحال، ولا يُقبل الحفر أو الغسيل أو الصوت العالي في العمارة. فالتسوّق يكون السبت.",
+        },
+      },
+      {
+        name: {
+          zh: "红灯",
+          hi: "लाल बत्ती",
+          es: "El semáforo en rojo",
+          ar: "الإشارة الحمراء",
+        },
+        desc: {
+          zh: "行人红灯时不过马路，哪怕一辆车都没有；旁边有小孩的话还会被说。不踩自行车道同样重要。",
+          hi: "पैदल बत्ती लाल हो तो सड़क पार नहीं की जाती, चाहे कोई गाड़ी न हो; पास बच्चे हों तो टोक दिया जाता है। साइकिल लेन पर न चलना भी उतना ही ज़रूरी है।",
+          es: "No se cruza con el semáforo peatonal en rojo aunque no venga ningún coche, y te lo dirán si hay niños cerca. Mantenerse fuera del carril bici importa igual.",
+          ar: "لا تُعبَر الطريق والإشارة حمراء ولو لم تأتِ سيارة، وسيُنبّهك أحدهم إن كان حولك أطفال. والابتعاد عن مسار الدرّاجات لا يقلّ أهمية.",
+        },
+      },
+      {
+        name: {
+          zh: "现金",
+          hi: "नक़दी",
+          es: "Efectivo",
+          ar: "النقد",
+        },
+        desc: {
+          zh: "不少小店至今只收现金。身上带点钱，比到了柜台才发现卡不能用省事。",
+          hi: "अच्छी-ख़ासी संख्या में छोटी दुकानें आज भी सिर्फ़ नक़द लेती हैं। कुछ पैसे साथ रखना, काउंटर पर कार्ड न चलने से आसान है।",
+          es: "Bastantes sitios pequeños siguen aceptando solo efectivo. Llevar algo encima es más fácil que descubrir en la caja que la tarjeta no vale.",
+          ar: "ما زال عدد لا بأس به من المحال الصغيرة يقبل النقد فقط. وحمل بعض المال أيسر من اكتشاف رفض البطاقة عند الصندوق.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "面包的种类", hi: "रोटी की विविधता", es: "La variedad del pan", ar: "تنوّع الخبز" },
@@ -939,6 +1288,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Abril-mayo y septiembre-octubre son lo más estable. En julio y agosto el interior y el sur llegan a 40°C y las ciudades se vacían entre el mediodía y la tarde. La costa norte sigue fresca y lluviosa incluso en verano: el país tiene en realidad dos climas.",
       ar: "أبريل-مايو وسبتمبر-أكتوبر أكثر الفترات اتزانًا. وفي يوليو وأغسطس يبلغ الداخل والجنوب 40 درجة، وتفرغ المدن بين الظهيرة والمساء. أما الساحل الشمالي فيبقى باردًا ممطرًا حتى في الصيف؛ فللبلد في الحقيقة مناخان.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "吃饭的时间",
+          hi: "खाने का समय",
+          es: "Las horas de comer",
+          ar: "أوقات الطعام",
+        },
+        desc: {
+          zh: "午饭两点开始，晚饭九点半。八点想找开张的厨房，在游客街之外多半不成。",
+          hi: "दोपहर का खाना दो बजे और रात का साढ़े नौ बजे शुरू होता है। आठ बजे खुली रसोई ढूँढ़ना पर्यटक गलियों के बाहर शायद ही काम आता है।",
+          es: "La comida empieza a las dos y la cena a las nueve y media. Buscar una cocina abierta a las ocho rara vez funciona fuera de las calles turísticas.",
+          ar: "يبدأ الغداء عند الثانية والعشاء عند التاسعة والنصف. والبحث عن مطبخ مفتوح في الثامنة نادرًا ما ينجح خارج شوارع السيّاح.",
+        },
+      },
+      {
+        name: {
+          zh: "大教堂里的穿着",
+          hi: "कैथेड्रल में पहनावा",
+          es: "Vestir en una catedral",
+          ar: "اللباس في الكاتدرائية",
+        },
+        desc: {
+          zh: "肩膀或膝盖裸露进不去，南方再热这条也照旧。一条薄围巾就够。",
+          hi: "कंधे या घुटने खुले हों तो प्रवेश नहीं मिलता, और दक्षिण की गर्मी में भी यह नियम चलता है। एक पतला दुपट्टा काफ़ी है।",
+          es: "No se entra con hombros o rodillas al aire, y la regla aguanta también con el calor del sur. Basta un pañuelo fino.",
+          ar: "لا يُدخَل بكتفين أو ركبتين مكشوفتين، والقاعدة قائمة حتى في حرّ الجنوب. ويكفي وشاح رفيع.",
+        },
+      },
+      {
+        name: {
+          zh: "说话的音量",
+          hi: "आवाज़ की ऊँचाई",
+          es: "El volumen",
+          ar: "مستوى الصوت",
+        },
+        desc: {
+          zh: "酒吧里和街上说话声音大，这不算无礼。但夜深时在楼里的天井要安静。",
+          hi: "बार में और सड़क पर आवाज़ें ऊँची रहती हैं, और यह बदतमीज़ी नहीं है। लेकिन देर रात इमारत के आँगन में चुप्पी अपेक्षित है।",
+          es: "Las voces son altas en un bar y en la calle, y eso no es mala educación. En el patio de un edificio de madrugada, en cambio, se espera silencio.",
+          ar: "الأصوات مرتفعة في الحانة والشارع، وليس ذلك قلّة أدب. أما في فناء العمارة ليلًا فيُنتظر الهدوء.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "不是义务；把账单凑整或留两三欧元就够。咖啡和小吃留点零钱是习惯。",
+          hi: "अनिवार्य नहीं; बिल पूरा कर देना या दो-तीन यूरो छोड़ना काफ़ी है। कॉफ़ी और तापास के लिए छुट्टे छोड़ने का चलन है।",
+          es: "No es obligatoria: redondear la cuenta o dejar un par de euros la cubre. Para un café o unas tapas lo habitual son las monedas sueltas.",
+          ar: "ليس إلزاميًا: يكفي تقريب الفاتورة أو ترك يورو أو اثنين. والعادة ترك الفكّة للقهوة والتاباس.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "伊比利亚火腿", hi: "इबेरिको हैम", es: "Jamón ibérico", ar: "خامون إيبيريكو" },
@@ -1068,6 +1475,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Mayo y junio son el tramo más seco y el de días más largos, y los jardines abren entonces. Septiembre es la segunda ventana. De noviembre a febrero la luz se va a las cuatro y la lluvia es constante. El impermeable se queda en la mochila sea la estación que sea.",
       ar: "مايو ويونيو أجفّ فترات السنة وأطولها نهارًا، وفيهما تُفتح الحدائق. وسبتمبر النافذة الثانية. ومن نوفمبر إلى فبراير يذهب الضوء عند الرابعة ويستمرّ المطر. ويبقى المعطف الواقي في الحقيبة في أي فصل.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "排队",
+          hi: "क़तार",
+          es: "La cola",
+          ar: "الطابور",
+        },
+        desc: {
+          zh: "在站台、吧台、收银台，队伍是认真的，而且不用商量就排好。插队是最快制造摩擦的方式。",
+          hi: "स्टॉप, बार और काउंटर पर क़तार को गंभीरता से लिया जाता है और वह बिना कहे बन जाती है। आगे घुस जाना तनाव पैदा करने का सबसे तेज़ तरीक़ा है।",
+          es: "En la parada, en la barra o en la caja, la cola se toma en serio y se forma sin discusión. Colarse es la forma más rápida de crear fricción.",
+          ar: "في الموقف والبار والصندوق يُؤخذ الطابور بجدّية ويتشكّل دون نقاش. والتقدّم عليه أسرع وسيلة لإثارة التوتر.",
+        },
+      },
+      {
+        name: {
+          zh: "酒馆怎么运作",
+          hi: "पब कैसे चलता है",
+          es: "Cómo funciona un pub",
+          ar: "كيف تعمل الحانة",
+        },
+        desc: {
+          zh: "没人会到桌边服务；你到吧台点单并付钱。几个人一起时，轮流请一圈。",
+          hi: "कोई मेज़ पर सेवा देने नहीं आता; आप बार पर जाकर ऑर्डर करते और वहीं भुगतान करते हैं। समूह में लोग बारी-बारी सबके लिए ख़रीदते हैं।",
+          es: "Nadie viene a la mesa; se pide y se paga en la barra. En grupo, cada uno invita una ronda por turno.",
+          ar: "لا أحد يأتي إلى الطاولة؛ تطلب وتدفع عند البار. وفي المجموعة يشتري كل واحد جولة بدوره.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "坐下来吃饭约一成二五；在吧台买酒不给小费。账单上若有服务费，就不再另加。",
+          hi: "बैठकर खाने पर लगभग साढ़े बारह प्रतिशत; बार पर पेय के लिए कुछ नहीं। बिल में सेवा शुल्क हो तो ऊपर से कुछ नहीं जोड़ा जाता।",
+          es: "Alrededor de un doce y medio por ciento donde te sientas a comer; nada por una copa en la barra. Si la cuenta trae cargo por servicio, no se añade más.",
+          ar: "نحو اثني عشر ونصف بالمئة حيث تجلس للأكل؛ ولا شيء على مشروب عند البار. وإن كان في الفاتورة رسم خدمة فلا يُضاف غيره.",
+        },
+      },
+      {
+        name: {
+          zh: "着装规定",
+          hi: "पहनावे के नियम",
+          es: "Códigos de vestimenta",
+          ar: "قواعد اللباس",
+        },
+        desc: {
+          zh: "有些俱乐部、剧院和餐厅写明着装要求，运动鞋和短裤可能在门口被挡下。出发前先看一眼比较妥。",
+          hi: "कुछ क्लब, थिएटर और भोजनालय लिखित पहनावा-नियम रखते हैं, और स्नीकर या शॉर्ट्स दरवाज़े से लौटाए जा सकते हैं। जाने से पहले देख लेना बेहतर है।",
+          es: "Algunos clubes, teatros y comedores tienen código escrito, y las zapatillas o los pantalones cortos pueden quedarse en la puerta. Conviene mirarlo antes de ir.",
+          ar: "بعض النوادي والمسارح والمطاعم لها قواعد لباس مكتوبة، وقد يُردّ الحذاء الرياضي أو الشورت عند الباب. ويُستحسن التحقّق قبل الذهاب.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "周日烤肉", hi: "संडे रोस्ट", es: "El asado del domingo", ar: "شواء الأحد" },
@@ -1197,6 +1662,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Mayo y septiembre son lo mejor: días largos, relativamente poca lluvia y los mosquitos enanos aún sin salir o ya terminados. De finales de junio a agosto el midge puede hacer insoportables las tardes en las Highlands, aunque los sitios ventosos quedan libres. En agosto Edimburgo se llena de festivales y las camas se agotan pronto.",
       ar: "مايو وسبتمبر الأفضل: نهار طويل، ومطر أقلّ نسبيًا، والبعوض الصغير إمّا لم يخرج بعد أو انتهى موسمه. ومن أواخر يونيو إلى أغسطس قد يجعل هذا البعوض أمسيات المرتفعات لا تُحتمل، غير أن الأماكن المكشوفة للريح تبقى خالية منه. وفي أغسطس تمتلئ إدنبرة بالمهرجانات وتنفد أماكن الإقامة مبكرًا.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "苏格兰裙",
+          hi: "किल्ट",
+          es: "El kilt",
+          ar: "الكِلت",
+        },
+        desc: {
+          zh: "短裙是婚礼与典礼的正装，不是戏服。可以租来穿，但拿它开玩笑不受欢迎。",
+          hi: "किल्ट शादी और समारोह की औपचारिक पोशाक है, पोशाक-नाटक नहीं। इसे किराए पर लिया जा सकता है, पर मज़ाक़ बनाना पसंद नहीं किया जाता।",
+          es: "El kilt es traje formal de bodas y ceremonias, no un disfraz. Se puede alquilar, pero tomárselo a broma no sienta bien.",
+          ar: "الكِلت لباس رسمي للأعراس والمناسبات لا زيّ تنكّري. ويمكن استئجاره، لكن المزاح به غير مستحبّ.",
+        },
+      },
+      {
+        name: {
+          zh: "用哪个名字",
+          hi: "कौन-सा नाम",
+          es: "Qué nombre usar",
+          ar: "أيّ اسم",
+        },
+        desc: {
+          zh: "苏格兰不是英格兰；该说不列颠或苏格兰。这不是讲究，而是基本区分。",
+          hi: "स्कॉटलैंड इंग्लैंड नहीं है; ब्रिटेन या स्कॉटलैंड कहना सही है। यह नज़ाकत नहीं, बुनियादी फ़र्क़ है।",
+          es: "Escocia no es Inglaterra; lo correcto es Gran Bretaña o Escocia. No es una sutileza sino una distinción básica.",
+          ar: "إسكتلندا ليست إنجلترا؛ والصواب بريطانيا أو إسكتلندا. وهذا ليس تدقيقًا بل تمييز أساسي.",
+        },
+      },
+      {
+        name: {
+          zh: "轮流请客",
+          hi: "बारी-बारी ख़रीदना",
+          es: "Pagar rondas",
+          ar: "شراء الجولات",
+        },
+        desc: {
+          zh: "在酒馆里，一群人每人轮流请全桌。跳过自己那一轮会被注意到。",
+          hi: "पब में समूह का हर व्यक्ति बारी-बारी पूरी मेज़ के लिए ख़रीदता है। अपनी बारी छोड़ देना ध्यान में आ जाता है।",
+          es: "En un pub, cada uno del grupo invita a toda la mesa por turno. Saltarte tu ronda se nota.",
+          ar: "في الحانة يشتري كل فرد في المجموعة للمائدة كلها بدوره. وتخطّي دورك يُلاحَظ.",
+        },
+      },
+      {
+        name: {
+          zh: "漫游权",
+          hi: "घूमने का अधिकार",
+          es: "El derecho a transitar",
+          ar: "حقّ التجوال",
+        },
+        desc: {
+          zh: "法律允许进入开阔土地，但也附带责任：关好门、不靠近牲畜、把垃圾带走。",
+          hi: "क़ानून खुली ज़मीन में जाने की इजाज़त देता है पर ज़िम्मेदारी भी जोड़ता है: फाटक बंद किए जाते हैं, मवेशियों से दूरी रखी जाती है और कचरा साथ ले जाया जाता है।",
+          es: "La ley permite el acceso a terreno abierto pero impone responsabilidad: se cierran las cancelas, no se molesta al ganado y la basura se la lleva uno.",
+          ar: "يسمح القانون بدخول الأراضي المفتوحة لكنه يضع مسؤولية: تُغلَق البوابات، وتُترك الماشية وشأنها، وتُحمَل النفايات خارجًا.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "哈吉斯配芜菁与土豆", hi: "हैगिस, नीप्स और टैटीज़", es: "Haggis con nabo y patata", ar: "الهاغيس مع اللفت والبطاطس" },
@@ -1326,6 +1849,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Mayo y junio son el tramo más seco y con los días más largos; en junio aún hay luz a las diez de la noche. Septiembre es la segunda ventana. La lluvia de invierno es constante pero no dura, y la temperatura rara vez baja de cero. En la costa oeste el tiempo cambia varias veces al día.",
       ar: "مايو ويونيو أجفّ الفترات وأطولها نهارًا؛ وفي يونيو يبقى الضوء حتى العاشرة مساءً. وسبتمبر النافذة الثانية. ومطر الشتاء مستمرّ لكنه غير قاسٍ، ونادرًا ما تهبط الحرارة تحت الصفر. وعلى الساحل الغربي يتبدّل الطقس مرات في اليوم.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "轮流请客",
+          hi: "बारी-बारी ख़रीदना",
+          es: "Pagar rondas",
+          ar: "شراء الجولات",
+        },
+        desc: {
+          zh: "一群人里，酒是轮流为全桌买的；只给自己买然后坐下会显得奇怪。就算不喝，接下自己那一轮也算数。",
+          hi: "समूह में पेय बारी-बारी पूरी मेज़ के लिए ख़रीदे जाते हैं; सिर्फ़ अपने लिए लेकर बैठ जाना अटपटा लगता है। न पिएँ तब भी अपनी बारी लेना गिना जाता है।",
+          es: "En un grupo, las copas se compran por turno para toda la mesa; pedir la tuya y sentarte queda raro. Aunque no bebas, tu ronda cuenta.",
+          ar: "في المجموعة تُشترى المشروبات بالتناوب للمائدة كلها؛ وأن تأخذ لنفسك وتجلس يبدو غريبًا. وحتى إن لم تشرب فأخذ دورك يُحتسب.",
+        },
+      },
+      {
+        name: {
+          zh: "哪个国家",
+          hi: "कौन-सा देश",
+          es: "Qué país",
+          ar: "أيّ بلد",
+        },
+        desc: {
+          zh: "共和国和北爱尔兰是两回事，把一个当另一个会碰到一个需要小心的话题。拿不准就说这座岛。",
+          hi: "गणराज्य और उत्तरी आयरलैंड अलग हैं, और एक को दूसरा मान लेना एक संवेदनशील विषय छू जाता है। संदेह हो तो द्वीप कहना सुरक्षित है।",
+          es: "La República e Irlanda del Norte son distintas, y usar una por otra toca un asunto delicado. En la duda, decir la isla es lo seguro.",
+          ar: "الجمهورية وأيرلندا الشمالية مختلفتان، واستعمال إحداهما مكان الأخرى يمسّ موضوعًا حسّاسًا. وعند الشكّ قُل الجزيرة.",
+        },
+      },
+      {
+        name: {
+          zh: "搭话",
+          hi: "बातचीत",
+          es: "La conversación",
+          ar: "الحديث",
+        },
+        desc: {
+          zh: "跟陌生人搭话很平常；在队里或公车上被攀谈不算冒犯。只是预期会简短而轻松。",
+          hi: "अजनबी से बात छेड़ना आम है; क़तार में या बस में कोई बोल पड़े तो यह दख़ल नहीं। बस अपेक्षा रहती है कि बात छोटी और हल्की हो।",
+          es: "Entablar conversación con un desconocido es corriente; que te hablen en la cola o en el autobús no es una intromisión. Se espera que sea breve y ligera.",
+          ar: "بدء حديث مع غريب أمر عادي؛ ومخاطبتك في الطابور أو الحافلة ليست تطفّلًا. لكن يُتوقَّع أن يكون قصيرًا وخفيفًا.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅一成；吧台的酒不给。账单上有服务费就不再加。",
+          hi: "रेस्तराँ में दस प्रतिशत; बार पर पेय के लिए कुछ नहीं। बिल में सेवा शुल्क हो तो ऊपर से कुछ नहीं।",
+          es: "Un diez por ciento en un restaurante; nada por una copa en la barra. Si el servicio está en la cuenta, no se añade más.",
+          ar: "عشرة بالمئة في المطعم؛ ولا شيء لمشروب عند البار. وإن كانت الخدمة في الفاتورة فلا يُضاف شيء.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "爱尔兰炖肉", hi: "आयरिश स्ट्यू", es: "Estofado irlandés", ar: "يخنة أيرلندية" },
@@ -1455,6 +2036,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De junio a agosto para los fiordos: en junio empieza el sol de medianoche, se abren las carreteras y aún no hay el gentío de julio. La aurora va de finales de septiembre a marzo, en el norte y en noches despejadas. Abril-mayo y octubre-noviembre son temporada de paso, con la mayoría de las carreteras de montaña cerradas.",
       ar: "من يونيو إلى أغسطس للمضايق: في يونيو تبدأ شمس منتصف الليل وتُفتح الطرق ولم يأتِ زحام يوليو بعد. أما الشفق القطبي فمن أواخر سبتمبر إلى مارس، في الشمال وفي الليالي الصافية. وأبريل-مايو وأكتوبر-نوفمبر موسم انتقالي تُغلق فيه معظم طرق الجبال.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "距离",
+          hi: "दूरी",
+          es: "La distancia",
+          ar: "المسافة",
+        },
+        desc: {
+          zh: "公共交通上只要还有空座，就没人坐到你旁边，目光接触也很短。这不是冷淡，而是给空间的方式。",
+          hi: "सार्वजनिक परिवहन में जब तक कोई सीट ख़ाली है, कोई आपके बग़ल में नहीं बैठता और नज़रें भी ज़्यादा देर नहीं टिकतीं। यह रूखापन नहीं, जगह देने का तरीक़ा है।",
+          es: "En el transporte público nadie se sienta a tu lado mientras quede un asiento libre, y el contacto visual es breve. No es frialdad sino una forma de dar espacio.",
+          ar: "في النقل العام لا يجلس أحد بجوارك ما دام هناك مقعد فارغ، ويبقى تبادل النظرات قصيرًا. وليس هذا برودًا بل طريقة في منح المساحة.",
+        },
+      },
+      {
+        name: {
+          zh: "漫游权",
+          hi: "घूमने का अधिकार",
+          es: "El derecho a transitar",
+          ar: "حقّ التجوال",
+        },
+        desc: {
+          zh: "法律允许在开阔土地上行走与扎营；代价是带进去什么就带出来什么。留下垃圾是最严重的违背。",
+          hi: "क़ानून खुली ज़मीन पर चलने और डेरा डालने की इजाज़त देता है; बदले में जो भीतर ले गए वही बाहर लाना होता है। कचरा छोड़ना सबसे बड़ा उल्लंघन है।",
+          es: "La ley permite caminar y acampar en terreno abierto; a cambio, lo que entra contigo sale contigo. Dejar basura es la peor infracción.",
+          ar: "يسمح القانون بالمشي والتخييم في الأرض المفتوحة؛ وفي المقابل تُخرج ما أدخلته. وترك النفايات أسوأ خرق له.",
+        },
+      },
+      {
+        name: {
+          zh: "室内脱鞋",
+          hi: "घर में जूते",
+          es: "Zapatos dentro de casa",
+          ar: "الحذاء داخل البيت",
+        },
+        desc: {
+          zh: "进门就脱鞋，冬天一概如此。正式的邀请也照此办理。",
+          hi: "दरवाज़े पर जूते उतर जाते हैं, और सर्दियों में बिना किसी अपवाद के। औपचारिक निमंत्रणों पर भी यही नियम चलता है।",
+          es: "Los zapatos se quitan en la puerta, en invierno sin excepción. La regla vale también en invitaciones formales.",
+          ar: "تُخلع الأحذية عند الباب، وفي الشتاء بلا استثناء. والقاعدة سارية في الدعوات الرسمية أيضًا.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "不作预期，因为工资就是照这个定的。满意的话把账单凑整就够。",
+          hi: "अपेक्षित नहीं, क्योंकि वेतन उसी हिसाब से तय हैं। संतुष्ट हों तो बिल पूरा कर देना काफ़ी है।",
+          es: "No se espera, porque los sueldos están fijados en consecuencia. Si quedaste contento, redondear la cuenta basta.",
+          ar: "غير متوقَّع، لأن الأجور محدَّدة على هذا الأساس. وإن أعجبك المكان فتقريب الفاتورة يكفي.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "腌三文鱼", hi: "ग्रावलाक्स", es: "Gravlaks", ar: "غرافلاكس" },
@@ -1584,6 +2223,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Marzo-mayo y octubre-noviembre son lo más estable. En julio y agosto Marrakech y el desierto pueden alcanzar 45°C, mientras la costa atlántica se mantiene fresca y ventosa esos mismos días. En invierno el Atlas está nevado y las noches del desierto bajan a cero. Durante el Ramadán cambian los horarios y el ritmo de las comidas.",
       ar: "مارس-مايو وأكتوبر-نوفمبر أكثر الفترات اتزانًا. وفي يوليو وأغسطس قد تبلغ مراكش والصحراء 45 درجة، بينما يبقى الساحل الأطلسي باردًا عاصفًا في الأيام نفسها. وفي الشتاء يكسو الثلج الأطلس وتهبط ليالي الصحراء إلى الصفر. وفي رمضان تتغيّر ساعات العمل وإيقاع الطعام.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "进清真寺",
+          hi: "मस्जिद में प्रवेश",
+          es: "Entrar en una mezquita",
+          ar: "دخول المسجد",
+        },
+        desc: {
+          zh: "在用的清真寺一般不对非穆斯林开放，卡萨布兰卡那座大清真寺是明显的例外。能参观庭院或经学院的建筑另当别论。",
+          hi: "चालू मस्जिदें आम तौर पर ग़ैर-मुस्लिमों के लिए नहीं खुलतीं; कासाब्लांका की बड़ी मस्जिद स्पष्ट अपवाद है। जिन इमारतों का आँगन या मदरसा देखा जा सकता है, वे अलग मामला हैं।",
+          es: "Las mezquitas en uso no suelen abrirse a no musulmanes, con la gran mezquita de Casablanca como excepción clara. Los edificios cuyo patio o madraza se pueden visitar son otra cosa.",
+          ar: "المساجد العاملة لا تُفتح عادةً لغير المسلمين، ومسجد الدار البيضاء الكبير استثناء واضح. أما المباني التي يمكن زيارة صحنها أو مدرستها فأمر آخر.",
+        },
+      },
+      {
+        name: {
+          zh: "穿什么",
+          hi: "क्या पहनें",
+          es: "Qué ponerse",
+          ar: "ماذا ترتدي",
+        },
+        desc: {
+          zh: "遮住肩膀和膝盖会让每个地方都自在些，小城镇尤其如此。沿海度假地的要求要松一些。",
+          hi: "कंधे और घुटने ढके रखना हर जगह सहूलियत देता है, ख़ासकर छोटे शहरों में। तटीय रिसॉर्ट में अपेक्षा ढीली रहती है।",
+          es: "Llevar hombros y rodillas cubiertos hace todo más fácil, sobre todo en los pueblos. En los complejos de la costa la exigencia es menor.",
+          ar: "تغطية الكتفين والركبتين تجعل كل مكان أيسر، خصوصًا في البلدات الصغيرة. وفي منتجعات الساحل تكون التوقّعات أخفّ.",
+        },
+      },
+      {
+        name: {
+          zh: "右手",
+          hi: "दायाँ हाथ",
+          es: "La mano derecha",
+          ar: "اليد اليمنى",
+        },
+        desc: {
+          zh: "吃饭、递钱、打招呼都用右手。用左手从公用盘里取食不受欢迎。",
+          hi: "खाना, पैसे देना और अभिवादन दाएँ हाथ से होते हैं। साझा थाली से बाएँ हाथ से लेना पसंद नहीं किया जाता।",
+          es: "Comer, entregar dinero y saludar se hacen con la mano derecha. Tomar de un plato común con la izquierda no está bien visto.",
+          ar: "الأكل ومناولة المال والسلام تكون باليد اليمنى. والأخذ من الطبق المشترك باليسرى غير مستحبّ.",
+        },
+      },
+      {
+        name: {
+          zh: "拍照",
+          hi: "तस्वीरें",
+          es: "Fotografías",
+          ar: "التصوير",
+        },
+        desc: {
+          zh: "拍人之前要先问，尤其是劳作的人和小孩。拍市场摊位也一样。",
+          hi: "लोगों की, ख़ासकर काम करने वालों और बच्चों की, तस्वीर लेने से पहले पूछा जाता है। बाज़ार के ठेले पर भी यही लागू है।",
+          es: "Se pregunta antes de fotografiar a personas, sobre todo a quien trabaja y a los niños. Lo mismo vale para un puesto del mercado.",
+          ar: "يُستأذَن قبل تصوير الناس، ولا سيّما العاملين والأطفال. والأمر نفسه ينطبق على بسطة السوق.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "塔吉锅", hi: "ताजीन", es: "Tayín", ar: "الطاجين" },
@@ -1713,6 +2410,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De noviembre a febrero es la estación seca y la única ventana sensata. En diciembre y enero el polvo del harmatán venido del Sáhara enturbia el aire pero baja la temperatura. De abril a octubre llueve, y las carreteras del sur lo sufren mientras el norte se mantiene más seco. Diciembre es además el mes en que vuelve la diáspora, así que las ciudades están llenas y animadas.",
       ar: "من نوفمبر إلى فبراير موسم الجفاف، وهو النافذة المعقولة الوحيدة. وفي ديسمبر ويناير يُعكّر غبار الهرمتان الآتي من الصحراء الهواء لكنه يخفض الحرارة. ومن أبريل إلى أكتوبر تهطل الأمطار، فتتعثّر طرق الجنوب بينما يبقى الشمال أجفّ. وديسمبر أيضًا شهر عودة المغتربين، فتزدحم المدن وتنبض.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "打招呼要花的时间",
+          hi: "अभिवादन में लगने वाला समय",
+          es: "El tiempo del saludo",
+          ar: "وقت التحية",
+        },
+        desc: {
+          zh: "进入正题前先问候对方，直接提要求会显得无礼。跟年长的人打招呼还要更久一些。",
+          hi: "मुद्दे पर आने से पहले हाल पूछा जाता है, और सीधे माँग पर आना रूखा लगता है। बुज़ुर्ग से अभिवादन और भी लंबा चलता है।",
+          es: "Se pregunta por la persona antes de ir al grano, y pasar directo a la petición suena grosero. Con alguien mayor el saludo dura aún más.",
+          ar: "يُسأل عن حال الشخص قبل الدخول في الموضوع، والانتقال مباشرة إلى الطلب يبدو فظًّا. ومع من هو أكبر سنًّا تطول التحية أكثر.",
+        },
+      },
+      {
+        name: {
+          zh: "对年长者的尊重",
+          hi: "बड़ों के प्रति आदर",
+          es: "Deferencia a los mayores",
+          ar: "توقير الأكبر سنًّا",
+        },
+        desc: {
+          zh: "称呼年长的人用 aunty 或 uncle，而不是直呼其名。约鲁巴的习俗里，问候时还要微微躬身或屈膝。",
+          hi: "बड़ों को नाम से नहीं, aunty या uncle कहकर पुकारा जाता है। योरूबा रिवाज़ में अभिवादन के साथ हल्का झुकना या घुटना मोड़ना भी होता है।",
+          es: "A las personas mayores se las llama aunty o uncle y no por su nombre. En la costumbre yoruba, el saludo va con una leve inclinación o una rodilla doblada.",
+          ar: "يُنادى الأكبر سنًّا بـ aunty أو uncle لا باسمه. وفي عرف اليوروبا تصاحب التحية انحناءة خفيفة أو ثني ركبة.",
+        },
+      },
+      {
+        name: {
+          zh: "为场合穿衣",
+          hi: "मौक़े के लिए पहनावा",
+          es: "Vestirse para la ocasión",
+          ar: "اللباس للمناسبة",
+        },
+        desc: {
+          zh: "婚礼和庆典上盛装是预期之内，穿得随便反而可能被当作对主人的轻慢。有时还会请宾客用同一块布做衣服。",
+          hi: "शादी या जश्न में सज-धजकर आना अपेक्षित है, और सादा रह जाना मेज़बान की उपेक्षा लग सकता है। कभी-कभी मेहमानों से एक ही कपड़े से पोशाक सिलवाने को कहा जाता है।",
+          es: "En una boda o una celebración se espera que vayas arreglado, y ir sencillo puede leerse como un desaire al anfitrión. A veces se pide a los invitados que se hagan un traje con la misma tela.",
+          ar: "في العرس أو الاحتفال يُتوقَّع التأنّق، وقد يُقرأ البساطة استخفافًا بالمضيف. وأحيانًا يُطلب من الضيوف تفصيل ثياب من القماش نفسه.",
+        },
+      },
+      {
+        name: {
+          zh: "拍照",
+          hi: "तस्वीरें",
+          es: "Fotografías",
+          ar: "التصوير",
+        },
+        desc: {
+          zh: "机场、桥梁、军事与政府建筑禁止拍摄。拍人之前也要先问。",
+          hi: "हवाई अड्डे, पुल, सैन्य और सरकारी इमारतों की तस्वीरें मना हैं। किसी व्यक्ति की तस्वीर लेने से पहले भी पूछा जाता है।",
+          es: "Está prohibido fotografiar aeropuertos, puentes y edificios militares o de gobierno. También se pregunta antes de fotografiar a alguien.",
+          ar: "يُمنع تصوير المطارات والجسور والمباني العسكرية والحكومية. ويُستأذَن كذلك قبل تصوير أي شخص.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "乔洛夫饭", hi: "जोलोफ़ चावल", es: "Arroz jollof", ar: "أرز الجولوف" },
@@ -1842,6 +2597,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Hemisferio sur, así que las estaciones se invierten. El país es grande y en realidad lleva dos calendarios: el verano del Cabo va de noviembre a marzo, mientras que para safari es mejor la estación seca de mayo a septiembre, porque el matorral se aclara y los animales se juntan en el agua. Septiembre-octubre atrapa las dos cosas, y es cuando abren las flores silvestres del Cabo Occidental. Diciembre es la temporada de vacaciones local, con precios y gentío en su punto más alto.",
       ar: "نصف الكرة الجنوبي، فتنقلب الفصول. والبلد واسع ويسير فعليًا على تقويمين: صيف الكاب من نوفمبر إلى مارس، أما للسفاري فموسم الجفاف من مايو إلى سبتمبر أفضل، لأن الأدغال تخفّ وتتجمّع الحيوانات عند الماء. وسبتمبر-أكتوبر يلتقط الاثنين معًا، وفيه تتفتّح أزهار الكاب الغربية البرّية. وديسمبر موسم العطلات المحلّي، وفيه تبلغ الأسعار والزحام ذروتها.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "问任何事之前先说早上好或你好；直接提问会落得不好。官方语言有十一种，英语到处都通。",
+          hi: "कुछ भी पूछने से पहले गुड मॉर्निंग या हलो कहा जाता है; सीधे सवाल पर आना अच्छा नहीं लगता। ग्यारह राजभाषाएँ हैं और अंग्रेज़ी हर जगह चलती है।",
+          es: "Se dice buenos días u hola antes de preguntar nada; ir directo a la pregunta cae mal. Hay once lenguas oficiales y el inglés funciona en todas partes.",
+          ar: "يُقال صباح الخير أو مرحبًا قبل أي سؤال؛ والانتقال مباشرة إلى السؤال يقع موقعًا سيّئًا. وهناك إحدى عشرة لغة رسمية، والإنجليزية تعمل في كل مكان.",
+        },
+      },
+      {
+        name: {
+          zh: "被请去 braai",
+          hi: "ब्राई का न्योता",
+          es: "Una invitación a un braai",
+          ar: "دعوة إلى براي",
+        },
+        desc: {
+          zh: "被叫去 braai 是正经的邀请，带上酒或肉是惯例。时间有弹性，不去可没有。",
+          hi: "ब्राई में बुलाया जाना असली निमंत्रण है, और पेय या मांस ले जाना रिवाज़ है। समय लचीला है, न पहुँचना नहीं।",
+          es: "Que te inviten a un braai es una invitación de verdad, y llevar bebida o carne es la costumbre. La hora es flexible; no aparecer no lo es.",
+          ar: "الدعوة إلى براي دعوة حقيقية، والعادة أن تحمل شرابًا أو لحمًا. والساعة مرنة، أما التخلّف فلا.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅一成到一成五，加油站和停车场帮忙的人给点零钱。很多地方这些活就是靠小费的。",
+          hi: "रेस्तराँ में दस से पंद्रह प्रतिशत, और पेट्रोल पंप या पार्किंग में मदद करने वाले को छुट्टे। कई जगह यह काम बख़्शीश पर ही चलता है।",
+          es: "Entre un diez y un quince por ciento en el restaurante, y monedas para quien ayuda en la gasolinera o el aparcamiento. En muchos sitios ese trabajo vive de la propina.",
+          ar: "من عشرة إلى خمسة عشر بالمئة في المطعم، وفكّة لمن يساعدك في محطة الوقود أو الموقف. وفي أماكن كثيرة يقوم هذا العمل على البقشيش.",
+        },
+      },
+      {
+        name: {
+          zh: "谈起过去",
+          hi: "अतीत की बात",
+          es: "Hablar del pasado",
+          ar: "الحديث عن الماضي",
+        },
+        desc: {
+          zh: "种族隔离与种族问题是日常生活的一部分，但不是轻松的谈资。发问没问题，下判断就不是了。",
+          hi: "रंगभेद और नस्ल के सवाल रोज़मर्रा का हिस्सा हैं, पर हल्की बातचीत के विषय नहीं। पूछना ठीक है; फ़ैसला सुनाना नहीं।",
+          es: "El apartheid y las cuestiones de raza forman parte de la vida diaria pero no son conversación ligera. Preguntar está bien; dictaminar no.",
+          ar: "الفصل العنصري ومسائل العرق جزء من الحياة اليومية لكنها ليست حديثًا خفيفًا. السؤال مقبول، أما إصدار الأحكام فلا.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "braai 柴火烤肉", hi: "ब्राई", es: "Braai", ar: "البراي" },
@@ -1971,6 +2784,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De noviembre a abril es la estación seca. El Día de Muertos cae a finales de octubre y principios de noviembre, con panteones y plazas abiertos toda la noche, lo que hace de noviembre el mejor mes por clima y por calendario. De mayo a octubre llueve, y la costa del Caribe tiene ventana de huracanes de agosto a octubre. El interior está por encima de los dos mil metros, así que las noches son frescas incluso en verano; solo la costa es calurosa todo el tiempo.",
       ar: "من نوفمبر إلى أبريل موسم الجفاف. ويقع يوم الموتى في أواخر أكتوبر وأوائل نوفمبر، حيث تبقى المقابر والساحات مفتوحة طوال الليل، ما يجعل نوفمبر الأفضل مناخًا وتقويمًا. ومن مايو إلى أكتوبر تهطل الأمطار، ولساحل الكاريبي نافذة أعاصير من أغسطس إلى أكتوبر. والداخل فوق ألفي متر، فتبقى أمسياته باردة حتى في الصيف؛ والساحل وحده حارّ على الدوام.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "见面和告辞都要和每个人单独打招呼，对着一群人挥一下手是不够的。和女性之间、熟人之间，贴面一下很平常。",
+          hi: "मिलते और विदा लेते समय हर व्यक्ति से अलग-अलग अभिवादन होता है; समूह को एक बार हाथ हिला देना कम पड़ता है। महिलाओं के साथ और परिचितों के बीच गाल पर एक चुंबन आम है।",
+          es: "Se saluda y se despide a cada persona por separado; un solo gesto al grupo se queda corto. Un beso en la mejilla es normal con mujeres y entre conocidos.",
+          ar: "يُسلَّم ويُودَّع كلُّ شخص على حدة؛ وتلويحة واحدة للمجموعة لا تكفي. وقبلة واحدة على الخدّ أمر عادي مع النساء وبين المعارف.",
+        },
+      },
+      {
+        name: {
+          zh: "亡灵节",
+          hi: "मृतकों का दिन",
+          es: "Día de Muertos",
+          ar: "يوم الموتى",
+        },
+        desc: {
+          zh: "这是纪念的日子而不是哀悼，但同样私密。在墓园里拍家属或祭坛之前要先问。",
+          hi: "यह शोक नहीं, स्मरण का दिन है, फिर भी निजी है। क़ब्रिस्तान में परिवारों या वेदियों की तस्वीर लेने से पहले पूछा जाता है।",
+          es: "Es un día de recuerdo más que de duelo, pero igual de íntimo. En el panteón se pregunta antes de fotografiar a las familias o los altares.",
+          ar: "يوم ذكرى لا حداد، لكنه خاصّ على أي حال. وفي المقبرة يُستأذَن قبل تصوير العائلات أو المذابح.",
+        },
+      },
+      {
+        name: {
+          zh: "有弹性的时间",
+          hi: "लचीला समय",
+          es: "El tiempo elástico",
+          ar: "الوقت المرن",
+        },
+        desc: {
+          zh: "社交邀约说的时间是大概，晚半小时到很正常。同样的弹性不适用于工作约会。",
+          hi: "सामाजिक निमंत्रण में बताया गया समय अनुमानित होता है, और आधा घंटा देर से पहुँचना सामान्य है। कारोबारी भेंट पर यही छूट लागू नहीं होती।",
+          es: "En una invitación social la hora es aproximada y llegar media hora después es normal. Esa flexibilidad no vale para una cita de trabajo.",
+          ar: "في الدعوة الاجتماعية تكون الساعة تقريبية، والوصول بعد نصف ساعة عادي. ولا تنطبق هذه المرونة على موعد العمل.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅一成到一成五，给装袋的人和看车的人一点零钱。身上要带现金。",
+          hi: "रेस्तराँ में दस से पंद्रह प्रतिशत, और सामान बाँधने या गाड़ी देखने वाले को छुट्टे। नक़द साथ रखना पड़ता है।",
+          es: "Entre un diez y un quince por ciento en el restaurante, y monedas para quien empaca la compra o cuida el coche. Hay que llevar efectivo.",
+          ar: "من عشرة إلى خمسة عشر بالمئة في المطعم، وفكّة لمن يعبّئ مشترياتك أو يحرس سيارتك. ويلزم حمل النقد.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "牧人塔可", hi: "ताको आल पास्तोर", es: "Taco al pastor", ar: "تاكو آل باستور" },
@@ -2100,6 +2971,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Abril-mayo y octubre-noviembre. En abril el cerezo avanza hacia el norte de semana en semana; en octubre el cielo está en su punto más limpio del año y la montaña cambia de color. Finales de junio y julio son el monzón, y agosto es húmedo a 33°C. El invierno es seco pero duro, hasta diez bajo cero en el norte.",
       ar: "أبريل-مايو وأكتوبر-نوفمبر. في أبريل يتقدّم أزهار الكرز شمالًا أسبوعًا بأسبوع؛ وفي أكتوبر تكون السماء أصفى ما تكون في السنة وتتبدّل ألوان الجبال. وأواخر يونيو ويوليو موسم الأمطار، وأغسطس رطب عند 33 درجة. والشتاء جافّ لكنه قاسٍ، ويبلغ عشر درجات تحت الصفر في الشمال.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "用双手",
+          hi: "दोनों हाथों से",
+          es: "Con las dos manos",
+          ar: "بكلتا اليدين",
+        },
+        desc: {
+          zh: "钱、卡、礼物和酒都用双手递与接；单手会显得随便。对年长的人更是如此。",
+          hi: "पैसा, कार्ड, उपहार और पेय दोनों हाथों से दिए और लिए जाते हैं; एक हाथ लापरवाह लगता है। बुज़ुर्ग के साथ यह और ज़्यादा मायने रखता है।",
+          es: "El dinero, las tarjetas, los regalos y las bebidas se dan y se reciben con las dos manos; con una sola parece descuidado. Con alguien mayor importa más.",
+          ar: "يُعطى المال والبطاقات والهدايا والمشروبات ويُؤخذ بكلتا اليدين؛ واليد الواحدة تبدو إهمالًا. ومع من هو أكبر سنًّا يزداد الأمر أهمية.",
+        },
+      },
+      {
+        name: {
+          zh: "斟酒与喝酒",
+          hi: "डालना और पीना",
+          es: "Servir y beber",
+          ar: "الصبّ والشرب",
+        },
+        desc: {
+          zh: "自己的杯子不自己倒，而是倒给对方。和长辈同席喝酒时，头要略微转开。",
+          hi: "अपना गिलास ख़ुद नहीं भरते, सामने वाले का भरते हैं। बुज़ुर्ग के पास बैठकर पीते समय सिर थोड़ा बग़ल कर लिया जाता है।",
+          es: "No te llenas tu propio vaso sino el del otro. Al beber junto a alguien mayor, se gira un poco la cabeza.",
+          ar: "لا تملأ كأسك بل كأس الآخر. وعند الشرب بجوار من هو أكبر سنًّا تُدار الرأس قليلًا جانبًا.",
+        },
+      },
+      {
+        name: {
+          zh: "鞋",
+          hi: "जूते",
+          es: "Los zapatos",
+          ar: "الأحذية",
+        },
+        desc: {
+          zh: "进家门、传统韩屋和席地而坐的餐厅都要脱鞋。地面抬高的地方就是那条线。",
+          hi: "घर, पारंपरिक हानोक और ज़मीन पर बैठने वाले भोजनालयों में जूते उतर जाते हैं। जहाँ फ़र्श ऊँचा होता है, वही सीमा है।",
+          es: "Los zapatos se quitan en una casa, en un hanok tradicional y en los restaurantes donde se come en el suelo. Donde el suelo se eleva, esa es la línea.",
+          ar: "تُخلع الأحذية في البيت والهانوك التقليدي والمطاعم التي يُجلَس فيها على الأرض. وحيث ترتفع الأرضية يكون الحدّ.",
+        },
+      },
+      {
+        name: {
+          zh: "年龄与称呼",
+          hi: "उम्र और संबोधन",
+          es: "La edad y el trato",
+          ar: "العمر والمخاطبة",
+        },
+        desc: {
+          zh: "年龄决定称呼方式，所以初见时问年龄不是闲扯。称呼多用头衔而不是名字。",
+          hi: "उम्र संबोधन का रूप तय करती है, इसीलिए पहली भेंट में उम्र पूछना बेकार की जिज्ञासा नहीं। लोगों को नाम से नहीं, पदवी से पुकारा जाता है।",
+          es: "La edad fija la forma de tratamiento, y por eso se pregunta al conocerse y no es mera curiosidad. A la gente se la llama por el título antes que por el nombre.",
+          ar: "العمر يحدّد صيغة المخاطبة، ولذلك يُسأل عنه عند التعارف وليس فضولًا. ويُنادى الناس بألقابهم لا بأسمائهم.",
+        },
+      },
+    ],
     food: [
       {
         name: { zh: "泡菜", hi: "किमची", es: "Kimchi", ar: "الكيمتشي" },
@@ -2230,6 +3159,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Abril-mayo y septiembre-octubre son lo más estable. En julio y agosto la costa trae a la vez 35°C y la multitud, mientras que Anatolia central es calor seco esos mismos días. El invierno es duro en el este y Capadocia parece otro lugar bajo la nieve. Estambul funciona cualquier mes, aunque de noviembre a marzo es lluvioso y ventoso.",
       ar: "أبريل-مايو وسبتمبر-أكتوبر أكثر الفترات اتزانًا. وفي يوليو وأغسطس يجلب الساحل 35 درجة والزحام معًا، بينما يكون وسط الأناضول حارًّا جافًّا في الأيام نفسها. والشتاء قاسٍ في الشرق، وتبدو كابادوكيا مكانًا آخر تحت الثلج. وإسطنبول تصلح في أي شهر، غير أن ما بين نوفمبر ومارس ممطر وعاصف.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "清真寺里的穿着",
+          hi: "मस्जिद में पहनावा",
+          es: "Vestir en una mezquita",
+          ar: "اللباس في المسجد",
+        },
+        desc: {
+          zh: "进门脱鞋，肩膀和膝盖要遮住，女性包头。门口免费提供头巾与围裙，不必自带。",
+          hi: "दरवाज़े पर जूते उतरते हैं, कंधे और घुटने ढके रहते हैं और महिलाएँ सिर ढकती हैं। प्रवेश पर दुपट्टा और लपेटने वाला घाघरा मुफ़्त मिलता है, इसलिए साथ लाना ज़रूरी नहीं।",
+          es: "Los zapatos se quitan en la puerta, hombros y rodillas van cubiertos y las mujeres se cubren el pelo. En la entrada prestan pañuelo y falda gratis, así que no hace falta llevarlos.",
+          ar: "تُخلع الأحذية عند الباب، ويبقى الكتفان والركبتان مغطّيين، وتغطّي النساء شعورهنّ. ويُقدَّم الحجاب والتنورة مجانًا عند المدخل، فلا حاجة لإحضارهما.",
+        },
+      },
+      {
+        name: {
+          zh: "请你喝茶",
+          hi: "चाय की पेशकश",
+          es: "El té que te ofrecen",
+          ar: "دعوة الشاي",
+        },
+        desc: {
+          zh: "店里或家里端上来的茶是待客，不是生意。接下来是礼貌的做法；道过谢后放着不喝也不算失礼。",
+          hi: "दुकान या घर में आई चाय मेहमाननवाज़ी है, सौदा नहीं। इसे स्वीकार करना शिष्ट माना जाता है, और शुक्रिया कहकर गिलास छोड़ देना भी ठीक है।",
+          es: "El té en una tienda o en una casa es hospitalidad, no una venta. Aceptarlo es lo cortés, y dejar el vaso sin tocar después de dar las gracias también está bien.",
+          ar: "الشاي في المحل أو البيت ضيافة لا بيع. وقبوله هو المجاملة، وترك الكأس دون شرب بعد الشكر لا بأس به أيضًا.",
+        },
+      },
+      {
+        name: {
+          zh: "室内脱鞋",
+          hi: "घर में जूते",
+          es: "Zapatos dentro de casa",
+          ar: "الحذاء داخل البيت",
+        },
+        desc: {
+          zh: "进屋不穿鞋，门口备着拖鞋。这件事不等主人开口就自己做。",
+          hi: "घर के भीतर जूते नहीं पहने जाते; दरवाज़े पर चप्पलें रखी रहती हैं। यह बिना कहे ख़ुद किया जाता है।",
+          es: "No se entra con zapatos en una casa; en la puerta esperan unas zapatillas. Esto se hace sin que nadie lo pida.",
+          ar: "لا يُدخَل البيت بالحذاء؛ وتنتظر الشباشب عند الباب. ويُفعل هذا دون أن يُطلَب.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅留账单的一成现金，放在桌上而不是加在卡上。出租车和咖啡凑个整就够。",
+          hi: "रेस्तराँ में बिल का दस प्रतिशत नक़द, मेज़ पर छोड़ा जाता है, कार्ड में जोड़ा नहीं जाता। टैक्सी और कॉफ़ी के लिए रक़म पूरी कर देना काफ़ी है।",
+          es: "En un restaurante, un diez por ciento en efectivo dejado en la mesa y no añadido a la tarjeta. Para un taxi o un café basta con redondear.",
+          ar: "في المطعم عشرة بالمئة نقدًا تُترك على الطاولة لا تُضاف إلى البطاقة. ويكفي تقريب المبلغ في سيارة الأجرة والقهوة.",
+        },
+      },
+    ],
   },
   france: {
     whenNote: {
@@ -2238,6 +3225,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Mayo-junio y septiembre. En agosto los parisinos vacían la ciudad: la mayoría de los comercios pequeños cierran mientras la costa va al revés, abarrotada. Septiembre trae la vendimia, el aire sigue templado y las colas de los museos se acortan. En diciembre aparecen los mercados navideños en el este; por lo demás el invierno es gris y de días cortos.",
       ar: "مايو-يونيو وسبتمبر. في أغسطس يُفرغ الباريسيون مدينتهم: تُغلق معظم المحال الصغيرة بينما يفعل الساحل العكس فيمتلئ. وفي سبتمبر يبدأ قطاف العنب، ويبقى الجوّ معتدلًا وتقصر طوابير المتاحف. وفي ديسمبر تُقام أسواق الميلاد في الشرق؛ وما عدا ذلك فالشتاء رمادي قصير النهار.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "先问好",
+          hi: "पहले अभिवादन",
+          es: "Saluda antes de hablar",
+          ar: "السلام أولًا",
+        },
+        desc: {
+          zh: "进店、进面包房、进电梯先说 bonjour，再开口问事。省掉这一句，比问题本身更失礼。",
+          hi: "दुकान, बेकरी या लिफ़्ट में घुसते ही पहले bonjour कहा जाता है, फिर बात की जाती है। इसे छोड़ देना उस सवाल से ज़्यादा रूखा लगता है जो आप पूछने वाले थे।",
+          es: "En una tienda, una panadería o un ascensor se dice bonjour primero y se pregunta después. Saltárselo suena más brusco que la pregunta misma.",
+          ar: "في المحل والمخبز والمصعد يُقال bonjour أولًا ثم يُسأل. وتجاوزها يبدو أفظّ من السؤال نفسه.",
+        },
+      },
+      {
+        name: {
+          zh: "教堂里的穿着",
+          hi: "चर्च में पहनावा",
+          es: "Vestir en una iglesia",
+          ar: "اللباس في الكنيسة",
+        },
+        desc: {
+          zh: "仍在举行礼拜的教堂里，肩膀与膝盖要遮住，帽子要摘下。就算是游客多的教堂，弥撒时间也要安静。",
+          hi: "जिन गिरजाघरों में आज भी उपासना होती है, वहाँ कंधे और घुटने ढके रहते हैं और टोपी उतारी जाती है। पर्यटक वाले गिरजाघरों में भी प्रार्थना के समय चुप्पी अपेक्षित है।",
+          es: "En las iglesias que siguen en uso, hombros y rodillas van cubiertos y el sombrero se quita. Incluso en las más turísticas se espera silencio durante la misa.",
+          ar: "في الكنائس التي ما زالت تُقام فيها الصلوات يبقى الكتفان والركبتان مغطّيين وتُخلع القبّعة. وحتى في المزدحمة بالسيّاح يُنتظر الصمت أثناء القدّاس.",
+        },
+      },
+      {
+        name: {
+          zh: "餐桌上",
+          hi: "मेज़ पर",
+          es: "En la mesa",
+          ar: "على المائدة",
+        },
+        desc: {
+          zh: "手放在桌面上，而不是放在腿上。面包放桌上而不是碟子里，随餐一起吃。",
+          hi: "हाथ मेज़ पर रहते हैं, गोद में नहीं। रोटी प्लेट पर नहीं, मेज़ पर रखी जाती है और खाने के साथ खाई जाती है।",
+          es: "Las manos van sobre la mesa, no en el regazo. El pan se deja en la mesa y no en un plato, y se come con la comida.",
+          ar: "تبقى اليدان فوق المائدة لا في الحِجر. ويُوضع الخبز على المائدة لا في الطبق، ويُؤكل مع الطعام.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "服务费依法已含在账单里，不必另给。若觉得满意，凑个两三欧元是惯常的表示。",
+          hi: "क़ानूनन सेवा शुल्क बिल में शामिल है, इसलिए अलग से कुछ देना ज़रूरी नहीं। संतुष्ट हों तो दो-तीन यूरो छोड़ना आम तरीक़ा है।",
+          es: "El servicio va incluido por ley, así que no hace falta nada extra. Si quedaste contento, un par de euros es el gesto habitual.",
+          ar: "الخدمة مشمولة بالقانون، فلا يلزم شيء إضافي. وإن أعجبك المكان فتَرْك يورو أو اثنين هو المعتاد.",
+        },
+      },
+    ],
   },
   japan: {
     whenNote: {
@@ -2246,6 +3291,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Finales de marzo y abril para los cerezos, noviembre para el arce rojo. Ambos son lo más bonito y lo más concurrido; noviembre está algo más tranquilo y el cielo más limpio. Junio es la lluvia tsuyu, agosto es húmedo a 35°C y septiembre trae riesgo de tifón. Durante la Golden Week de finales de abril y principios de mayo, el transporte interno y el alojamiento se llenan.",
       ar: "أواخر مارس وأبريل لأزهار الكرز، ونوفمبر للقيقب الأحمر. وكلاهما الأجمل والأكثر ازدحامًا؛ ونوفمبر أهدأ قليلًا وسماؤه أصفى. ويونيو موسم أمطار التسويو، وأغسطس رطب عند 35 درجة، وسبتمبر يحمل احتمال الأعاصير. وفي الأسبوع الذهبي بين أواخر أبريل وأوائل مايو يمتلئ النقل الداخلي وأماكن الإقامة.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "鞋",
+          hi: "जूते",
+          es: "Los zapatos",
+          ar: "الأحذية",
+        },
+        desc: {
+          zh: "进家门、传统旅馆、寺院的木地板和一些餐厅都要脱鞋。穿没有破洞的袜子会让这一天省心。",
+          hi: "घर, पारंपरिक सराय, मंदिर के लकड़ी के फ़र्श और कुछ भोजनालयों में जूते उतर जाते हैं। बिना छेद वाले मोज़े दिन आसान कर देते हैं।",
+          es: "Los zapatos se quitan en una casa, una posada tradicional, el suelo de madera de un templo y algunos restaurantes. Unos calcetines sin agujeros facilitan el día.",
+          ar: "تُخلع الأحذية في البيت والنزل التقليدي وأرضية المعبد الخشبية وبعض المطاعم. والجوارب السليمة تجعل اليوم أيسر.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "不给小费，留下的钱通常会被追上来还给你。好的服务被认为已经含在价钱里。",
+          hi: "बख़्शीश नहीं दी जाती, और छोड़ा हुआ पैसा अक्सर पीछे आकर लौटा दिया जाता है। अच्छी सेवा को क़ीमत का हिस्सा माना जाता है।",
+          es: "No se dan propinas, y el dinero que dejas suele devolvértelo alguien que te alcanza. El buen servicio se considera parte del precio.",
+          ar: "لا يُعطى بقشيش، والمال المتروك يُلحَق بك ويُعاد إليك غالبًا. والخدمة الجيدة تُعدّ جزءًا من السعر.",
+        },
+      },
+      {
+        name: {
+          zh: "筷子",
+          hi: "चॉपस्टिक",
+          es: "Los palillos",
+          ar: "عيدان الطعام",
+        },
+        desc: {
+          zh: "筷子不插在米饭上，也不用筷子对筷子传菜；两者都属于丧葬仪式。不用时横放在碟子边上。",
+          hi: "चॉपस्टिक चावल में खड़ी नहीं गाड़ी जातीं और खाना चॉपस्टिक से चॉपस्टिक को नहीं दिया जाता; दोनों अंतिम-संस्कार की रस्मों से जुड़े हैं। न इस्तेमाल में हों तो थाली के किनारे पर रखी जाती हैं।",
+          es: "Los palillos no se clavan de pie en el arroz ni se pasa comida de palillo a palillo; ambas cosas pertenecen a los ritos funerarios. En reposo se dejan cruzados en el borde del plato.",
+          ar: "لا تُغرَز العيدان في الأرز ولا يُناوَل الطعام من عود إلى عود؛ وكلاهما من طقوس الجنازة. وعند عدم الاستعمال تُوضَع على حافة الطبق.",
+        },
+      },
+      {
+        name: {
+          zh: "安静",
+          hi: "ख़ामोशी",
+          es: "El silencio",
+          ar: "الهدوء",
+        },
+        desc: {
+          zh: "在火车和地铁上不打电话，说话声音放低。边走边吃也基本不做。",
+          hi: "ट्रेन और मेट्रो में फ़ोन पर बात नहीं की जाती और आवाज़ धीमी रखी जाती है। चलते-चलते खाना भी प्रायः नहीं किया जाता।",
+          es: "No se habla por teléfono en el tren ni en el metro, y las voces se mantienen bajas. Comer caminando tampoco suele hacerse.",
+          ar: "لا يُتحدَّث في الهاتف داخل القطار أو المترو، وتبقى الأصوات منخفضة. والأكل أثناء المشي نادر أيضًا.",
+        },
+      },
+    ],
   },
   china: {
     whenNote: {
@@ -2254,6 +3357,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Abril-mayo y septiembre-octubre. En la fiesta nacional del 1 al 7 de octubre los trenes y los sitios conocidos se llenan en todo el país, así que conviene evitar esa semana; lo mismo con la Fiesta de la Primavera en enero o febrero. El país es continental: el invierno baja a veinte bajo cero en el norte mientras los veranos del sur son húmedos a 35°C.",
       ar: "أبريل-مايو وسبتمبر-أكتوبر. وفي العطلة الوطنية من 1 إلى 7 أكتوبر تمتلئ القطارات والمواقع المشهورة في عموم البلاد، فتجنّب ذلك الأسبوع؛ والأمر نفسه في عيد الربيع في يناير أو فبراير. والبلد قارّي: ينزل الشتاء إلى عشرين تحت الصفر في الشمال، بينما صيف الجنوب رطب عند 35 درجة.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "付款",
+          hi: "भुगतान",
+          es: "Pagar",
+          ar: "الدفع",
+        },
+        desc: {
+          zh: "日常支付几乎都走手机应用；现金收，但找零可能成问题。出发前先把付款方式弄清楚。",
+          hi: "रोज़मर्रा का लगभग सारा भुगतान फ़ोन ऐप से होता है; नक़द लिया तो जाता है पर खुले पैसे मुश्किल हो सकते हैं। जाने से पहले भुगतान का तरीक़ा तय कर लें।",
+          es: "Casi todo el pago diario va por aplicación de móvil; el efectivo se acepta, pero el cambio puede ser un problema. Resuelve cómo vas a pagar antes de ir.",
+          ar: "يمرّ معظم الدفع اليومي عبر تطبيق الهاتف؛ والنقد مقبول لكن الفكّة قد تكون مشكلة. فاحسم طريقة الدفع قبل السفر.",
+        },
+      },
+      {
+        name: {
+          zh: "筷子",
+          hi: "चॉपस्टिक",
+          es: "Los palillos",
+          ar: "عيدان الطعام",
+        },
+        desc: {
+          zh: "筷子不插在米饭上，因为那会让人想到给亡者的供奉。公用菜上若备了公筷，就用公筷。",
+          hi: "चॉपस्टिक चावल में खड़ी नहीं गाड़ी जातीं, क्योंकि यह मृतकों को चढ़ावे की याद दिलाता है। साझा व्यंजनों के लिए अलग चॉपस्टिक रखी हों तो वही इस्तेमाल होती हैं।",
+          es: "Los palillos no se clavan de pie en el arroz, porque recuerda a una ofrenda a los muertos. Donde hay palillos de servir, se usan esos para los platos comunes.",
+          ar: "لا تُغرَز العيدان في الأرز لأن ذلك يذكّر بقربان للموتى. وحيث تُوضَع عيدان للتقديم تُستعمل هي للأطباق المشتركة.",
+        },
+      },
+      {
+        name: {
+          zh: "双手递名片",
+          hi: "दोनों हाथों से कार्ड",
+          es: "Tarjetas con ambas manos",
+          ar: "البطاقة بكلتا اليدين",
+        },
+        desc: {
+          zh: "名片或文件要用双手递上，接过来要看一眼而不是直接装进口袋。在工作场合这是看得见的礼数。",
+          hi: "विज़िटिंग कार्ड या दस्तावेज़ दोनों हाथों से दिया जाता है, और लेकर तुरंत जेब में रखने के बजाय पढ़ा जाता है। कामकाजी जीवन में यह ध्यान दी जाने वाली शिष्टता है।",
+          es: "Una tarjeta o un documento se entrega con las dos manos, y se lee en lugar de guardarlo al instante. En el trabajo es una cortesía que se nota.",
+          ar: "تُسلَّم البطاقة أو الوثيقة بكلتا اليدين، وتُقرأ بدل وضعها في الجيب فورًا. وفي بيئة العمل مجاملة ملحوظة.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "一般不作预期，有些地方还会退回来。旅游酒店和导游是例外。",
+          hi: "आम तौर पर अपेक्षित नहीं और कुछ जगह लौटा भी दी जाती है। पर्यटक होटल और गाइड इसका अपवाद हैं।",
+          es: "En general no se espera, y en algunos sitios te la devuelven. Los hoteles turísticos y los guías son la excepción.",
+          ar: "غير متوقَّع عمومًا، وفي بعض الأماكن يُعاد إليك. وفنادق السيّاح والمرشدون استثناء.",
+        },
+      },
+    ],
   },
   india: {
     whenNote: {
@@ -2262,6 +3423,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De noviembre a febrero es lo más cómodo en el norte y en las llanuras. Entre abril y junio el calor previo al monzón puede llegar a 45°C, y de junio a septiembre llueve el monzón. El sur y Kerala van con otro calendario monzónico, donde de octubre a marzo es más seguro. En Diwali, a finales de octubre o en noviembre, las ciudades se iluminan pero el transporte se llena.",
       ar: "من نوفمبر إلى فبراير الأيسر في الشمال والسهول. وبين أبريل ويونيو قد يبلغ حرّ ما قبل الموسم 45 درجة، ومن يونيو إلى سبتمبر تهطل الأمطار الموسمية. أما الجنوب وكيرالا فلهما تقويم موسمي آخر، وفيهما أكتوبر إلى مارس أكثر أمانًا. وفي ديوالي أواخر أكتوبر أو في نوفمبر تتلألأ المدن لكن يمتلئ النقل.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "寺庙里的穿着",
+          hi: "मंदिर में पहनावा",
+          es: "Vestir en un templo",
+          ar: "اللباس في المعبد",
+        },
+        desc: {
+          zh: "进门脱鞋，肩膀和膝盖要遮住；有些寺庙还要求把皮制品留在外面。锡克教谒师所里人人都要包头。",
+          hi: "प्रवेश पर जूते उतरते हैं और कंधे तथा घुटने ढके रहते हैं; कुछ मंदिर चमड़े की चीज़ें बाहर रखने को भी कहते हैं। सिख गुरुद्वारों में हर कोई सिर ढकता है।",
+          es: "Los zapatos se quitan en la entrada y hombros y rodillas van cubiertos; algunos templos piden además dejar el cuero fuera. En un gurdwara sij todo el mundo se cubre la cabeza.",
+          ar: "تُخلع الأحذية عند المدخل ويبقى الكتفان والركبتان مغطّيين؛ وبعض المعابد تطلب ترك الجلد في الخارج. وفي الغوردوارا السيخي يغطّي الجميع رؤوسهم.",
+        },
+      },
+      {
+        name: {
+          zh: "右手",
+          hi: "दायाँ हाथ",
+          es: "La mano derecha",
+          ar: "اليد اليمنى",
+        },
+        desc: {
+          zh: "吃饭、递钱和传递东西都用右手。左手被视为留给清洁的。",
+          hi: "खाना, पैसे देना और कोई चीज़ बढ़ाना दाएँ हाथ से होता है। बायाँ हाथ सफ़ाई के लिए माना जाता है।",
+          es: "Comer, dar dinero y pasar cualquier cosa se hace con la mano derecha. La izquierda se considera reservada al aseo.",
+          ar: "الأكل ومناولة المال وتمرير أي شيء تكون باليد اليمنى. وتُعدّ اليسرى مخصَّصة للنظافة.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "双掌合十说 namaste 在任何场合都管用，也不需要肢体接触。对女性，除非对方先伸手，否则不主动握手。",
+          hi: "हथेलियाँ जोड़कर नमस्ते कहना हर स्थिति में काम आता है और इसमें छूना नहीं पड़ता। महिला से हाथ तब तक नहीं मिलाया जाता जब तक वह ख़ुद हाथ न बढ़ाए।",
+          es: "Juntar las palmas y decir namaste sirve en cualquier situación y no requiere contacto. A una mujer no se le ofrece la mano salvo que la extienda ella primero.",
+          ar: "ضمّ الكفّين وقول ناماستي يصلح في أي موقف ولا يحتاج ملامسة. ولا تُمدّ اليد لامرأة ما لم تمدّها هي أولًا.",
+        },
+      },
+      {
+        name: {
+          zh: "摇头的动作",
+          hi: "सिर हिलाने का इशारा",
+          es: "El gesto de la cabeza",
+          ar: "حركة الرأس",
+        },
+        desc: {
+          zh: "头左右轻摆不是否定；多半表示明白了或可以。要拒绝的话，需要更明确的表达。",
+          hi: "सिर का दाएँ-बाएँ झुकना ना नहीं है; अक्सर इसका अर्थ समझ गया या ठीक है होता है। मना करने के लिए कुछ साफ़ कहना पड़ता है।",
+          es: "Inclinar la cabeza de lado a lado no es un no; suele significar entendido o está bien. Para una negativa hace falta algo más claro.",
+          ar: "إمالة الرأس يمنة ويسرة ليست رفضًا؛ بل تعني غالبًا فهمتُ أو لا بأس. أما الرفض فيحتاج شيئًا أوضح.",
+        },
+      },
+    ],
   },
   brazil: {
     whenNote: {
@@ -2270,6 +3489,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Hemisferio sur, estaciones invertidas, y un país del tamaño de un continente. En Río y el sur el verano va de diciembre a marzo: caluroso, húmedo y el más concurrido, con el carnaval en febrero o marzo. Abril-mayo y septiembre-octubre son más estables. En la Amazonia llueve todo el año, con junio a noviembre relativamente seco. La costa nordeste es cálida casi cualquier mes.",
       ar: "نصف الكرة الجنوبي، فتنقلب الفصول، والبلد بحجم قارّة. في ريو والجنوب يمتدّ الصيف من ديسمبر إلى مارس: حارّ ورطب وأكثر ازدحامًا، ويقع الكرنفال في فبراير أو مارس. وأبريل-مايو وسبتمبر-أكتوبر أكثر اتزانًا. وفي الأمازون يمطر طوال العام، ويونيو إلى نوفمبر أجفّ نسبيًا. أما الساحل الشمالي الشرقي فدافئ في كل شهر تقريبًا.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "亲近",
+          hi: "नज़दीकी",
+          es: "La cercanía",
+          ar: "القرب",
+        },
+        desc: {
+          zh: "说话时站得近，碰触和拥抱都很自然。往后退一步可能被读成在拉开距离。",
+          hi: "बात करते समय लोग पास खड़े होते हैं, और छूना या गले लगना सामान्य है। पीछे हट जाना दूरी बनाने जैसा पढ़ा जा सकता है।",
+          es: "Al hablar la gente se acerca, y tocar y abrazar es corriente. Dar un paso atrás puede leerse como poner distancia.",
+          ar: "يقف الناس قريبين أثناء الحديث، واللمس والعناق أمر عادي. والتراجع خطوة قد يُقرأ وضعًا للمسافة.",
+        },
+      },
+      {
+        name: {
+          zh: "一个手势",
+          hi: "एक इशारा",
+          es: "Un gesto",
+          ar: "إشارة باليد",
+        },
+        desc: {
+          zh: "拇指与食指围成的圈在这里是粗话；表示同意用竖大拇指。",
+          hi: "अँगूठे और तर्जनी से बना गोल यहाँ अश्लील है; हाँ कहने के लिए अँगूठा ऊपर किया जाता है।",
+          es: "El círculo que forman pulgar e índice es una obscenidad aquí; para decir que sí se usa el pulgar hacia arriba.",
+          ar: "الحلقة التي يصنعها الإبهام والسبّابة فاحشة هنا؛ وللموافقة يُرفع الإبهام.",
+        },
+      },
+      {
+        name: {
+          zh: "沙滩装",
+          hi: "समुद्र-तट का पहनावा",
+          es: "La ropa de playa",
+          ar: "لباس الشاطئ",
+        },
+        desc: {
+          zh: "泳装留在沙滩和海滨路上；进店或进餐厅要加件衣服。在里约也一样。",
+          hi: "तैराकी के कपड़े समुद्र-तट और तटीय सड़क तक ही रहते हैं; दुकान या रेस्तराँ में घुसते समय ऊपर कुछ पहना जाता है। यह रियो में भी लागू है।",
+          es: "El bañador se queda en la playa y el paseo marítimo; para entrar en una tienda o un restaurante te pones algo encima. Eso vale también en Río.",
+          ar: "ملابس السباحة تبقى على الشاطئ والكورنيش؛ ولدخول محل أو مطعم تُلبَس فوقها قطعة. وهذا سارٍ حتى في ريو.",
+        },
+      },
+      {
+        name: {
+          zh: "账单",
+          hi: "बिल",
+          es: "La cuenta",
+          ar: "الفاتورة",
+        },
+        desc: {
+          zh: "账单通常已加一成服务费，而且预期是要付的。上面不必再加。",
+          hi: "बिल में आम तौर पर दस प्रतिशत सेवा शुल्क जुड़ा होता है और उसे चुकाना अपेक्षित है। ऊपर से कुछ और देने की ज़रूरत नहीं।",
+          es: "Suele añadirse un diez por ciento de servicio y se espera que se pague. No hace falta nada más encima.",
+          ar: "يُضاف عادةً عشرة بالمئة رسم خدمة ويُتوقَّع دفعه. ولا يلزم شيء فوقه.",
+        },
+      },
+    ],
   },
   "united-states": {
     whenNote: {
@@ -2278,6 +3555,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "El país es un continente en sí mismo; no hay una sola respuesta. Para el noreste y el medio oeste, mayo-junio y septiembre-octubre, con el color del otoño en octubre. El suroeste y el desierto son viaje de invierno y llegan a 45°C en verano. Florida y la costa del Golfo tienen temporada de huracanes de junio a noviembre. En las fiestas de principios de julio y finales de noviembre, todo está caro y lleno.",
       ar: "البلد قارّة بذاته؛ فلا جواب واحد. للشمال الشرقي والغرب الأوسط: مايو-يونيو وسبتمبر-أكتوبر، وألوان الخريف في أكتوبر. أما الجنوب الغربي والصحراء فسفر شتوي، ويبلغان 45 درجة في الصيف. ولفلوريدا وساحل الخليج موسم أعاصير من يونيو إلى نوفمبر. وفي عطلات أوائل يوليو وأواخر نوفمبر يصير كل مكان غاليًا وممتلئًا.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅百分之十八到二十被视为义务，因为那是员工收入的一部分。酒吧、出租车、理发和酒店员工同理。",
+          hi: "रेस्तराँ में अठारह से बीस प्रतिशत अनिवार्य माना जाता है, क्योंकि यह कर्मचारी की आय का हिस्सा है। बार, टैक्सी, नाई और होटल स्टाफ़ पर भी यही लागू है।",
+          es: "En un restaurante, entre un dieciocho y un veinte por ciento se da por obligatorio, porque forma parte del ingreso del trabajador. Lo mismo en bares, taxis, peluquerías y personal de hotel.",
+          ar: "في المطعم يُعدّ ما بين ثمانية عشر وعشرين بالمئة إلزاميًا، لأنه جزء من دخل العامل. والأمر نفسه في الحانات وسيارات الأجرة والحلاقين وعاملي الفنادق.",
+        },
+      },
+      {
+        name: {
+          zh: "标签上的价格",
+          hi: "लेबल पर लिखी क़ीमत",
+          es: "El precio de la etiqueta",
+          ar: "السعر على البطاقة",
+        },
+        desc: {
+          zh: "货架上的价格不含销售税，结账时才加上，税率各州不同。再加上小费，总数可能让人意外。",
+          hi: "रैक की क़ीमत में बिक्री कर शामिल नहीं होता; वह काउंटर पर जुड़ता है और दर राज्य-दर-राज्य बदलती है। ऊपर से बख़्शीश मिलाकर कुल रक़म चौंका सकती है।",
+          es: "El impuesto no está en el precio de la estantería; se suma en la caja y el tipo cambia de un estado a otro. Con la propina encima, el total puede sorprender.",
+          ar: "الضريبة ليست في سعر الرفّ؛ تُضاف عند الصندوق وتختلف نسبتها من ولاية إلى أخرى. ومع البقشيش قد يفاجئك المجموع.",
+        },
+      },
+      {
+        name: {
+          zh: "闲聊",
+          hi: "हल्की बातचीत",
+          es: "La charla breve",
+          ar: "الحديث العابر",
+        },
+        desc: {
+          zh: "收银员或旁边的人搭话很平常，这不是在要求亲近。简短回一句就够。",
+          hi: "कैशियर या बग़ल में बैठा व्यक्ति बात छेड़ दे तो यह सामान्य है और नज़दीकी की माँग नहीं। छोटा-सा जवाब काफ़ी है।",
+          es: "Que el cajero o quien tienes al lado te hable es corriente y no es una petición de cercanía. Basta una respuesta breve.",
+          ar: "أن يبدأ أمين الصندوق أو جارك في الحديث أمر عادي وليس طلبًا للقرب. ويكفي ردّ قصير.",
+        },
+      },
+      {
+        name: {
+          zh: "规则因州而异",
+          hi: "नियम राज्य के अनुसार",
+          es: "Las normas cambian por estado",
+          ar: "القواعد تختلف بالولاية",
+        },
+        desc: {
+          zh: "卖酒的时间、吸烟和限速各州不同，这里允许的到下一州未必。过了州界就别想当然。",
+          hi: "शराब बिक्री का समय, धूम्रपान और गति सीमा राज्य-दर-राज्य बदलते हैं, और एक जगह जो चलता है वह अगली जगह नहीं। सीमा पार करते ही अनुमान न लगाएँ।",
+          es: "Los horarios del alcohol, el tabaco y los límites de velocidad cambian de un estado a otro, y lo permitido en uno no lo está en el siguiente. Al cruzar la línea, no des nada por hecho.",
+          ar: "تختلف ساعات بيع الكحول والتدخين وحدود السرعة من ولاية إلى أخرى، وما يُسمح به هنا قد لا يُسمح به هناك. وعند عبور الحدّ لا تفترض شيئًا.",
+        },
+      },
+    ],
   },
   canada: {
     whenNote: {
@@ -2286,6 +3621,64 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De junio a septiembre es cuando el país está abierto; en septiembre se acaban los mosquitos, empieza el color y se dispersa el gentío. De finales de octubre a abril hay muchas carreteras de montaña y parques cerrados. De enero a marzo va bien para el deporte de invierno y las auroras, pero hay que venir preparado para veinte bajo cero. Marzo-abril y noviembre son el intermedio: ni nieve ni verde.",
       ar: "من يونيو إلى سبتمبر تكون البلاد مفتوحة؛ وفي سبتمبر ينتهي البعوض ويبدأ اللون وتتفرّق الحشود. ومن أواخر أكتوبر إلى أبريل تُغلق طرق جبلية ومنتزهات كثيرة. ويناسب يناير-مارس الرياضات الشتوية والشفق القطبي، لكن يلزم الاستعداد لعشرين تحت الصفر. ومارس-أبريل ونوفمبر هي الفترة البينية: لا ثلج ولا خُضرة.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "魁北克的语言",
+          hi: "क्यूबेक में भाषा",
+          es: "El idioma en Quebec",
+          ar: "اللغة في كيبيك",
+        },
+        desc: {
+          zh: "在蒙特利尔一带，先说 bonjour 会改变整段对话，对方通常随后转成英语。默认用英语开口可能显得冷。",
+          hi: "मॉन्ट्रियल और आसपास बातचीत bonjour से शुरू करना फ़र्क़ डालता है, और सामने वाला आम तौर पर अंग्रेज़ी पर आ जाता है। सीधे अंग्रेज़ी से शुरू करना रूखा लग सकता है।",
+          es: "En Montreal y alrededores, abrir con bonjour cambia el intercambio, y el otro suele pasar al inglés. Empezar en inglés por defecto puede sonar frío.",
+          ar: "في مونتريال وما حولها يغيّر افتتاح الحديث بـ bonjour مجراه، وغالبًا ينتقل محدّثك إلى الإنجليزية. والبدء بالإنجليزية تلقائيًا قد يبدو باردًا.",
+        },
+      },
+      {
+        name: {
+          zh: "原住民",
+          hi: "मूलवासी जन",
+          es: "Los pueblos indígenas",
+          ar: "الشعوب الأصلية",
+        },
+        desc: {
+          zh: "用的说法是 First Nations、Inuit 与 Métis，旧的词不再使用。许多活动开场会说明这片土地属于谁。",
+          hi: "प्रयुक्त शब्द हैं First Nations, Inuit और Métis; पुराने शब्द नहीं चलते। कई आयोजन यह बताकर शुरू होते हैं कि यह भूमि किसकी है।",
+          es: "Los términos usados son First Nations, Inuit y Métis; las palabras antiguas no. Muchos actos empiezan nombrando de quién es la tierra.",
+          ar: "المصطلحات المستعملة هي First Nations وInuit وMétis؛ أما الكلمات القديمة فلا. وتبدأ فعاليات كثيرة بذكر لمن تعود هذه الأرض.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅一成五到两成，付款屏幕会自己给出选项。税同样不含在货架价里。",
+          hi: "रेस्तराँ में पंद्रह से बीस प्रतिशत, और भुगतान स्क्रीन ख़ुद विकल्प सुझा देती है। कर भी रैक की क़ीमत में शामिल नहीं होता।",
+          es: "Entre un quince y un veinte por ciento en el restaurante, y la pantalla de pago ya propone las opciones. El impuesto tampoco está en el precio de la estantería.",
+          ar: "من خمسة عشر إلى عشرين بالمئة في المطعم، وشاشة الدفع تقترح الخيارات. والضريبة كذلك ليست في سعر الرفّ.",
+        },
+      },
+      {
+        name: {
+          zh: "为寒冷穿衣",
+          hi: "ठंड के लिए पहनावा",
+          es: "Vestirse para el frío",
+          ar: "اللباس للبرد",
+        },
+        desc: {
+          zh: "零下二十度时，衣服是安全而不是喜好：多层、挡风外壳和包住脚的靴子。没当回事的话，当地人会提醒你。",
+          hi: "शून्य से बीस नीचे कपड़े पसंद नहीं, सुरक्षा हैं: परतें, हवा रोकने वाला बाहरी कोट और बंद बूट। गंभीरता से न लें तो लोग टोक देंगे।",
+          es: "A veinte bajo cero la ropa es seguridad y no preferencia: capas, una capa exterior cortaviento y botas cerradas. Si no te lo tomas en serio, te lo dirán.",
+          ar: "عند عشرين تحت الصفر يكون اللباس أمانًا لا تفضيلًا: طبقات، وقشرة تصدّ الريح، وحذاء مغلق. وإن لم تأخذ الأمر بجدّية سينبّهك الناس.",
+        },
+      },
+    ],
   },
   australia: {
     whenNote: {
@@ -2294,5 +3687,63 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Hemisferio sur. En el sur, alrededor de Sídney y Melbourne, la primavera de septiembre a noviembre y el otoño de marzo a mayo son lo más estable. El norte es tropical: de noviembre a abril es la estación húmeda, y de mayo a octubre está seco y se puede recorrer. Es decir, norte y sur van con calendarios casi opuestos. Diciembre y enero son las vacaciones locales, y el interior pasa de 40°C.",
       ar: "نصف الكرة الجنوبي. في الجنوب، حول سيدني وملبورن، الربيع من سبتمبر إلى نوفمبر والخريف من مارس إلى مايو أكثر الفترات اتزانًا. أما الشمال فمداري: من نوفمبر إلى أبريل موسم المطر والرطوبة، ومن مايو إلى أكتوبر جافّ وصالح للتنقّل. أي أن الشمال والجنوب يسيران على تقويمين متعاكسين تقريبًا. وديسمبر ويناير عطلات محلية، ويتجاوز الداخل 40 درجة.",
     },
+    etiquette: [
+      {
+        name: {
+          zh: "太阳",
+          hi: "धूप",
+          es: "El sol",
+          ar: "الشمس",
+        },
+        desc: {
+          zh: "夏天的紫外线强到危险，防晒、帽子和阴凉都被当真。阴天一样会晒伤。",
+          hi: "गर्मियों में पराबैंगनी स्तर ख़तरनाक होता है, इसलिए सनस्क्रीन, टोपी और छाया को गंभीरता से लिया जाता है। बादल वाले दिन भी त्वचा जलती है।",
+          es: "El nivel ultravioleta es peligroso en verano, así que la crema, el sombrero y la sombra se toman en serio. También te quemas con nubes.",
+          ar: "مستوى الأشعة فوق البنفسجية خطر في الصيف، لذا تُؤخذ الواقية والقبّعة والظلّ بجدّية. وتحترق البشرة في يوم غائم أيضًا.",
+        },
+      },
+      {
+        name: {
+          zh: "平等的语气",
+          hi: "बराबरी का लहजा",
+          es: "Un tono llano",
+          ar: "نبرة متساوية",
+        },
+        desc: {
+          zh: "上出租车坐前排、称呼用名字而不是头衔，都很平常。居高临下说话会很快拉开距离。",
+          hi: "टैक्सी में आगे बैठना और उपाधि के बजाय नाम से पुकारना आम है। ऊपर से बोलना तेज़ी से दूरी बना देता है।",
+          es: "Sentarse delante en un taxi y usar el nombre de pila en vez del título es corriente. Hablar por encima crea distancia rápido.",
+          ar: "الجلوس في المقعد الأمامي في سيارة الأجرة ومناداة الناس بأسمائهم بدل الألقاب أمر عادي. والتحدّث بفوقية يصنع مسافة بسرعة.",
+        },
+      },
+      {
+        name: {
+          zh: "原住民圣地",
+          hi: "आदिवासी स्थल",
+          es: "Lugares aborígenes",
+          ar: "مواقع السكان الأصليين",
+        },
+        desc: {
+          zh: "有些岩层和地区被视为圣地，可能禁止攀爬或拍照。牌子上写的就是规矩本身。",
+          hi: "कुछ चट्टानें और इलाक़े पवित्र माने जाते हैं, और वहाँ चढ़ना या तस्वीर लेना मना हो सकता है। बोर्ड पर लिखा ही नियम है।",
+          es: "Algunas formaciones rocosas y zonas se consideran sagradas, y escalar o fotografiar puede estar prohibido. Los carteles son la norma misma.",
+          ar: "بعض التكوينات الصخرية والمناطق تُعدّ مقدّسة، وقد يُمنع التسلّق أو التصوير. واللافتات هي القاعدة نفسها.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "不作预期，工资就是按这个定的。满意的话凑整或给一成就够。",
+          hi: "अपेक्षित नहीं, क्योंकि वेतन उसी हिसाब से तय हैं। संतुष्ट हों तो रक़म पूरी कर देना या दस प्रतिशत काफ़ी है।",
+          es: "No se espera, ya que los sueldos están fijados en consecuencia. Redondear o un diez por ciento basta si quedaste contento.",
+          ar: "غير متوقَّع، فالأجور محدَّدة على هذا الأساس. ويكفي التقريب أو عشرة بالمئة إن أعجبك المكان.",
+        },
+      },
+    ],
   },
 };

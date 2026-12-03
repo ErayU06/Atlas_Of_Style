@@ -160,6 +160,14 @@ export const ui = {
     es: 'Qué hacer y qué comer al llegar',
     ar: 'ماذا تفعل وماذا تأكل عند الوصول',
   },
+  etiquetteTitle: {
+    tr: 'Kültür ve görgü',
+    en: 'Culture and etiquette',
+    zh: '文化与礼节',
+    hi: 'संस्कृति और शिष्टाचार',
+    es: 'Cultura y protocolo',
+    ar: 'الثقافة وآداب التعامل',
+  },
   travelKickerSeason: {
     tr: 'Mevsim ve zamanlama',
     en: 'Season and timing',

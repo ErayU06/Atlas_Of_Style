@@ -39,6 +39,15 @@ export interface CountryTravel {
    */
   food?: TravelEntry[];
   doThere?: TravelEntry[];
+  /**
+   * Kültür ve görgü notları: gidilince işe yarayan davranış kuralları.
+   * Ağırlık giyim tarafında — ibadet yerlerinde örtünme, ev âdeti, tören
+   * kıyafeti — çünkü uygulamanın asıl konusu o. Her ülkede yazılı.
+   *
+   * Yazarken: durum anlatılır, insan tarif edilmez. "Şurada şu beklenir"
+   * denir, "bu ülkenin insanı şöyledir" denmez.
+   */
+  etiquette?: TravelEntry[];
 }
 
 const I = "ideal" as const;
@@ -53,6 +62,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mayıs ortasıyla Haziran ortası ve Eylül'den Ekim başına kadar olan aralık en dengeli dönem. Eylül'de deniz hâlâ sıcak, kalabalık dağılmış, ışık yumuşamış olur. Temmuz ve Ağustos'ta sıcağın yanına meltemi rüzgârı ekleniyor; rüzgâr sert estiğinde feribot seferleri iptal edilebiliyor. Kasım'dan Mart'a adalarda pek çok yer kapalı.",
       en: "Mid-May to mid-June, and September into early October, are the steadiest windows. In September the sea is still warm, the crowds have thinned and the light has softened. July and August add the meltemi wind to the heat; when it blows hard, ferries can be cancelled. From November to March much of the islands is shut.",
     },
+    etiquette: [
+      {
+        name: { tr: "Manastır kıyafeti", en: "Dress at a monastery" },
+        desc: {
+          tr: "Omuz ve diz kapalı olmadan girilmiyor; kadınlardan pantolon yerine etek isteniyor ve girişte ödünç veriliyor. Kural manastırlarda kiliselerden daha sıkı.",
+          en: "You are not let in with shoulders or knees bare, and women are asked for a skirt rather than trousers, lent at the gate. The rule is stricter at monasteries than at churches.",
+        },
+      },
+      {
+        name: { tr: "Avuç içi", en: "The open palm" },
+        desc: {
+          tr: "Beş parmağı açıp avucu birine doğru uzatmak hakaret sayılıyor. El sallarken avuç içini kendine çevirmek daha güvenli.",
+          en: "Holding an open palm with the fingers spread towards someone is an insult. Waving with the palm turned towards yourself is safer.",
+        },
+      },
+      {
+        name: { tr: "Sofrada paylaşım", en: "Sharing at the table" },
+        desc: {
+          tr: "Yemekler ortaya gelir ve herkes aynı tabaklardan alır; kendi porsiyonunu sipariş etmek beklenmiyor. Hesap da çoğu zaman bölünmeden ödeniyor.",
+          en: "Dishes arrive in the middle and everyone eats from the same plates; ordering your own portion is not the expectation. The bill is often paid whole rather than split.",
+        },
+      },
+      {
+        name: { tr: "Siesta saati", en: "The afternoon pause" },
+        desc: {
+          tr: "Öğleden sonra üç ile beş arası küçük dükkânlar kapalı olabiliyor ve bu saatte telefon açılmıyor. Programı buna göre kurmak gerekiyor.",
+          en: "Between three and five in the afternoon small shops may be shut and calls are not made. It is worth planning around it.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Horiatiki", en: "Horiatiki" },
@@ -156,6 +195,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Haziran ile Eylül-Ekim arası en rahat dönem; Mayıs'ta yeşil hâlâ taze, kalabalık oluşmamış, hava 20-25 derece. Haziran ortasında Lizbon'da sokak kutlamaları var, ızgara sardalya mevsimi de o zaman. Nazaré'nin dev dalgaları ise tam tersi: Ekim'den Mart'a kadar.",
       en: "April to June and September to October are the easiest stretches; in May the green is still fresh, the crowds have not formed and it sits at 20-25°C. Mid-June brings street celebrations to Lisbon, and that is also grilled-sardine season. The big waves at Nazaré run the other way round, from October to March.",
     },
+    etiquette: [
+      {
+        name: { tr: "Masaya gelen tabaklar", en: "What arrives at the table" },
+        desc: {
+          tr: "Sipariş etmeden gelen ekmek, zeytin ve peynir ücretli; dokunmazsan hesaba yazılmıyor. İstemiyorsan geri göndermek normal.",
+          en: "Bread, olives and cheese arrive unordered and are charged for; untouched, they come off the bill. Sending them back is perfectly normal.",
+        },
+      },
+      {
+        name: { tr: "İspanyolca", en: "Speaking Spanish" },
+        desc: {
+          tr: "Portekizce bilmiyorsan İngilizce denemek, İspanyolca konuşmaktan daha iyi karşılanıyor. İki dili karıştırmak hoş bir varsayım sayılmıyor.",
+          en: "If you have no Portuguese, trying English lands better than speaking Spanish. Treating the two as interchangeable is not a welcome assumption.",
+        },
+      },
+      {
+        name: { tr: "Fado dinlerken", en: "While fado is played" },
+        desc: {
+          tr: "Şarkı başlayınca konuşma kesilir ve fotoğraf çekilmez. Alkış parça bitince gelir.",
+          en: "When the singing starts, conversation stops and no photographs are taken. Applause comes at the end of the piece.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Yüzde beş ile on arası ya da yuvarlama yeterli. Kahve ve pasta için bozukluk bırakılıyor.",
+          en: "Five to ten per cent, or simply rounding up, is enough. Small change is left for a coffee and a pastry.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Bacalhau", en: "Bacalhau" },
@@ -259,6 +328,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Ülke 1.650 kilometre uzunluğunda, tek bir cevabı yok: kuzey Ekim-Nisan, orta kesim Şubat-Mayıs, güney Aralık-Nisan arası kuru. Üç bölgeyi aynı seyahatte tutturmak istiyorsan Mart aşağı yukarı tek ay. Eylül-Kasım orta kesimde taşkın dönemi; Haziran-Ağustos ülke genelinde sıcak ve yağışlı.",
       en: "The country runs 1,650 km, so there is no single answer: the north is October to April, the centre February to May, the south dry from December to April. If you want all three regions in one trip, March is more or less the only month. September to November is flood season in the centre; June to August is hot and wet nationwide.",
     },
+    etiquette: [
+      {
+        name: { tr: "Tapınak ve ev", en: "Temple and home" },
+        desc: {
+          tr: "Tapınağa ve eve girerken ayakkabı çıkarılıyor, tapınakta omuz ve diz kapalı oluyor. Sunağa sırtını dönerek oturmaktan kaçınılıyor.",
+          en: "Shoes come off at a temple and at a home, and shoulders and knees stay covered inside a temple. You avoid sitting with your back to the altar.",
+        },
+      },
+      {
+        name: { tr: "Başa dokunmak", en: "Touching the head" },
+        desc: {
+          tr: "Yetişkinin ya da çocuğun başına dokunulmuyor; baş vücudun en saygıdeğer yeri sayılıyor. Ayakla bir şey göstermek de hoş karşılanmıyor.",
+          en: "You do not touch anyone's head, child or adult; the head is held to be the most respected part of the body. Pointing at something with a foot is likewise not welcome.",
+        },
+      },
+      {
+        name: { tr: "İki elle", en: "With both hands" },
+        desc: {
+          tr: "Para, hediye ve kart iki elle veriliyor. Yaşça büyüğe bir şey uzatırken bu daha belirgin.",
+          en: "Money, gifts and cards are passed with both hands. With an older person it matters more.",
+        },
+      },
+      {
+        name: { tr: "Pazarlık", en: "Haggling" },
+        desc: {
+          tr: "Sokak pazarında ve hediyelik tezgâhında pazarlık normal; fiyat etiketi olan dükkânda değil. Gülümseyerek ve ısrar etmeden yapılıyor.",
+          en: "Haggling is normal at a street market and a souvenir stall, but not in a shop with marked prices. It is done with a smile and without pressing.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Phở", en: "Pho" },
@@ -362,6 +461,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Güney yarımküre, mevsimler ters. En dengeli dönem Ekim-Kasım ve Mart-Nisan. Kasım'da Buenos Aires jakaranda ağaçlarıyla mora dönüyor, Patagonya sezonu açılmış, sıcaklar henüz başlamamış oluyor. Patagonya yalnızca Kasım-Mart arası gerçekten açık; balina Haziran-Aralık. Ocak-Şubat'ta Buenos Aires hem çok sıcak hem boş, çünkü şehirli tatilde.",
       en: "Southern hemisphere, so the seasons invert. The steadiest windows are October-November and March-April. In November Buenos Aires turns purple with jacaranda, the Patagonian season has opened and the heat has not arrived. Patagonia is only really open November to March; whales run June to December. In January and February Buenos Aires is both very hot and empty, because the city is away.",
     },
+    etiquette: [
+      {
+        name: { tr: "Mate kuralları", en: "The rules of mate" },
+        desc: {
+          tr: "Pipet karıştırılmaz, kabak sırayla aynı yönde dolaşır. Uzatılınca teşekkür etmek sıradan çıktığın anlamına geliyor.",
+          en: "The straw is not stirred and the gourd goes round in order. Saying thank you when it reaches you means you are leaving the round.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Yanaktan tek öpücük olağan ve erkekler arasında da geçerli. Tanışmada ve ayrılışta herkesle tek tek yapılıyor.",
+          en: "A single kiss on the cheek is ordinary and holds between men too. It is done with each person on arriving and on leaving.",
+        },
+      },
+      {
+        name: { tr: "Akşam saati", en: "The hour of dinner" },
+        desc: {
+          tr: "Akşam yemeği dokuz buçuk ile on arasında başlıyor; sekizde lokanta çoğunlukla boş oluyor. Davete tam saatinde gitmek erken sayılıyor.",
+          en: "Dinner starts between half past nine and ten, and at eight a dining room is usually empty. Arriving at an invitation on the hour counts as early.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Yüzde on nakit bırakılıyor; kartla eklenmesi çoğu yerde mümkün değil. Hesapta cubierto adında bir masa ücreti ayrıca çıkabiliyor.",
+          en: "Ten per cent in cash, since adding it to the card is often not possible. The bill may also carry a cubierto, a separate cover charge.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Asado", en: "Asado" },
@@ -465,6 +594,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Mayıs ve Eylül-Ekim en dengeli dönem. Ağustos'ta ülkenin kendisi tatile çıkıyor: şehirlerde pek çok esnaf kepenk indiriyor, kıyı ise doluyor. Temmuz-Ağustos'ta Roma'nın güneyi ve iç kesim 35 dereceyi aşıyor; kuzeyde göller serin kalıyor.",
       en: "April-May and September-October are the steadiest. In August the country itself goes on holiday: in the cities many shutters come down while the coast fills up. July and August push Rome's south and the interior past 35°C, though the northern lakes stay cool.",
     },
+    etiquette: [
+      {
+        name: { tr: "Kiliseye giriş", en: "Entering a church" },
+        desc: {
+          tr: "Omuz ve diz kapalı olmadan içeri alınmıyor; büyük kiliselerde kapıda uyarı levhası var. Atkı taşımak en pratik çözüm.",
+          en: "You are not let in with shoulders or knees bare, and the larger churches post this at the door. Carrying a scarf is the practical answer.",
+        },
+      },
+      {
+        name: { tr: "Kahve saati", en: "When coffee is drunk" },
+        desc: {
+          tr: "Sütlü kahve sabah içeceği sayılır; öğleden sonra espresso içilir. Ayakta barda içmek oturmaktan ucuz.",
+          en: "Milky coffee is a morning drink; after lunch it is espresso. Drinking standing at the bar costs less than sitting down.",
+        },
+      },
+      {
+        name: { tr: "Masa ücreti", en: "The cover charge" },
+        desc: {
+          tr: "Hesapta coperto diye bir masa ücreti çıkabiliyor; bahşiş değil, servis karşılığı. Üstüne ayrıca bırakmak gerekmiyor.",
+          en: "The bill may carry a coperto, a cover charge rather than a tip. Nothing extra is needed on top of it.",
+        },
+      },
+      {
+        name: { tr: "Yemek sırası", en: "The order of a meal" },
+        desc: {
+          tr: "Makarna ana yemek değil, ondan önce gelen ayrı bir aşama. Yanında ekmekle yenmez.",
+          en: "Pasta is not the main course but a separate stage before it, and is not eaten with bread on the side.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Napoli pizzası", en: "Neapolitan pizza" },
@@ -568,6 +727,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mayıs-Haziran ve Eylül en rahat dönem: uzun günler, 20 derece civarı, bahçeler açık. Kasım yılın en kasvetli ayı; gün erken kararıyor. Aralık'ta Noel pazarları kuruluyor, bu soğuğu göze almaya değer tek kış sebebi.",
       en: "May-June and September are the easiest: long days, around 20°C, gardens open. November is the bleakest month, with the light going early. In December the Christmas markets appear, the one winter reason worth taking the cold for.",
     },
+    etiquette: [
+      {
+        name: { tr: "Dakiklik", en: "Punctuality" },
+        desc: {
+          tr: "Randevuya ve davete söylenen saatte gidilir; on dakika gecikme açıklama gerektiriyor. Tren ve otobüs de aynı mantıkla çalışıyor.",
+          en: "You arrive at the hour given, for an appointment or an invitation; ten minutes late calls for an explanation. Trains and buses run on the same logic.",
+        },
+      },
+      {
+        name: { tr: "Pazar sessizliği", en: "Quiet on Sunday" },
+        desc: {
+          tr: "Pazar günü market ve çoğu dükkân kapalı; apartmanda matkap, çamaşır makinesi ve yüksek ses hoş karşılanmıyor. Alışverişi cumartesiden yapmak gerekiyor.",
+          en: "On Sunday supermarkets and most shops are shut, and drilling, laundry or loud sound in a block of flats is not welcome. You shop on Saturday instead.",
+        },
+      },
+      {
+        name: { tr: "Kırmızı ışık", en: "The red light" },
+        desc: {
+          tr: "Yaya ışığı kırmızıyken, araç gelmiyor olsa bile karşıya geçilmiyor; özellikle çocuk varken uyarı alırsın. Bisiklet yoluna basmamak da aynı derecede önemli.",
+          en: "You do not cross on a red pedestrian light even with no car in sight, and you will be told so if children are around. Keeping off the bike lane matters just as much.",
+        },
+      },
+      {
+        name: { tr: "Nakit", en: "Cash" },
+        desc: {
+          tr: "Küçük işletmelerin bir kısmı hâlâ yalnızca nakit alıyor. Yanında para bulundurmak, kartın çalışmadığı anı beklemekten kolay.",
+          en: "A fair number of small places still take cash only. Carrying some is easier than discovering the card is not accepted.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Ekmek çeşitliliği", en: "The range of bread" },
@@ -671,6 +860,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Mayıs ve Eylül-Ekim en dengeli dönem. Temmuz-Ağustos'ta iç kesim ve güney 40 dereceyi görüyor, öğle ile akşamüstü arası şehirler boşalıyor. Kuzey kıyısı yazın bile serin ve yağmurlu; ülkenin iki ayrı iklimi olduğunu unutmamak gerekiyor.",
       en: "April-May and September-October are the steadiest. In July and August the interior and the south hit 40°C and the cities empty between midday and late afternoon. The north coast stays cool and wet even in summer; the country really has two climates.",
     },
+    etiquette: [
+      {
+        name: { tr: "Yemek saatleri", en: "Meal times" },
+        desc: {
+          tr: "Öğle yemeği ikide, akşam yemeği dokuz buçukta başlıyor. Sekizde açık lokanta aramak çoğu yerde sonuç vermiyor.",
+          en: "Lunch starts at two and dinner at half past nine. Looking for a kitchen open at eight rarely works outside the tourist streets.",
+        },
+      },
+      {
+        name: { tr: "Katedral kıyafeti", en: "Dress in a cathedral" },
+        desc: {
+          tr: "Omuz ve diz kapalı olmadan girilmiyor; güneyde sıcakta bile bu kural uygulanıyor. İnce bir atkı yeterli.",
+          en: "You are not admitted with shoulders or knees bare, and the rule holds in the southern heat too. A thin scarf covers it.",
+        },
+      },
+      {
+        name: { tr: "Gürültü", en: "Volume" },
+        desc: {
+          tr: "Barda ve sokakta konuşma sesi yüksektir, bu kabalık sayılmıyor. Buna karşılık gece geç saatte binaların avlusunda sessizlik bekleniyor.",
+          en: "Voices are loud in a bar and on the street, and that is not rudeness. In the courtyard of a building late at night, though, quiet is expected.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Zorunlu değil; hesabı yuvarlamak ya da birkaç euro bırakmak yeterli. Kahve ve tapas için bozukluk âdet.",
+          en: "Not obligatory: rounding the bill or leaving a couple of euros covers it. Small change is the habit for a coffee or tapas.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Jamón ibérico", en: "Jamón ibérico" },
@@ -774,6 +993,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mayıs-Haziran yılın en kuru ve en uzun günlü dönemi; bahçeler de o zaman açılıyor. Eylül ikinci iyi aralık. Kasım-Şubat'ta gün dörtte kararıyor ve yağmur sürekli. Yağmurluk mevsim fark etmeksizin çantada kalmalı.",
       en: "May and June are the driest stretch and the one with the longest days, and the gardens open then too. September is the second window. From November to February the light goes at four and the rain is constant. A waterproof stays in the bag whatever the season.",
     },
+    etiquette: [
+      {
+        name: { tr: "Sıra", en: "The queue" },
+        desc: {
+          tr: "Durakta, barda, kasada sıra kutsal sayılır ve sessizce oluşur. Önden geçmek en hızlı gerilim yaratma yolu.",
+          en: "At a stop, a bar or a till the queue is taken seriously and forms without discussion. Going ahead of it is the fastest way to cause friction.",
+        },
+      },
+      {
+        name: { tr: "Pub düzeni", en: "How a pub works" },
+        desc: {
+          tr: "Masaya servis gelmez; bara gidip sipariş verilir ve orada ödenir. Grupta sırayla ısmarlamak âdet.",
+          en: "No one comes to the table; you order and pay at the bar. In a group, people buy rounds in turn.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Oturarak yenen restoranda yüzde on iki buçuk; pub'da içki için bahşiş verilmez. Hesapta service charge varsa üstüne eklenmiyor.",
+          en: "Around twelve and a half per cent where you sit down to eat; no tip for a drink at the bar. If a service charge is on the bill, nothing is added.",
+        },
+      },
+      {
+        name: { tr: "Kıyafet kodu", en: "Dress codes" },
+        desc: {
+          tr: "Bazı kulüp, tiyatro ve lokantalarda yazılı kıyafet kuralı var; spor ayakkabı ve şort kapıda geri çevrilebiliyor. Gideceğin yere önceden bakmak gerekiyor.",
+          en: "Some clubs, theatres and dining rooms keep a written dress code, and trainers or shorts can be turned away at the door. It is worth checking before you go.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Sunday roast", en: "Sunday roast" },
@@ -877,6 +1126,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mayıs ve Eylül en iyisi: gün uzun, yağmur görece az ve tatarcık sürüsü henüz yok ya da bitmiş oluyor. Haziran sonundan Ağustos'a kadar Highlands'te midge denen minik sinek akşamüstleri dayanılmaz olabiliyor; rüzgârlı yerler rahat. Ağustos'ta Edinburgh festivallerle doluyor, konaklama erken tükeniyor.",
       en: "May and September are best: long days, relatively little rain, and the midges either not yet out or finished. From late June to August the midge can make late afternoons in the Highlands unbearable, though windy spots stay clear. In August Edinburgh fills with festivals and beds go early.",
     },
+    etiquette: [
+      {
+        name: { tr: "Kilt", en: "The kilt" },
+        desc: {
+          tr: "Kilt bir kostüm değil, düğün ve tören kıyafeti. Giymek isteyen kiralayabiliyor ama şakaya çevirmek hoş karşılanmıyor.",
+          en: "A kilt is formal dress for weddings and ceremonies, not a costume. It can be hired, but treating it as a joke does not go down well.",
+        },
+      },
+      {
+        name: { tr: "Hangi isim", en: "Which name" },
+        desc: {
+          tr: "İskoçya için İngiltere denmez; Britanya ya da İskoçya doğru olanı. Bu bir incelik değil, temel bir ayrım.",
+          en: "Scotland is not England; Britain or Scotland is the right word. This is not a nicety but a basic distinction.",
+        },
+      },
+      {
+        name: { tr: "Sırayla ısmarlama", en: "Buying rounds" },
+        desc: {
+          tr: "Pub'da grupta herkes sırayla bütün masaya ısmarlıyor. Sıranı atlamak fark ediliyor.",
+          en: "In a pub, each person in the group buys for the whole table in turn. Skipping your round is noticed.",
+        },
+      },
+      {
+        name: { tr: "Yürüyüş hakkı", en: "The right to roam" },
+        desc: {
+          tr: "Yasa açık araziye girmeye izin veriyor ama sorumluluk da yüklüyor: kapılar kapatılır, sürüye yaklaşılmaz, çöp geri taşınır.",
+          en: "The law allows access to open land but attaches responsibility: gates are closed, livestock is left alone and rubbish is carried out.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Haggis, neeps ve tatties", en: "Haggis, neeps and tatties" },
@@ -980,6 +1259,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mayıs ve Haziran yılın en kuru ve en uzun günlü dönemi; Haziran'da akşam onda hâlâ aydınlık oluyor. Eylül ikinci iyi aralık. Kış boyunca yağmur sürekli ama sert değil; sıcaklık nadiren sıfırın altına iniyor. Batı kıyısında hava günde birkaç kez değişiyor.",
       en: "May and June are the driest stretch with the longest days; in June it is still light at ten in the evening. September is the second window. Winter rain is constant but not harsh, and the temperature rarely drops below zero. On the west coast the weather turns several times a day.",
     },
+    etiquette: [
+      {
+        name: { tr: "Sırayla ısmarlama", en: "Buying rounds" },
+        desc: {
+          tr: "Grupta sırayla bütün masaya içki ısmarlanıyor; kendine almak ve oturmak tuhaf karşılanıyor. İçmesen de sıranı almak kabul görür.",
+          en: "In a group, drinks are bought for the whole table in turn; getting your own and sitting down looks odd. Taking your round counts even if you are not drinking.",
+        },
+      },
+      {
+        name: { tr: "Hangi ülke", en: "Which country" },
+        desc: {
+          tr: "Cumhuriyet ile Kuzey İrlanda ayrı; ikisini birbirinin yerine kullanmak dikkatli yaklaşılan bir konu. Emin değilsen ada demek güvenli.",
+          en: "The Republic and Northern Ireland are separate, and using one for the other touches a careful subject. Saying the island is the safe option.",
+        },
+      },
+      {
+        name: { tr: "Sohbet", en: "Conversation" },
+        desc: {
+          tr: "Yabancıyla sohbet açmak olağan; kuyrukta ya da otobüste konuşulması rahatsızlık sayılmıyor. Kısa ve şakalı olması bekleniyor.",
+          en: "Striking up a conversation with a stranger is ordinary; being spoken to in a queue or on a bus is not an intrusion. It is expected to be brief and light.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on; barda içki için verilmiyor. Hesapta servis yazıyorsa üstüne eklenmiyor.",
+          en: "Ten per cent in a restaurant; nothing for a drink at the bar. If service is on the bill, nothing is added.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Irish stew", en: "Irish stew" },
@@ -1083,6 +1392,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Fiyortlar için Haziran-Ağustos: Haziran'da gece yarısı güneşi başlıyor, yollar açılıyor ve Temmuz kadar kalabalık olmuyor. Kuzey ışığı Eylül sonundan Mart'a kadar, kuzeyde ve açık gecelerde. Nisan-Mayıs ile Ekim-Kasım ara mevsim: dağ yollarının çoğu kapalı, pek çok yer dışarıdan izleniyor.",
       en: "June to August for the fjords: in June the midnight sun begins, the roads open and it is not yet as busy as July. The northern lights run from late September to March, in the north and on clear nights. April-May and October-November are shoulder season, with most mountain roads shut.",
     },
+    etiquette: [
+      {
+        name: { tr: "Mesafe", en: "Distance" },
+        desc: {
+          tr: "Toplu taşımada boş koltuk varken yanına oturulmaz ve göz teması kısa tutulur. Bu soğukluk değil, alan tanıma biçimi.",
+          en: "On public transport nobody sits beside you while a seat is free, and eye contact stays brief. This is not coldness but a way of giving space.",
+        },
+      },
+      {
+        name: { tr: "Doğada yürüme hakkı", en: "The right to roam" },
+        desc: {
+          tr: "Yasa açık araziye girmeye ve kamp kurmaya izin veriyor; karşılığında eve ne götürdüysen geri taşıyorsun. Çöp bırakmak en ağır ihlal.",
+          en: "The law allows walking and camping on open land; in return you carry out whatever you carried in. Leaving rubbish is the worst breach of it.",
+        },
+      },
+      {
+        name: { tr: "Evde ayakkabı", en: "Shoes indoors" },
+        desc: {
+          tr: "Eve ayakkabıyla girilmiyor, kışın kapıda çıkarılıyor. Bu kural resmî davetlerde de geçerli.",
+          en: "Shoes come off at the door, in winter without exception. The rule holds at formal invitations too.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Beklenmiyor, çünkü ücretler buna göre ayarlanmış. Memnunsan hesabı yuvarlamak yeterli.",
+          en: "Not expected, because wages are set accordingly. Rounding the bill is enough if you were pleased.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Gravlaks", en: "Gravlaks" },
@@ -1186,6 +1525,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mart-Mayıs ve Ekim-Kasım en dengeli dönem. Temmuz-Ağustos'ta Marakeş ve çöl 45 dereceyi görebiliyor; aynı günlerde Atlantik kıyısı serin ve rüzgârlı kalıyor. Kışın Atlas Dağları karlı, geceler çölde sıfıra iniyor. Ramazan ayında çalışma saatleri ve lokanta düzeni değişiyor.",
       en: "March-May and October-November are the steadiest. In July and August Marrakesh and the desert can reach 45°C, while the Atlantic coast stays cool and windy on the same days. In winter the Atlas is under snow and desert nights fall to zero. During Ramadan opening hours and the rhythm of eating change.",
     },
+    etiquette: [
+      {
+        name: { tr: "Camiye giriş", en: "Entering a mosque" },
+        desc: {
+          tr: "Çalışan camilere gayrimüslimler genelde alınmıyor; Kazablanka'daki büyük cami belirgin bir istisna. Medresesi ve avlusu gezilebilen yapılar ayrı.",
+          en: "Working mosques are generally not open to non-Muslims, with the great mosque in Casablanca a clear exception. Buildings whose courtyard or school can be visited are a separate matter.",
+        },
+      },
+      {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Omuz ve diz kapalı giyinmek her yerde daha rahat ettiriyor, özellikle küçük şehirlerde. Kıyı tatil yerlerinde kural daha gevşek.",
+          en: "Covered shoulders and knees make everywhere easier, small towns especially. On the coastal resorts the expectation is looser.",
+        },
+      },
+      {
+        name: { tr: "Sağ el", en: "The right hand" },
+        desc: {
+          tr: "Yemek, para verme ve selamlaşma sağ elle yapılıyor. Ortak tabaktan sol elle almak hoş karşılanmıyor.",
+          en: "Eating, handing money and greeting are done with the right hand. Taking from a shared dish with the left is not welcome.",
+        },
+      },
+      {
+        name: { tr: "Fotoğraf", en: "Photographs" },
+        desc: {
+          tr: "İnsanı, özellikle çalışanı ve çocukları çekmeden önce izin isteniyor. Pazarda tezgâhın fotoğrafı için de aynısı geçerli.",
+          en: "You ask before photographing people, workers and children above all. The same applies to a market stall.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Tajine", en: "Tagine" },
@@ -1289,6 +1658,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Kasım-Şubat kuru sezon ve gitmek için tek makul aralık. Aralık-Ocak'ta Sahra'dan gelen harmattan tozu havayı puslandırıyor ama sıcaklığı düşürüyor. Nisan-Ekim yağmur mevsimi; güneyde yollar zorlanıyor, kuzey daha kurak kalıyor. Aralık aynı zamanda diasporanın döndüğü ay: şehirler kalabalık ve hareketli.",
       en: "November to February is the dry season and the only sensible window. In December and January the harmattan dust off the Sahara hazes the air but brings the temperature down. April to October is the rains, when roads in the south struggle while the north stays drier. December is also the month the diaspora returns, so the cities are crowded and lively.",
     },
+    etiquette: [
+      {
+        name: { tr: "Selamlaşmaya ayrılan zaman", en: "The time a greeting takes" },
+        desc: {
+          tr: "Konuya girmeden önce hâl hatır soruluyor; bunu atlayıp doğrudan isteğe geçmek kaba bulunuyor. Yaşça büyükle selamlaşma daha uzun sürüyor.",
+          en: "You ask after someone before coming to the point, and going straight to the request reads as rude. With an older person the greeting takes longer still.",
+        },
+      },
+      {
+        name: { tr: "Yaşa saygı", en: "Deference to age" },
+        desc: {
+          tr: "Büyüklere adla değil, aunty ya da uncle gibi hitapla sesleniliyor. Yoruba geleneğinde selamlaşırken hafifçe eğilmek ya da diz kırmak yaygın.",
+          en: "Older people are addressed as aunty or uncle rather than by name. In Yoruba custom a slight bow or bend of the knee goes with the greeting.",
+        },
+      },
+      {
+        name: { tr: "Tören kıyafeti", en: "Dressing for an occasion" },
+        desc: {
+          tr: "Düğün ve kutlamada gösterişli giyinmek bekleniyor; sade kalmak ev sahibine saygısızlık gibi okunabiliyor. Davet edilen aynı kumaştan dikilmiş kıyafet de isteyebiliyor.",
+          en: "At a wedding or a celebration, dressing up is expected and dressing down can read as a slight to the host. Guests are sometimes asked to have an outfit made from the same cloth.",
+        },
+      },
+      {
+        name: { tr: "Fotoğraf", en: "Photographs" },
+        desc: {
+          tr: "Havalimanı, köprü, askerî ve resmî binaların fotoğrafı yasak. İnsanı çekmeden önce de izin isteniyor.",
+          en: "Photographing airports, bridges, military and government buildings is prohibited. You also ask before photographing a person.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Jollof pilavı", en: "Jollof rice" },
@@ -1392,6 +1791,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Güney yarımküre, mevsimler ters. Ülke geniş ve iki ayrı takvim işliyor: Kap bölgesinin yazı Kasım-Mart, safari içinse kuru sezon Mayıs-Eylül daha iyi, çünkü bitki seyrelir ve hayvanlar su başında toplanır. Eylül-Ekim ikisini birden tutturan aralık; Batı Kap'ta kır çiçekleri de o zaman açıyor. Aralık yerli tatil sezonu: fiyat ve kalabalık zirvede.",
       en: "Southern hemisphere, so the seasons invert. The country is large and runs two calendars: summer in the Cape is November to March, while for safari the dry season from May to September is better, because the bush thins and animals gather at water. September-October catches both, and the Western Cape wildflowers open then. December is the local holiday season, with prices and crowds at their peak.",
     },
+    etiquette: [
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Bir şey sormadan önce günaydın ya da merhaba deniyor; doğrudan soruya geçmek sert karşılanıyor. On bir resmî dil var, İngilizce her yerde iş görüyor.",
+          en: "You say good morning or hello before asking anything; going straight to the question lands badly. There are eleven official languages, and English works everywhere.",
+        },
+      },
+      {
+        name: { tr: "Braai daveti", en: "A braai invitation" },
+        desc: {
+          tr: "Braai'ye çağrılmak ciddi bir davet; içecek ya da et getirmek âdet. Saat esnek ama gelmemek öyle değil.",
+          en: "Being asked to a braai is a real invitation, and bringing drink or meat is the custom. The hour is flexible; not turning up is not.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on ile on beş arası; benzincide ve park yerinde yardım edene bozukluk veriliyor. Bu işler çoğu yerde bahşişle dönüyor.",
+          en: "Ten to fifteen per cent in a restaurant, and small change for whoever helps at a petrol station or a car park. In many places that work runs on tips.",
+        },
+      },
+      {
+        name: { tr: "Geçmişten söz ederken", en: "Talking about the past" },
+        desc: {
+          tr: "Apartheid dönemi ve ırk konuları günlük hayatın içinde ama hafif bir sohbet konusu değil. Soru sormak sorun değil, hüküm vermek öyle.",
+          en: "Apartheid and questions of race are part of daily life but are not light conversation. Asking is fine; pronouncing judgement is not.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Braai", en: "Braai" },
@@ -1495,6 +1924,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Kasım-Nisan kuru sezon. Ekim sonu ile Kasım başında Ölüler Günü var: mezarlıklar ve meydanlar gece boyu açık kalıyor, bu yüzden Kasım hem havası hem takvimi en iyi ay. Mayıs-Ekim yağmur mevsimi; Karayip kıyısında Ağustos-Ekim kasırga penceresi. İç kesim iki binin üstünde, yazın bile akşamlar serin; sadece kıyı sürekli sıcak.",
       en: "November to April is the dry season. The Day of the Dead falls at the end of October and start of November, with cemeteries and squares open through the night, which makes November the best month for both weather and calendar. May to October is the rains, and the Caribbean coast has a hurricane window from August to October. The interior sits above two thousand metres, so evenings stay cool even in summer; only the coast is hot throughout.",
     },
+    etiquette: [
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Tanışırken ve ayrılırken herkesle tek tek selamlaşılıyor; gruba toptan el sallamak eksik kalıyor. Kadınlarla ve tanıdıklar arasında yanaktan tek öpücük olağan.",
+          en: "You greet and take leave of each person individually; one wave at the group falls short. A single kiss on the cheek is ordinary with women and between people who know each other.",
+        },
+      },
+      {
+        name: { tr: "Ölüler Günü", en: "Day of the Dead" },
+        desc: {
+          tr: "Bu bir yas değil anma günü, ama yine de özel bir gün. Mezarlıkta aileleri ve sunakları fotoğraflamadan önce izin isteniyor.",
+          en: "It is a day of remembrance rather than mourning, but a private one all the same. In the cemetery you ask before photographing families or altars.",
+        },
+      },
+      {
+        name: { tr: "Esnek zaman", en: "Elastic time" },
+        desc: {
+          tr: "Sosyal davette söylenen saat yaklaşık; yarım saat sonra gelmek normal. İş randevusunda aynı esneklik geçerli değil.",
+          en: "For a social invitation the hour given is approximate, and arriving half an hour later is normal. The same flexibility does not apply to a business appointment.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on ile on beş arası; market poşetini taşıyana ve park görevlisine bozukluk veriliyor. Nakit bulundurmak gerekiyor.",
+          en: "Ten to fifteen per cent in a restaurant, and small change for whoever bags your shopping or watches the car. You need to carry cash.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Al pastor taco", en: "Taco al pastor" },
@@ -1598,6 +2057,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Mayıs ve Ekim-Kasım. Nisanda kiraz çiçeği güneyden kuzeye bir hafta arayla ilerliyor; Ekim'de gökyüzü yılın en berrak hâline geliyor ve dağlar renk değiştiriyor. Haziran sonu-Temmuz muson, Ağustos hem nemli hem 33 derece. Kış kuru ama sert; kuzeyde eksi ona iniyor.",
       en: "April-May and October-November. In April the cherry blossom moves north a week at a time; in October the sky is at its clearest of the year and the mountains turn. Late June and July are the monsoon, and August is humid at 33°C. Winter is dry but hard, dropping to minus ten in the north.",
     },
+    etiquette: [
+      {
+        name: { tr: "İki elle", en: "With both hands" },
+        desc: {
+          tr: "Para, kart, hediye ve içecek iki elle veriliyor ve alınıyor; tek elle uzatmak özensiz sayılıyor. Yaşça büyükle bu daha belirgin.",
+          en: "Money, cards, gifts and drinks are given and received with both hands; one hand reads as careless. With an older person it matters more.",
+        },
+      },
+      {
+        name: { tr: "İçki âdeti", en: "Pouring and drinking" },
+        desc: {
+          tr: "Kendi bardağını kendin doldurmazsın, karşındakininkini doldurursun. Büyüğünün yanında içerken baş hafifçe yana çevriliyor.",
+          en: "You do not fill your own glass but the other person's. Drinking beside someone older, you turn your head slightly away.",
+        },
+      },
+      {
+        name: { tr: "Ayakkabı", en: "Shoes" },
+        desc: {
+          tr: "Eve, geleneksel hanok konağa ve zeminde oturulan lokantalara ayakkabıyla girilmiyor. Girişte yükselti varsa sınır orası.",
+          en: "Shoes come off at a home, a traditional hanok and restaurants where you sit on the floor. Where the floor steps up, that is the line.",
+        },
+      },
+      {
+        name: { tr: "Yaş ve hitap", en: "Age and address" },
+        desc: {
+          tr: "Yaş hitabı belirliyor; bu yüzden tanışmada yaş sorulması meraktan değil. İsimle değil unvanla seslenmek yaygın.",
+          en: "Age sets the form of address, which is why it is asked on meeting and is not idle curiosity. People are called by title rather than by name.",
+        },
+      },
+    ],
     food: [
       {
         name: { tr: "Kimchi", en: "Kimchi" },
@@ -1703,6 +2192,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Mayıs ve Eylül-Ekim en dengeli dönem. Temmuz-Ağustos'ta kıyı hem 35 dereceyi hem kalabalığı birlikte getiriyor; İç Anadolu aynı günlerde kuru sıcak. Doğu'da kış sert geçiyor, Kapadokya karla bambaşka görünüyor. İstanbul her ay gezilebilir ama Kasım-Mart arası yağmurlu ve rüzgârlı.",
       en: "April-May and September-October are the steadiest. In July and August the coast brings 35°C and the crowds together, while central Anatolia is dry-hot on the same days. Winter is hard in the east, and Cappadocia looks like another place under snow. Istanbul works in any month, though November to March is wet and windy.",
     },
+    etiquette: [
+      {
+        name: { tr: "Camide kıyafet", en: "Dress at a mosque" },
+        desc: {
+          tr: "Ayakkabı girişte çıkarılır, omuz ve diz kapalı olur, kadınlar başını örter. Örtü ve etek girişte ücretsiz veriliyor; getirmek gerekmiyor.",
+          en: "Shoes come off at the door, shoulders and knees stay covered and women cover their hair. A scarf and a wrap skirt are handed out free at the entrance, so you need not bring one.",
+        },
+      },
+      {
+        name: { tr: "Çay ikramı", en: "The offer of tea" },
+        desc: {
+          tr: "Dükkânda ya da evde gelen çay satış değil ağırlamadır. Kabul etmek nazik sayılır; içmek istemiyorsan teşekkür edip bırakmak da sorun değil.",
+          en: "Tea in a shop or a home is hospitality, not a sale. Accepting is the polite move, and leaving the glass untouched after thanking them is fine too.",
+        },
+      },
+      {
+        name: { tr: "Evde ayakkabı", en: "Shoes indoors" },
+        desc: {
+          tr: "Eve ayakkabıyla girilmez; kapıda terlik hazır bekler. Bu kural ev sahibinin söylemesini beklemeden uygulanır.",
+          en: "Shoes are not worn inside a home; slippers wait at the door. You do this without being asked.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Lokantada hesabın yüzde onu nakit bırakılır, kartla eklenmez. Taksi ve kahvede yuvarlamak yeter.",
+          en: "In a restaurant, ten per cent in cash, left on the table rather than added to the card. Rounding up is enough for a taxi or a coffee.",
+        },
+      },
+    ],
   },
   france: {
     months: [A, A, O, O, I, I, O, A, I, O, A, O],
@@ -1711,6 +2230,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mayıs-Haziran ve Eylül. Ağustos'ta Parisliler şehri boşaltıyor: küçük esnafın çoğu kapalı, kıyı ise tam tersi dolu. Eylül'de bağ bozumu başlıyor, hava hâlâ ılık ve müze sıraları kısalıyor. Aralık'ta doğuda Noel pazarları kuruluyor; kış bunun dışında gri ve kısa günlü.",
       en: "May-June and September. In August Parisians empty the city: most small shops are shut while the coast is the opposite, packed. September brings the grape harvest, the air is still mild and the museum queues shorten. In December the Christmas markets appear in the east; otherwise winter is grey and short on daylight.",
     },
+    etiquette: [
+      {
+        name: { tr: "Önce selam", en: "Greet before you speak" },
+        desc: {
+          tr: "Dükkâna, fırına ya da asansöre girince önce bonjour denir, sonra konuşulur. Bunu atlamak sorunun kendisinden daha kaba bulunuyor.",
+          en: "In a shop, a bakery or a lift you say bonjour first and ask afterwards. Skipping it reads as ruder than whatever you were going to ask.",
+        },
+      },
+      {
+        name: { tr: "Kilisede kıyafet", en: "Dress in a church" },
+        desc: {
+          tr: "İbadete açık kiliselerde omuz ve diz kapalı olur, şapka çıkarılır. Turistik olanlarda da ayin saatinde sessizlik bekleniyor.",
+          en: "In churches still used for worship, shoulders and knees stay covered and hats come off. Even in the touristed ones, silence is expected during a service.",
+        },
+      },
+      {
+        name: { tr: "Sofra düzeni", en: "At the table" },
+        desc: {
+          tr: "Eller masanın üstünde durur, kucakta değil. Ekmek tabağa değil masaya konur ve yemekle birlikte yenir.",
+          en: "Hands stay on the table rather than in your lap. Bread goes on the table rather than on a plate, and is eaten with the meal.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Servis yasa gereği hesaba dahil; ayrıca bırakmak zorunlu değil. Memnun kaldıysan birkaç euro yuvarlanıyor.",
+          en: "Service is included by law, so nothing extra is required. If you were pleased, a couple of euros is the usual gesture.",
+        },
+      },
+    ],
   },
   japan: {
     months: [O, O, I, I, I, A, A, A, O, I, I, O],
@@ -1719,6 +2268,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mart sonu-Nisan kiraz çiçeği, Kasım kırmızı akçaağaç. İkisi de en güzel ve en kalabalık dönem; Kasım biraz daha sakin ve gökyüzü daha berrak oluyor. Haziran tsuyu yağmur mevsimi, Ağustos nemli ve 35 derece, Eylül tayfun ihtimali taşıyor. Nisan sonu ile Mayıs başındaki Altın Hafta'da ülke içi ulaşım ve konaklama doluyor.",
       en: "Late March and April for cherry blossom, November for red maple. Both are the finest and the busiest; November is a little quieter and the sky is clearer. June is the tsuyu rains, August is humid at 35°C and September carries a typhoon risk. Over Golden Week at the end of April and start of May, domestic transport and rooms fill up.",
     },
+    etiquette: [
+      {
+        name: { tr: "Ayakkabı", en: "Shoes" },
+        desc: {
+          tr: "Eve, geleneksel konağa, tapınağın tahta zeminine ve bazı lokantalara ayakkabıyla girilmiyor. Delik olmayan çorapla gezmek işi kolaylaştırıyor.",
+          en: "Shoes come off at a home, a traditional inn, a temple's wooden floor and some restaurants. Socks without holes make the day easier.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Bahşiş verilmiyor ve bırakılan para çoğu zaman peşinden getiriliyor. İyi hizmetin karşılığı ücretin içinde sayılıyor.",
+          en: "Tips are not given, and money left behind is usually brought after you. Good service is considered part of the price.",
+        },
+      },
+      {
+        name: { tr: "Çubuklar", en: "Chopsticks" },
+        desc: {
+          tr: "Çubuklar pirince dik saplanmaz ve çubuktan çubuğa yemek geçirilmez; ikisi de cenaze töreniyle ilişkili. Kullanılmadığında tabağın kenarına yatırılıyor.",
+          en: "Chopsticks are not stood upright in rice and food is not passed chopstick to chopstick; both belong to funeral rites. At rest they lie across the edge of the dish.",
+        },
+      },
+      {
+        name: { tr: "Sessizlik", en: "Quiet" },
+        desc: {
+          tr: "Trende ve metroda telefonla konuşulmuyor, ses kısık tutuluyor. Yürürken yemek yemek de pek yapılmıyor.",
+          en: "No phone calls on a train or the metro, and voices stay low. Eating while walking is largely not done either.",
+        },
+      },
+    ],
   },
   china: {
     months: [A, A, O, I, I, O, A, A, I, I, O, A],
@@ -1727,6 +2306,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Mayıs ve Eylül-Ekim. 1-7 Ekim'deki ulusal tatilde trenler ve tanınmış yerler ülke ölçeğinde doluyor; o haftadan kaçınmak gerekiyor, aynısı Ocak ya da Şubat'taki Bahar Bayramı için de geçerli. Ülke kıtasal: kuzeyde kış eksi yirmiye iniyor, güneyde yaz nemli ve 35 derece oluyor.",
       en: "April-May and September-October. During the national holiday from 1 to 7 October, trains and the well-known sites fill up nationwide, so avoid that week; the same goes for Spring Festival in January or February. The country is continental: winter drops to minus twenty in the north while southern summers are humid at 35°C.",
     },
+    etiquette: [
+      {
+        name: { tr: "Ödeme", en: "Paying" },
+        desc: {
+          tr: "Günlük ödemelerin neredeyse tamamı telefon uygulamasıyla; nakit kabul ediliyor ama para üstü sorun olabiliyor. Gitmeden ödeme yöntemini çözmek gerekiyor.",
+          en: "Almost all daily payment goes through a phone app; cash is accepted but change can be a problem. Sort out how you will pay before you go.",
+        },
+      },
+      {
+        name: { tr: "Çubuklar", en: "Chopsticks" },
+        desc: {
+          tr: "Çubuklar pirince dik saplanmıyor; bu sunuyu hatırlattığı için hoş karşılanmıyor. Ortak tabaktan alırken servis çubuğu varsa o kullanılıyor.",
+          en: "Chopsticks are not stood upright in rice, as it recalls an offering to the dead. Where serving chopsticks are provided, those are used for the shared dishes.",
+        },
+      },
+      {
+        name: { tr: "İki elle kart", en: "Cards with both hands" },
+        desc: {
+          tr: "Kartvizit ve belge iki elle veriliyor, alınınca hemen cebe konmayıp okunuyor. Bu iş hayatında belirgin bir incelik.",
+          en: "A business card or document is handed over with both hands, and is read rather than pocketed at once. In working life this is a noticed courtesy.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Genel olarak beklenmiyor ve bazı yerlerde geri veriliyor. Turist otelleri ve rehberler bunun dışında kalıyor.",
+          en: "Generally not expected, and in some places handed back. Tourist hotels and guides are the exception.",
+        },
+      },
+    ],
   },
   india: {
     months: [I, I, O, A, A, A, A, A, A, O, I, I],
@@ -1735,6 +2344,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Kasım-Şubat kuzeyde ve ovalarda en rahat dönem. Nisan-Haziran arasında muson öncesi sıcaklar 45 dereceyi bulabiliyor; Haziran-Eylül muson. Güneyde ve Kerala'da muson takvimi farklı işliyor, orada Ekim-Mart daha güvenli. Ekim sonu ya da Kasım'daki Diwali'de şehirler aydınlanıyor ama ulaşım doluyor.",
       en: "November to February is the easiest in the north and on the plains. Between April and June the pre-monsoon heat can reach 45°C, and June to September is the monsoon. The south and Kerala run on a different monsoon calendar, where October to March is safer. At Diwali in late October or November the cities light up but transport fills.",
     },
+    etiquette: [
+      {
+        name: { tr: "Tapınak kıyafeti", en: "Dress at a temple" },
+        desc: {
+          tr: "Ayakkabı girişte çıkarılıyor, omuz ve diz kapalı oluyor; bazı tapınaklarda deri eşya da dışarıda bırakılıyor. Sih gurdwaralarında herkes başını örtüyor.",
+          en: "Shoes come off at the entrance and shoulders and knees stay covered; some temples also ask you to leave leather outside. At a Sikh gurdwara everyone covers their head.",
+        },
+      },
+      {
+        name: { tr: "Sağ el", en: "The right hand" },
+        desc: {
+          tr: "Yemek yemek, para vermek ve bir şey uzatmak sağ elle yapılıyor. Sol el temizlik için ayrılmış sayılıyor.",
+          en: "Eating, handing over money and passing anything are done with the right hand. The left is considered reserved for washing.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Avuçları birleştirip namaste demek her durumda işe yarıyor ve dokunma gerektirmiyor. Kadınlarla tokalaşma karşı taraf elini uzatmadıkça yapılmıyor.",
+          en: "Palms together with namaste works in any situation and needs no contact. You do not offer a handshake to a woman unless she extends her hand first.",
+        },
+      },
+      {
+        name: { tr: "Baş hareketi", en: "The head movement" },
+        desc: {
+          tr: "Başın yana sallanması hayır değil; çoğu zaman anladım ya da olur demek. Hayır için net bir ifade bekleniyor.",
+          en: "A side-to-side tilt of the head is not a no; it usually means understood or fine. For a refusal, something clearer is expected.",
+        },
+      },
+    ],
   },
   brazil: {
     months: [O, O, O, I, I, O, O, O, I, I, O, O],
@@ -1743,6 +2382,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Güney yarımküre, mevsimler ters ve ülke kıta büyüklüğünde. Rio ve güneyde yaz Aralık-Mart: sıcak, nemli ve en kalabalık dönem; karnaval Şubat ya da Mart'ta oluyor. Nisan-Mayıs ile Eylül-Ekim daha dengeli. Amazon'da yağmur yıl boyu var, Haziran-Kasım görece kuru. Kuzeydoğu kıyısı neredeyse her ay sıcak.",
       en: "Southern hemisphere, so the seasons invert, and the country is the size of a continent. In Rio and the south, summer runs December to March: hot, humid and the busiest, with carnival falling in February or March. April-May and September-October are steadier. In the Amazon it rains all year, with June to November relatively dry. The north-east coast is warm in almost any month.",
     },
+    etiquette: [
+      {
+        name: { tr: "Yakınlık", en: "Closeness" },
+        desc: {
+          tr: "Konuşurken mesafe kısa, dokunmak ve kucaklamak olağan. Geri çekilmek mesafe koymak gibi okunabiliyor.",
+          en: "People stand close, and touching and hugging are ordinary. Stepping back can read as putting up distance.",
+        },
+      },
+      {
+        name: { tr: "El işareti", en: "A hand sign" },
+        desc: {
+          tr: "Başparmak ve işaret parmağıyla yapılan halka işareti kaba sayılıyor; tamam demek için başparmak kullanılıyor.",
+          en: "The ring made with thumb and forefinger is an obscenity here; the thumbs-up is what means yes.",
+        },
+      },
+      {
+        name: { tr: "Plaj kıyafeti", en: "Beachwear" },
+        desc: {
+          tr: "Mayo ve şort plajda ve sahil yolunda kalıyor; market ve lokantaya girerken üstüne bir şey giyiliyor. Bu Rio'da bile geçerli.",
+          en: "Swimwear stays on the beach and the seafront; you put something on to enter a shop or a restaurant. That holds even in Rio.",
+        },
+      },
+      {
+        name: { tr: "Hesap", en: "The bill" },
+        desc: {
+          tr: "Hesaba genellikle yüzde on servis ekleniyor ve ödenmesi bekleniyor. Üstüne ayrıca bırakmak gerekmiyor.",
+          en: "A ten per cent service charge is usually added and is expected to be paid. Nothing further is needed on top.",
+        },
+      },
+    ],
   },
   "united-states": {
     months: [A, A, O, O, I, O, A, A, I, I, O, A],
@@ -1751,6 +2420,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Ülke bir kıta; tek bir cevap yok. Kuzeydoğu ve Ortabatı için Mayıs-Haziran ile Eylül-Ekim, Ekim'de sonbahar rengi. Güneybatı ve çöl kışın geziliyor, yazın 45 dereceyi buluyor. Florida ve Körfez kıyısında Haziran-Kasım kasırga mevsimi. Temmuz başındaki ve Kasım sonundaki tatillerde her yer pahalı ve dolu.",
       en: "The country is a continent; there is no single answer. For the north-east and midwest, May-June and September-October, with autumn colour in October. The south-west and the desert are winter travel and reach 45°C in summer. Florida and the Gulf coast have a hurricane season from June to November. Around the holidays in early July and late November, everywhere is expensive and full.",
     },
+    etiquette: [
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on sekiz ile yirmi arası zorunlu sayılıyor; çalışanın gelirinin bir parçası. Bar, taksi, kuaför ve otel görevlisi için de geçerli.",
+          en: "Eighteen to twenty per cent in a restaurant is treated as obligatory, since it forms part of the worker's income. The same goes for bars, taxis, hairdressers and hotel staff.",
+        },
+      },
+      {
+        name: { tr: "Etikette yazan fiyat", en: "The price on the label" },
+        desc: {
+          tr: "Raftaki fiyata satış vergisi dahil değil; kasada üstüne ekleniyor ve oran eyaletten eyalete değişiyor. Bahşişle birlikte hesap şaşırtabiliyor.",
+          en: "Sales tax is not in the shelf price; it is added at the till and the rate changes from state to state. With the tip on top, the total can surprise you.",
+        },
+      },
+      {
+        name: { tr: "Küçük konuşma", en: "Small talk" },
+        desc: {
+          tr: "Kasiyerin ya da yanındaki yolcunun sohbet açması olağan ve samimiyet talebi değil. Kısa bir karşılık yeterli.",
+          en: "A cashier or the person beside you starting a conversation is ordinary and is not a bid for closeness. A short answer is enough.",
+        },
+      },
+      {
+        name: { tr: "Kurallar eyalete göre", en: "Rules change by state" },
+        desc: {
+          tr: "Alkol satış saati, sigara ve hız sınırı eyaletten eyalete değişiyor; bir yerde serbest olan ötekinde değil. Sınırı geçerken varsaymamak gerekiyor.",
+          en: "Alcohol hours, smoking and speed limits change from state to state, and what is allowed in one is not in the next. Crossing a line, do not assume.",
+        },
+      },
+    ],
   },
   canada: {
     months: [O, O, A, A, O, I, I, I, I, O, A, O],
@@ -1759,6 +2458,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Haziran-Eylül ülkenin açık olduğu dönem; Eylül'de sivrisinek bitiyor, sonbahar rengi başlıyor ve kalabalık dağılıyor. Ekim sonundan Nisan'a kadar pek çok dağ yolu ve park kapalı. Kış sporu ve kuzey ışığı için Ocak-Mart uygun ama eksi yirmiye hazırlık şart. Mart-Nisan ile Kasım ara mevsim: ne kar ne yeşil.",
       en: "June to September is when the country is open; in September the mosquitoes finish, the colour starts and the crowds thin. From late October to April many mountain roads and parks are closed. January to March suits winter sport and the northern lights, but you have to be ready for minus twenty. March-April and November are the in-between: neither snow nor green.",
     },
+    etiquette: [
+      {
+        name: { tr: "Quebec'te dil", en: "Language in Quebec" },
+        desc: {
+          tr: "Montreal ve çevresinde konuşmaya bonjour ile başlamak fark yaratıyor; karşı taraf çoğu zaman İngilizceye geçiyor. Varsayarak İngilizce başlamak soğuk karşılanabiliyor.",
+          en: "In and around Montreal, opening with bonjour changes the exchange, and the other person usually switches to English. Starting in English by default can land coldly.",
+        },
+      },
+      {
+        name: { tr: "Yerli halklar", en: "Indigenous peoples" },
+        desc: {
+          tr: "First Nations, Inuit ve Métis denir; eski terimler kullanılmıyor. Pek çok etkinlik toprağın kime ait olduğunun anılmasıyla başlıyor.",
+          en: "First Nations, Inuit and Métis are the terms used; older words are not. Many events open by naming whose land it is.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on beş ile yirmi arası; ödeme ekranı seçenekleri kendisi öneriyor. Vergi de raf fiyatına dahil değil.",
+          en: "Fifteen to twenty per cent in a restaurant, and the payment screen will suggest the options. Tax is likewise not in the shelf price.",
+        },
+      },
+      {
+        name: { tr: "Kışa hazırlık", en: "Dressing for the cold" },
+        desc: {
+          tr: "Eksi yirmide kıyafet tercih değil güvenlik; katman, rüzgâr kesen dış kat ve kapalı ayakkabı gerekiyor. Yerliler bunu ciddiye almayanı uyarıyor.",
+          en: "At minus twenty, clothing is safety rather than preference: layers, a windproof shell and closed boots. People will tell you if you are not taking it seriously.",
+        },
+      },
+    ],
   },
   australia: {
     months: [A, A, I, I, I, O, O, O, I, I, O, A],
@@ -1767,6 +2496,36 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Güney yarımküre. Güneyde, yani Sydney ve Melbourne çevresinde ilkbahar Eylül-Kasım ile sonbahar Mart-Mayıs en dengeli dönem. Kuzey ise tropik: Kasım-Nisan yağmur ve nem mevsimi, Mayıs-Ekim kuru ve gezilebilir. Yani kuzey ile güney neredeyse zıt takvimle çalışıyor. Aralık-Ocak yerli tatil sezonu; iç bölgede sıcaklık 40 dereceyi aşıyor.",
       en: "Southern hemisphere. In the south, around Sydney and Melbourne, spring from September to November and autumn from March to May are the steadiest. The north is tropical: November to April is the wet and the humidity, May to October is dry and travellable. North and south therefore run on nearly opposite calendars. December and January are the local holidays, and the interior passes 40°C.",
     },
+    etiquette: [
+      {
+        name: { tr: "Güneş", en: "The sun" },
+        desc: {
+          tr: "Ultraviyole seviyesi yazın tehlikeli boyutta; güneş kremi, şapka ve gölge ciddiye alınıyor. Bulutlu günde de yanma oluyor.",
+          en: "The ultraviolet level is dangerous in summer, so sunscreen, a hat and shade are taken seriously. You burn on an overcast day too.",
+        },
+      },
+      {
+        name: { tr: "Eşitlik tonu", en: "A level tone" },
+        desc: {
+          tr: "Taksiye binince öne oturmak, unvan yerine isimle hitap etmek olağan. Üstten konuşmak hızla mesafe yaratıyor.",
+          en: "Sitting in the front of a taxi and using first names rather than titles is ordinary. Talking down creates distance fast.",
+        },
+      },
+      {
+        name: { tr: "Aborjin alanları", en: "Aboriginal sites" },
+        desc: {
+          tr: "Bazı kaya oluşumları ve bölgeler kutsal sayılıyor; tırmanma ve fotoğraf yasağı olabiliyor. Levhalara uymak kuralın kendisi.",
+          en: "Some rock formations and areas are sacred, and climbing or photography can be prohibited. The signs are the rule itself.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Beklenmiyor; ücretler buna göre belirlenmiş. Memnunsan yuvarlamak ya da yüzde on yeterli.",
+          en: "Not expected, as wages are set accordingly. Rounding up or ten per cent is enough if you were pleased.",
+        },
+      },
+    ],
   },
 };
 
@@ -1785,7 +2544,7 @@ for (const [slug, travel] of Object.entries(countryTravel)) {
   const extra = travelExtras[slug];
   if (!extra) continue;
   Object.assign(travel.whenNote, extra.whenNote);
-  for (const section of ["food", "doThere"] as const) {
+  for (const section of ["food", "doThere", "etiquette"] as const) {
     const entries = travel[section];
     const exEntries = extra[section];
     if (!entries || !exEntries) continue;
