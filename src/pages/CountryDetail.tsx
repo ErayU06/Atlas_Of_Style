@@ -3,7 +3,7 @@ import { Link, useParams, Navigate } from "react-router";
 import { ChevronLeft, Camera, ArrowRight } from "lucide-react";
 import { countries } from "@/data/countries";
 import { getCountrySignatures } from "@/data/country-signatures";
-import { hasCountryPhotos, hasCountryPlates } from "@/data/country-photos";
+import { hasCountryPhotos } from "@/data/country-photos";
 import { hasCountryTravel } from "@/data/country-travel";
 import { citiesByCountry } from "@/data/cities";
 import { eras } from "@/data/eras";
@@ -40,20 +40,18 @@ export default function CountryDetailPage() {
   const countryCities = citiesByCountry(country.slug);
   const signatures = getCountrySignatures(country.slug);
 
-  const img = (n: number) => `/images/${country.slug}-${n}.jpg`;
+  const img = (n: 1 | 2) => `/images/${country.slug}-${n}.jpg`;
   const imgAlt = `${country.name.en} everyday street style`;
   /**
    * Henüz fotoğraflanmamış ülkeler boş gri kutu göstermez: kahraman alan
-   * tipografik bir panele düşer ve metin arasındaki iki levha atlanır.
+   * tipografik bir panele düşer ve metnin ortasındaki levha atlanır.
    */
   const photographed = hasCountryPhotos(country.slug);
-  /** Ara levhalar kapaktan ayrı: dört ülkenin henüz `-2`/`-3`'ü yok. */
-  const plated = hasCountryPlates(country.slug);
 
-  /** A full-bleed photographic plate, the way a museum breaks up wall text. */
-  const Plate = ({ n }: { n: number }) => (
+  /** The one full-bleed plate, set at the middle of the wall text. */
+  const Plate = () => (
     <figure className="mt-8">
-      <SmartImage src={img(n)} alt={imgAlt} ratio="editorial" />
+      <SmartImage src={img(2)} alt={imgAlt} ratio="editorial" />
       <figcaption className="flex items-center gap-1.5 px-6 pt-2.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-atlas-muted">
         <Camera size={12} />
         {t("everydayStyle", lang)} · {pick(country.name, lang)}
@@ -261,9 +259,8 @@ export default function CountryDetailPage() {
                   {pick(s.text, lang)}
                 </p>
               </section>
-              {plated && i === 1 && <Plate n={2} />}
-              {plated && i === 3 && <Plate n={3} />}
-              {(!plated || (i !== 1 && i !== 3)) &&
+              {photographed && i === 2 && <Plate />}
+              {(!photographed || i !== 2) &&
                 i < country.sections.length - 1 && (
                   <div className="mx-6 h-px bg-atlas-line" />
                 )}
