@@ -147,7 +147,10 @@ export default function WorldMapPage() {
       {/* ---- Sayaç ve liste ---------------------------------------------- */}
       <section className="mt-8 px-5">
         <SectionHeading
-          kicker={`${visited} / ${placed.length}`}
+          // Arapçada "8 / 25" çift yönlü metin kuralları yüzünden
+          // "25 / 8" diye okunuyordu. İzole işaretleri (U+2066/U+2069)
+          // bu parçayı soldan sağa bir bütün olarak sabitliyor.
+          kicker={`\u2066${visited} / ${placed.length}\u2069`}
           title={t("mapProgress", lang)}
         />
         <div className="flex flex-wrap gap-1.5">
