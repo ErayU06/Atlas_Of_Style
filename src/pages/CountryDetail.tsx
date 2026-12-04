@@ -3,7 +3,7 @@ import { Link, useParams, Navigate } from "react-router";
 import { ChevronLeft, Camera, ArrowRight } from "lucide-react";
 import { countries } from "@/data/countries";
 import { getCountrySignatures } from "@/data/country-signatures";
-import { hasCountryPhotos } from "@/data/country-photos";
+import { hasCountryPhotos, hasCountryPlates } from "@/data/country-photos";
 import { hasCountryTravel } from "@/data/country-travel";
 import { citiesByCountry } from "@/data/cities";
 import { eras } from "@/data/eras";
@@ -47,6 +47,8 @@ export default function CountryDetailPage() {
    * tipografik bir panele düşer ve metin arasındaki iki levha atlanır.
    */
   const photographed = hasCountryPhotos(country.slug);
+  /** Ara levhalar kapaktan ayrı: dört ülkenin henüz `-2`/`-3`'ü yok. */
+  const plated = hasCountryPlates(country.slug);
 
   /** A full-bleed photographic plate, the way a museum breaks up wall text. */
   const Plate = ({ n }: { n: number }) => (
@@ -259,9 +261,9 @@ export default function CountryDetailPage() {
                   {pick(s.text, lang)}
                 </p>
               </section>
-              {photographed && i === 1 && <Plate n={2} />}
-              {photographed && i === 3 && <Plate n={3} />}
-              {(!photographed || (i !== 1 && i !== 3)) &&
+              {plated && i === 1 && <Plate n={2} />}
+              {plated && i === 3 && <Plate n={3} />}
+              {(!plated || (i !== 1 && i !== 3)) &&
                 i < country.sections.length - 1 && (
                   <div className="mx-6 h-px bg-atlas-line" />
                 )}
