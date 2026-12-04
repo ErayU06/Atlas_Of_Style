@@ -8,7 +8,10 @@ Built as a full-stack TypeScript app: a React frontend packaged for iOS and Andr
 
 ## Features
 
-- **Country and city guides:** 19 countries and 23 cities, each with its local style, cultural character and the best months to visit
+- **Country and city guides:** 25 countries and 23 cities, each with its local style, cultural character and the best months to visit
+- **Travel guide:** what to eat and what to do in 16 countries, with a month-by-month season band and cultural etiquette notes for all 25
+- **World map and geo-stamps:** a bundled offline map, and a stamp you can collect where you are standing without your coordinates leaving the phone
+- **Travel journal:** your own notes per country, synced to your account
 - **Packing assistant:** suggested packing lists for each destination
 - **Time travel:** an interactive timeline of fashion from the 1900s to the 2020s
 - **Style quiz and fashion passport:** a quiz that matches your style to destinations, with passport stamps to collect
