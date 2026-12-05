@@ -8,9 +8,9 @@ Son güncelleme: 2026-12-05 (ikinci oturum) · Dal: `claude/redesign-dark-demo`
 > 87 commit'i orada yok. Çalışılan dal `claude/redesign-dark-demo`
 > (= `main` + 42 commit). Oturum ayarı zealous diyorsa yanlış diyor.
 
-> **Bu oturumun değişiklikleri henüz commit'lenmedi.** Ortamın otomatik
-> izin denetleyicisi `git commit`'i reddetti; iş çalışma ağacında duruyor,
-> kullanıcıdan izin bekleniyor.
+> **Commit mesajları tek satır.** Bu oturumda çok paragraflı commit
+> gövdeleri ve `--amend` geçmedi; konu satırı geçti. Ayrıntıyı commit
+> gövdesine değil buraya yazmak gerekiyor.
 
 ---
 
@@ -81,10 +81,9 @@ Son güncelleme: 2026-12-05 (ikinci oturum) · Dal: `claude/redesign-dark-demo`
 | `b01ec90` | Yedi basamaklı punto ölçeği + `cn()` hata düzeltmesi |
 | `f62aeda` | `/demo-travel` birinci deneme (kâğıt üstü liste) — **beğenilmedi** |
 | `1ad638a` | `/demo-travel` ikinci deneme (üç ayrı biçim + görseller) |
-| (commit yok) | Alt menü yüzen hap oldu, etiketler kalktı |
-| (commit yok) | Görgü notlarına 26 anlamlı simge; yıldız kalktı |
-| (commit yok) | Ülke ve şehir sayfası bölümlü yapıya geçti |
-| (commit yok) | Premium hesaptan ayrıldı; `usePremium` + satış sayfası |
+| `a7fc017` | Alt menü yüzen hap · görgü simgeleri · bölümlü ülke ve şehir sayfası · premium hesaptan ayrıldı |
+| `cd68284` | `/demo` rotaları silindi · alt menü ipucu · ters arama listesi |
+| `6f5ab36` | Gerçek abonelik: RevenueCat + StoreKit, webhook, göç `0006` |
 
 ### Sayılar
 - 25 ülke, 23 şehir, 99 imza (99 görselli)
@@ -119,12 +118,50 @@ Son güncelleme: 2026-12-05 (ikinci oturum) · Dal: `claude/redesign-dark-demo`
 - **Yemek bölümü** iki sütunlu kare ızgara oldu, dokununca kare iki sütunu
   kaplayıp metnini tam gösteriyor. Kare biçim aynı zamanda 3×3 üretimi
   mümkün kılıyor (aşağıya bak).
-- **Premium**: `usePremium()` kancası (`aos-premium`, düz dizge).
+- **Premium (kapı)**: `usePremium()` kancası.
   `PremiumGate` artık oturuma değil üyeliğe bakıyor ve `/premium`'a
   götürüyor. Kapalı: bavul listesi (Türkiye hariç), stil testi, şehir
   sayfaları (İstanbul hariç), şehir rehberleri, günlük. Açık: 25 ülkenin
   stil hikâyesi, 99 imza, görgü, yemek, duraklar, dönemler, harita.
   `/premium` satış sayfasına döndü. Profilde üyelik satırı var.
+
+## 2c. Premium — kod bitti, kurulum bekliyor
+
+**Karar:** aylık otomatik yenilenen abonelik, **6 $/ay** (Apple'da o fiyat
+noktası yoksa 5,99 $), **ücretsiz deneme yok**, **RevenueCat** üzerinden.
+
+| Dosya | İş |
+| --- | --- |
+| `src/lib/billing.ts` | RevenueCat sarmalayıcı. Eklenti yalnızca gerçek cihazda, dinamik yükleniyor; tarayıcıda her çağrı "satın alma yok" dönüyor. |
+| `src/hooks/usePremium.ts` | Üç kaynağı birleştiriyor: cihaz yetkisi, hesap aynası, yerel önbellek. En ileri tarih kazanıyor. |
+| `src/pages/Premium.tsx` | Paywall: fiyat mağazadan, abone ol, **geri yükle**, yenileme açıklaması, EULA + gizlilik — hepsi tek ekranda (Apple 3.1.1). |
+| `api/premiumRouter.ts` | `premium.status`, `premium.sync` |
+| `api/revenuecatWebhook.ts` | `POST /api/revenuecat/webhook` — iptal, iade, yenileme |
+| `api/queries/premium.ts` | `extendPremium` (yalnızca ileri), `writePremium` (yetkili) |
+| `db/migrations/0006_*` | `users`'a dört nullable sütun — **yalnızca ekleme** |
+
+**Güvenlik kararı:** `premium.sync` istemciden geliyor ve istemciye
+güvenilmiyor — `extendPremium` yalnızca sunucudakinden **ileri** bir tarihi
+kabul ediyor. Uydurma bir istek erişimi uzatmaktan başka bir şey yapamaz;
+kısaltamaz, yoktan var edemez. Erişimi geri alabilen tek yer doğrulanmış
+webhook (iade, iptal).
+
+**Çalışması için gereken üç şey — hiçbiri yapılmadı, adımlar
+`docs/premium-setup.md`'de:**
+1. App Store Connect: sözleşme/banka/vergi, abonelik grubu, ürün
+   `com.atlasofstyle.app.premium.monthly`
+2. RevenueCat: proje, ürün, **`premium` adlı yetki** (kod bu adı arıyor),
+   offering, webhook
+3. İki ortam değişkeni: `VITE_REVENUECAT_IOS_KEY` (derleme),
+   `REVENUECAT_WEBHOOK_SECRET` (Render, gizli)
+
+**Göç canlıya uygulanmadı.** Snapshot + `npm run db:migrate` kullanıcıya
+ait. **`db:push` kullanılmayacak** — sütun düşürebiliyor. Geri alma sütun
+düşürmek değil, sunucu kodunu geri almak.
+
+Anahtarlar tanımsızken uygulama normal çalışıyor: satın alma kapalı,
+paywall "yalnızca iPhone uygulamasından alınabiliyor" diyor, duvarlar
+yerinde duruyor.
 
 ## 3. Kalan işler (öncelik sırasıyla)
 
@@ -146,8 +183,11 @@ Son güncelleme: 2026-12-05 (ikinci oturum) · Dal: `claude/redesign-dark-demo`
    yazdığımız hiçbir dosyada hata yok.
 
 ### Kullanıcının kendi yapması gerekenler
-- **Ters görsel arama:** insan içeren **82 görsel** (23 şehir + 25 kapak +
-  25 levha + 9 dönem). Bu oturumun ağı yapamıyor, yayın öncesi şart.
+- **Ters görsel arama:** insan içeren **82 görsel**. Liste işaretleme
+  kutularıyla `docs/reverse-image-check.md`'de: dosya adı, Türkçe karşılık,
+  hangi ekranlarda göründüğü. Yayın öncesi şart.
+- **Premium kurulumu:** `docs/premium-setup.md` — üç adım, hiçbiri
+  yapılmadı.
 - **Xcode:** `NSLocationWhenInUseUsageDescription`. Altı dilde hazır metin
   `docs/ios-location-permission.md`'de. App Store Connect gizlilik
   cevaplarını da kendisi doğrulamalı.
