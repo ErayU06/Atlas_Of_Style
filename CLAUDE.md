@@ -2,6 +2,46 @@
 
 Bu dosya Claude Code için. Her oturumun başında okunur.
 
+## Oturum başı
+
+- **İlk iş `PROGRESS.md`'yi oku.** Projenin güncel durumu, alınan kararlar,
+  kalan işler, bakiye ve teknik tuzaklar orada. Oturum bitmeden de orayı
+  güncelle; yazılmayan şey bir sonraki oturumda kaybolur.
+- Önce plan sun, onay gelince kodla.
+
+## Canlıya dokunma
+
+- **`main`'e push etme, `main`'e birleştirme yapma, deploy etme.** Uygulama
+  App Store'da canlı. Yalnızca üzerinde çalıştığımız dalda çalış.
+- Canlıya geçiş **yalnızca kullanıcının açık onayıyla** olur. "Bitti, yayına
+  alabilir miyim?" diye sormak bile onay değildir; onayı kullanıcı verir.
+- Canlı veritabanına ve Render ayarlarına dokunma, orada komut çalıştırma.
+- Backend değişikliği **yalnızca eklemeli** olur: mevcut API, tablo ve alanlar
+  silinmez, adı değiştirilmez. App Store'daki eski sürüm çalışmaya devam
+  etmeli.
+- Mevcut kullanıcı verisini bozacak değişiklik yapılmaz.
+- Backend değişikliği gerektiren her şey ayrıca liste hâlinde bildirilir.
+
+## Para harcama
+
+- **Ücretli bir servise (Gemini API vb.) açık onay almadan tek bir istek bile
+  gönderme.** Test isteği de istektir.
+- Onay istemeden önce maliyet tahmini ver: kaç çağrı, çağrı başına kaç lira
+  (**KDV dahil**), deneme ve ıskarta payı eklenmiş toplam, işlemden sonra
+  kalacak bakiye.
+- Ölçülmüş birim maliyetler ve ızgara hilesi `PROGRESS.md` → Maliyet
+  bölümünde. Tahmini oradan kur, hafızadan değil.
+- Bakiye yetmiyorsa iş başlatılmaz; eksik tutar söylenir, karar kullanıcıya
+  aittir.
+
+## Gizli bilgi
+
+- **API anahtarını ya da başka bir gizli bilgiyi hiçbir dosyaya, commit'e,
+  PR'a, log'a ya da mesaja yazma.** Kısmen maskelenmiş hâli de yazılmaz.
+- Anahtar bulut ortamının ağ gizli bilgisi olarak duruyor; istekler
+  `Authorization` başlığı olmadan atılır, vekil kendisi ekler. Anahtarı
+  dosyaya kopyalama ihtiyacı doğuyorsa yanlış yoldasın.
+
 ## Commit ve atıf
 
 - **Commit mesajlarına AI atıfı ekleme.** `Co-Authored-By: Claude`,
@@ -17,21 +57,7 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
   ```
 
 - PR açıklamalarına da AI atıf bloğu eklenmeyecek.
-
-## Dallar
-
-- **`main`'e yazma, `main`'e birleştirme yapma.** Uygulama App Store'da canlı.
-- Çalışma kendi dalında yapılır, iş bitince o dala push edilir.
 - Pull request yalnızca açıkça istendiğinde açılır.
-
-## Canlı sistem
-
-- Canlı veritabanına ve Render ayarlarına dokunma, orada komut çalıştırma.
-- Backend değişikliği **yalnızca eklemeli** olur: mevcut API, tablo ve alanlar
-  silinmez, adı değiştirilmez. App Store'daki eski sürüm çalışmaya devam
-  etmeli.
-- Mevcut kullanıcı verisini bozacak değişiklik yapılmaz.
-- Backend değişikliği gerektiren her şey ayrıca liste hâlinde bildirilir.
 
 ## Görseller
 
@@ -42,15 +68,43 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
   Rio'daki Kurtarıcı İsa heykeli (telif 2031'e kadar), yerli oyma ve totemler.
 - Üretilen her insan figürü kurgusaldır ve gerçek bir kişiye benzememelidir;
   yayından önce ters görsel aramadan geçirilir.
+- Manken, cansız vitrin figürü yok; her figür kurgusal bir insan. **Yüzler
+  net**, bulanıklaştırma yok.
+- **Teslim etmeden önce her görseli %400 yakınlaştırıp tara:** yaka etiketi,
+  cep etiketi, bulanık mağaza yazısı sık kaçıyor. Partiye girmeden önce tek
+  test görseli üret.
 - Ayrıntı: `docs/image-prompts.md`, `docs/image-replacement.md`, `CREDITS.md`.
 
 ## İçerik
 
 - Özel ticari işletme adı (dükkân, kafe, restoran, otel) yazılmaz. Cadde,
-  semt, park, müze ve halka açık çarşı adları serbesttir.
+  semt, park, müze ve halka açık çarşı adları serbesttir. Hukuki risk
+  ihtimali varsa o kayıt hiç girmez.
+- Fiyat ve çalışma saati yazılmaz.
 - Editoryal metinde marka adını olgusal olarak anmak serbesttir
   ("Zara'nın doğduğu ülke"); marka onayı ima edilmez.
+- Görgü notlarında ilk üç slot sabit ve aynı sırada: ① ne giyilir
+  ② nasıl selamlaşılır ③ hesap ve bahşiş. Sonrası yerel âdet.
+- Çok dilli veri **konuma göre** birleşiyor: temel dosyada `tr`/`en`, kardeş
+  `*-i18n-*.ts` dosyasında diğer diller. İki dosyadaki girdi sırası birebir
+  aynı kalmalı; sayıları her değişiklikten sonra karşılaştır.
 
-## Çalışma düzeni
+## Tasarım
 
-- Önce plan sun, onay gelince kodla.
+- Yeni arayüz denemesi doğrudan uygulamaya girmez: `/demo-*` rotasında kurulur,
+  gösterilir, onay gelince taşınır.
+- Punto yalnızca yedi basamaktan seçilir: `10 · 13 · 15 · 17 · 21 · 27 · 34`.
+  Yeni basamak eklenirse `src/lib/utils.ts` içindeki tailwind-merge listesine de
+  yazılmalı, yoksa sınıf sessizce siliniyor.
+- Tıklayınca başka bir yere götürmeyen şey kart olmaz.
+- Aynı sayfadaki farklı içerik türleri farklı biçim alır; hepsi aynı kartta
+  dizilirse metin yığınına dönüyor.
+
+## Kod
+
+- Tip kontrolü: `npx tsc --noEmit -p tsconfig.app.json`. `npm run check`
+  `main`'den gelen eski `baseUrl` uyarısı yüzünden hata veriyor.
+- Prettier'i `src/data/countries.ts`, `src/data/cities.ts`,
+  `src/components/SmartImage.tsx` üzerinde çalıştırma — tek tırnak stili
+  yüzünden devasa alakasız diff çıkıyor.
+- Diğer tuzaklar `PROGRESS.md` → Teknik notlar bölümünde.
