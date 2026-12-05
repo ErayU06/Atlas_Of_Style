@@ -18,7 +18,7 @@ export const ui = {
     es: 'Descubre la historia de estilo de cada país: del clima a la cultura, de la historia a las tendencias callejeras.',
     ar: 'اكتشف قصة الأسلوب في كل دولة — من المناخ إلى الثقافة، ومن التاريخ إلى صيحات الشارع.',
   },
-  searchPlaceholder: { tr: 'Ülke ara...', en: 'Search a country...', zh: '搜索国家…', hi: 'देश खोजें…', es: 'Buscar un país…', ar: 'ابحث عن دولة…' },
+  searchPlaceholder: { tr: 'Ülke, şehir, giysi, yemek…', en: 'Country, city, garment, dish…', zh: '国家、城市、服饰、菜肴…', hi: 'देश, शहर, पोशाक, व्यंजन…', es: 'País, ciudad, prenda, plato…', ar: 'دولة، مدينة، لباس، طبق…' },
   countriesCount: { tr: 'ülke', en: 'countries', zh: '个国家', hi: 'देश', es: 'países', ar: 'دولة' },
   noResults: {
     tr: 'Sonuç bulunamadı. Başka bir arama dene.',
@@ -715,6 +715,125 @@ export const ui = {
   viewAll: { tr: 'Tümü', en: 'View all', zh: '查看全部', hi: 'सभी देखें', es: 'Ver todo', ar: 'عرض الكل' },
   readStory: { tr: 'Hikâyeyi oku', en: 'Read the story', zh: '阅读故事', hi: 'कहानी पढ़ें', es: 'Leer la historia', ar: 'اقرأ الحكاية' },
   storyKicker: { tr: 'Stil dosyası', en: 'Style file', zh: '风格档案', hi: 'स्टाइल फ़ाइल', es: 'Expediente de estilo', ar: 'ملف الأسلوب' },
+  resultsCount: {
+    tr: 'sonuç',
+    en: 'results',
+    zh: '条结果',
+    hi: 'परिणाम',
+    es: 'resultados',
+    ar: 'نتيجة',
+  },
+
+  signaturesLabel: {
+    tr: 'Stil imzaları',
+    en: 'Style signatures',
+    zh: '风格标志',
+    hi: 'शैली-चिह्न',
+    es: 'Señas de estilo',
+    ar: 'بصمات الأسلوب',
+  },
+
+  travelLabel: {
+    tr: 'Gezi rehberi',
+    en: 'Travel guide',
+    zh: '旅行指南',
+    hi: 'यात्रा गाइड',
+    es: 'Guía de viaje',
+    ar: 'دليل السفر',
+  },
+
+  erasLabel: {
+    tr: 'Dönemler',
+    en: 'Eras',
+    zh: '年代',
+    hi: 'युग',
+    es: 'Épocas',
+    ar: 'العصور',
+  },
+
+  /* ---- Bu ay gidilecek yerler ----------------------------------------- */
+  thisMonthKicker: {
+    tr: 'Mevsimine denk gelen',
+    en: 'In season now',
+    zh: '正当季',
+    hi: 'अभी मौसम में',
+    es: 'En temporada ahora',
+    ar: 'في موسمها الآن',
+  },
+
+  thisMonthEmpty: {
+    tr: 'Bu ay hiçbir ülke ideal görünmüyor; ay şeridine bakıp kendi pencereni seçebilirsin.',
+    en: 'No country reads as ideal this month; look at the month band and pick your own window.',
+    zh: '这个月没有哪个国家算得上理想；看看月份条，自己挑一个窗口。',
+    hi: 'इस महीने कोई देश आदर्श नहीं दिखता; महीनों की पट्टी देखकर अपनी खिड़की ख़ुद चुनें।',
+    es: 'Ningún país resulta ideal este mes; mira la banda de meses y elige tu propia ventana.',
+    ar: 'لا تبدو أي دولة مثالية هذا الشهر؛ انظر إلى شريط الأشهر واختر نافذتك بنفسك.',
+  },
+
+  /* ---- İlk açılış ------------------------------------------------------ */
+  obTitle: {
+    tr: 'Nereden başlayalım?',
+    en: 'Where shall we start?',
+    zh: '从哪里开始？',
+    hi: 'कहाँ से शुरू करें?',
+    es: '¿Por dónde empezamos?',
+    ar: 'من أين نبدأ؟',
+  },
+
+  obStandfirst: {
+    tr: 'İki soru, sonra atlas senin. İstediğin an değiştirebilirsin.',
+    en: 'Two questions and the atlas is yours. You can change both at any time.',
+    zh: '两个问题，之后这本图册就是你的。随时都能改。',
+    hi: 'दो सवाल, फिर यह एटलस आपका। दोनों कभी भी बदले जा सकते हैं।',
+    es: 'Dos preguntas y el atlas es tuyo. Puedes cambiarlas cuando quieras.',
+    ar: 'سؤالان، ثم يصير الأطلس لك. ويمكنك تغييرهما في أي وقت.',
+  },
+
+  obRegionQ: {
+    tr: 'Hangi kıtayı merak ediyorsun?',
+    en: 'Which continent are you curious about?',
+    zh: '你对哪个大洲感兴趣？',
+    hi: 'आप किस महाद्वीप के बारे में उत्सुक हैं?',
+    es: '¿Qué continente te interesa?',
+    ar: 'أيّ قارّة تثير فضولك؟',
+  },
+
+  obMonthQ: {
+    tr: 'Ne zaman gitmeyi düşünüyorsun?',
+    en: 'When are you thinking of going?',
+    zh: '你打算什么时候出发？',
+    hi: 'आप कब जाने की सोच रहे हैं?',
+    es: '¿Cuándo piensas ir?',
+    ar: 'متى تفكّر في السفر؟',
+  },
+
+  obGo: {
+    tr: 'Atlası aç',
+    en: 'Open the atlas',
+    zh: '打开图册',
+    hi: 'एटलस खोलें',
+    es: 'Abrir el atlas',
+    ar: 'افتح الأطلس',
+  },
+
+  obSkip: {
+    tr: 'Kendim bakayım',
+    en: 'I will look around myself',
+    zh: '我自己随便看看',
+    hi: 'मैं ख़ुद देख लूँगा',
+    es: 'Prefiero mirar por mi cuenta',
+    ar: 'سأتصفّح بنفسي',
+  },
+
+  obAnyMonth: {
+    tr: 'Henüz belli değil',
+    en: 'Not decided yet',
+    zh: '还没定',
+    hi: 'अभी तय नहीं',
+    es: 'Aún no lo sé',
+    ar: 'لم أقرّر بعد',
+  },
+
   noResultsTitle: { tr: 'Eşleşme yok', en: 'Nothing matched', zh: '没有匹配结果', hi: 'कोई मेल नहीं', es: 'Sin coincidencias', ar: 'لا تطابق' },
 
   /* ---- Collection & Profile ------------------------------------------- */

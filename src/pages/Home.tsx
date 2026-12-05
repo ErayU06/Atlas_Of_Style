@@ -1,13 +1,17 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router";
-import { ArrowRight, Search, Sparkles } from "lucide-react";
+import { ArrowRight, Search, Sparkles, CalendarCheck } from "lucide-react";
 import { countries } from "@/data/countries";
 import { hasCountryPhotos } from "@/data/country-photos";
 import { cities, cityImage } from "@/data/cities";
 import { eraOfTheDay } from "@/data/eras";
+import { countryTravel } from "@/data/country-travel";
+import { monthNames } from "@/data/packing";
 import { pick, type Country } from "@/types/country";
 import { useApp } from "@/context/AppContext";
 import { t, regions, regionLabel } from "@/i18n";
+import { searchAll, countHits, type SearchHit } from "@/lib/search";
+import Onboarding, { hasOnboarded } from "@/components/Onboarding";
 import FashionCard from "@/components/FashionCard";
 import FavoriteButton from "@/components/FavoriteButton";
 import FashionPassport from "@/components/FashionPassport";
@@ -26,6 +30,8 @@ const WEEK_MS = 7 * 24 * 3600 * 1000;
 const STORY_OF_THE_WEEK =
   countries[Math.floor(Date.now() / WEEK_MS) % countries.length];
 const ERA_OF_THE_DAY = eraOfTheDay();
+/** Saat de haftalık ve günlük dönüşümler gibi bir kez, modül yüklenirken. */
+const THIS_MONTH = new Date().getMonth();
 
 /**
  * Henüz fotoğraflanmamış ülkenin kartı boş kalmasın: "AS" monogramı yerine
@@ -44,44 +50,94 @@ function flagPlate(c: Country) {
   );
 }
 
+/**
+ * Görseli olmayan sonuçlar — imza, gezi kaydı, dönem — kart yerine satır
+ * olarak çıkıyor. İmzanın 420px'lik küçük resmi var ama kart ölçeğinde
+ * durmuyor; gezi kaydının ve dönemin hiç yok.
+ */
+function HitGroup({ label, hits }: { label: string; hits: SearchHit[] }) {
+  if (hits.length === 0) return null;
+  return (
+    <div>
+      <p className="kicker">{label}</p>
+      <ul className="mt-2.5 space-y-2">
+        {hits.map((h, i) => (
+          <li
+            key={h.id}
+            className="animate-fade-up"
+            style={{ animationDelay: `${Math.min(i, 6) * 60}ms` }}
+          >
+            <Link
+              to={h.to}
+              className="tap group flex items-start gap-3 rounded-2xl border border-atlas-line bg-atlas-surface p-3.5 shadow-card transition-shadow hover:shadow-lift"
+            >
+              <div className="min-w-0 flex-1">
+                <h3 className="font-serif text-[16px] font-semibold leading-snug text-atlas-ink">
+                  {h.title}
+                </h3>
+                <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-atlas-clay">
+                  {h.context}
+                </p>
+                <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-atlas-body">
+                  {h.snippet}
+                </p>
+              </div>
+              <ArrowRight
+                size={15}
+                className="mt-1 shrink-0 text-atlas-muted/50 transition-transform group-hover:translate-x-0.5 rtl:rotate-180"
+              />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function HomePage() {
   const { lang, favorites, discovery } = useApp();
   const [query, setQuery] = useState("");
   const [region, setRegion] = useState("all");
+  /**
+   * İlk açılış ekranı yalnızca hiç görülmediyse çıkar. Okuma bir kez, ilk
+   * render'da yapılıyor; sonraki render'larda localStorage'a dönülmüyor.
+   */
+  const [showOnboarding, setShowOnboarding] = useState(() => !hasOnboarded());
+  /**
+   * "Bu ay gidilecek yerler" varsayılan olarak içinde bulunulan ayı gösterir;
+   * ilk açılışta başka bir ay seçildiyse o aya kilitlenir.
+   */
+  const [month, setMonth] = useState(THIS_MONTH);
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return countries.filter(c => {
-      const matchesRegion = region === "all" || c.region === region;
-      const matchesQuery =
-        !q ||
-        c.name.tr.toLowerCase().includes(q) ||
-        c.name.en.toLowerCase().includes(q) ||
-        pick(c.tagline, lang).toLowerCase().includes(q);
-      return matchesRegion && matchesQuery;
-    });
-  }, [query, region, lang]);
+  /** Sorgu yokken ızgara: bölge filtresi uygulanmış ülke listesi. */
+  const browseList = useMemo(
+    () => countries.filter(c => region === "all" || c.region === region),
+    [region]
+  );
 
   /**
-   * Arama yalnızca ülkelerde çalışıyordu: kullanıcı "Melbourne" yazınca boş
-   * sonuç alıyordu. Sorgu girildiğinde şehirler de eşleşiyor; bölge filtresi
-   * şehrin bağlı olduğu ülkenin bölgesinden okunuyor.
+   * Sorgu varken arama ülke adıyla sınırlı değil: imzalar, gezi rehberi ve
+   * dönemler de taranıyor. `searchAll` iki harften kısa sorguda boş döner,
+   * böylece tek harfte bütün atlas listelenmez.
    */
-  const matchedCities = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return [];
-    return cities.filter(city => {
-      const country = countries.find(c => c.slug === city.countrySlug);
-      if (!country) return false;
-      if (region !== "all" && country.region !== region) return false;
-      return (
-        city.name.tr.toLowerCase().includes(q) ||
-        city.name.en.toLowerCase().includes(q) ||
-        pick(city.name, lang).toLowerCase().includes(q) ||
-        pick(city.tagline, lang).toLowerCase().includes(q)
-      );
-    });
-  }, [query, region, lang]);
+  const results = useMemo(
+    () => searchAll(query, lang, { region }),
+    [query, lang, region]
+  );
+  const searching = query.trim().length >= 2;
+  const total = countHits(results);
+
+  /**
+   * Seçili ayda gidilmesi ideal görünen ülkeler. Ay şeridi zaten yazılı
+   * olduğu için bu bölüm yeni veri istemiyor; yalnızca mevcut veriyi
+   * takvime bağlıyor. Bölge filtresine de uyuyor: ilk açılışta "Asya"
+   * diyen birine Avrupa göstermek söylediğini yok saymak olurdu.
+   */
+  const inSeason = useMemo(
+    () =>
+      browseList.filter(c => countryTravel[c.slug]?.months[month] === "ideal"),
+    [browseList, month]
+  );
 
   // Same weekly / daily rotation the app already used, resolved at module load.
   const story = STORY_OF_THE_WEEK;
@@ -100,6 +156,19 @@ export default function HomePage() {
   );
 
   const favCountries = countries.filter(c => favorites.includes(c.slug));
+
+  if (showOnboarding) {
+    return (
+      <Onboarding
+        lang={lang}
+        onDone={choice => {
+          setRegion(choice.region);
+          if (choice.month !== null) setMonth(choice.month);
+          setShowOnboarding(false);
+        }}
+      />
+    );
+  }
 
   return (
     <div className="mx-auto max-w-md pb-[calc(7rem+var(--safe-bottom))]">
@@ -147,6 +216,50 @@ export default function HomePage() {
           </Button>
         </div>
       </header>
+
+      {/* ---- Bu ay gidilecek yerler --------------------------------------
+          Ay şeridi 25 ülke için zaten yazılı; burası onu takvime bağlıyor.
+          Yeni veri yok, yalnızca o verinin bugüne bakan yüzü. */}
+      <section className="mt-9">
+        <div className="px-5">
+          <SectionHeading
+            kicker={t("thisMonthKicker", lang)}
+            title={monthNames[lang][month]}
+          />
+        </div>
+        {inSeason.length > 0 ? (
+          <div className="no-scrollbar -mt-1 flex gap-3 overflow-x-auto px-5 pb-2">
+            {inSeason.map((c, i) => (
+              <FashionCard
+                key={c.slug}
+                to={`/country/${c.slug}/travel`}
+                image={`/images/${c.slug}-1.jpg`}
+                imageFallback={flagPlate(c)}
+                imageAlt={`${c.name.en} everyday street style`}
+                size="sm"
+                ratio="portrait"
+                kicker={regionLabel(c.region, lang)}
+                title={pick(c.name, lang)}
+                index={i}
+                className="w-[138px] shrink-0"
+              />
+            ))}
+          </div>
+        ) : (
+          <p className="px-5 text-[14px] leading-relaxed text-atlas-body">
+            {t("thisMonthEmpty", lang)}
+          </p>
+        )}
+        {month !== THIS_MONTH && (
+          <button
+            onClick={() => setMonth(THIS_MONTH)}
+            className="tap mt-2 flex items-center gap-1.5 px-5 text-[12px] font-semibold text-atlas-clay"
+          >
+            <CalendarCheck size={14} />
+            {monthNames[lang][THIS_MONTH]}
+          </button>
+        )}
+      </section>
 
       {/* ---- Today's fashion story -------------------------------------- */}
       <section className="mt-9 px-5">
@@ -227,8 +340,14 @@ export default function HomePage() {
 
       {/* ---- Explore by country ----------------------------------------- */}
       <section className="mt-10 px-5">
+        {/* Başlık arama sırasında yalan söylemesin: ızgara 25 ülkeyi
+            listelerken "25 ülke", sonuç listelerken bulunan sayıyı der. */}
         <SectionHeading
-          kicker={`${countries.length} ${t("countriesCount", lang)}`}
+          kicker={
+            searching
+              ? `${total} ${t("resultsCount", lang)}`
+              : `${browseList.length} ${t("countriesCount", lang)}`
+          }
           title={t("exploreByCountry", lang)}
         />
 
@@ -263,37 +382,101 @@ export default function HomePage() {
           ))}
         </div>
 
-        {matchedCities.length > 0 && (
-          <div className="mt-5">
-            <p className="kicker">{t("citiesLabel", lang)}</p>
-            <div className="mt-2.5 space-y-2.5">
-              {matchedCities.map((city, i) => (
-                <FashionCard
-                  key={city.slug}
-                  variant="row"
-                  to={`/city/${city.slug}`}
-                  image={cityImage(city)}
-                  imageAlt={`${city.name.en} ambiance`}
-                  title={pick(city.name, lang)}
-                  description={pick(city.tagline, lang)}
-                  index={i}
-                />
-              ))}
+        {/* ---- Sonuçlar ------------------------------------------------
+            Sorgu yokken bölge ızgarası, sorgu varken beş grupta sonuç.
+            Ülke ve şehir kart olarak, imza / gezi / dönem satır olarak
+            çıkıyor: ikincilerin kendi görseli kart ölçeğinde yok. */}
+        {searching ? (
+          total > 0 ? (
+            <div className="mt-5 space-y-6">
+              {results.country.length > 0 && (
+                <div>
+                  <p className="kicker">{t("countriesLabel", lang)}</p>
+                  <div className="mt-2.5 grid grid-cols-2 gap-3">
+                    {results.country.map((h, i) => {
+                      const c = countries.find(x => `/country/${x.slug}` === h.to);
+                      if (!c) return null;
+                      return (
+                        <FashionCard
+                          key={h.id}
+                          to={h.to}
+                          overhang
+                          image={`/images/${c.slug}-1.jpg`}
+                          imageFallback={flagPlate(c)}
+                          imageAlt={`${c.name.en} everyday street style`}
+                          size="sm"
+                          ratio="editorial"
+                          kicker={regionLabel(c.region, lang)}
+                          title={h.title}
+                          index={i}
+                          action={
+                            <FavoriteButton
+                              slug={c.slug}
+                              variant="glass"
+                              size={15}
+                            />
+                          }
+                        />
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
+              {results.city.length > 0 && (
+                <div>
+                  <p className="kicker">{t("citiesLabel", lang)}</p>
+                  <div className="mt-2.5 space-y-2.5">
+                    {results.city.map((h, i) => {
+                      const city = cities.find(x => `/city/${x.slug}` === h.to);
+                      return (
+                        <FashionCard
+                          key={h.id}
+                          variant="row"
+                          to={h.to}
+                          image={city ? cityImage(city) : ""}
+                          imageAlt={city ? `${city.name.en} ambiance` : h.title}
+                          kicker={h.context}
+                          title={h.title}
+                          description={h.snippet}
+                          index={i}
+                        />
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
+              <HitGroup
+                label={t("signaturesLabel", lang)}
+                hits={results.signature}
+              />
+              <HitGroup label={t("travelLabel", lang)} hits={results.travel} />
+              <HitGroup label={t("erasLabel", lang)} hits={results.era} />
             </div>
-          </div>
-        )}
-
-        {filtered.length > 0 && matchedCities.length > 0 && (
-          <p className="kicker mt-6">{t("countriesLabel", lang)}</p>
-        )}
-
-        {filtered.length > 0 ? (
-          <div
-            className={`grid grid-cols-2 gap-3 ${
-              matchedCities.length > 0 ? "mt-2.5" : "mt-4"
-            }`}
-          >
-            {filtered.map((c, i) => (
+          ) : (
+            <EmptyState
+              className="mt-5"
+              illustration="search"
+              title={t("noResultsTitle", lang)}
+              description={t("noResults", lang)}
+              action={
+                <Button
+                  variant="atlasSoft"
+                  size="pill-sm"
+                  onClick={() => {
+                    setQuery("");
+                    setRegion("all");
+                  }}
+                >
+                  {t("browseCountries", lang)}
+                </Button>
+              }
+            />
+          )
+        ) : (
+          <div className="mt-4 grid grid-cols-2 gap-3">
+            {browseList.map((c, i) => (
               <FashionCard
                 key={c.slug}
                 to={`/country/${c.slug}`}
@@ -312,25 +495,6 @@ export default function HomePage() {
               />
             ))}
           </div>
-        ) : matchedCities.length > 0 ? null : (
-          <EmptyState
-            className="mt-5"
-            illustration="search"
-            title={t("noResultsTitle", lang)}
-            description={t("noResults", lang)}
-            action={
-              <Button
-                variant="atlasSoft"
-                size="pill-sm"
-                onClick={() => {
-                  setQuery("");
-                  setRegion("all");
-                }}
-              >
-                {t("browseCountries", lang)}
-              </Button>
-            }
-          />
         )}
       </section>
 
