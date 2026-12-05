@@ -3245,6 +3245,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: {
+          zh: "清晨的苏丹艾哈迈德区",
+          hi: "सुबह-सुबह सुल्तानअहमत",
+          es: "Sultanahmet a primera hora",
+          ar: "السلطان أحمد في ساعة مبكّرة",
+        },
+        desc: {
+          zh: "圣索菲亚、托普卡帕宫和地下水宫相距不过几百米。开门就到可以躲开排队和正午人潮；托普卡帕的后宫要另买票。",
+          hi: "हागिया सोफ़िया, तोपकापी और बेसिलिका सिस्टर्न कुछ सौ मीटर के भीतर हैं। दरवाज़े खुलते ही पहुँचना क़तार और दोपहर की भीड़ दोनों से बचाता है; तोपकापी के हरम का टिकट अलग लगता है।",
+          es: "Santa Sofía, Topkapı y la Cisterna Basílica están a unos cientos de metros entre sí. Llegar al abrir las puertas evita la cola y el gentío del mediodía; el harén de Topkapı pide entrada aparte.",
+          ar: "آيا صوفيا وتوبكابي وصهريج البازيليك تفصلها مئات الأمتار. والوصول مع فتح الأبواب يتجنّب الطابور وزحمة الظهيرة؛ وحرملك توبكابي يحتاج تذكرة منفصلة.",
+        },
+      },
+      {
+        name: {
+          zh: "大巴扎与香料市场",
+          hi: "ग्रैंड बाज़ार और मसाला बाज़ार",
+          es: "El Gran Bazar y el Bazar de las Especias",
+          ar: "السوق المسقوف وسوق التوابل",
+        },
+        desc: {
+          zh: "六百年历史的有顶街巷网络，地毯、铜器与布料至今各聚在自己的商栈里。讲价是惯例，第一个价钱很少是最终价钱。",
+          hi: "छह सौ साल पुराना ढका हुआ गलियों का जाल, जहाँ क़ालीन, ताँबा और कपड़ा आज भी अपने-अपने सरायों में इकट्ठा होते हैं। मोल-भाव रिवाज़ है, और पहला दाम शायद ही आख़िरी होता है।",
+          es: "Una red de calles cubiertas de seiscientos años, donde alfombra, cobre y tela siguen agrupados en sus propios patios. Regatear es costumbre y el primer precio rara vez es el último.",
+          ar: "شبكة أزقّة مسقوفة عمرها ستّمئة عام، لا يزال فيها السجّاد والنحاس والقماش يتجمّع كلٌّ في خانه. والمساومة عادة، وأول سعر نادرًا ما يكون الأخير.",
+        },
+      },
+      {
+        name: {
+          zh: "博斯普鲁斯渡轮",
+          hi: "बोस्फ़ोरस पर फ़ेरी",
+          es: "Un ferri por el Bósforo",
+          ar: "عبّارة في البوسفور",
+        },
+        desc: {
+          zh: "市营渡轮不是观光船而是公共交通：用同一张交通卡，票价只是零头。坐上层甲板，一趟就看遍海边宅邸和两块大陆。",
+          hi: "शहर की फ़ेरी पर्यटक नाव नहीं, सार्वजनिक परिवहन है: वही यात्रा कार्ड चलता है और किराया कई गुना कम। ऊपरी डेक पर बैठिए, एक ही फेरे में किनारे की हवेलियाँ और दोनों महाद्वीप दिख जाते हैं।",
+          es: "Los ferris de línea son transporte público, no barcos turísticos: vale la misma tarjeta y el billete cuesta una fracción. Sentarse en la cubierta alta enseña las casonas de la orilla y los dos continentes en una sola travesía.",
+          ar: "عبّارات خطوط المدينة وسيلة نقل عام لا قوارب سياحية: تعمل بالبطاقة نفسها وبجزء من الأجرة. والجلوس على السطح العلوي يُريك قصور الضفّة والقارّتين في عبور واحد.",
+        },
+      },
+      {
+        name: {
+          zh: "卡帕多奇亚的山谷",
+          hi: "कप्पादोकिया की घाटियाँ",
+          es: "Los valles de Capadocia",
+          ar: "وديان كبادوكيا",
+        },
+        desc: {
+          zh: "鸽子谷、红谷和伊赫拉拉谷都可徒步，沿途是凿在岩石里的教堂和地下城。热气球要看风向，随时可能取消。",
+          hi: "कबूतर, लाल और इहलारा घाटियाँ पैदल पार की जा सकती हैं; रास्ते में चट्टान में तराशे गिरजाघर और भूमिगत शहर हैं। गुब्बारे की उड़ान हवा पर निर्भर है, रद्द होने की गुंजाइश हमेशा रहती है।",
+          es: "Los valles de las Palomas, Rojo e Ihlara se recorren a pie, con iglesias excavadas en la roca y ciudades subterráneas por el camino. Los vuelos en globo dependen del viento y siempre pueden cancelarse.",
+          ar: "يمكن قطع وديان الحمام والأحمر وإهلارا سيرًا، وعلى الطريق كنائس منحوتة في الصخر ومدن تحت الأرض. ورحلات المناطيد رهن الريح، والإلغاء وارد دائمًا.",
+        },
+      },
+      {
+        name: {
+          zh: "以弗所与帕加马",
+          hi: "इफ़िसुस और पेर्गमोन",
+          es: "Éfeso y Pérgamo",
+          ar: "أفسس وبرغامون",
+        },
+        desc: {
+          zh: "大理石街道、图书馆立面和能容两万五千人的剧场仍然矗立。几乎没有遮荫；带帽子和水，清晨或傍晚更轻松。",
+          hi: "संगमरमर की सड़क, पुस्तकालय का अग्रभाग और पच्चीस हज़ार लोगों का रंगमंच आज भी खड़े हैं। छाया लगभग नहीं है; टोपी और पानी साथ रखें, सुबह या तीसरे पहर जाना आसान रहता है।",
+          es: "La calle de mármol, la fachada de la biblioteca y un teatro para veinticinco mil siguen en pie. Apenas hay sombra; lleva sombrero y agua, y ve temprano o al caer la tarde.",
+          ar: "شارع الرخام وواجهة المكتبة ومسرح يتّسع لخمسة وعشرين ألفًا ما زالت قائمة. ولا ظلّ يُذكر؛ خذ قبّعة وماءً، واذهب باكرًا أو في العصر.",
+        },
+      },
+      {
+        name: {
+          zh: "棉花堡与希拉波利斯",
+          hi: "पामुक्कले और हिएरापोलिस",
+          es: "Pamukkale y Hierápolis",
+          ar: "باموكّالي وهيرابوليس",
+        },
+        desc: {
+          zh: "石灰岩梯田要赤脚走上去，不准穿鞋。顶上是古城和泉水池，午后的光把台地染成橙色。",
+          hi: "चूना-पत्थर की सीढ़ियाँ ऊपर जाते समय नंगे पाँव पार की जाती हैं, जूते मना हैं। ऊपर प्राचीन नगर और झरने का कुंड है, और दोपहर बाद की रोशनी इन्हें नारंगी कर देती है।",
+          es: "Las terrazas de caliza se suben descalzo; el calzado no está permitido. Arriba están la ciudad antigua y una piscina de manantial, y la luz de la tarde vuelve naranjas las terrazas.",
+          ar: "تُقطع المدرّجات الكلسية حافي القدمين صعودًا، والأحذية ممنوعة. وفي الأعلى المدينة الأثرية وبِركة من نبع، وضوء العصر يصبغ المدرّجات بالبرتقالي.",
+        },
+      },
+      {
+        name: {
+          zh: "吕基亚海岸",
+          hi: "लिशियन तट",
+          es: "La costa licia",
+          ar: "الساحل الليكي",
+        },
+        desc: {
+          zh: "从费特希耶到安塔利亚的海岸上排列着古代港口城、岩墓和海湾。吕基亚之路是有标记的步道；走完要几周，但可以只走其中一天。",
+          hi: "फ़ेतिये से अंताल्या तक के तट पर प्राचीन बंदरगाह नगर, चट्टानी क़ब्रें और खाड़ियाँ क़तार में हैं। लिशियन वे एक चिह्नित पगडंडी है; पूरा रास्ता हफ़्तों का है, पर एक दिन के हिस्से भी चले जा सकते हैं।",
+          es: "Entre Fethiye y Antalya la costa alinea ciudades portuarias antiguas, tumbas excavadas en la roca y calas. La Vía Licia es un sendero señalizado; entero lleva semanas, pero se pueden caminar tramos de un día.",
+          ar: "بين فتحية وأنطاليا يصطفّ على الساحل مدن موانئ قديمة ومقابر منحوتة في الصخر وخلجان. ودرب ليكيا مسار مُعلَّم؛ قطعه كاملًا يستغرق أسابيع، لكن يمكن السير في مقاطع ليوم واحد.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3394,6 +3494,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "सेब मक्खन और चीनी में कैरेमल किए जाते हैं, ऊपर आटा ढककर सेंकने के बाद थाली उलट दी जाती है। नाम उन दो बहनों से आया है जिन्होंने कथित तौर पर इसे ग़लती से उलटा बनाया था।",
           es: "Manzanas caramelizadas en mantequilla y azúcar, cubiertas con masa y volcadas al salir del horno. Lleva el nombre de dos hermanas que, se dice, la hornearon del revés por accidente.",
           ar: "تفّاح يُكرمل بالزبدة والسكر ويُغطّى بالعجين، ثم تُقلب الصينية بعد الخَبز. سُمّي على أختين يُقال إنهما خبزتاه مقلوبًا بالخطأ.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: {
+          zh: "卢浮宫与奥赛博物馆",
+          hi: "लूव्र और ओरसे",
+          es: "El Louvre y el Orsay",
+          ar: "اللوفر وأورسيه",
+        },
+        desc: {
+          zh: "把两座挤进同一天会很累；卢浮宫一次看一翼，奥赛一次看一层。奥赛原是火车站，十九世纪的绘画都在同一屋顶下。",
+          hi: "दोनों को एक ही दिन में ठूँसना थका देता है; लूव्र एक विंग और ओरसे एक मंज़िल लेकर देखना ठीक रहता है। ओरसे पुराना रेलवे स्टेशन है और उन्नीसवीं सदी की चित्रकला एक ही छत के नीचे रखता है।",
+          es: "Meter los dos en un día agota; el Louvre se ve mejor por alas y el Orsay por plantas. El Orsay, antigua estación de tren, reúne el siglo XIX bajo un mismo techo.",
+          ar: "حشر الاثنين في يوم واحد مُرهِق؛ يُزار اللوفر جناحًا جناحًا وأورسيه طابقًا طابقًا. وأورسيه، وهو محطة قطار سابقة، يجمع القرن التاسع عشر تحت سقف واحد.",
+        },
+      },
+      {
+        name: {
+          zh: "玛黑区与塞纳河畔",
+          hi: "मारे और सेन का किनारा",
+          es: "El Marais y la orilla del Sena",
+          ar: "الماريه وضفّة السين",
+        },
+        desc: {
+          zh: "玛黑区的小街保留着战前肌理，孚日广场和带庭院的宅邸都在其间。河畔有一段禁车，可一路步行到西岱岛。",
+          hi: "मारे की सँकरी गलियाँ युद्ध-पूर्व बुनावट बचाए हुए हैं; प्लास दे वोज़ और आँगन वाली हवेलियाँ यहीं हैं। नदी किनारे का एक हिस्सा वाहनों के लिए बंद है और पैदल सीधे इल दे ला सिते तक ले जाता है।",
+          es: "Las calles estrechas del Marais conservan su trama de antes de la guerra, con la Place des Vosges y los palacetes con patio. Parte de la orilla está cerrada al tráfico y lleva andando hasta la Île de la Cité.",
+          ar: "تحتفظ أزقّة الماريه الضيّقة بنسيج ما قبل الحرب، وفيها ساحة الفوج والقصور ذات الأفنية. وجزء من الضفّة مغلق أمام السيارات ويصل سيرًا إلى جزيرة السيتيه.",
+        },
+      },
+      {
+        name: {
+          zh: "凡尔赛",
+          hi: "वर्साय",
+          es: "Versalles",
+          ar: "فرساي",
+        },
+        desc: {
+          zh: "花园比宫殿更大：运河、两座特里亚农和王后村步行走不完，可以租自行车。宫殿本身临近中午会非常拥挤。",
+          hi: "बाग़ ही बड़ा हिस्सा है: नहर, त्रियानों और रानी का गाँव पैदल पूरे नहीं होते, साइकिल किराए पर मिलती है। महल दोपहर तक बहुत भीड़भाड़ वाला हो जाता है।",
+          es: "El jardín es la mitad más grande: el canal, los Trianones y la aldea de la reina no se abarcan a pie y se pueden alquilar bicicletas. El palacio se llena mucho hacia el mediodía.",
+          ar: "الحديقة هي النصف الأكبر: القناة والتريانونان وقرية الملكة أبعد من أن تُقطع سيرًا، وتُستأجر الدرّاجات. أما القصر نفسه فيزدحم كثيرًا قرب الظهيرة.",
+        },
+      },
+      {
+        name: {
+          zh: "卢瓦尔河城堡",
+          hi: "लोआर के शातो",
+          es: "Los castillos del Loira",
+          ar: "قصور اللوار",
+        },
+        desc: {
+          zh: "河畔排列着几十座文艺复兴城堡，香波堡、舍农索和维朗德里最为人知。之间铺有自行车道，一天看两座并不吃力。",
+          hi: "नदी के किनारे दर्जनों पुनर्जागरण शातो हैं; शांबोर, शेनोंसो और विलांद्री सबसे जाने-पहचाने। इनके बीच साइकिल मार्ग बना है, और एक दिन में दो क़िले आराम से देखे जा सकते हैं।",
+          es: "Decenas de castillos renacentistas jalonan el río, con Chambord, Chenonceau y Villandry entre los más conocidos. Hay una ruta ciclista entre ellos y dos castillos caben bien en un día.",
+          ar: "عشرات القصور من عصر النهضة تصطفّ على النهر، أشهرها شامبور وشينونسو وفيلاندري. ويمتدّ بينها مسار للدرّاجات، ويتّسع اليوم لقصرين براحة.",
+        },
+      },
+      {
+        name: {
+          zh: "普罗旺斯的村庄",
+          hi: "प्रोवांस के गाँव",
+          es: "Los pueblos de Provenza",
+          ar: "قرى بروفانس",
+        },
+        desc: {
+          zh: "吕贝隆的石头村庄建在山顶；村与村之间需要开车，公交很少。薰衣草从六月底开到七月中，到八月多半已经收割。",
+          hi: "लुबेरों के पत्थर के गाँव पहाड़ियों पर बसे हैं; इनके बीच कार चाहिए, बसें कम हैं। लैवेंडर जून के अंत से जुलाई के मध्य तक खिलता है, अगस्त तक अधिकतर कट चुका होता है।",
+          es: "Los pueblos de piedra del Luberon se asientan en lo alto; entre ellos hace falta coche y los autobuses escasean. La lavanda florece de finales de junio a mediados de julio y en agosto ya está casi toda segada.",
+          ar: "تقوم قرى الحجر في اللوبيرون على قمم التلال؛ ويلزم بينها سيارة، والحافلات نادرة. ويزهر الخزامى من أواخر يونيو إلى منتصف يوليو، وفي أغسطس يكون أكثره قد حُصد.",
+        },
+      },
+      {
+        name: {
+          zh: "圣米歇尔山",
+          hi: "मों-सें-मिशेल",
+          es: "Mont-Saint-Michel",
+          ar: "مون سان ميشيل",
+        },
+        desc: {
+          zh: "潮汐岛上的修道院俯瞰欧洲潮差最大的海域之一。退潮后可以走上沙滩，但独自前往很危险；傍晚人群散去，岛上就空了。",
+          hi: "ज्वारीय द्वीप पर बना मठ यूरोप के सबसे बड़े ज्वार-भाटा अंतरों में से एक के सामने है। पानी हटने पर रेत के मैदान पर चला जा सकता है, पर अकेले जाना ख़तरनाक है; शाम को भीड़ छँटते ही द्वीप ख़ाली हो जाता है।",
+          es: "La abadía, en su isla mareal, mira a una de las mayores carreras de marea de Europa. Cuando el agua se retira se puede caminar por la arena, aunque no en solitario: es peligroso. Al atardecer la multitud se disuelve y la isla se vacía.",
+          ar: "يطلّ الدير على جزيرته المدّية على واحد من أكبر فوارق المدّ والجزر في أوروبا. وحين ينحسر الماء يمكن السير على السهول الرملية، لكن لا وحدك فذلك خطر؛ وفي المساء تتفرّق الحشود وتخلو الجزيرة.",
+        },
+      },
+      {
+        name: {
+          zh: "集市日",
+          hi: "बाज़ार के दिन",
+          es: "Los días de mercado",
+          ar: "أيام السوق",
+        },
+        desc: {
+          zh: "每座小镇每周有一两个集市日，清早摆摊、近午收摊。奶酪、橄榄和应季蔬菜都在这里，这是看懂一个镇子节奏最简单的办法。",
+          hi: "हर क़स्बे में हफ़्ते में एक-दो बाज़ार के दिन होते हैं, सुबह जल्दी लगते हैं और दोपहर तक समेट लिए जाते हैं। पनीर, ज़ैतून और मौसमी सब्ज़ियाँ यहीं मिलती हैं, और क़स्बे की लय देखने का यह सबसे आसान तरीक़ा है।",
+          es: "Cada pueblo tiene uno o dos días de mercado por semana, montado temprano y recogido hacia el mediodía. Allí están el queso, las aceitunas y lo que da la temporada, y es la forma más fácil de ver el ritmo del pueblo.",
+          ar: "لكل بلدة يوم سوق أو يومان في الأسبوع، يُنصب باكرًا ويُطوى قرب الظهيرة. فيه الجبن والزيتون وما في الموسم، وهو أسهل طريق لرؤية إيقاع البلدة.",
         },
       },
     ],
@@ -3549,6 +3749,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: {
+          zh: "京都的寺庙",
+          hi: "क्योतो के मंदिर",
+          es: "Los templos de Kioto",
+          ar: "معابد كيوتو",
+        },
+        desc: {
+          zh: "金阁寺、龙安寺和伏见稻荷的千本鸟居可以一天走完，但要七点出发。伏见越往上人越少，走到山顶约两小时。",
+          hi: "किंकाकु-जी, र्योआन-जी और फ़ुशिमी इनारी के तोरण एक दिन में समा सकते हैं, बशर्ते सात बजे शुरू करें। फ़ुशिमी में जितना ऊपर चढ़ें भीड़ उतनी कम; चोटी तक दो घंटे।",
+          es: "Kinkaku-ji, Ryoan-ji y las puertas de Fushimi Inari caben en un día si empiezas a las siete. En Fushimi la gente va quedando atrás cuanto más subes; la cima está a dos horas.",
+          ar: "يتّسع اليوم لكينكاكو-جي وريوآن-جي وبوّابات فوشيمي إيناري إن بدأت في السابعة. وفي فوشيمي تخفّ الحشود كلّما صعدت؛ والقمّة على بُعد ساعتين.",
+        },
+      },
+      {
+        name: {
+          zh: "按街区步行东京",
+          hi: "मोहल्ले-दर-मोहल्ले टोक्यो",
+          es: "Caminar Tokio por barrios",
+          ar: "المشي في طوكيو حيًّا حيًّا",
+        },
+        desc: {
+          zh: "这座城市无法整体游览：谷中的旧木屋街巷、下北泽的二手店和明治神宫的林地，各自需要一天。地铁都能到。",
+          hi: "शहर को समूचा घूमना मुमकिन नहीं: यानाका की पुरानी लकड़ी की गलियाँ, शिमोकितज़ावा की सेकंड-हैंड दुकानें और मेइजी जिंगू का जंगल — हर एक को अपना दिन चाहिए। मेट्रो हर जगह पहुँचती है।",
+          es: "La ciudad no se abarca entera: las viejas calles de madera de Yanaka, las tiendas de segunda mano de Shimokitazawa y el bosque de Meiji Jingu piden cada uno su día. El metro llega a todos.",
+          ar: "لا تُزار المدينة ككلّ: شوارع ياناكا الخشبية القديمة، ومحال شيموكيتازاوا المستعملة، وغابة مَيجي جينغو، كلٌّ يطلب يومه. والمترو يصل إليها جميعًا.",
+        },
+      },
+      {
+        name: {
+          zh: "坐新干线换地方",
+          hi: "शिंकानसेन से इलाक़ा बदलना",
+          es: "Cambiar de región en shinkansen",
+          ar: "تبديل الإقليم بالشينكانسن",
+        },
+        desc: {
+          zh: "东京到京都两小时十五分，分秒不差。若要跑多座城市，从境外买的铁路通票比单张票便宜，另有自由席车厢。",
+          hi: "टोक्यो से क्योतो दो घंटे पंद्रह मिनट, मिनट के हिसाब से। कई शहर घूमने हों तो विदेश से ख़रीदा रेल पास अलग-अलग टिकटों से सस्ता पड़ता है, और बिना आरक्षण वाले डिब्बे भी होते हैं।",
+          es: "De Tokio a Kioto, dos horas y cuarto, al minuto. Si vas a moverte entre varias ciudades, el abono de tren comprado desde el extranjero sale más barato que los billetes sueltos, y además hay vagones sin reserva.",
+          ar: "من طوكيو إلى كيوتو ساعتان وربع، بالدقيقة. وإن كنت تتنقّل بين مدن عدّة فبطاقة القطار المشتراة من الخارج أرخص من التذاكر المفردة، وثمّة عربات بلا حجز أيضًا.",
+        },
+      },
+      {
+        name: {
+          zh: "温泉",
+          hi: "ओनसेन",
+          es: "El onsen",
+          ar: "الأونسن",
+        },
+        desc: {
+          zh: "泡火山温泉是日常习惯。入池前必须坐着先洗净，不穿泳衣，毛巾不下水；有些地方至今不接待有纹身的人。",
+          hi: "ज्वालामुखीय झरने के पानी में नहाना रोज़मर्रा की आदत है। कुंड में उतरने से पहले बैठकर नहाना ज़रूरी है, तैराकी के कपड़े नहीं पहने जाते और तौलिया पानी में नहीं जाता; कुछ जगहों पर गोदना आज भी स्वीकार नहीं।",
+          es: "Bañarse en agua de manantial volcánico es una costumbre diaria. Hay que lavarse sentado antes de entrar, no se usa bañador y la toalla no entra en el agua; los tatuajes aún no se admiten en algunos sitios.",
+          ar: "الاستحمام في ماء الينابيع البركانية عادة يومية. يجب الاغتسال جالسًا قبل الدخول، ولا يُلبس لباس سباحة، ولا تدخل المنشفة الماء؛ والوشم لا يزال مرفوضًا في بعض الأماكن.",
+        },
+      },
+      {
+        name: {
+          zh: "奈良与宫岛",
+          hi: "नारा और मियाजिमा",
+          es: "Nara y Miyajima",
+          ar: "نارا وميّاجيما",
+        },
+        desc: {
+          zh: "两地都有自由走动的鹿，被视为神使；有卖鹿饼，但别手里拎着袋子。宫岛海上的鸟居随潮水或立在水中或立在沙上。",
+          hi: "दोनों जगह हिरण खुले घूमते हैं और पवित्र माने जाते हैं; खिलाने के बिस्किट बिकते हैं, पर हाथ में थैली न रखें। मियाजिमा का समुद्री तोरण ज्वार के हिसाब से कभी पानी में, कभी सूखी रेत पर खड़ा होता है।",
+          es: "En ambos los ciervos andan sueltos y se consideran sagrados; venden galletas para darles, pero no lleves una bolsa en la mano. La puerta marina de Miyajima queda en el agua o sobre la arena según la marea.",
+          ar: "في كليهما تسرح الغزلان حرّة وتُعدّ مقدّسة؛ وتُباع بسكويتات لإطعامها، لكن لا تحمل كيسًا بيدك. وبوّابة ميّاجيما البحرية تقف في الماء أو على الرمل تبعًا للمدّ.",
+        },
+      },
+      {
+        name: {
+          zh: "追着季节走",
+          hi: "मौसम के पीछे चलना",
+          es: "Seguir la estación",
+          ar: "تتبّع الفصل",
+        },
+        desc: {
+          zh: "樱花自南向北推进，红叶自北向南回落；每年都会逐周预报花期和叶期。坐在公园里看，本身就算一桩正事。",
+          hi: "चेरी के फूल दक्षिण से उत्तर की ओर बढ़ते हैं और पतझड़ के पत्ते उलटी दिशा में उतरते हैं; दोनों की तारीख़ें हर साल हफ़्ता-दर-हफ़्ता बताई जाती हैं। पार्क में बैठकर उन्हें देखना अपने आप में एक आयोजन है।",
+          es: "El cerezo en flor avanza de sur a norte y la hoja de otoño baja al revés; las fechas de ambos se pronostican semana a semana cada año. Sentarse en un parque a mirarlos cuenta como plan en sí mismo.",
+          ar: "يتقدّم إزهار الكرز من الجنوب إلى الشمال، وينزل ورق الخريف في الاتجاه المعاكس؛ وتُتوقَّع مواعيدهما أسبوعًا بأسبوع كل عام. والجلوس في حديقة للنظر إليهما مناسبة بحدّ ذاتها.",
+        },
+      },
+      {
+        name: {
+          zh: "艺术之岛与庭园",
+          hi: "कला-द्वीप और बाग़",
+          es: "Las islas del arte y los jardines",
+          ar: "جزر الفن والحدائق",
+        },
+        desc: {
+          zh: "濑户内海诸岛上，废弃的民居和矿场被改造成当代艺术空间，坐渡轮往返。金泽与冈山那些数百年的庭园，也以同样的心思布置。",
+          hi: "सेतो भीतरी सागर के द्वीपों पर उजड़े घर और खदानें समकालीन कला के ठिकानों में बदल दी गई हैं; फ़ेरी से पहुँचा जाता है। कानाज़ावा और ओकायामा के सदियों पुराने बाग़ भी उसी बारीकी से सजाए गए हैं।",
+          es: "En las islas del mar interior de Seto, casas y minas abandonadas se han convertido en espacios de arte contemporáneo, a los que se llega en ferri. Los jardines centenarios de Kanazawa y Okayama están compuestos con el mismo cuidado.",
+          ar: "في جزر بحر سيتو الداخلي حُوّلت بيوت ومناجم مهجورة إلى فضاءات فنّ معاصر، يُوصل إليها بالعبّارة. وحدائق كانازاوا وأوكاياما التي يرجع عمرها لقرون منسّقة بالعناية نفسها.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3698,6 +3998,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "आटे का एक लोंदा बार-बार मोड़कर खींचा जाता है जब तक सैकड़ों लच्छे न बन जाएँ। उत्तर-पश्चिम में यह गोमांस के शोरबे, धनिया और मिर्च के तेल के साथ आता है, और ऑर्डर देते समय मोटाई आप चुनते हैं।",
           es: "Una bola de masa plegada y estirada una y otra vez hasta volverse cientos de hebras. En el noroeste se sirve en caldo de ternera con cilantro y aceite de chile, y eliges el grosor al pedir.",
           ar: "كتلة عجين تُطوى وتُسحب مرارًا حتى تصير مئات الخيوط. في الشمال الغربي تُقدَّم في مرق لحم بقر مع الكزبرة وزيت الفلفل، وتختار السماكة عند الطلب.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: {
+          zh: "长城的安静段落",
+          hi: "चीन की दीवार के शांत हिस्से",
+          es: "Los tramos tranquilos de la Gran Muralla",
+          ar: "المقاطع الهادئة من سور الصين",
+        },
+        desc: {
+          zh: "八达岭人多；慕田峪和金山岭空得多，景致一样。金山岭有未修缮的段落，更像一段徒步，要走几个钟头。",
+          hi: "बादालिंग पर भीड़ रहती है; मुतियान्यू और जिनशानलिंग कहीं ज़्यादा ख़ाली हैं और नज़ारा वही है। जिनशानलिंग के बिना मरम्मत वाले हिस्से ट्रेक जैसे हैं, कुछ घंटे लगते हैं।",
+          es: "Badaling está abarrotado; Mutianyu y Jinshanling están mucho más vacíos y la vista es la misma. Jinshanling, con tramos sin restaurar, se parece más a una caminata y lleva unas horas.",
+          ar: "بادالينغ مزدحم؛ أما موتيانيو وجينشانلينغ فأخلى بكثير والمنظر نفسه. وجينشانلينغ بمقاطعه غير المرمّمة أقرب إلى مسار مشي يستغرق ساعات.",
+        },
+      },
+      {
+        name: {
+          zh: "紫禁城与胡同",
+          hi: "निषिद्ध नगर और हुतोंग",
+          es: "La Ciudad Prohibida y los hutong",
+          ar: "المدينة المحرّمة والهوتونغ",
+        },
+        desc: {
+          zh: "故宫是自南向北单向参观，门票需凭护照提前预订。出了北门，就是胡同的灰色窄巷和四合院。",
+          hi: "महल दक्षिण से उत्तर की ओर एकतरफ़ा देखा जाता है, टिकट पहले से और पासपोर्ट पर लिया जाता है। उत्तरी द्वार से निकलते ही हुतोंग की सँकरी धूसर गलियाँ और आँगन वाले घर शुरू होते हैं।",
+          es: "El palacio se recorre en un solo sentido, de sur a norte, y la entrada se compra por adelantado con el pasaporte. Al salir por la puerta norte empiezan los callejones grises de los hutong y las casas con patio.",
+          ar: "يُزار القصر باتجاه واحد من الجنوب إلى الشمال، وتُشترى التذكرة مسبقًا بجواز السفر. وعند الخروج من البوّابة الشمالية تبدأ أزقّة الهوتونغ الرمادية الضيّقة والبيوت ذات الأفنية.",
+        },
+      },
+      {
+        name: {
+          zh: "西安与兵马俑",
+          hi: "शीआन और टेराकोटा सेना",
+          es: "Xi'an y los Guerreros de Terracota",
+          ar: "شيآن وجيش التيراكوتا",
+        },
+        desc: {
+          zh: "八千名士兵仍留在出土的坑中，三座展厅里第一号最震撼。城里的明代城墙是完整一圈，可以骑车绕行。",
+          hi: "आठ हज़ार सैनिक आज भी उन्हीं गड्ढों में खड़े हैं जहाँ से निकाले गए; तीन हैंगरों में पहला सबसे असरदार है। शहर की मिंग-कालीन चारदीवारी पूरा घेरा बनाती है और उस पर साइकिल चलाई जा सकती है।",
+          es: "Ocho mil soldados siguen en las fosas de las que se excavaron, y de los tres pabellones el primero es el que impresiona. La muralla Ming de la ciudad forma un anillo completo por cuyo adarve se puede pedalear.",
+          ar: "ثمانية آلاف جندي ما زالوا في الحُفر التي استُخرجوا منها، وأول العنابر الثلاثة أشدّها أثرًا. وسور المدينة من عهد مينغ حلقة كاملة يمكن ركوب الدرّاجة فوقها.",
+        },
+      },
+      {
+        name: {
+          zh: "漓江与阳朔",
+          hi: "ली नदी और यांगशुओ",
+          es: "El río Li y Yangshuo",
+          ar: "نهر لي ويانغشو",
+        },
+        desc: {
+          zh: "从桂林到阳朔，沿江石灰岩山峰连绵，坐船要四五个小时。过了阳朔是自行车和田间小路，这一带也以攀岩闻名。",
+          hi: "गुइलिन से यांगशुओ तक नदी के किनारे चूना-पत्थर की पहाड़ियाँ क़तार में हैं; नाव में चार-पाँच घंटे लगते हैं। यांगशुओ के आगे साइकिल और खेतों की पगडंडियाँ हैं, और यह इलाक़ा चट्टान चढ़ाई के लिए भी जाना जाता है।",
+          es: "Colinas calizas bordean el río desde Guilin hasta Yangshuo, y el barco tarda cuatro o cinco horas. Pasado Yangshuo vienen las bicicletas y los caminos entre campos, y la zona también es conocida por la escalada.",
+          ar: "تصطفّ تلال كلسية على النهر من غويلين إلى يانغشو، ويستغرق القارب أربع أو خمس ساعات. وبعد يانغشو درّاجات ودروب بين الحقول، وتُعرف المنطقة بتسلّق الصخور أيضًا.",
+        },
+      },
+      {
+        name: {
+          zh: "苏州园林",
+          hi: "सूज़ौ के बाग़",
+          es: "Los jardines de Suzhou",
+          ar: "حدائق سوتشو",
+        },
+        desc: {
+          zh: "九座古典园林留存至今，各以水、石和窗框在封闭院落里造景。小园通常更清静，章法也看得更明白。",
+          hi: "नौ शास्त्रीय बाग़ बचे हैं; हर एक बंद आँगन में पानी, पत्थर और खिड़की की चौखट से दृश्य रचता है। छोटे बाग़ आमतौर पर ज़्यादा शांत होते हैं और उनकी बनावट साफ़ पढ़ी जाती है।",
+          es: "Sobreviven nueve jardines clásicos, cada uno componiendo una vista con agua, roca y el marco de una ventana dentro de un patio cerrado. Los pequeños suelen estar más tranquilos y su diseño se lee mejor.",
+          ar: "بقيت تسع حدائق كلاسيكية، كلٌّ منها تؤلّف منظرًا من الماء والصخر وإطار نافذة داخل فناء مغلق. والصغيرة منها أهدأ عادةً، وتصميمها أوضح قراءة.",
+        },
+      },
+      {
+        name: {
+          zh: "上海的两岸",
+          hi: "शांघाई के दो किनारे",
+          es: "Las dos orillas de Shanghái",
+          ar: "ضفّتا شنغهاي",
+        },
+        desc: {
+          zh: "一岸是二十世纪初的石砌立面，对岸是近三十年的高楼。旧法租界里梧桐成荫的街道和里弄住宅最适合步行。",
+          hi: "एक किनारे बीसवीं सदी के आरंभ के पत्थर के अग्रभाग, दूसरी ओर पिछले तीस साल की मीनारें। पुराने फ़्रांसीसी इलाक़े में चिनार की छाँव वाली गलियाँ और आँगन वाले मकान पैदल चलने लायक़ हैं।",
+          es: "En una orilla, las fachadas de piedra de principios del siglo XX; en la otra, las torres de los últimos treinta años. En la antigua concesión francesa, las calles con plátanos y las viviendas con patio están hechas para andar.",
+          ar: "على ضفّة واجهات حجرية من مطلع القرن العشرين، وعلى الأخرى أبراج الثلاثين سنة الأخيرة. وفي الحيّ الفرنسي القديم شوارع يظلّلها الدلب ومساكن ذات أفنية تصلح للمشي.",
+        },
+      },
+      {
+        name: {
+          zh: "成都与茶馆习惯",
+          hi: "छंगदू और चायघर की आदत",
+          es: "Chengdu y la costumbre de la casa de té",
+          ar: "تشنغدو وعادة بيت الشاي",
+        },
+        desc: {
+          zh: "在公园的竹椅茶馆里一坐几个钟头，是这座城市自己的节奏，杯子会一直续水。大熊猫繁育基地清早最活跃。",
+          hi: "पार्क के चायघरों में बाँस की कुर्सी पर घंटों बैठना इस शहर की अपनी लय है, और प्याला बार-बार भरता रहता है। पांडा प्रजनन केंद्र सुबह जल्दी सबसे ज़्यादा चहल-पहल में रहता है।",
+          es: "Pasar horas en una casa de té del parque, en una silla de bambú, es el ritmo propio de la ciudad, y la taza se rellena sin parar. El centro de cría de pandas está más animado a primera hora de la mañana.",
+          ar: "الجلوس ساعات في بيت شاي داخل حديقة على كرسيّ خيزران هو إيقاع المدينة الخاص، والكوب يُملأ باستمرار. ومركز تكاثر الباندا في أنشط حالاته في الصباح الباكر.",
         },
       },
     ],
@@ -3853,6 +4253,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: {
+          zh: "阿格拉与泰姬陵",
+          hi: "आगरा और ताजमहल",
+          es: "Agra y el Taj Mahal",
+          ar: "أغرا وتاج محل",
+        },
+        desc: {
+          zh: "日出时大理石由粉转白，人也最少。周五对游客关闭；从不远处的阿格拉堡可以看到它立在河上的样子。",
+          hi: "सूर्योदय पर संगमरमर गुलाबी से सफ़ेद हो जाता है और भीड़ सबसे कम होती है। शुक्रवार को दर्शन बंद रहते हैं; पास के आगरा क़िले से मक़बरा नदी के ऊपर खड़ा दिखता है।",
+          es: "Al amanecer el mármol pasa de rosa a blanco y hay menos gente que nunca. Los viernes cierra a las visitas; desde el cercano Fuerte de Agra se ve el mausoleo alzado sobre el río.",
+          ar: "عند الشروق يتحوّل الرخام من الوردي إلى الأبيض، وتكون الحشود في أقلّها. ويُغلق أمام الزوّار يوم الجمعة؛ ومن قلعة أغرا القريبة يُرى الضريح قائمًا فوق النهر.",
+        },
+      },
+      {
+        name: {
+          zh: "拉贾斯坦的城市",
+          hi: "राजस्थान के शहर",
+          es: "Las ciudades de Rajastán",
+          ar: "مدن راجستان",
+        },
+        desc: {
+          zh: "斋浦尔是粉色，焦特布尔是蓝色，乌代布尔临湖，彼此之间有火车和长途汽车。宫殿与堡垒多已改为博物馆，阶梯井则免费或几乎免费。",
+          hi: "जयपुर गुलाबी, जोधपुर नीला, उदयपुर झीलों पर; बीच में रेल और बसें चलती हैं। महल और क़िले अधिकतर संग्रहालय बन चुके हैं, और बावड़ियाँ मुफ़्त या नाममात्र शुल्क पर हैं।",
+          es: "Jaipur es rosa, Jodhpur azul, Udaipur está sobre sus lagos, y entre ellas hay trenes y autobuses. Palacios y fuertes son hoy casi todos museos, y los pozos escalonados son gratis o casi.",
+          ar: "جايبور وردية، وجودبور زرقاء، وأودايبور على بحيراتها، وبينها قطارات وحافلات. ومعظم القصور والقلاع صارت متاحف، والآبار المدرّجة مجّانية أو تكاد.",
+        },
+      },
+      {
+        name: {
+          zh: "瓦拉纳西的河坛",
+          hi: "वाराणसी के घाट",
+          es: "Los ghats de Benarés",
+          ar: "أدراج فاراناسي",
+        },
+        desc: {
+          zh: "恒河边的石阶上，沐浴、洗衣与丧礼同时进行。清晨乘船沿岸而行最为安静；火葬处不可拍照。",
+          hi: "गंगा किनारे की सीढ़ियों पर स्नान, कपड़े धोना और अंतिम संस्कार एक ही समय चलते रहते हैं। भोर में नाव से किनारा पार करना सबसे शांत घड़ी है; श्मशान घाटों पर तस्वीर नहीं ली जाती।",
+          es: "En las escalinatas del Ganges, el baño, la colada y los ritos funerarios transcurren a la vez. Recorrer la orilla en barca al amanecer es el momento más sereno, y en los crematorios no se hacen fotos.",
+          ar: "على درجات ضفّة الغانج يجري الاغتسال وغسل الثياب وطقوس الجنائز في الساعات نفسها. والتجوّل بقارب عند الفجر أهدأ الأوقات، ولا تُلتقط الصور عند مواقع حرق الجثامين.",
+        },
+      },
+      {
+        name: {
+          zh: "喀拉拉的回水",
+          hi: "केरल के बैकवॉटर",
+          es: "Los remansos de Kerala",
+          ar: "قنوات كيرالا",
+        },
+        desc: {
+          zh: "由湖泊与运河织成的水网，坐竹顶船游览，也可以在船上过一夜。更便宜也更安静的办法，是乘当地人日常使用的公共渡轮。",
+          hi: "झीलों और नहरों के जाल में बाँस की छत वाली नावों से घूमा जाता है; नाव पर एक रात ठहरा भी जा सकता है। सस्ता और शांत विकल्प वे सार्वजनिक फ़ेरी हैं जिन्हें वहाँ के लोग रोज़ इस्तेमाल करते हैं।",
+          es: "Una red de lagos y canales que se recorre en barcas con techo de bambú, con la opción de dormir a bordo. La alternativa barata y tranquila son los ferris públicos que usa la gente de allí.",
+          ar: "شبكة من البحيرات والقنوات تُجاب بقوارب ذات سقوف من الخيزران، مع إمكان المبيت على متنها. والخيار الأرخص والأهدأ هو العبّارات العامّة التي يستخدمها أهل المكان.",
+        },
+      },
+      {
+        name: {
+          zh: "阿旃陀与埃洛拉石窟",
+          hi: "अजंता और एलोरा की गुफाएँ",
+          es: "Las cuevas de Ajanta y Ellora",
+          ar: "كهوف أجانتا وإيلورا",
+        },
+        desc: {
+          zh: "数十座凿入岩石的庙宇，埃洛拉的凯拉萨由整块岩石自上而下雕出。阿旃陀的壁画有两千年历史，洞内灯光刻意保持昏暗。",
+          hi: "चट्टान में तराशे दर्जनों मंदिर; एलोरा का कैलास एक ही शिला से ऊपर से नीचे गढ़ा गया है। अजंता के भित्तिचित्र दो हज़ार साल पुराने हैं और भीतर रोशनी जान-बूझकर बहुत कम रखी जाती है।",
+          es: "Decenas de templos excavados en la roca, con el Kailasa de Ellora tallado de arriba abajo en una sola piedra. Las pinturas murales de Ajanta tienen dos mil años y la luz dentro se mantiene deliberadamente baja.",
+          ar: "عشرات المعابد منحوتة في الصخر، وكايلاسا في إيلورا نُحت من صخرة واحدة من أعلى إلى أسفل. ورسوم أجانتا الجدارية عمرها ألفا عام، والإضاءة في الداخل خافتة عمدًا.",
+        },
+      },
+      {
+        name: {
+          zh: "山地铁路",
+          hi: "पहाड़ी रेलगाड़ियाँ",
+          es: "Los trenes de montaña",
+          ar: "سكك الجبال",
+        },
+        desc: {
+          zh: "大吉岭、尼尔吉里和卡尔卡-西姆拉线是窄轨慢车；它们并非为看风景而建，风景却最好。车票可能提前数周售罄。",
+          hi: "दार्जिलिंग, नीलगिरि और कालका-शिमला लाइनें छोटी पटरी की और धीमी हैं; ये नज़ारे के लिए नहीं बनीं, पर सबसे अच्छा नज़ारा इन्हीं में है। टिकट हफ़्तों पहले ख़त्म हो सकते हैं।",
+          es: "Las líneas de Darjeeling, Nilgiri y Kalka-Shimla son de vía estrecha y lentas; no se construyeron por las vistas, pero tienen las mejores. Los billetes pueden agotarse con semanas de antelación.",
+          ar: "خطوط دارجيلنغ ونيلغيري وكالكا-شيملا ضيّقة السكّة وبطيئة؛ لم تُبنَ للمنظر لكنّ أجمل المناظر فيها. وقد تنفد التذاكر قبل أسابيع.",
+        },
+      },
+      {
+        name: {
+          zh: "亨比",
+          hi: "हम्पी",
+          es: "Hampi",
+          ar: "هامبي",
+        },
+        desc: {
+          zh: "一座帝国都城的遗迹散落在滚落的花岗岩巨石之间；范围很大，骑车最合适。日落时登上某座小山眺望是惯常做法。",
+          hi: "ढह चुके ग्रेनाइट शिलाखंडों के बीच फैली एक साम्राज्य-राजधानी के अवशेष; क्षेत्र बहुत बड़ा है, साइकिल से देखना ठीक रहता है। सूर्यास्त किसी पहाड़ी से देखना आम रिवाज़ है।",
+          es: "Los restos de una capital imperial repartidos entre bloques de granito caídos; el recinto es amplio y se recorre mejor en bicicleta. Ver la puesta de sol desde una de las colinas es la costumbre.",
+          ar: "بقايا عاصمة إمبراطورية منبسطة بين كتل غرانيت متساقطة؛ الموقع واسع وأفضل ما يُقطع بالدرّاجة. ومشاهدة الغروب من إحدى التلال عادة شائعة.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -4002,6 +4502,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "गाढ़ा दूध, कोको और मक्खन गाढ़ा होने तक पकाकर गोलियाँ बनाई जाती हैं और चॉकलेट के दानों में लपेटी जाती हैं। जन्मदिन की मेज़ इसके बिना नहीं सजती।",
           es: "Leche condensada, cacao y mantequilla cocidos hasta espesar, formados en bolitas y rebozados en fideos de chocolate. No hay mesa de cumpleaños sin ellos.",
           ar: "حليب مكثّف وكاكاو وزبدة تُطهى حتى تثخن، ثم تُكوَّر وتُغلَّف بحبيبات الشوكولاتة. ولا تُعدّ مائدة عيد ميلاد من دونها.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: {
+          zh: "里约的海岸与森林",
+          hi: "रियो का तट और जंगल",
+          es: "La costa y el bosque de Río",
+          ar: "ساحل ريو وغابتها",
+        },
+        desc: {
+          zh: "科帕卡巴纳和伊帕内马的海滩是全城共享的院子：早上散步，傍晚打排球。蒂茹卡是城中的雨林，步道半天可走完。",
+          hi: "कोपाकबाना और इपानेमा के समुद्रतट शहर का साझा बाग़ हैं: सुबह टहलना, शाम को वॉलीबॉल। तिजुका शहर के भीतर का वर्षावन है, इसकी पगडंडियाँ आधे दिन में पूरी हो जाती हैं।",
+          es: "Las playas de Copacabana e Ipanema son el jardín común de la ciudad: paseo por la mañana, vóley por la tarde. Tijuca es selva dentro de la ciudad y sus senderos ocupan media jornada.",
+          ar: "شاطئا كوباكابانا وإيبانيما حديقة المدينة المشتركة: المشي صباحًا والكرة الطائرة مساءً. وتيجوكا غابة مطيرة داخل المدينة، ومساراتها تستغرق نصف يوم.",
+        },
+      },
+      {
+        name: {
+          zh: "伊瓜苏瀑布",
+          hi: "इगुआसू जलप्रपात",
+          es: "Las cataratas del Iguazú",
+          ar: "شلالات إيغواسو",
+        },
+        desc: {
+          zh: "两百多道瀑布分属巴西与阿根廷；巴西一侧看全景，阿根廷一侧能走进去。两边都看需要两天并过一次边境。",
+          hi: "दो सौ से अधिक जलप्रपात ब्राज़ील और अर्जेंटीना में बँटे हैं; ब्राज़ील की ओर से पूरा नज़ारा मिलता है, अर्जेंटीना की ओर से भीतर तक जाया जा सकता है। दोनों देखने का मतलब दो दिन और एक सीमा पार करना है।",
+          es: "Más de doscientos saltos repartidos entre Brasil y Argentina; el lado brasileño da la panorámica y el argentino deja meterse dentro. Ver los dos supone dos días y cruzar la frontera.",
+          ar: "أكثر من مئتي شلّال موزّعة بين البرازيل والأرجنتين؛ الجانب البرازيلي يمنح المشهد الكامل، والأرجنتيني يتيح الدخول بينها. ورؤية الجانبين تعني يومين وعبور حدود.",
+        },
+      },
+      {
+        name: {
+          zh: "亚马孙河",
+          hi: "अमेज़न नदी",
+          es: "El río Amazonas",
+          ar: "نهر الأمازون",
+        },
+        desc: {
+          zh: "从马瑙斯出发的内河船一走就是几天，床就是一张吊床，也有较短的向导行程。两条河并行而不相融的交汇处就在城外。",
+          hi: "मनौस से नदी-स्टीमर कई दिन चलते हैं, बिस्तर के नाम पर झूला होता है; छोटे निर्देशित दौरे भी हैं। दो नदियाँ जहाँ साथ-साथ बहती हैं पर मिलती नहीं, वह संगम शहर से बाहर ही है।",
+          es: "Desde Manaos los barcos fluviales navegan durante días con una hamaca por cama, y también hay salidas guiadas más cortas. El encuentro de dos ríos que corren juntos sin mezclarse está a las afueras.",
+          ar: "من ماناوس تسير بواخر النهر أيامًا والسرير أرجوحة قماشية، وثمّة رحلات أقصر بمرشد. وملتقى النهرين اللذين يجريان متجاورين دون أن يمتزجا يقع خارج المدينة مباشرة.",
+        },
+      },
+      {
+        name: {
+          zh: "萨尔瓦多与佩洛里尼奥",
+          hi: "साल्वादोर और पेलोरिन्यो",
+          es: "Salvador y el Pelourinho",
+          ar: "سلفادور والبيلورينيو",
+        },
+        desc: {
+          zh: "在彩色殖民时期房屋之间，鼓队就在街上排练。这里是卡波耶拉、坎东布雷和非裔巴西饮食的中心，也是这个国家奴隶制历史讲得最直白的地方。",
+          hi: "रंगीन औपनिवेशिक मकानों के बीच ताल-वाद्य मंडलियाँ सड़क पर ही रियाज़ करती हैं। यह कापोइरा, कांदोम्ब्ले और अफ़्रो-ब्राज़ीली रसोई का केंद्र है, और वह जगह भी जहाँ देश का ग़ुलामी का इतिहास सबसे खुलकर बताया जाता है।",
+          es: "Entre las casas coloniales de colores, los grupos de percusión ensayan en la calle. Es el centro de la capoeira, el candomblé y la cocina afrobrasileña, y donde la historia de la esclavitud del país se cuenta con más franqueza.",
+          ar: "بين البيوت الاستعمارية الملوّنة تتدرّب فرق الإيقاع في الشارع. هنا مركز الكابويرا والكاندومبليه والمطبخ الأفريقي البرازيلي، وهنا يُروى تاريخ الرقّ في البلاد بأوضح صورة.",
+        },
+      },
+      {
+        name: {
+          zh: "潘塔纳尔湿地",
+          hi: "पंतानाल",
+          es: "El Pantanal",
+          ar: "البانتانال",
+        },
+        desc: {
+          zh: "世界上最大的淡水湿地，论看动物比亚马孙更合适：树稀疏，野生动物就在开阔处。旱季七月到十月，动物聚在水边。",
+          hi: "दुनिया की सबसे बड़ी मीठे पानी की आर्द्रभूमि, और जानवर देखने के लिए अमेज़न से बेहतर: पेड़ कम हैं और वन्यजीव खुले में दिखते हैं। सूखे मौसम में, जुलाई से अक्टूबर, जानवर पानी के किनारे जमा होते हैं।",
+          es: "El mayor humedal de agua dulce del mundo y mejor que el Amazonas para ver animales de verdad: los árboles escasean y la fauna queda a la vista. En la estación seca, de julio a octubre, los animales se juntan junto al agua.",
+          ar: "أكبر أرض رطبة عذبة في العالم، وأفضل من الأمازون لرؤية الحيوانات فعلًا: الأشجار متفرّقة والحياة البرّية في العراء. وفي موسم الجفاف من يوليو إلى أكتوبر تتجمّع الحيوانات عند الماء.",
+        },
+      },
+      {
+        name: {
+          zh: "伦索伊斯沙丘",
+          hi: "लेंसोइस मारान्येंसिस",
+          es: "Lençóis Maranhenses",
+          ar: "لينسويس مارانينسيس",
+        },
+        desc: {
+          zh: "白色沙丘之间由雨水积成数千个湖泊。只有七月到九月才蓄满水，其余时候同一片地方就是干燥的沙漠。",
+          hi: "सफ़ेद बालू के टीलों के बीच बारिश से भरकर हज़ारों झीलें बन जाती हैं। इनमें पानी सिर्फ़ जुलाई से सितंबर तक रहता है; बाक़ी समय वही जगह सूखा रेगिस्तान है।",
+          es: "Entre dunas de arena blanca se forman miles de lagunas llenadas por la lluvia. Solo tienen agua de julio a septiembre; fuera de eso el mismo lugar es un desierto seco.",
+          ar: "تتشكّل آلاف البرك بين كثبان رملية بيضاء تملؤها الأمطار. ولا تحمل الماء إلا من يوليو إلى سبتمبر؛ وفي ما عدا ذلك المكان نفسه صحراء جافّة.",
+        },
+      },
+      {
+        name: {
+          zh: "狂欢节与街头乐队",
+          hi: "कार्निवाल और सड़क के ब्लोको",
+          es: "El carnaval y los blocos de calle",
+          ar: "الكرنفال وفرق الشوارع",
+        },
+        desc: {
+          zh: "除了售票的游行，还有数百支乐队在街上免费演奏，称作 blocos，人人可加入。日期每年变动，落在二月或三月。",
+          hi: "टिकट वाली परेड के अलावा सैकड़ों समूह सड़क पर मुफ़्त बजाते हैं; इन्हें ब्लोको कहते हैं और ये सबके लिए खुले हैं। तारीख़ हर साल बदलती है और फ़रवरी या मार्च में पड़ती है।",
+          es: "Además del desfile con entrada, hay cientos de grupos tocando gratis en la calle, los blocos, abiertos a cualquiera. La fecha cambia cada año y cae en febrero o marzo.",
+          ar: "إلى جانب الاستعراض المدفوع ثمّة مئات الفرق تعزف مجّانًا في الشارع، تُسمّى بلوكوس، ومفتوحة للجميع. والموعد يتبدّل كل عام ويقع في فبراير أو مارس.",
         },
       },
     ],
@@ -4157,6 +4757,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: {
+          zh: "西部的国家公园",
+          hi: "पश्चिम के राष्ट्रीय उद्यान",
+          es: "Los parques nacionales del Oeste",
+          ar: "المتنزّهات الوطنية في الغرب",
+        },
+        desc: {
+          zh: "大峡谷、锡安、优胜美地和黄石彼此并不相邻，但能串进同一趟公路旅行。若要去好几座，年票比单次门票便宜；夏季有些公园会限制入园车辆数量。",
+          hi: "ग्रैंड कैन्यन, ज़ायन, योसेमिटी और येलोस्टोन एक-दूसरे के पड़ोस में नहीं हैं, पर एक ही सड़क-यात्रा में समा जाते हैं। कई पार्क देखने हों तो सालाना पास अलग-अलग टिकटों से सस्ता है; गर्मियों में कुछ पार्क गाड़ियों की संख्या सीमित कर देते हैं।",
+          es: "El Gran Cañón, Zion, Yosemite y Yellowstone no están al lado unos de otros, pero caben en un mismo viaje por carretera. El pase anual sale más barato que las entradas sueltas si visitas varios, y en verano algunos parques limitan los coches que entran.",
+          ar: "الغراند كانيون وزايون ويوسيميتي ويلوستون ليست متجاورة، لكنها تتّسع لرحلة طريق واحدة. وبطاقة المتنزّهات السنوية أرخص من التذاكر المفردة إن زرت عدّة منها، وفي الصيف تحدّ بعض المتنزّهات عدد السيارات الداخلة.",
+        },
+      },
+      {
+        name: {
+          zh: "纽约的公园与博物馆",
+          hi: "न्यूयॉर्क के पार्क और संग्रहालय",
+          es: "Los parques y museos de Nueva York",
+          ar: "حدائق نيويورك ومتاحفها",
+        },
+        desc: {
+          zh: "中央公园可以从头走到尾，高线公园则建在废弃铁路上。几家大博物馆对本地居民实行\"随意付\"，对外来访客则是固定票价。",
+          hi: "सेंट्रल पार्क एक सिरे से दूसरे सिरे तक पैदल पार किया जा सकता है, और हाई लाइन एक बेकार पड़ी रेल पटरी पर बना है। कुछ बड़े संग्रहालयों में शहरवासियों के लिए प्रवेश \"जो चाहें दें\" है, बाहरी आगंतुकों के लिए तय शुल्क।",
+          es: "Central Park se puede recorrer de punta a punta y la High Line va sobre una vía de tren en desuso. En algunos grandes museos la entrada es a voluntad para los residentes, aunque de precio fijo para los visitantes.",
+          ar: "يمكن قطع سنترال بارك من طرفه إلى طرفه، ويمتدّ الهاي لاين فوق سكّة حديد مهجورة. وفي بعض المتاحف الكبرى الدخول بما تشاء للمقيمين، أما الزوّار فبسعر ثابت.",
+        },
+      },
+      {
+        name: {
+          zh: "公路旅行",
+          hi: "सड़क-यात्रा",
+          es: "El viaje por carretera",
+          ar: "رحلة الطريق",
+        },
+        desc: {
+          zh: "全国范围的铁路网很薄弱，长距离靠开车或国内航班。太平洋岸的1号公路和旧的66号公路，本身就各算一趟旅行。",
+          hi: "देश के पैमाने पर रेल जाल कमज़ोर है; दूरियाँ कार या घरेलू उड़ानों से तय होती हैं। प्रशांत तट की हाईवे 1 और पुराना रूट 66, दोनों अपने आप में एक-एक यात्रा माने जाते हैं।",
+          es: "La red ferroviaria es escasa a escala nacional, así que las distancias se cubren en coche o en vuelos internos. La Highway 1 del Pacífico y la vieja Ruta 66 se consideran cada una un viaje en sí.",
+          ar: "شبكة السكك ضعيفة على مستوى البلاد، فتُقطع المسافات بالسيارة أو بالرحلات الداخلية. والطريق رقم 1 على المحيط الهادئ والطريق 66 القديم يُعدّ كلّ منهما رحلة بذاته.",
+        },
+      },
+      {
+        name: {
+          zh: "新奥尔良",
+          hi: "न्यू ऑर्लिअंस",
+          es: "Nueva Orleans",
+          ar: "نيو أورلينز",
+        },
+        desc: {
+          zh: "美国唯一一座法、西、非三重遗产层层叠加的城市；爵士乐诞生于此，街头至今还在演奏。有轨电车线把老城区串在一起。",
+          hi: "यह अकेला अमेरिकी शहर है जहाँ फ़्रांसीसी, स्पेनी और अफ़्रीक़ी विरासतें एक-दूसरे पर चढ़ी हुई हैं; जैज़ यहीं जन्मा और आज भी सड़कों पर बजता है। ट्राम लाइनें पुराने मोहल्लों को आपस में जोड़ती हैं।",
+          es: "La única ciudad estadounidense donde las herencias francesa, española y africana se superponen; el jazz nació aquí y sigue sonando en la calle. Las líneas de tranvía unen los barrios antiguos.",
+          ar: "المدينة الأمريكية الوحيدة التي تتراكب فيها الموروثات الفرنسية والإسبانية والإفريقية؛ هنا وُلد الجاز ولا يزال يُعزف في الشارع. وخطوط الترام تربط الأحياء القديمة ببعضها.",
+        },
+      },
+      {
+        name: {
+          zh: "华盛顿的免费博物馆",
+          hi: "वाशिंगटन के मुफ़्त संग्रहालय",
+          es: "Los museos gratuitos de Washington",
+          ar: "متاحف واشنطن المجّانية",
+        },
+        desc: {
+          zh: "国家广场沿线的国立博物馆几乎都免费：自然史、航空航天、美国历史，都在同一片草坪边上。非裔美国人历史博物馆可能需要预约分时票。",
+          hi: "नेशनल मॉल के किनारे खड़े लगभग सभी राष्ट्रीय संग्रहालय मुफ़्त हैं: प्राकृतिक इतिहास, वायु और अंतरिक्ष, अमेरिकी इतिहास — सब एक ही लॉन के किनारे। अफ़्रीक़ी-अमेरिकी इतिहास संग्रहालय के लिए समय-निर्धारित टिकट लग सकता है।",
+          es: "Casi todos los museos nacionales del National Mall son gratuitos: historia natural, aire y espacio, historia americana, al borde del mismo césped. El museo de historia afroamericana puede requerir entrada con hora.",
+          ar: "تكاد تكون كل المتاحف الوطنية على امتداد الناشيونال مول مجّانية: التاريخ الطبيعي، والطيران والفضاء، والتاريخ الأمريكي، كلها على حافة المرج نفسه. وقد يحتاج متحف تاريخ الأمريكيين الأفارقة تذكرة بموعد محدّد.",
+        },
+      },
+      {
+        name: {
+          zh: "芝加哥建筑",
+          hi: "शिकागो की वास्तुकला",
+          es: "La arquitectura de Chicago",
+          ar: "عمارة شيكاغو",
+        },
+        desc: {
+          zh: "摩天大楼在这里诞生，一百三十年间的样本就立在同一条街上。河上的建筑游船从下往上讲这座城市；沿湖岸有一整条自行车道。",
+          hi: "गगनचुंबी इमारत यहीं ईजाद हुई और उसके एक सौ तीस साल के नमूने एक ही सड़क पर खड़े हैं। नदी से चलने वाले वास्तु-नौका दौरे शहर को नीचे से समझाते हैं; झील किनारे पूरी लंबाई में साइकिल पथ है।",
+          es: "El rascacielos se inventó aquí y ciento treinta años de ellos están en las mismas calles. Los paseos en barco por el río explican la ciudad desde abajo, y hay un carril bici a lo largo de todo el lago.",
+          ar: "هنا اختُرعت ناطحة السحاب، وتقف نماذج مئة وثلاثين عامًا منها في الشوارع نفسها. وجولات القوارب المعمارية على النهر تشرح المدينة من الأسفل، ويمتدّ مسار للدرّاجات على طول ضفّة البحيرة.",
+        },
+      },
+      {
+        name: {
+          zh: "南方的音乐之路",
+          hi: "दक्षिण का संगीत-मार्ग",
+          es: "La ruta musical del Sur",
+          ar: "طريق الموسيقى في الجنوب",
+        },
+        desc: {
+          zh: "孟菲斯、纳什维尔与密西西比三角洲之间的这条线，串起了蓝调、乡村与灵魂乐的发源地。小镇上的博物馆和唱片店，比大场馆讲得更多。",
+          hi: "मेम्फ़िस, नैशविल और मिसिसिपी डेल्टा के बीच की यह रेखा ब्लूज़, कंट्री और सोल के जन्मस्थानों को जोड़ती है। छोटे क़स्बों के संग्रहालय और रिकॉर्ड की दुकानें बड़े हॉल से ज़्यादा बताती हैं।",
+          es: "La línea entre Memphis, Nashville y el delta del Misisipi une los lugares donde nacieron el blues, el country y el soul. Los museos de pueblo y las tiendas de discos cuentan más que las grandes salas.",
+          ar: "الخطّ بين ممفيس وناشفيل ودلتا المسيسيبي يربط مواضع ولادة البلوز والكنتري والسول. ومتاحف البلدات الصغيرة ومحال الأسطوانات تقول أكثر مما تقوله القاعات الكبرى.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -4309,6 +5009,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: {
+          zh: "班夫与冰原大道",
+          hi: "बैन्फ़ और आइसफ़ील्ड्स पार्कवे",
+          es: "Banff y la Icefields Parkway",
+          ar: "بانف وطريق حقول الجليد",
+        },
+        desc: {
+          zh: "从班夫到贾斯珀的两百三十公里穿行在冰川、湖泊和瀑布之间。沿途加油站极少，出发前要把油加满。",
+          hi: "बैन्फ़ से जैस्पर तक के दो सौ तीस किलोमीटर हिमनदों, झीलों और झरनों के बीच से गुज़रते हैं। रास्ते में ईंधन स्टेशन बहुत कम हैं; चलने से पहले टंकी भर लेनी चाहिए।",
+          es: "Los doscientos treinta kilómetros de Banff a Jasper discurren entre glaciares, lagos y cascadas. Las gasolineras en el trayecto son contadas, así que conviene llenar el depósito antes de salir.",
+          ar: "تمتدّ المئتان وثلاثون كيلومترًا من بانف إلى جاسبر بين الأنهار الجليدية والبحيرات والشلالات. ومحطات الوقود على الطريق قليلة جدًا، فاملأ الخزّان قبل الانطلاق.",
+        },
+      },
+      {
+        name: {
+          zh: "魁北克老城",
+          hi: "पुराना क्यूबेक",
+          es: "El Viejo Quebec",
+          ar: "كيبك القديمة",
+        },
+        desc: {
+          zh: "北美唯一有城墙的城市，石砌窄巷和十七世纪的建筑仍在。冬天的雪与灯火，夏天的街头音乐，热闹程度不相上下。",
+          hi: "उत्तर अमेरिका का इकलौता परकोटे वाला शहर; पत्थर की सँकरी गलियाँ और सत्रहवीं सदी की इमारतें आज भी खड़ी हैं। सर्दियों में बर्फ़ और रोशनियों के साथ, गर्मियों में सड़क-संगीत के साथ — दोनों में उतना ही जीवंत।",
+          es: "La única ciudad amurallada de Norteamérica, con calles estrechas de piedra y edificios del siglo XVII en pie. Está tan viva bajo la nieve y las luces en invierno como con la música callejera en verano.",
+          ar: "المدينة الوحيدة المسوّرة في أمريكا الشمالية، بشوارعها الحجرية الضيّقة ومبانيها من القرن السابع عشر. وهي حيّة تحت الثلج والأضواء شتاءً بقدر حيويّتها مع موسيقى الشارع صيفًا.",
+        },
+      },
+      {
+        name: {
+          zh: "北极光",
+          hi: "उत्तरी ध्रुवीय ज्योति",
+          es: "La aurora boreal",
+          ar: "الشفق القطبي",
+        },
+        desc: {
+          zh: "黄刀镇和白马市一带全年大部分时间天空晴朗。九月到四月、月光微弱的夜晚最合适，而且必须远离城镇灯光。",
+          hi: "यलोनाइफ़ और व्हाइटहॉर्स के आसपास आसमान साल के बड़े हिस्से में साफ़ रहता है। सितंबर से अप्रैल तक, और उन रातों में जब चाँदनी कमज़ोर हो, सबसे अच्छा रहता है; शहर की रोशनी से दूर जाना ज़रूरी है।",
+          es: "Los cielos en torno a Yellowknife y Whitehorse se mantienen despejados buena parte del año. De septiembre a abril, en noches de luna floja, es lo mejor, y hay que alejarse de las luces del pueblo.",
+          ar: "تبقى السماء حول يلونايف ووايتهورس صافية معظم العام. وأفضل الأوقات من سبتمبر إلى أبريل في ليالٍ يضعف فيها القمر، ولا بدّ من الابتعاد عن أضواء المدينة.",
+        },
+      },
+      {
+        name: {
+          zh: "温哥华岛",
+          hi: "वैंकूवर द्वीप",
+          es: "La isla de Vancouver",
+          ar: "جزيرة فانكوفر",
+        },
+        desc: {
+          zh: "坐渡轮过去：西岸是雨林和长长的海滩，东岸是安静的小镇。观鲸从三月到十月；冬天看风暴本身就是去的理由。",
+          hi: "फ़ेरी से पहुँचा जाता है: पश्चिमी तट पर वर्षावन और लंबे समुद्रतट, पूर्व में शांत क़स्बे। व्हेल देखना मार्च से अक्टूबर तक; सर्दियों में तूफ़ान देखना अपने आप में जाने की वजह मानी जाती है।",
+          es: "Se llega en ferri: selva lluviosa y playas largas en la costa oeste, pueblos tranquilos en la este. El avistamiento de ballenas va de marzo a octubre, y en invierno ver las tormentas es motivo suficiente para ir.",
+          ar: "يُوصل إليها بالعبّارة: غابة مطيرة وشواطئ طويلة على الساحل الغربي، وبلدات هادئة في الشرق. ومراقبة الحيتان من مارس إلى أكتوبر، وفي الشتاء تُعدّ مراقبة العواصف سببًا كافيًا للذهاب.",
+        },
+      },
+      {
+        name: {
+          zh: "秋叶",
+          hi: "पतझड़ के पत्ते",
+          es: "Las hojas de otoño",
+          ar: "أوراق الخريف",
+        },
+        desc: {
+          zh: "枫叶从九月底红到十月中；魁北克的劳伦琴山和新斯科舍的卡伯特步道是最知名的路线。各地转色的那一周可能相差两周。",
+          hi: "मेपल सितंबर के अंत से अक्टूबर के मध्य तक लाल होते हैं; क्यूबेक की लॉरेंशियन और नोवा स्कोशिया का कैबोट ट्रेल सबसे जाने-पहचाने रास्ते हैं। रंग बदलने का हफ़्ता इलाक़े के हिसाब से पंद्रह दिन आगे-पीछे खिसक सकता है।",
+          es: "Los arces enrojecen de finales de septiembre a mediados de octubre; los Laurentinos en Quebec y el Cabot Trail en Nueva Escocia son las rutas más conocidas. La semana del color puede moverse quince días según la región.",
+          ar: "يحمرّ القيقب من أواخر سبتمبر إلى منتصف أكتوبر؛ وجبال لورنسيد في كيبك ودرب كابوت في نوفا سكوشا أشهر المسارات. وقد يتزحزح أسبوع الألوان خمسة عشر يومًا بين إقليم وآخر.",
+        },
+      },
+      {
+        name: {
+          zh: "湖泊与独木舟",
+          hi: "झीलें और कनू",
+          es: "Los lagos y la canoa",
+          ar: "البحيرات والزورق",
+        },
+        desc: {
+          zh: "在安大略和马尼托巴，独木舟路线把成千上万的湖连在一起，两湖之间要把船扛在背上走。像阿尔冈昆这样的公园，营地需提前预订。",
+          hi: "ओंटारियो और मानिटोबा में कनू के रास्ते हज़ारों झीलों को जोड़ते हैं; दो झीलों के बीच नाव पीठ पर ढोई जाती है। एल्गॉन्क्विन जैसे पार्कों में डेरे की जगह पहले से बुक करनी पड़ती है।",
+          es: "En Ontario y Manitoba las rutas de canoa enlazan miles de lagos, con la embarcación a la espalda entre uno y otro. En parques como Algonquin las zonas de acampada se reservan por adelantado.",
+          ar: "في أونتاريو ومانيتوبا تربط مسارات الزوارق آلاف البحيرات، ويُحمل الزورق على الظهر بين بحيرة وأخرى. وفي متنزّهات مثل ألغونكوين تُحجز مواقع التخييم مسبقًا.",
+        },
+      },
+      {
+        name: {
+          zh: "把冬天过在户外",
+          hi: "सर्दी बाहर बिताना",
+          es: "Vivir el invierno a la intemperie",
+          ar: "قضاء الشتاء في الخارج",
+        },
+        desc: {
+          zh: "在结冰的运河上滑冰、在城市公园穿雪鞋、冰上钓鱼，都是日常活动。要分层穿：零下二十度棉布没用，得靠羊毛和化纤。",
+          hi: "जमी हुई नहर पर स्केटिंग, शहर के पार्क में स्नोशू और बर्फ़ पर मछली पकड़ना रोज़मर्रा की गतिविधियाँ हैं। कपड़े परतों में पहनें: शून्य से बीस नीचे सूती किसी काम का नहीं, ऊन या सिंथेटिक चाहिए।",
+          es: "Patinar en un canal helado, caminar con raquetas por un parque urbano y pescar en el hielo son planes cotidianos. Hay que vestirse por capas: a veinte bajo cero el algodón no sirve y hacen falta lana o sintéticos.",
+          ar: "التزلّج على قناة متجمّدة، والمشي بأحذية الثلج في حديقة المدينة، والصيد فوق الجليد، كلها أنشطة يومية. والبس طبقات: عند عشرين تحت الصفر لا ينفع القطن، بل الصوف أو الألياف الصناعية.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -4458,6 +5258,106 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "मैकाडामिया, फ़िंगर लाइम, वॉटलसीड, ककाडू प्लम और लेमन मर्टल चालीस हज़ार साल पुरानी रसोई से आते हैं और हाल के वर्षों में फिर थालियों में लौटे हैं। इनमें से बहुत कुछ आदिवासी समुदाय उगाते और जमा करते हैं।",
           es: "Macadamia, lima dedo, semilla de acacia, ciruela kakadu y mirto limón vienen de una cocina de cuarenta mil años y han vuelto a los platos en los últimos años. Buena parte la cultivan y recolectan comunidades aborígenes.",
           ar: "المكاداميا والليمون الإصبعي وبذور الأكاسيا وبرقوق الكاكادو وآس الليمون تأتي من مطبخ عمره أربعون ألف سنة، وقد عادت إلى الأطباق في السنوات الأخيرة. وكثير منها تزرعه وتجمعه مجتمعات السكّان الأصليين.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: {
+          zh: "大堡礁",
+          hi: "ग्रेट बैरियर रीफ़",
+          es: "La Gran Barrera de Coral",
+          ar: "الحاجز المرجاني العظيم",
+        },
+        desc: {
+          zh: "从凯恩斯和道格拉斯港有一日游船出发，浮潜或水肺都能看。十一月到五月是水母季，那几个月会发放防蜇衣。",
+          hi: "केर्न्स और पोर्ट डगलस से एक-दिनी नावें चलती हैं; स्नॉर्कल से भी और स्कूबा से भी देखा जा सकता है। नवंबर से मई तक जेलीफ़िश का मौसम रहता है, उन महीनों में सुरक्षा-सूट दिया जाता है।",
+          es: "De Cairns y Port Douglas salen barcos de un día, y el arrecife se ve tanto con tubo como con botellas. De noviembre a mayo es temporada de medusas y en esos meses facilitan un traje protector.",
+          ar: "تنطلق قوارب يومية من كيرنز وبورت دوغلاس، ويمكن رؤية الشعاب بأنبوب التنفّس أو بالغوص. ومن نوفمبر إلى مايو موسم قناديل البحر، وتُوزَّع في تلك الأشهر بذلة واقية.",
+        },
+      },
+      {
+        name: {
+          zh: "乌卢鲁与卡塔丘塔",
+          hi: "उलुरु और काता जुता",
+          es: "Uluru y Kata Tjuta",
+          ar: "أولورو وكاتا تجوتا",
+        },
+        desc: {
+          zh: "环绕岩体的十公里步道适合在日出时走。这是阿南古人的圣地：自2019年起禁止攀登，某些区段也不得拍照。",
+          hi: "चट्टान के चारों ओर दस किलोमीटर की पगडंडी सूर्योदय के समय चली जाती है। यह अनांगु लोगों के लिए पवित्र स्थान है: 2019 से चढ़ाई बंद है और कुछ हिस्सों की तस्वीर नहीं ली जाती।",
+          es: "Un sendero de diez kilómetros rodea la base y se recorre al amanecer. Es un lugar sagrado para los anangu: escalar está prohibido desde 2019 y ciertas zonas no se fotografían.",
+          ar: "مسار بطول عشرة كيلومترات يدور حول قاعدة الصخرة ويُقطع عند الشروق. وهو مكان مقدّس لدى شعب الأنانغو: التسلّق ممنوع منذ 2019، وبعض المقاطع لا تُصوَّر.",
+        },
+      },
+      {
+        name: {
+          zh: "大洋路",
+          hi: "ग्रेट ओशन रोड",
+          es: "La Great Ocean Road",
+          ar: "طريق المحيط العظيم",
+        },
+        desc: {
+          zh: "墨尔本以西的这条海岸公路经过石灰岩柱、雨林和冲浪小镇。要留出两天；挤进一天，就只剩开车本身。",
+          hi: "मेलबर्न से पश्चिम जाती यह तटीय सड़क चूना-पत्थर के स्तंभों, वर्षावन और सर्फ़ क़स्बों से गुज़रती है। दो दिन रखें; एक दिन में ठूँसने पर गाड़ी चलाने के सिवा कुछ नहीं बचता।",
+          es: "La carretera costera al oeste de Melbourne pasa entre farallones de caliza, selva y pueblos surferos. Dedícale dos días; metida en uno, no queda nada más que conducir.",
+          ar: "يمرّ الطريق الساحلي غرب ملبورن بأعمدة كلسية وغابة مطيرة وبلدات ركوب الأمواج. خصّص له يومين؛ وإن حُشر في يوم واحد لم يبقَ منه سوى القيادة.",
+        },
+      },
+      {
+        name: {
+          zh: "悉尼的海岸步道",
+          hi: "सिडनी की तटीय पदयात्राएँ",
+          es: "Los paseos costeros de Sídney",
+          ar: "مسارات ساحل سيدني",
+        },
+        desc: {
+          zh: "从邦迪到库吉的六公里步道把一个个海湾和海水泳池串在一起，走完约两小时。港口两岸之间的渡轮也属于公共交通。",
+          hi: "बॉन्डाई से कूजी तक की छह किलोमीटर की पगडंडी खाड़ियों और समुद्री कुंडों को जोड़ती है; क़रीब दो घंटे लगते हैं। बंदरगाह के दोनों किनारों के बीच फ़ेरी भी सार्वजनिक परिवहन है।",
+          es: "El sendero de seis kilómetros de Bondi a Coogee encadena calas y piscinas de mar y lleva unas dos horas. Los ferris del puerto entre ambas orillas cuentan como transporte público.",
+          ar: "يربط المسار البالغ ستة كيلومترات من بوندي إلى كوجي بين الخلجان وبرك البحر، ويستغرق نحو ساعتين. وعبّارات الميناء بين الضفّتين تُعدّ نقلًا عامًا.",
+        },
+      },
+      {
+        name: {
+          zh: "塔斯马尼亚",
+          hi: "तस्मानिया",
+          es: "Tasmania",
+          ar: "تسمانيا",
+        },
+        desc: {
+          zh: "全岛五分之一是国家公园，摇篮山和菲欣纳走的人最多。这里的天气比大陆凉得多，一天里能走完四季。",
+          hi: "द्वीप का पाँचवाँ हिस्सा राष्ट्रीय उद्यान है; क्रेडल माउंटेन और फ़्राइसिने पर सबसे ज़्यादा चला जाता है। मौसम मुख्य भूमि से कहीं ठंडा है और एक ही दिन में चारों ऋतुएँ बदल सकता है।",
+          es: "Una quinta parte de la isla es parque nacional, y Cradle Mountain y Freycinet son los más caminados. El clima es mucho más fresco que en el continente y puede recorrer cuatro estaciones en un día.",
+          ar: "خُمس الجزيرة متنزّهات وطنية، وأكثرها ارتيادًا للمشي كريدل ماونتن وفريسينيه. والطقس أبرد بكثير من البرّ الرئيسي وقد يمرّ بفصول أربعة في يوم واحد.",
+        },
+      },
+      {
+        name: {
+          zh: "丹特里雨林",
+          hi: "डेंट्री वर्षावन",
+          es: "La selva de Daintree",
+          ar: "غابة داينتري المطيرة",
+        },
+        desc: {
+          zh: "一片一亿八千万年的森林一直延伸到珊瑚礁，这是两者相接的唯一地方。河里有鳄鱼，警示牌要当真，不要下水。",
+          hi: "अठारह करोड़ साल पुराना जंगल सीधे प्रवाल-भित्ति तक उतरता है; यह अकेली जगह है जहाँ दोनों मिलते हैं। नदियों में मगरमच्छ हैं, चेतावनी-पट्ट गंभीरता से लें और पानी में न उतरें।",
+          es: "Una selva de ciento ochenta millones de años baja hasta el arrecife; es el único sitio donde ambos se tocan. Hay cocodrilos en los ríos, los carteles se toman en serio y no se entra al agua.",
+          ar: "غابة عمرها مئة وثمانون مليون سنة تنحدر حتى الشعاب؛ وهذا المكان الوحيد الذي يلتقيان فيه. وفي الأنهار تماسيح، وتُؤخذ اللافتات على محمل الجدّ ولا يُنزل إلى الماء.",
+        },
+      },
+      {
+        name: {
+          zh: "墨尔本的小巷",
+          hi: "मेलबर्न की गलियाँ",
+          es: "Los callejones de Melbourne",
+          ar: "أزقّة ملبورن",
+        },
+        desc: {
+          zh: "市中心内部有一张只容两人并行的小巷网络，咖啡文化、小画廊和独立小店都藏身其中。中心区的电车免费。",
+          hi: "शहर के बीचोंबीच ऐसी गलियों का जाल है जिनमें दो लोग साथ-साथ ही समा सकते हैं; कॉफ़ी संस्कृति, छोटी दीर्घाएँ और स्वतंत्र दुकानें यहीं पनाह लिए हैं। केंद्रीय क्षेत्र में ट्राम मुफ़्त है।",
+          es: "Dentro del centro corre una red de callejones del ancho justo para dos personas, donde se han refugiado la cultura del café, las galerías pequeñas y las tiendas independientes. El tranvía es gratuito en la zona central.",
+          ar: "داخل وسط المدينة تمتدّ شبكة أزقّة بعرض شخصين جنبًا إلى جنب، لجأت إليها ثقافة القهوة والمعارض الصغيرة والمتاجر المستقلّة. والترام مجّاني داخل المنطقة المركزية.",
         },
       },
     ],

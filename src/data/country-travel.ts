@@ -2236,6 +2236,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: { tr: "Sultanahmet'te erken saat", en: "Sultanahmet at an early hour" },
+        desc: {
+          tr: "Ayasofya, Topkapı ve Yerebatan birkaç yüz metreye sığıyor. Kapılar açılırken gitmek hem sırayı hem öğle kalabalığını atlatır; Topkapı'nın harem bölümü ayrı bilet ister.",
+          en: "Hagia Sophia, Topkapı and the Basilica Cistern sit within a few hundred metres of one another. Arriving as the doors open skips both the queue and the midday crowd; the harem at Topkapı needs its own ticket.",
+        },
+      },
+      {
+        name: { tr: "Kapalıçarşı ve Mısır Çarşısı", en: "The Grand Bazaar and the Spice Bazaar" },
+        desc: {
+          tr: "Altı yüz yıllık kapalı sokak ağı; halı, bakır ve kumaş hâlâ kendi hanlarında toplanıyor. Pazarlık âdetten sayılıyor, ilk fiyat nadiren son fiyat oluyor.",
+          en: "A six-hundred-year-old network of covered streets, where carpet, copper and cloth still gather in their own courtyards. Haggling is expected, and the first price is rarely the last.",
+        },
+      },
+      {
+        name: { tr: "Boğaz'da vapur", en: "A ferry on the Bosphorus" },
+        desc: {
+          tr: "Şehir hattı vapurları turistik tekne değil, toplu taşıma: aynı kart geçiyor ve fiyatı birkaç katı ucuz. Üst güvertede oturmak yalıları ve iki kıtayı tek seferde gösteriyor.",
+          en: "The city-line ferries are public transport rather than tour boats: the same travel card works and the fare is a fraction. Sitting on the top deck shows you the waterfront mansions and both continents in one crossing.",
+        },
+      },
+      {
+        name: { tr: "Kapadokya vadileri", en: "The valleys of Cappadocia" },
+        desc: {
+          tr: "Güvercinlik, Kızılçukur ve Ihlara yürüyerek geçilebiliyor; kayaya oyulmuş kiliseler ve yeraltı şehirleri yol üstünde. Balon uçuşları rüzgâra bağlı, iptal ihtimali her zaman var.",
+          en: "Pigeon, Red and Ihlara valleys can all be walked, with rock-cut churches and underground cities along the way. Balloon flights depend on the wind, and a cancellation is always possible.",
+        },
+      },
+      {
+        name: { tr: "Efes ve Bergama", en: "Ephesus and Pergamon" },
+        desc: {
+          tr: "Mermer caddesi, kütüphane cephesi ve yirmi beş bin kişilik tiyatro ayakta. Gölge yok denecek kadar az; şapka ve su yanında olmalı, sabah ya da ikindi daha kolay.",
+          en: "The marble street, the library façade and a theatre for twenty-five thousand are still standing. There is almost no shade; take a hat and water, and go early or late in the day.",
+        },
+      },
+      {
+        name: { tr: "Pamukkale ve Hierapolis", en: "Pamukkale and Hierapolis" },
+        desc: {
+          tr: "Kalker teraslar yukarı doğru çıplak ayakla yürünerek geçiliyor, ayakkabı yasak. Tepede antik kent ve kaynak havuzu var; öğleden sonra ışık travertenleri turuncuya çeviriyor.",
+          en: "The limestone terraces are walked barefoot on the way up; shoes are not allowed. At the top are the ancient city and a spring-fed pool, and the afternoon light turns the terraces orange.",
+        },
+      },
+      {
+        name: { tr: "Likya kıyısı", en: "The Lycian coast" },
+        desc: {
+          tr: "Fethiye'den Antalya'ya uzanan kıyıda antik liman kentleri, kaya mezarları ve koylar sıralanıyor. Likya Yolu işaretli bir patika; tamamı haftalar sürse de günlük parçaları yürünebiliyor.",
+          en: "Between Fethiye and Antalya the coast lines up ancient harbour towns, rock tombs and coves. The Lycian Way is a waymarked path; the whole thing takes weeks, but single days of it can be walked.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Camide kıyafet", en: "Dress at a mosque" },
@@ -2315,6 +2366,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Elmalar tereyağı ve şekerde karamelize edilip üstüne hamur örtülür, fırından çıkınca tepsi ters çevrilir. Adı, kazayla ters pişirdiği söylenen iki kız kardeşten gelir.",
           en: "Apples caramelised in butter and sugar, covered with pastry and turned out upside down after baking. It is named after two sisters said to have baked it the wrong way round by accident.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { tr: "Louvre ve Orsay", en: "The Louvre and the Orsay" },
+        desc: {
+          tr: "İkisini aynı güne sıkıştırmak yorucu olur; Louvre bir kanadı, Orsay bir katı seçerek gezilir. Eski bir tren garı olan Orsay'de ondokuzuncu yüzyıl resmi tek çatı altında.",
+          en: "Cramming both into one day is punishing; the Louvre is best done one wing at a time and the Orsay one floor at a time. The Orsay, a former railway station, holds the nineteenth century under one roof.",
+        },
+      },
+      {
+        name: { tr: "Marais ve Seine kıyısı", en: "The Marais and the riverbank" },
+        desc: {
+          tr: "Marais'nin dar sokakları savaş öncesi dokuyu koruyor; Place des Vosges ve avlulu konaklar buradan geçiyor. Nehir kıyısının bir bölümü araca kapalı, yürüyerek Île de la Cité'ye bağlanıyor.",
+          en: "The narrow streets of the Marais keep their pre-war grain, and Place des Vosges and the courtyard mansions sit along them. Part of the riverbank is closed to traffic and walks straight across to the Île de la Cité.",
+        },
+      },
+      {
+        name: { tr: "Versailles", en: "Versailles" },
+        desc: {
+          tr: "Saraydan çok bahçesi büyük: kanal, Trianon'lar ve kraliçenin köyü yürümekle bitmiyor, bisiklet kiralanabiliyor. Sarayın kendisi öğleye doğru çok kalabalıklaşıyor.",
+          en: "The garden is the larger half: the canal, the Trianons and the queen's hamlet are too far to cover on foot, and bicycles can be hired. The palace itself grows very crowded towards midday.",
+        },
+      },
+      {
+        name: { tr: "Loire şatoları", en: "The châteaux of the Loire" },
+        desc: {
+          tr: "Nehir boyunca onlarca Rönesans şatosu var; Chambord, Chenonceau ve Villandry en bilinenleri. Aralarında bisiklet yolu döşenmiş, iki şato bir güne rahat sığıyor.",
+          en: "Dozens of Renaissance châteaux line the river, Chambord, Chenonceau and Villandry among the best known. A cycle route runs between them, and two castles fit comfortably into a day.",
+        },
+      },
+      {
+        name: { tr: "Provence köyleri", en: "The villages of Provence" },
+        desc: {
+          tr: "Luberon'daki taş köyler tepelere kurulu; aralarında araba gerekiyor, otobüs seyrek. Lavanta Haziran sonundan Temmuz ortasına kadar açıyor, Ağustos'ta çoğu biçilmiş oluyor.",
+          en: "The stone villages of the Luberon sit on hilltops; a car is needed between them and buses are rare. Lavender flowers from late June to mid-July, and by August most of it has been cut.",
+        },
+      },
+      {
+        name: { tr: "Mont-Saint-Michel", en: "Mont-Saint-Michel" },
+        desc: {
+          tr: "Gelgit adasındaki manastır Avrupa'nın en büyük gelgit farklarından birine bakıyor. Su çekilince kum düzlüğü yürünebiliyor ama yalnız girmek tehlikeli; akşam kalabalık dağılınca ada boşalıyor.",
+          en: "The abbey on its tidal island looks out over one of the largest tidal ranges in Europe. When the water pulls back the sand flats can be walked, though not alone — it is dangerous; in the evening the crowd thins and the island empties.",
+        },
+      },
+      {
+        name: { tr: "Pazar yerleri", en: "The market days" },
+        desc: {
+          tr: "Her kasabanın haftada bir ya da iki pazar günü var ve sabah erken kuruluyor, öğleye doğru toplanıyor. Peynir, zeytin ve mevsim sebzesi burada; kasabanın ritmini görmenin en kolay yolu bu.",
+          en: "Every town has a market day once or twice a week, set up early and packed away by midday. Cheese, olives and whatever is in season are here, and it is the easiest way to see a town's rhythm.",
         },
       },
     ],
@@ -2400,6 +2502,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: { tr: "Kyoto tapınakları", en: "The temples of Kyoto" },
+        desc: {
+          tr: "Kinkaku-ji, Ryoan-ji ve Fushimi Inari'nin kapıları tek güne sığar ama sabah yedide başlamak gerekir. Fushimi'de yukarı tırmandıkça kalabalık azalıyor, tepeye kadar iki saat.",
+          en: "Kinkaku-ji, Ryoan-ji and the gates of Fushimi Inari fit into one day if you start at seven. At Fushimi the crowd thins the higher you climb; the top is two hours up.",
+        },
+      },
+      {
+        name: { tr: "Tokyo'da mahalle yürüyüşü", en: "Walking Tokyo by neighbourhood" },
+        desc: {
+          tr: "Şehri bütün olarak gezmek mümkün değil; Yanaka'nın eski ahşap sokakları, Shimokitazawa'nın ikinci el dükkânları ve Meiji Jingu ormanı ayrı günler ister. Metro her yere ulaşıyor.",
+          en: "The city cannot be taken as a whole: the old wooden streets of Yanaka, the second-hand shops of Shimokitazawa and the forest around Meiji Jingu each want their own day. The metro reaches all of them.",
+        },
+      },
+      {
+        name: { tr: "Shinkansen'le bölge değiştirmek", en: "Changing region by shinkansen" },
+        desc: {
+          tr: "Tokyo'dan Kyoto'ya iki saat on beş dakika, dakikası dakikasına. Çok şehir gezilecekse ülke dışından alınan demiryolu paketi tek tek biletten ucuza geliyor; rezervasyonsuz vagonlar da var.",
+          en: "Tokyo to Kyoto is two hours fifteen, to the minute. If you are moving between several cities, the rail pass bought from abroad works out cheaper than single tickets, and there are unreserved carriages too.",
+        },
+      },
+      {
+        name: { tr: "Onsen", en: "The onsen" },
+        desc: {
+          tr: "Volkanik kaynak suyunda yıkanmak gündelik bir âdet. Havuza girmeden önce oturarak yıkanmak zorunlu, mayo giyilmiyor ve havlu suya sokulmuyor; dövme bazı yerlerde hâlâ kabul edilmiyor.",
+          en: "Bathing in volcanic spring water is an everyday habit. You wash sitting down before entering, no swimwear is worn and the towel does not go into the water; tattoos are still refused in some places.",
+        },
+      },
+      {
+        name: { tr: "Nara ve Miyajima", en: "Nara and Miyajima" },
+        desc: {
+          tr: "İkisinde de geyikler serbest dolaşıyor ve kutsal sayılıyor; besleme bisküvisi satılıyor ama elde poşet taşımamak gerek. Miyajima'nın denizdeki kapısı gelgitle birlikte karada ya da suda kalıyor.",
+          en: "Deer roam free in both and are treated as sacred; feeding biscuits are sold, but do not carry a bag in your hand. Miyajima's sea gate stands either in water or on dry sand depending on the tide.",
+        },
+      },
+      {
+        name: { tr: "Mevsimi izlemek", en: "Following the season" },
+        desc: {
+          tr: "Kiraz çiçeği güneyden kuzeye ilerliyor, sonbahar yaprağı tersine iniyor; ikisinin de tarihi her yıl haftalık tahminlerle duyuruluyor. Parkta oturup bakmak başlı başına bir etkinlik sayılıyor.",
+          en: "Cherry blossom travels south to north and the autumn leaf runs the other way; the dates for both are forecast week by week each year. Sitting in a park and looking at them counts as an occasion in itself.",
+        },
+      },
+      {
+        name: { tr: "Sanat adaları ve bahçeler", en: "The art islands and the gardens" },
+        desc: {
+          tr: "Seto İç Denizi'ndeki adalarda terk edilmiş evler ve madenler çağdaş sanat mekânına çevrilmiş; feribotla geziliyor. Kanazawa ve Okayama'nın yüzyıllık bahçeleri de aynı dikkatle düzenlenmiş.",
+          en: "On the islands of the Seto Inland Sea, abandoned houses and mines have been turned into contemporary art spaces, reached by ferry. The centuries-old gardens of Kanazawa and Okayama are composed with the same care.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Ayakkabı", en: "Shoes" },
@@ -2479,6 +2632,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Tek parça hamur defalarca ikiye katlanıp çekilerek yüzlerce tele ayrılır. Kuzeybatıda sığır suyu, kişniş ve acı yağla gelir; sipariş verirken erişte kalınlığı seçilir.",
           en: "One piece of dough folded and pulled again and again until it becomes hundreds of strands. In the north-west it comes in beef broth with coriander and chilli oil, and you choose the thickness when you order.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { tr: "Çin Seddi'nin sakin bölümleri", en: "The quiet stretches of the Great Wall" },
+        desc: {
+          tr: "Badaling kalabalık; Mutianyu ve Jinshanling çok daha boş ve manzara aynı. Jinshanling restore edilmemiş bölümleriyle yürüyüş parkuru gibi, birkaç saat sürüyor.",
+          en: "Badaling is crowded; Mutianyu and Jinshanling are far emptier and the view is the same. Jinshanling, with its unrestored sections, is more like a hike and takes a few hours.",
+        },
+      },
+      {
+        name: { tr: "Yasak Şehir ve hutonglar", en: "The Forbidden City and the hutongs" },
+        desc: {
+          tr: "Saray güneyden kuzeye tek yönlü geziliyor, bilet önceden ve pasaportla alınıyor. Kuzey kapısından çıkınca hutongların dar gri sokakları ve avlulu evler başlıyor.",
+          en: "The palace is walked one way, south to north, and the ticket is bought in advance against a passport. Out of the north gate begin the narrow grey lanes of the hutongs and the courtyard houses.",
+        },
+      },
+      {
+        name: { tr: "Xi'an ve Terrakota Ordusu", en: "Xi'an and the Terracotta Army" },
+        desc: {
+          tr: "Sekiz bin asker hâlâ kazıldıkları çukurun içinde duruyor; üç hangardan birincisi en etkileyicisi. Şehrin Ming dönemi surları tam bir çember ve üstünde bisiklete binilebiliyor.",
+          en: "Eight thousand soldiers still stand in the pits they were dug from, and the first of the three hangars is the one that lands. The city's Ming walls form a complete ring you can cycle along the top of.",
+        },
+      },
+      {
+        name: { tr: "Li nehri ve Yangshuo", en: "The Li River and Yangshuo" },
+        desc: {
+          tr: "Guilin'den Yangshuo'ya nehir boyunca kireçtaşı tepeler sıralanıyor; tekne dört beş saat sürüyor. Yangshuo'dan sonrası bisiklet ve tarla yolları, dağcılık için de biliniyor.",
+          en: "Limestone hills line the river from Guilin down to Yangshuo, and the boat takes four or five hours. Past Yangshuo it is bicycles and field tracks, and the area is known for climbing too.",
+        },
+      },
+      {
+        name: { tr: "Suzhou bahçeleri", en: "The gardens of Suzhou" },
+        desc: {
+          tr: "Dokuz klasik bahçe korunuyor; her biri kapalı bir avluda su, taş ve pencere çerçevesiyle manzara kuruyor. Küçük olanlar genellikle daha sakin ve tasarımı daha net okunuyor.",
+          en: "Nine classical gardens survive, each composing a view out of water, rock and a window frame inside a closed courtyard. The smaller ones are usually quieter and their design reads more clearly.",
+        },
+      },
+      {
+        name: { tr: "Shanghai'ın iki yakası", en: "Shanghai's two banks" },
+        desc: {
+          tr: "Bir yakada yirminci yüzyıl başının taş cepheleri, karşıda son otuz yılın kuleleri. Eski Fransız mahallesinde çınar gölgeli sokaklar ve avlulu konutlar yürümeye uygun.",
+          en: "On one bank the stone façades of the early twentieth century, on the other the towers of the last thirty years. In the old French quarter the plane-shaded streets and courtyard housing are made for walking.",
+        },
+      },
+      {
+        name: { tr: "Chengdu ve çay evi âdeti", en: "Chengdu and the teahouse habit" },
+        desc: {
+          tr: "Parklardaki bambu sandalyeli çay evlerinde saatlerce oturmak şehrin kendi ritmi; bardak sürekli tazeleniyor. Panda üreme merkezi sabah erken en hareketli saatini yaşıyor.",
+          en: "Sitting for hours in a park teahouse on a bamboo chair is the city's own rhythm, and the cup keeps being topped up. The panda breeding centre is at its liveliest early in the morning.",
         },
       },
     ],
@@ -2564,6 +2768,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: { tr: "Agra ve Tac Mahal", en: "Agra and the Taj Mahal" },
+        desc: {
+          tr: "Gün doğumunda mermer pembeden beyaza dönüyor ve kalabalık en az o saatte. Cuma günü ibadete kapalı; az ötedeki Agra Kalesi'nden türbenin nehir üstündeki hâli görülüyor.",
+          en: "At sunrise the marble turns from pink to white and the crowd is at its thinnest. It closes to visitors on Fridays; from Agra Fort nearby you see the tomb set above the river.",
+        },
+      },
+      {
+        name: { tr: "Racastan şehirleri", en: "The cities of Rajasthan" },
+        desc: {
+          tr: "Jaipur pembe, Jodhpur mavi, Udaipur göl kenarında; aralarında tren ve otobüs işliyor. Saray ve kaleler çoğunlukla müzeye çevrilmiş, basamaklı kuyular da ücretsiz ya da çok ucuz.",
+          en: "Jaipur is pink, Jodhpur blue, Udaipur on its lakes, with trains and buses between them. Most palaces and forts are now museums, and the stepwells are free or close to it.",
+        },
+      },
+      {
+        name: { tr: "Varanasi ghat'ları", en: "The ghats of Varanasi" },
+        desc: {
+          tr: "Ganj kıyısındaki basamaklarda yıkanma, çamaşır ve cenaze töreni aynı saatlerde sürüyor. Sabah kayıkla kıyıyı geçmek en sakin saat; yakma alanlarında fotoğraf çekilmiyor.",
+          en: "On the steps along the Ganges, bathing, laundry and funeral rites all go on at the same hours. A boat along the bank at dawn is the calmest time, and photographs are not taken at the cremation grounds.",
+        },
+      },
+      {
+        name: { tr: "Kerala kanalları", en: "The Kerala backwaters" },
+        desc: {
+          tr: "Göl ve kanal ağında bambu çatılı teknelerle geziliyor; bir gece tekne üstünde kalınabiliyor. Daha ucuz ve sakin seçenek, yerlilerin kullandığı toplu taşıma feribotları.",
+          en: "A network of lakes and canals travelled by bamboo-roofed boats, with the option of a night aboard. The cheaper and quieter choice is the public ferries the people who live there use.",
+        },
+      },
+      {
+        name: { tr: "Ajanta ve Ellora mağaraları", en: "The Ajanta and Ellora caves" },
+        desc: {
+          tr: "Kayaya oyulmuş onlarca tapınak; Ellora'daki Kailasa tek bir kayadan yukarıdan aşağı yontulmuş. Ajanta'nın duvar resimleri iki bin yıllık ve ışık içeride kasıtlı olarak çok az.",
+          en: "Dozens of temples cut into rock, with the Kailasa at Ellora carved downward out of a single stone. The wall paintings at Ajanta are two thousand years old and the light inside is kept deliberately low.",
+        },
+      },
+      {
+        name: { tr: "Dağ trenleri", en: "The mountain railways" },
+        desc: {
+          tr: "Darjeeling, Nilgiri ve Kalka-Shimla hatları dar raylı ve yavaş; manzara için yapılmamış olsalar da en iyi manzara bunlarda. Biletler haftalar öncesinden tükenebiliyor.",
+          en: "The Darjeeling, Nilgiri and Kalka-Shimla lines are narrow-gauge and slow; they were not built for the view but they have the best of it. Tickets can sell out weeks ahead.",
+        },
+      },
+      {
+        name: { tr: "Hampi", en: "Hampi" },
+        desc: {
+          tr: "Devrilmiş granit bloklar arasında yayılmış bir imparatorluk başkentinin kalıntıları; alan çok geniş, bisikletle gezilir. Gün batımında tepeden bakmak yaygın bir âdet.",
+          en: "The remains of an imperial capital spread among tumbled granite boulders; the site is wide and best covered by bicycle. Watching the sunset from one of the hills is the common habit.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Tapınak kıyafeti", en: "Dress at a temple" },
@@ -2643,6 +2898,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Yoğunlaştırılmış süt, kakao ve tereyağı koyulaşana kadar pişirilip yuvarlanır, çikolata tanesine bulanır. Doğum günü sofrasının değişmez parçasıdır.",
           en: "Condensed milk, cocoa and butter cooked down until thick, rolled into balls and coated in chocolate sprinkles. No birthday table is laid without it.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { tr: "Rio'nun kıyısı ve ormanı", en: "Rio's shoreline and its forest" },
+        desc: {
+          tr: "Copacabana ve Ipanema kumsalları şehrin ortak bahçesi; sabah yürüyüş, akşam voleybol. Tijuca şehrin içindeki yağmur ormanı, patikaları yarım günde yürünüyor.",
+          en: "The beaches of Copacabana and Ipanema are the city's shared garden: walking in the morning, volleyball in the evening. Tijuca is rainforest inside the city, and its paths take half a day.",
+        },
+      },
+      {
+        name: { tr: "Iguaçu Şelaleleri", en: "The Iguaçu Falls" },
+        desc: {
+          tr: "İki yüzü aşkın şelale Brezilya ve Arjantin arasında bölünmüş; Brezilya tarafı panoramayı, Arjantin tarafı içine girmeyi veriyor. İkisini görmek iki gün ve sınır geçişi demek.",
+          en: "More than two hundred falls split between Brazil and Argentina; the Brazilian side gives the panorama, the Argentine side lets you walk into it. Seeing both means two days and a border crossing.",
+        },
+      },
+      {
+        name: { tr: "Amazon nehri", en: "The Amazon river" },
+        desc: {
+          tr: "Manaus'tan hamakta yatılan nehir vapurlarıyla günlerce gidiliyor; rehberli kısa turlar da var. İki nehrin yan yana aktığı buluşma noktası şehrin hemen dışında.",
+          en: "From Manaus the river boats run for days with a hammock for a bed, and there are shorter guided trips too. The meeting of two rivers that run side by side without mixing is just outside the city.",
+        },
+      },
+      {
+        name: { tr: "Salvador ve Pelourinho", en: "Salvador and the Pelourinho" },
+        desc: {
+          tr: "Renkli sömürge evlerinin arasında perküsyon grupları sokakta prova yapıyor. Capoeira, candomblé ve Afro-Brezilya mutfağının merkezi burası; ülkenin kölelik tarihi de en açık burada anlatılıyor.",
+          en: "Percussion groups rehearse in the street among the coloured colonial houses. This is the centre of capoeira, candomblé and Afro-Brazilian cooking, and the place where the country's history of slavery is told most plainly.",
+        },
+      },
+      {
+        name: { tr: "Pantanal", en: "The Pantanal" },
+        desc: {
+          tr: "Dünyanın en büyük tatlı su sulak alanı ve vahşi yaşam görmek için Amazon'dan daha elverişli: ağaç seyrek, hayvan açıkta. Kurak mevsimde, Temmuz-Ekim arası, hayvanlar su kenarında toplanıyor.",
+          en: "The largest freshwater wetland in the world, and better than the Amazon for actually seeing animals: the trees are sparse and the wildlife is in the open. In the dry season, July to October, the animals gather at the water.",
+        },
+      },
+      {
+        name: { tr: "Lençóis Maranhenses", en: "Lençóis Maranhenses" },
+        desc: {
+          tr: "Beyaz kum tepelerinin arasında yağmur sularıyla dolan binlerce göl oluşuyor. Göller ancak Temmuz-Eylül arasında dolu oluyor; dışında aynı yer kuru bir çöl.",
+          en: "Thousands of lagoons form between white sand dunes, filled by the rain. They only hold water from July to September; outside that the same place is a dry desert.",
+        },
+      },
+      {
+        name: { tr: "Karnaval ve sokak blokları", en: "Carnival and the street blocos" },
+        desc: {
+          tr: "Biletli geçit töreninin yanında sokakta ücretsiz çalan yüzlerce grup var; bunlara blocos deniyor ve herkese açık. Tarih her yıl değişiyor, Şubat ya da Mart'a denk geliyor.",
+          en: "Alongside the ticketed parade there are hundreds of groups playing free in the street, called blocos, and open to anyone. The date moves each year and falls in February or March.",
         },
       },
     ],
@@ -2728,6 +3034,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: { tr: "Batı'nın milli parkları", en: "The national parks of the West" },
+        desc: {
+          tr: "Grand Canyon, Zion, Yosemite ve Yellowstone birbirine araba mesafesinde değil ama aynı yol gezisine sığıyor. Yıllık park kartı birkaç parka girilecekse tek tek biletten ucuz; yaz aylarında giriş kotası uygulanabiliyor.",
+          en: "The Grand Canyon, Zion, Yosemite and Yellowstone are not next door to each other, but they fit into one road trip. The annual parks pass costs less than single entries if you visit a few, and in summer some parks limit how many cars come in.",
+        },
+      },
+      {
+        name: { tr: "New York'un parkları ve müzeleri", en: "New York's parks and museums" },
+        desc: {
+          tr: "Central Park boydan boya yürünebiliyor, High Line eski bir demiryolu hattı üstünde. Birkaç büyük müzede giriş ücreti şehir sakinleri için \"ne verirsen\"; ziyaretçiler için sabit.",
+          en: "Central Park can be walked end to end and the High Line runs along a disused railway. At a few of the big museums admission is pay-what-you-wish for residents, though a fixed price for visitors.",
+        },
+      },
+      {
+        name: { tr: "Yol gezisi", en: "The road trip" },
+        desc: {
+          tr: "Ülke ölçeğinde tren ağı zayıf; mesafeler araba ya da iç hatlarla kapanıyor. Pasifik kıyısındaki 1 numaralı yol ve eski 66 numaralı rota kendi başlarına birer gezi sayılıyor.",
+          en: "The rail network is thin at national scale, so distances are covered by car or by domestic flights. Highway 1 along the Pacific and the old Route 66 are each treated as a trip in themselves.",
+        },
+      },
+      {
+        name: { tr: "New Orleans", en: "New Orleans" },
+        desc: {
+          tr: "Fransız, İspanyol ve Afrika mirasının üst üste bindiği tek Amerikan şehri; caz burada doğdu ve sokakta hâlâ çalınıyor. Tramvay hatları şehrin eski mahallelerini birbirine bağlıyor.",
+          en: "The one American city where French, Spanish and African inheritances sit on top of one another; jazz was born here and is still played in the street. The streetcar lines tie the old neighbourhoods together.",
+        },
+      },
+      {
+        name: { tr: "Washington'ın ücretsiz müzeleri", en: "Washington's free museums" },
+        desc: {
+          tr: "National Mall boyunca sıralanan ulusal müzelerin hemen hepsi ücretsiz; doğa tarihi, havacılık, Amerikan tarihi aynı çim alanın kenarında. Afro-Amerikan tarihi müzesi için zaman damgalı bilet gerekebiliyor.",
+          en: "Nearly all the national museums along the National Mall are free: natural history, air and space, American history, all on the edge of the same lawn. The museum of African American history may need a timed ticket.",
+        },
+      },
+      {
+        name: { tr: "Chicago mimarisi", en: "Chicago architecture" },
+        desc: {
+          tr: "Gökdelen burada icat edildi ve yüz otuz yıllık örnekleri aynı sokakta duruyor. Nehir üstünden kalkan mimari tekne turları şehri aşağıdan anlatıyor; göl kıyısı boyunca bisiklet yolu var.",
+          en: "The skyscraper was invented here and a hundred and thirty years of them stand on the same streets. The architecture boat tours on the river explain the city from below, and a cycle path runs the whole lakefront.",
+        },
+      },
+      {
+        name: { tr: "Güneyin müzik yolu", en: "The music road of the South" },
+        desc: {
+          tr: "Memphis, Nashville ve Mississippi deltası arasındaki hat blues, country ve soul'un doğduğu yerleri birbirine bağlıyor. Küçük kasaba müzeleri ve plak dükkânları büyük salonlardan daha çok şey anlatıyor.",
+          en: "The line between Memphis, Nashville and the Mississippi delta ties together where blues, country and soul were born. The small-town museums and record shops say more than the big halls do.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Bahşiş", en: "Tipping" },
@@ -2810,6 +3167,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
     ],
+    doThere: [
+      {
+        name: { tr: "Banff ve Icefields Parkway", en: "Banff and the Icefields Parkway" },
+        desc: {
+          tr: "Banff'tan Jasper'a uzanan iki yüz otuz kilometrelik yol buzul, göl ve şelale arasından geçiyor. Yol boyunca yakıt istasyonu çok seyrek; depoyu baştan doldurmak gerekiyor.",
+          en: "The two hundred and thirty kilometres from Banff to Jasper run between glaciers, lakes and waterfalls. Fuel stops along it are very few, so fill the tank before you start.",
+        },
+      },
+      {
+        name: { tr: "Québec'in eski şehri", en: "Old Québec" },
+        desc: {
+          tr: "Kuzey Amerika'nın surlarla çevrili tek şehri; dar taş sokaklar ve on yedinci yüzyıl yapıları ayakta. Kışın kar ve ışıkla, yazın sokak müziğiyle aynı ölçüde canlı.",
+          en: "The only walled city in North America, with narrow stone streets and seventeenth-century buildings still standing. It is as alive under snow and lights in winter as it is with street music in summer.",
+        },
+      },
+      {
+        name: { tr: "Kuzey ışıkları", en: "The northern lights" },
+        desc: {
+          tr: "Yellowknife ve Whitehorse çevresi yılın büyük bölümünde açık gökyüzü veriyor. Eylül-Nisan arası ve ay ışığının zayıf olduğu geceler en iyisi; şehir ışığından uzaklaşmak şart.",
+          en: "The skies around Yellowknife and Whitehorse stay clear for much of the year. September to April, on nights when the moon is weak, is the best of it, and you have to get away from town lights.",
+        },
+      },
+      {
+        name: { tr: "Vancouver Adası", en: "Vancouver Island" },
+        desc: {
+          tr: "Feribotla geçiliyor; batı kıyısında yağmur ormanı ve uzun kumsallar, doğuda sakin kasabalar var. Balina gözlemi Mart'tan Ekim'e; kışın fırtına izlemek kendi başına bir sebep sayılıyor.",
+          en: "Reached by ferry: rainforest and long beaches on the west coast, quiet towns on the east. Whale watching runs March to October, and in winter storm watching counts as a reason to go on its own.",
+        },
+      },
+      {
+        name: { tr: "Sonbahar yaprakları", en: "The autumn leaves" },
+        desc: {
+          tr: "Akçaağaç Eylül sonundan Ekim ortasına kadar kırmızıya dönüyor; Québec'teki Laurentides ve Nova Scotia'daki Cabot Trail en bilinen rotalar. Renk haftası bölgeye göre on beş gün kayabiliyor.",
+          en: "The maples turn red from late September to mid-October; the Laurentians in Québec and the Cabot Trail in Nova Scotia are the best-known routes. The week of colour can shift by a fortnight from region to region.",
+        },
+      },
+      {
+        name: { tr: "Göl ve kano", en: "Lakes and the canoe" },
+        desc: {
+          tr: "Ontario ve Manitoba'da binlerce gölü birbirine bağlayan kano rotaları var; tekne iki göl arasında sırtta taşınıyor. Algonquin gibi parklarda kamp yeri önceden rezerve ediliyor.",
+          en: "In Ontario and Manitoba canoe routes link thousands of lakes, with the boat carried on your back between them. In parks like Algonquin the campsites are booked in advance.",
+        },
+      },
+      {
+        name: { tr: "Kışı dışarıda geçirmek", en: "Taking winter outdoors" },
+        desc: {
+          tr: "Donmuş kanalda paten, şehir parkında kar ayakkabısı ve buz balıkçılığı günlük etkinlik. Giyim katmanlı olmalı; eksi yirmide pamuk işe yaramıyor, yün ve sentetik gerekiyor.",
+          en: "Skating on a frozen canal, snowshoeing in a city park and ice fishing are ordinary day-to-day outings. Dress in layers: at minus twenty cotton is no use and it has to be wool or synthetics.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Quebec'te dil", en: "Language in Quebec" },
@@ -2889,6 +3297,57 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Macadamia, parmak limon, akasya tohumu, kakadu eriği ve limon mersin kırk bin yıllık bir mutfaktan geliyor ve son yıllarda tabaklara geri döndü. Birçoğu yerli topluluklarca yetiştirilip toplanıyor.",
           en: "Macadamia, finger lime, wattleseed, kakadu plum and lemon myrtle come from a forty-thousand-year-old cuisine and have returned to restaurant plates in recent years. Much of it is grown and harvested by Aboriginal communities.",
+        },
+      },
+    ],
+    doThere: [
+      {
+        name: { tr: "Büyük Set Resifi", en: "The Great Barrier Reef" },
+        desc: {
+          tr: "Cairns ve Port Douglas'tan günübirlik tekneler kalkıyor; şnorkelle de dalışla da görülüyor. Kasımdan Mayısa denizanası mevsimi, o aylarda koruyucu tulum veriliyor.",
+          en: "Day boats leave from Cairns and Port Douglas, and the reef can be seen with a snorkel as well as with tanks. November to May is stinger season, and a protective suit is handed out in those months.",
+        },
+      },
+      {
+        name: { tr: "Uluru ve Kata Tjuta", en: "Uluru and Kata Tjuta" },
+        desc: {
+          tr: "Kayanın çevresini dolaşan on kilometrelik patika gün doğumunda yürünüyor. Anangu halkı için kutsal bir yer: tırmanmak 2019'dan beri kapalı ve bazı bölümlerin fotoğrafı çekilmiyor.",
+          en: "A ten-kilometre path runs around the base and is walked at sunrise. It is a sacred place for the Anangu: climbing has been closed since 2019 and certain sections are not to be photographed.",
+        },
+      },
+      {
+        name: { tr: "Great Ocean Road", en: "The Great Ocean Road" },
+        desc: {
+          tr: "Melbourne'den batıya uzanan kıyı yolu kireçtaşı kuleleri, yağmur ormanı ve sörf kasabalarından geçiyor. İki gün ayırmak gerekiyor; tek güne sıkıştırılınca yolun kendisi dışında bir şey kalmıyor.",
+          en: "The coast road west of Melbourne passes limestone stacks, rainforest and surf towns. Give it two days; squeezed into one, nothing is left of it but the driving.",
+        },
+      },
+      {
+        name: { tr: "Sydney'in kıyı yürüyüşleri", en: "Sydney's coastal walks" },
+        desc: {
+          tr: "Bondi'den Coogee'ye uzanan altı kilometrelik patika koyları ve deniz havuzlarını birbirine bağlıyor; iki saat sürüyor. Limanın iki yakası arasında feribot da toplu taşıma sayılıyor.",
+          en: "The six-kilometre path from Bondi to Coogee strings together coves and ocean pools and takes about two hours. The harbour ferries between the two shores count as public transport.",
+        },
+      },
+      {
+        name: { tr: "Tasmanya", en: "Tasmania" },
+        desc: {
+          tr: "Adanın beşte biri milli park; Cradle Mountain ve Freycinet en çok yürünenleri. Hava anakaradan çok daha serin ve bir günde dört mevsim değiştirebiliyor.",
+          en: "A fifth of the island is national park, with Cradle Mountain and Freycinet the most walked. The weather is far cooler than on the mainland and can run through four seasons in a day.",
+        },
+      },
+      {
+        name: { tr: "Daintree yağmur ormanı", en: "The Daintree rainforest" },
+        desc: {
+          tr: "Yüz sekiz milyon yıllık orman resife kadar iniyor; ikisinin yan yana durduğu tek yer burası. Nehirlerde timsah var, levhalar ciddiye alınmalı ve suya girilmiyor.",
+          en: "A forest a hundred and eighty million years old runs right down to the reef; this is the one place the two meet. There are crocodiles in the rivers, the signs are to be taken seriously and you do not go into the water.",
+        },
+      },
+      {
+        name: { tr: "Melbourne'ün ara sokakları", en: "Melbourne's laneways" },
+        desc: {
+          tr: "Şehir merkezinin içinde iki kişinin yan yana sığdığı bir ara sokak ağı var; kahve kültürü, küçük galeriler ve bağımsız dükkânlar buraya sığınmış. Tramvay şehir merkezinde ücretsiz.",
+          en: "Inside the city centre runs a network of lanes wide enough for two people abreast, where the coffee culture, small galleries and independent shops have taken shelter. The tram is free within the central zone.",
         },
       },
     ],
