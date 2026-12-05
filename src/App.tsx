@@ -32,6 +32,7 @@ const NotFound = lazy(() => import("@/pages/NotFound"));
 
 const DemoHomePage = lazy(() => import("@/pages/DemoHome"));
 const DemoTitlesPage = lazy(() => import("@/pages/DemoTitles"));
+const DemoTravelPage = lazy(() => import("@/pages/DemoTravel"));
 
 function Chrome() {
   const { pathname } = useLocation();
@@ -60,6 +61,8 @@ export default function App() {
               {/* Görsel yön denemesi — yalnızca bu dalda, /demo rotasında. */}
               <Route path="/demo" element={<DemoHomePage />} />
               <Route path="/demo-titles" element={<DemoTitlesPage />} />
+              <Route path="/demo-travel" element={<DemoTravelPage />} />
+              <Route path="/demo-travel/:slug" element={<DemoTravelPage />} />
               <Route path="/country/:slug" element={<CountryDetailPage />} />
               <Route
                 path="/country/:slug/travel"
