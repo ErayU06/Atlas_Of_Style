@@ -43,8 +43,10 @@ export default function ToolsPage() {
     {
       to: '/premium',
       icon: Crown,
-      title: t('premiumCard', lang),
-      desc: t('premiumCardDesc', lang),
+      // Kart eskiden "Şehir Rehberleri" diyordu, çünkü /premium bir rehber
+      // vitriniydi. Artık üyelik sayfası; kartın da onu söylemesi gerekiyor.
+      title: t('premiumHeroTitle', lang),
+      desc: t('premiumFeatureDesc', lang),
     },
     // Free, and the reason the app exists — so it sits with the rest.
     {

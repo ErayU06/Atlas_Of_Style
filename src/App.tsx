@@ -1,7 +1,8 @@
 import { Suspense, lazy } from "react";
-import { Routes, Route, Navigate, useLocation, useParams } from "react-router";
+import { Routes, Route, Navigate, useParams } from "react-router";
 import { AppProvider } from "@/context/AppContext";
 import BottomNav from "@/components/BottomNav";
+import NavHint from "@/components/NavHint";
 import PageTransition from "@/components/PageTransition";
 import PageLoader from "@/components/PageLoader";
 import UnlockToast from "@/components/UnlockToast";
@@ -29,19 +30,11 @@ const Login = lazy(() => import("@/pages/Login"));
 const PrivacyPolicyPage = lazy(() => import("@/pages/PrivacyPolicy"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
 
-const DemoHomePage = lazy(() => import("@/pages/DemoHome"));
-const DemoTitlesPage = lazy(() => import("@/pages/DemoTitles"));
 
 /** `/country/:slug/travel` → `/country/:slug?b=when` */
 function TravelRedirect() {
   const { slug } = useParams();
   return <Navigate to={`/country/${slug}?b=when`} replace />;
-}
-
-function Chrome() {
-  const { pathname } = useLocation();
-  // Demo sayfasının kendi koyu alt menüsü var; global olanı orada gizle.
-  return pathname.startsWith("/demo") ? null : <BottomNav />;
 }
 
 export default function App() {
@@ -62,9 +55,6 @@ export default function App() {
           <Suspense fallback={<PageLoader />}>
             <Routes>
               <Route path="/" element={<HomePage />} />
-              {/* Görsel yön denemesi — yalnızca bu dalda, /demo rotasında. */}
-              <Route path="/demo" element={<DemoHomePage />} />
-              <Route path="/demo-titles" element={<DemoTitlesPage />} />
               <Route path="/country/:slug" element={<CountryDetailPage />} />
               {/* Gezi rehberi artık ülke sayfasının bir bölümü. Eski adres
                   yayınlanmış sürümde ve arama sonuçlarında duruyor, o yüzden
@@ -92,7 +82,8 @@ export default function App() {
             </Routes>
           </Suspense>
         </PageTransition>
-        <Chrome />
+        <BottomNav />
+        <NavHint />
         <UnlockToast />
       </div>
     </AppProvider>
