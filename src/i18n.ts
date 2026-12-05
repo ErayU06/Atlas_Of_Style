@@ -11,12 +11,12 @@ export const ui = {
     ar: 'أزياء العالم دولة بدولة',
   },
   heroSubtitle: {
-    tr: 'Her ülkenin stil hikâyesini keşfet — iklimden kültüre, tarihten sokak trendlerine.',
-    en: 'Discover each country’s style story — from climate to culture, history to street trends.',
-    zh: '探索每个国家的风格故事——从气候到文化，从历史到街头潮流。',
-    hi: 'हर देश की स्टाइल कहानी खोजें — जलवायु से संस्कृति तक, इतिहास से स्ट्रीट ट्रेंड तक।',
-    es: 'Descubre la historia de estilo de cada país: del clima a la cultura, de la historia a las tendencias callejeras.',
-    ar: 'اكتشف قصة الأسلوب في كل دولة — من المناخ إلى الثقافة، ومن التاريخ إلى صيحات الشارع.',
+    tr: 'Yirmi beş ülkenin giyim dili, görgü kuralları ve ay ay iklimi. Bavulunu ona göre topla.',
+    en: 'The dress language, the etiquette and the month-by-month climate of twenty-five countries. Pack accordingly.',
+    zh: '二十五个国家的穿衣语言、礼节与逐月气候。照着收拾行李。',
+    hi: 'पच्चीस देशों की पहनावे की भाषा, शिष्टाचार और महीने-दर-महीने की जलवायु। बैग उसी हिसाब से भरिए।',
+    es: 'El lenguaje del vestir, la etiqueta y el clima mes a mes de veinticinco países. Haz la maleta en consecuencia.',
+    ar: 'لغة اللباس وآداب التعامل والمناخ شهرًا بشهر في خمس وعشرين دولة. واحزم حقيبتك على هذا الأساس.',
   },
   searchPlaceholder: { tr: 'Ülke, şehir, giysi, yemek…', en: 'Country, city, garment, dish…', zh: '国家、城市、服饰、菜肴…', hi: 'देश, शहर, पोशाक, व्यंजन…', es: 'País, ciudad, prenda, plato…', ar: 'دولة، مدينة، لباس، طبق…' },
   countriesCount: { tr: 'ülke', en: 'countries', zh: '个国家', hi: 'देश', es: 'países', ar: 'دولة' },
@@ -699,12 +699,26 @@ export const ui = {
 
   /* ---- Home sections --------------------------------------------------- */
   homeKicker: {
-    tr: 'Dijital moda müzesi',
-    en: 'A digital fashion museum',
-    zh: '数字时尚博物馆',
-    hi: 'डिजिटल फैशन म्यूज़ियम',
-    es: 'Un museo digital de la moda',
-    ar: 'متحف أزياء رقمي',
+    tr: 'Dünya stil atlası',
+    en: 'A world atlas of style',
+    zh: '世界风格图册',
+    hi: 'विश्व शैली एटलस',
+    es: 'Un atlas mundial del estilo',
+    ar: 'أطلس عالمي للأسلوب',
+  },
+
+  /**
+   * Ana sayfanın başlığı. `timeTravelTitle` ile karıştırılmamalı: o dönem
+   * sayfasının adı ve iki yerde daha kullanılıyor. Burası uygulamanın
+   * vaadi — müze değil, gideceğin yere göre giyinme rehberi.
+   */
+  heroPromise: {
+    tr: 'Nereye gidiyorsan oraya göre giyin',
+    en: 'Dress for where you are going',
+    zh: '去哪里，就按那里的样子穿',
+    hi: 'जहाँ जा रहे हैं, वहाँ के हिसाब से पहनिए',
+    es: 'Vístete para el lugar al que vas',
+    ar: 'البس على قدر المكان الذي تقصده',
   },
   todaysStory: { tr: 'Günün moda hikâyesi', en: 'Today’s Fashion Story', zh: '今日时尚故事', hi: 'आज की फैशन कहानी', es: 'La historia de moda de hoy', ar: 'حكاية الموضة اليوم' },
   featuredEra: { tr: 'Öne çıkan dönem', en: 'Featured Era', zh: '本期年代', hi: 'चुनिंदा युग', es: 'Época destacada', ar: 'عصر مختار' },

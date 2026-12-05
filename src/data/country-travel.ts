@@ -71,6 +71,20 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Tanımadığın biriyle el sıkışılır; tanıdıkla iki yanaktan öpüşülür, sağdan başlanır. Dükkâna girerken selam vermek bekleniyor, doğrudan soru sormak kaba duruyor.",
+          en: "A handshake with someone you do not know, two cheek kisses with someone you do, starting from the right. A greeting is expected on entering a shop; opening with a question instead reads as abrupt.",
+        },
+      },
+      {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Yemekler ortaya gelir ve hesap kişi başına bölünmez, toplam paylaşılır. Servis çoğu yerde dâhil; yüzde beş on ya da yuvarlama yeterli. Ekmek ve örtü için küçük bir kuver çıkabiliyor.",
+          en: "Dishes come to the middle and the bill is split as a whole rather than per person. Service is usually included, so five to ten per cent or rounding up is enough. A small cover charge for bread may appear.",
+        },
+      },
+      {
         name: { tr: "Avuç içi", en: "The open palm" },
         desc: {
           tr: "Beş parmağı açıp avucu birine doğru uzatmak hakaret sayılıyor. El sallarken avuç içini kendine çevirmek daha güvenli.",
@@ -78,17 +92,17 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Sofrada paylaşım", en: "Sharing at the table" },
-        desc: {
-          tr: "Yemekler ortaya gelir ve herkes aynı tabaklardan alır; kendi porsiyonunu sipariş etmek beklenmiyor. Hesap da çoğu zaman bölünmeden ödeniyor.",
-          en: "Dishes arrive in the middle and everyone eats from the same plates; ordering your own portion is not the expectation. The bill is often paid whole rather than split.",
-        },
-      },
-      {
         name: { tr: "Siesta saati", en: "The afternoon pause" },
         desc: {
           tr: "Öğleden sonra üç ile beş arası küçük dükkânlar kapalı olabiliyor ve bu saatte telefon açılmıyor. Programı buna göre kurmak gerekiyor.",
           en: "Between three and five in the afternoon small shops may be shut and calls are not made. It is worth planning around it.",
+        },
+      },
+      {
+        name: { tr: "Sofrada paylaşım", en: "Sharing at the table" },
+        desc: {
+          tr: "Yemekler ortaya gelir ve herkes aynı tabaklardan alır; kendi porsiyonunu sipariş etmek beklenmiyor. Hesap da çoğu zaman bölünmeden ödeniyor.",
+          en: "Dishes arrive in the middle and everyone eats from the same plates; ordering your own portion is not the expectation. The bill is often paid whole rather than split.",
         },
       },
     ],
@@ -197,17 +211,31 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Kiliseye omuz ve diz kapalı girilir. Plaj kıyafeti sahilde kalır, kasabada üstüne bir şey giyilir. Lizbon ve Porto'nun kaygan kaldırım taşları ince topuğu ve düz tabanı cezalandırıyor; tutuşlu ayakkabı şart.",
+          en: "Shoulders and knees are covered in a church. Beachwear stays on the beach; something goes over it in town. The polished cobbles of Lisbon and Porto punish a thin heel and a smooth sole, so shoes with grip matter.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Kadınlar arasında ve karışık selamlaşmada iki yanak öpücüğü, sağdan başlanarak; iki erkek arasında el sıkışma. Dükkâna, asansöre ve bekleme odasına girerken bom dia ya da boa tarde denir.",
+          en: "Two cheek kisses starting from the right between women and in mixed company, a handshake between two men. Bom dia or boa tarde is said on entering a shop, a lift or a waiting room.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Yüzde beş ile on arası ya da yuvarlama yeterli. Kahve ve pasta için bozukluk bırakılıyor.",
+          en: "Five to ten per cent, or simply rounding up, is enough. Small change is left for a coffee and a pastry.",
+        },
+      },
+      {
         name: { tr: "Masaya gelen tabaklar", en: "What arrives at the table" },
         desc: {
           tr: "Sipariş etmeden gelen ekmek, zeytin ve peynir ücretli; dokunmazsan hesaba yazılmıyor. İstemiyorsan geri göndermek normal.",
           en: "Bread, olives and cheese arrive unordered and are charged for; untouched, they come off the bill. Sending them back is perfectly normal.",
-        },
-      },
-      {
-        name: { tr: "İspanyolca", en: "Speaking Spanish" },
-        desc: {
-          tr: "Portekizce bilmiyorsan İngilizce denemek, İspanyolca konuşmaktan daha iyi karşılanıyor. İki dili karıştırmak hoş bir varsayım sayılmıyor.",
-          en: "If you have no Portuguese, trying English lands better than speaking Spanish. Treating the two as interchangeable is not a welcome assumption.",
         },
       },
       {
@@ -218,10 +246,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Bahşiş", en: "Tipping" },
+        name: { tr: "İspanyolca", en: "Speaking Spanish" },
         desc: {
-          tr: "Yüzde beş ile on arası ya da yuvarlama yeterli. Kahve ve pasta için bozukluk bırakılıyor.",
-          en: "Five to ten per cent, or simply rounding up, is enough. Small change is left for a coffee and a pastry.",
+          tr: "Portekizce bilmiyorsan İngilizce denemek, İspanyolca konuşmaktan daha iyi karşılanıyor. İki dili karıştırmak hoş bir varsayım sayılmıyor.",
+          en: "If you have no Portuguese, trying English lands better than speaking Spanish. Treating the two as interchangeable is not a welcome assumption.",
         },
       },
     ],
@@ -330,10 +358,24 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
-        name: { tr: "Tapınak ve ev", en: "Temple and home" },
+        name: { tr: "Tapınakta ve evde giyim", en: "Dress at a temple and in a home" },
         desc: {
           tr: "Tapınağa ve eve girerken ayakkabı çıkarılıyor, tapınakta omuz ve diz kapalı oluyor. Sunağa sırtını dönerek oturmaktan kaçınılıyor.",
           en: "Shoes come off at a temple and at a home, and shoulders and knees stay covered inside a temple. You avoid sitting with your back to the altar.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Hafif bir baş eğme ve gülümseme her yerde işe yarıyor; şehirde el sıkışma da yaygın, yaşça büyüğe iki elle. Hitapta ad yalnız kullanılmıyor, önüne yaşa göre bir akrabalık sözcüğü geliyor.",
+          en: "A slight bow of the head and a smile work everywhere; a handshake is common in the cities, given with two hands to someone older. A name is not used on its own: a kinship word that matches the person's age goes in front of it.",
+        },
+      },
+      {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Sokak tezgâhında ve küçük lokantada bahşiş âdetten değil, üstü yuvarlanır. Otel ve turistik restoranda hesaba yüzde beş on servis eklenebiliyor; eklenmişse ayrıca bırakmaya gerek yok.",
+          en: "At a street stall or a small eatery a tip is not the custom; the change is rounded. In hotels and tourist restaurants a service charge of five to ten per cent may be added, and when it is there is no need to leave more.",
         },
       },
       {
@@ -463,10 +505,10 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
-        name: { tr: "Mate kuralları", en: "The rules of mate" },
+        name: { tr: "Giyim", en: "What to wear" },
         desc: {
-          tr: "Pipet karıştırılmaz, kabak sırayla aynı yönde dolaşır. Uzatılınca teşekkür etmek sıradan çıktığın anlamına geliyor.",
-          en: "The straw is not stirred and the gourd goes round in order. Saying thank you when it reaches you means you are leaving the round.",
+          tr: "Şehirde şort yetişkinde seyrek; uzun pantolon ve sade bir üst her yere giriyor. Kiliseye omuz kapalı gidilir. Tango salonunda ayakkabı yanında taşınır ve içeride değiştirilir, sokakta giyilen tabanla pistte dans edilmiyor.",
+          en: "Shorts are rare on adults in the city; long trousers and a plain top go anywhere. Shoulders are covered in a church. At a tango hall shoes are carried in and changed there; a sole worn on the street is not danced on.",
         },
       },
       {
@@ -477,17 +519,24 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Akşam saati", en: "The hour of dinner" },
-        desc: {
-          tr: "Akşam yemeği dokuz buçuk ile on arasında başlıyor; sekizde lokanta çoğunlukla boş oluyor. Davete tam saatinde gitmek erken sayılıyor.",
-          en: "Dinner starts between half past nine and ten, and at eight a dining room is usually empty. Arriving at an invitation on the hour counts as early.",
-        },
-      },
-      {
         name: { tr: "Bahşiş", en: "Tipping" },
         desc: {
           tr: "Yüzde on nakit bırakılıyor; kartla eklenmesi çoğu yerde mümkün değil. Hesapta cubierto adında bir masa ücreti ayrıca çıkabiliyor.",
           en: "Ten per cent in cash, since adding it to the card is often not possible. The bill may also carry a cubierto, a separate cover charge.",
+        },
+      },
+      {
+        name: { tr: "Mate kuralları", en: "The rules of mate" },
+        desc: {
+          tr: "Pipet karıştırılmaz, kabak sırayla aynı yönde dolaşır. Uzatılınca teşekkür etmek sıradan çıktığın anlamına geliyor.",
+          en: "The straw is not stirred and the gourd goes round in order. Saying thank you when it reaches you means you are leaving the round.",
+        },
+      },
+      {
+        name: { tr: "Akşam saati", en: "The hour of dinner" },
+        desc: {
+          tr: "Akşam yemeği dokuz buçuk ile on arasında başlıyor; sekizde lokanta çoğunlukla boş oluyor. Davete tam saatinde gitmek erken sayılıyor.",
+          en: "Dinner starts between half past nine and ten, and at eight a dining room is usually empty. Arriving at an invitation on the hour counts as early.",
         },
       },
     ],
@@ -596,17 +645,17 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
-        name: { tr: "Kiliseye giriş", en: "Entering a church" },
+        name: { tr: "Kilisede kıyafet", en: "Dress in a church" },
         desc: {
           tr: "Omuz ve diz kapalı olmadan içeri alınmıyor; büyük kiliselerde kapıda uyarı levhası var. Atkı taşımak en pratik çözüm.",
           en: "You are not let in with shoulders or knees bare, and the larger churches post this at the door. Carrying a scarf is the practical answer.",
         },
       },
       {
-        name: { tr: "Kahve saati", en: "When coffee is drunk" },
+        name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
-          tr: "Sütlü kahve sabah içeceği sayılır; öğleden sonra espresso içilir. Ayakta barda içmek oturmaktan ucuz.",
-          en: "Milky coffee is a morning drink; after lunch it is espresso. Drinking standing at the bar costs less than sitting down.",
+          tr: "Dükkâna, asansöre ve lokantaya girerken buongiorno ya da buonasera denir. Tanımadığın biriyle el sıkışılır; ciao ve iki yanak öpücüğü yalnızca tanıdıkla kullanılıyor.",
+          en: "Buongiorno or buonasera is said on entering a shop, a lift or a restaurant. A handshake with someone you do not know; ciao and two cheek kisses are for people you already know.",
         },
       },
       {
@@ -614,6 +663,13 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Hesapta coperto diye bir masa ücreti çıkabiliyor; bahşiş değil, servis karşılığı. Üstüne ayrıca bırakmak gerekmiyor.",
           en: "The bill may carry a coperto, a cover charge rather than a tip. Nothing extra is needed on top of it.",
+        },
+      },
+      {
+        name: { tr: "Kahve saati", en: "When coffee is drunk" },
+        desc: {
+          tr: "Sütlü kahve sabah içeceği sayılır; öğleden sonra espresso içilir. Ayakta barda içmek oturmaktan ucuz.",
+          en: "Milky coffee is a morning drink; after lunch it is espresso. Drinking standing at the bar costs less than sitting down.",
         },
       },
       {
@@ -729,6 +785,27 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Gündelik giyim sade ve işlevsel; gösteriş dikkat çekiyor. Operaya ve tiyatroya giyinilerek gidilir. Kiliseye omuz kapalı girilir. Oktoberfest'te geleneksel kıyafet ciddiye alınıyor, kostüm kalitesinde olanı hoş karşılanmıyor.",
+          en: "Everyday dress is plain and functional; display draws attention. People dress up for the opera and the theatre. Shoulders are covered in a church. At Oktoberfest the traditional outfit is taken seriously and a costume-grade version is not welcome.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Sıkı bir el sıkışma ve göz teması bekleniyor; odaya girenle tek tek tokalaşılıyor. Hitap soyadla ve Herr ya da Frau ile başlıyor; adla ve senli benli konuşmaya karşı taraf geçmeden geçilmiyor.",
+          en: "A firm handshake with eye contact is expected, and the person entering a room shakes hands with everyone in turn. Address starts with the surname and Herr or Frau; first names and the informal you wait until the other person offers them.",
+        },
+      },
+      {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Ödeme masada yapılıyor ve bahşiş bırakılmıyor, ödenecek toplam söyleniyor: on sekiz euroluk hesapta yirmi denir. Yüzde beş on yeterli. Hesap kişi başına bölünebiliyor, istemek olağan. Küçük işletmelerin bir kısmı hâlâ yalnızca nakit alıyor.",
+          en: "You pay at the table and do not leave the tip behind: you say the total you want to pay, so eighteen euros becomes twenty. Five to ten per cent is enough. The bill can be split per person and asking for that is normal. Some small places still take cash only.",
+        },
+      },
+      {
         name: { tr: "Dakiklik", en: "Punctuality" },
         desc: {
           tr: "Randevuya ve davete söylenen saatte gidilir; on dakika gecikme açıklama gerektiriyor. Tren ve otobüs de aynı mantıkla çalışıyor.",
@@ -747,13 +824,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Yaya ışığı kırmızıyken, araç gelmiyor olsa bile karşıya geçilmiyor; özellikle çocuk varken uyarı alırsın. Bisiklet yoluna basmamak da aynı derecede önemli.",
           en: "You do not cross on a red pedestrian light even with no car in sight, and you will be told so if children are around. Keeping off the bike lane matters just as much.",
-        },
-      },
-      {
-        name: { tr: "Nakit", en: "Cash" },
-        desc: {
-          tr: "Küçük işletmelerin bir kısmı hâlâ yalnızca nakit alıyor. Yanında para bulundurmak, kartın çalışmadığı anı beklemekten kolay.",
-          en: "A fair number of small places still take cash only. Carrying some is easier than discovering the card is not accepted.",
         },
       },
     ],
@@ -862,13 +932,6 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
-        name: { tr: "Yemek saatleri", en: "Meal times" },
-        desc: {
-          tr: "Öğle yemeği ikide, akşam yemeği dokuz buçukta başlıyor. Sekizde açık lokanta aramak çoğu yerde sonuç vermiyor.",
-          en: "Lunch starts at two and dinner at half past nine. Looking for a kitchen open at eight rarely works outside the tourist streets.",
-        },
-      },
-      {
         name: { tr: "Katedral kıyafeti", en: "Dress in a cathedral" },
         desc: {
           tr: "Omuz ve diz kapalı olmadan girilmiyor; güneyde sıcakta bile bu kural uygulanıyor. İnce bir atkı yeterli.",
@@ -876,10 +939,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Gürültü", en: "Volume" },
+        name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
-          tr: "Barda ve sokakta konuşma sesi yüksektir, bu kabalık sayılmıyor. Buna karşılık gece geç saatte binaların avlusunda sessizlik bekleniyor.",
-          en: "Voices are loud in a bar and on the street, and that is not rudeness. In the courtyard of a building late at night, though, quiet is expected.",
+          tr: "Tanıştırılırken kadınlar arasında ve karışık selamlaşmada iki yanak öpücüğü, soldan başlanarak; iki erkek arasında el sıkışma. Dükkâna ve asansöre girerken hola ya da buenos días deniyor.",
+          en: "On being introduced, two cheek kisses starting from the left between women and in mixed company, a handshake between two men. Hola or buenos días is said on entering a shop or a lift.",
         },
       },
       {
@@ -887,6 +950,20 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Zorunlu değil; hesabı yuvarlamak ya da birkaç euro bırakmak yeterli. Kahve ve tapas için bozukluk âdet.",
           en: "Not obligatory: rounding the bill or leaving a couple of euros covers it. Small change is the habit for a coffee or tapas.",
+        },
+      },
+      {
+        name: { tr: "Yemek saatleri", en: "Meal times" },
+        desc: {
+          tr: "Öğle yemeği ikide, akşam yemeği dokuz buçukta başlıyor. Sekizde açık lokanta aramak çoğu yerde sonuç vermiyor.",
+          en: "Lunch starts at two and dinner at half past nine. Looking for a kitchen open at eight rarely works outside the tourist streets.",
+        },
+      },
+      {
+        name: { tr: "Gürültü", en: "Volume" },
+        desc: {
+          tr: "Barda ve sokakta konuşma sesi yüksektir, bu kabalık sayılmıyor. Buna karşılık gece geç saatte binaların avlusunda sessizlik bekleniyor.",
+          en: "Voices are loud in a bar and on the street, and that is not rudeness. In the courtyard of a building late at night, though, quiet is expected.",
         },
       },
     ],
@@ -995,6 +1072,27 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
+        name: { tr: "Kıyafet kodu", en: "Dress codes" },
+        desc: {
+          tr: "Bazı kulüp, tiyatro ve lokantalarda yazılı kıyafet kuralı var; spor ayakkabı ve şort kapıda geri çevrilebiliyor. Gideceğin yere önceden bakmak gerekiyor.",
+          en: "Some clubs, theatres and dining rooms keep a written dress code, and trainers or shorts can be turned away at the door. It is worth checking before you go.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "El sıkışma kısa; öpüşme ve sarılma yakın arkadaşa ayrılmış, tanışmada beklenmiyor. Hava durumu bir konu değil, selamın devamı. Teşekkür çok sık söyleniyor ve söylenmemesi fark ediliyor.",
+          en: "The handshake is brief; kissing and hugging are kept for close friends and are not expected on first meeting. The weather is not a topic but a continuation of the greeting. Thanks are said very often, and not saying them is noticed.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Oturarak yenen restoranda yüzde on iki buçuk; pub'da içki için bahşiş verilmez. Hesapta service charge varsa üstüne eklenmiyor.",
+          en: "Around twelve and a half per cent where you sit down to eat; no tip for a drink at the bar. If a service charge is on the bill, nothing is added.",
+        },
+      },
+      {
         name: { tr: "Sıra", en: "The queue" },
         desc: {
           tr: "Durakta, barda, kasada sıra kutsal sayılır ve sessizce oluşur. Önden geçmek en hızlı gerilim yaratma yolu.",
@@ -1006,20 +1104,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Masaya servis gelmez; bara gidip sipariş verilir ve orada ödenir. Grupta sırayla ısmarlamak âdet.",
           en: "No one comes to the table; you order and pay at the bar. In a group, people buy rounds in turn.",
-        },
-      },
-      {
-        name: { tr: "Bahşiş", en: "Tipping" },
-        desc: {
-          tr: "Oturarak yenen restoranda yüzde on iki buçuk; pub'da içki için bahşiş verilmez. Hesapta service charge varsa üstüne eklenmiyor.",
-          en: "Around twelve and a half per cent where you sit down to eat; no tip for a drink at the bar. If a service charge is on the bill, nothing is added.",
-        },
-      },
-      {
-        name: { tr: "Kıyafet kodu", en: "Dress codes" },
-        desc: {
-          tr: "Bazı kulüp, tiyatro ve lokantalarda yazılı kıyafet kuralı var; spor ayakkabı ve şort kapıda geri çevrilebiliyor. Gideceğin yere önceden bakmak gerekiyor.",
-          en: "Some clubs, theatres and dining rooms keep a written dress code, and trainers or shorts can be turned away at the door. It is worth checking before you go.",
         },
       },
     ],
@@ -1132,6 +1216,20 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Kilt bir kostüm değil, düğün ve tören kıyafeti. Giymek isteyen kiralayabiliyor ama şakaya çevirmek hoş karşılanmıyor.",
           en: "A kilt is formal dress for weddings and ceremonies, not a costume. It can be hired, but treating it as a joke does not go down well.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "El sıkışma kısa ve mesafe korunuyor; öpüşme beklenmiyor. Küçük kasabada ve patikada karşılaşınca selam vermek âdetten, göz kaçırmak soğuk duruyor. Şaka ve iğneleme sohbetin sıradan parçası, alınganlık beklenmiyor.",
+          en: "The handshake is brief and the distance stays; kissing is not expected. In a small town or on a path a greeting in passing is the custom, and looking away reads as cold. Teasing is an ordinary part of conversation and taking offence at it is not expected.",
+        },
+      },
+      {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Oturarak yenen restoranda yüzde on; hesapta servis yazıyorsa ayrıca bırakılmıyor. Pub'da bara gidilip orada ödeniyor ve içki için bahşiş verilmiyor. Taksi ve kuaförde yuvarlama yeterli.",
+          en: "Ten per cent in a restaurant where you sit down, and nothing extra if service is already on the bill. In a pub you order and pay at the bar, and drinks are not tipped. Rounding up is enough in a taxi or at a hairdresser.",
         },
       },
       {
@@ -1261,6 +1359,27 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Hava bir günde dört kez değişiyor; su geçirmez bir dış katman şemsiyeden işe yarıyor, çünkü rüzgâr şemsiyeyi ters çeviriyor. Kiliseye omuz kapalı girilir. Pub'a gidilirken özel bir kıyafet gerekmiyor, çoğu yerde kapı kuralı yok.",
+          en: "The weather turns four times in a day; a waterproof outer layer beats an umbrella, because the wind inverts umbrellas. Shoulders are covered in a church. Nothing special is needed for a pub, and most have no door policy.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "El sıkışma kısa; öpüşme yakın arkadaşa ayrılmış. \"How are you\" bir soru değil selam, uzun cevap beklenmiyor. Yabancıyla sohbet açmak olağan; kuyrukta ya da otobüste konuşulması rahatsızlık sayılmıyor.",
+          en: "The handshake is brief and kissing is for close friends. \"How are you\" is a greeting rather than a question and no long answer is expected. Striking up a conversation with a stranger is ordinary, and being spoken to in a queue or on a bus is not an intrusion.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on; barda içki için verilmiyor. Hesapta servis yazıyorsa üstüne eklenmiyor.",
+          en: "Ten per cent in a restaurant; nothing for a drink at the bar. If service is on the bill, nothing is added.",
+        },
+      },
+      {
         name: { tr: "Sırayla ısmarlama", en: "Buying rounds" },
         desc: {
           tr: "Grupta sırayla bütün masaya içki ısmarlanıyor; kendine almak ve oturmak tuhaf karşılanıyor. İçmesen de sıranı almak kabul görür.",
@@ -1272,20 +1391,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Cumhuriyet ile Kuzey İrlanda ayrı; ikisini birbirinin yerine kullanmak dikkatli yaklaşılan bir konu. Emin değilsen ada demek güvenli.",
           en: "The Republic and Northern Ireland are separate, and using one for the other touches a careful subject. Saying the island is the safe option.",
-        },
-      },
-      {
-        name: { tr: "Sohbet", en: "Conversation" },
-        desc: {
-          tr: "Yabancıyla sohbet açmak olağan; kuyrukta ya da otobüste konuşulması rahatsızlık sayılmıyor. Kısa ve şakalı olması bekleniyor.",
-          en: "Striking up a conversation with a stranger is ordinary; being spoken to in a queue or on a bus is not an intrusion. It is expected to be brief and light.",
-        },
-      },
-      {
-        name: { tr: "Bahşiş", en: "Tipping" },
-        desc: {
-          tr: "Restoranda yüzde on; barda içki için verilmiyor. Hesapta servis yazıyorsa üstüne eklenmiyor.",
-          en: "Ten per cent in a restaurant; nothing for a drink at the bar. If service is on the bill, nothing is added.",
         },
       },
     ],
@@ -1394,17 +1499,24 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
-        name: { tr: "Mesafe", en: "Distance" },
+        name: { tr: "Giyim", en: "What to wear" },
         desc: {
-          tr: "Toplu taşımada boş koltuk varken yanına oturulmaz ve göz teması kısa tutulur. Bu soğukluk değil, alan tanıma biçimi.",
-          en: "On public transport nobody sits beside you while a seat is free, and eye contact stays brief. This is not coldness but a way of giving space.",
+          tr: "Kötü hava diye bir şey yok, yanlış kıyafet var: yün iç katman, yalıtım ve su geçirmez dış kabuk. Pamuk ıslanınca soğutuyor. Giyim sade; gösterişli olan dikkat çekiyor. Eve girerken ayakkabı kapıda çıkarılıyor.",
+          en: "There is no bad weather, only the wrong clothes: a wool base, an insulating middle and a waterproof shell. Cotton chills you once it is wet. Dress is understated and anything showy draws attention. Shoes come off at the door of a house.",
         },
       },
       {
-        name: { tr: "Doğada yürüme hakkı", en: "The right to roam" },
+        name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
-          tr: "Yasa açık araziye girmeye ve kamp kurmaya izin veriyor; karşılığında eve ne götürdüysen geri taşıyorsun. Çöp bırakmak en ağır ihlal.",
-          en: "The law allows walking and camping on open land; in return you carry out whatever you carried in. Leaving rubbish is the worst breach of it.",
+          tr: "El sıkışma ve bir baş selamı yeterli; sarılma ve öpüşme yakın çevreye ait. Toplu taşımada boş koltuk varken yanına oturulmaz ve sohbet açılmaz, bu kabalık değil mesafe. Patikada karşılaşınca selam verilir, orada kural tersine dönüyor.",
+          en: "A handshake and a nod are enough; hugging and kissing belong to the close circle. On public transport nobody sits beside you while seats are free and nobody starts a conversation, which is distance rather than rudeness. On a hiking path you greet whoever you pass; there the rule reverses.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Beklenmiyor, çünkü ücretler buna göre ayarlanmış. Memnunsan hesabı yuvarlamak yeterli.",
+          en: "Not expected, because wages are set accordingly. Rounding the bill is enough if you were pleased.",
         },
       },
       {
@@ -1415,10 +1527,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Bahşiş", en: "Tipping" },
+        name: { tr: "Doğada yürüme hakkı", en: "The right to roam" },
         desc: {
-          tr: "Beklenmiyor, çünkü ücretler buna göre ayarlanmış. Memnunsan hesabı yuvarlamak yeterli.",
-          en: "Not expected, because wages are set accordingly. Rounding the bill is enough if you were pleased.",
+          tr: "Yasa açık araziye girmeye ve kamp kurmaya izin veriyor; karşılığında eve ne götürdüysen geri taşıyorsun. Çöp bırakmak en ağır ihlal.",
+          en: "The law allows walking and camping on open land; in return you carry out whatever you carried in. Leaving rubbish is the worst breach of it.",
         },
       },
     ],
@@ -1527,17 +1639,31 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
-        name: { tr: "Camiye giriş", en: "Entering a mosque" },
-        desc: {
-          tr: "Çalışan camilere gayrimüslimler genelde alınmıyor; Kazablanka'daki büyük cami belirgin bir istisna. Medresesi ve avlusu gezilebilen yapılar ayrı.",
-          en: "Working mosques are generally not open to non-Muslims, with the great mosque in Casablanca a clear exception. Buildings whose courtyard or school can be visited are a separate matter.",
-        },
-      },
-      {
         name: { tr: "Giyim", en: "What to wear" },
         desc: {
           tr: "Omuz ve diz kapalı giyinmek her yerde daha rahat ettiriyor, özellikle küçük şehirlerde. Kıyı tatil yerlerinde kural daha gevşek.",
           en: "Covered shoulders and knees make everywhere easier, small towns especially. On the coastal resorts the expectation is looser.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Selam sağ elle ve yumuşak bir tutuşla veriliyor; ardından eli kalbe götürmek yaygın. Karşı cinsten biriyle tokalaşmak her yerde âdet değil: el uzatılmasını beklemek en güvenlisi. Hâl hatır sorulmadan konuya girilmiyor.",
+          en: "A greeting is given with the right hand and a soft grip, often followed by bringing the hand to the heart. Shaking hands across genders is not the custom everywhere: waiting for the hand to be offered is safest. Nobody comes to the point before asking how you are.",
+        },
+      },
+      {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Lokantada yüzde on, kahvede bozukluk yuvarlanıyor. Çarşıda pazarlık sürecin parçası ve ilk fiyat son fiyat değil; almayacaksan uzun pazarlığa girmemek daha nazik. Rehberlik ya da yol gösterme teklifi çoğu zaman ücretli, baştan sormak gerekiyor.",
+          en: "Ten per cent in a restaurant and rounded coins in a café. In the souk haggling is part of the process and the first price is not the last; it is more courteous not to bargain long for something you will not buy. An offer to guide you or show the way is usually paid, so ask at the start.",
+        },
+      },
+      {
+        name: { tr: "Camiye giriş", en: "Entering a mosque" },
+        desc: {
+          tr: "Çalışan camilere gayrimüslimler genelde alınmıyor; Kazablanka'daki büyük cami belirgin bir istisna. Medresesi ve avlusu gezilebilen yapılar ayrı.",
+          en: "Working mosques are generally not open to non-Muslims, with the great mosque in Casablanca a clear exception. Buildings whose courtyard or school can be visited are a separate matter.",
         },
       },
       {
@@ -1660,6 +1786,13 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
+        name: { tr: "Tören kıyafeti", en: "Dressing for an occasion" },
+        desc: {
+          tr: "Düğün ve kutlamada gösterişli giyinmek bekleniyor; sade kalmak ev sahibine saygısızlık gibi okunabiliyor. Davet edilen aynı kumaştan dikilmiş kıyafet de isteyebiliyor.",
+          en: "At a wedding or a celebration, dressing up is expected and dressing down can read as a slight to the host. Guests are sometimes asked to have an outfit made from the same cloth.",
+        },
+      },
+      {
         name: { tr: "Selamlaşmaya ayrılan zaman", en: "The time a greeting takes" },
         desc: {
           tr: "Konuya girmeden önce hâl hatır soruluyor; bunu atlayıp doğrudan isteğe geçmek kaba bulunuyor. Yaşça büyükle selamlaşma daha uzun sürüyor.",
@@ -1667,17 +1800,17 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Otel ve büyük lokantada hesaba servis ve vergi eklenebiliyor, fişe bakmak gerekiyor. Eklenmemişse yüzde beş on. Pazarda pazarlık olağan. Kart her yerde geçmiyor, yanında nakit bulundurmak işi kolaylaştırıyor.",
+          en: "Hotels and larger restaurants may add service and tax to the bill, so the receipt is worth reading. Where it is not added, five to ten per cent. Haggling is normal in a market. Cards are not taken everywhere and carrying cash makes things easier.",
+        },
+      },
+      {
         name: { tr: "Yaşa saygı", en: "Deference to age" },
         desc: {
           tr: "Büyüklere adla değil, aunty ya da uncle gibi hitapla sesleniliyor. Yoruba geleneğinde selamlaşırken hafifçe eğilmek ya da diz kırmak yaygın.",
           en: "Older people are addressed as aunty or uncle rather than by name. In Yoruba custom a slight bow or bend of the knee goes with the greeting.",
-        },
-      },
-      {
-        name: { tr: "Tören kıyafeti", en: "Dressing for an occasion" },
-        desc: {
-          tr: "Düğün ve kutlamada gösterişli giyinmek bekleniyor; sade kalmak ev sahibine saygısızlık gibi okunabiliyor. Davet edilen aynı kumaştan dikilmiş kıyafet de isteyebiliyor.",
-          en: "At a wedding or a celebration, dressing up is expected and dressing down can read as a slight to the host. Guests are sometimes asked to have an outfit made from the same cloth.",
         },
       },
       {
@@ -1793,6 +1926,13 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Gündüz rahat, akşam serin: Cape Town'da yazın bile bir katman gerekiyor ve rüzgâr sert esiyor. Güneş yakıcı, şapka ve kol kapatan bir şey işe yarıyor. Şehirde gösterişli takı ve telefonun görünür taşınmaması tavsiye ediliyor.",
+          en: "Warm by day and cool by evening: even in summer Cape Town asks for a layer, and the wind is strong. The sun burns, so a hat and covered arms help. In the city it is advised not to carry showy jewellery or a phone in plain sight.",
+        },
+      },
+      {
         name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
           tr: "Bir şey sormadan önce günaydın ya da merhaba deniyor; doğrudan soruya geçmek sert karşılanıyor. On bir resmî dil var, İngilizce her yerde iş görüyor.",
@@ -1800,17 +1940,17 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Braai daveti", en: "A braai invitation" },
-        desc: {
-          tr: "Braai'ye çağrılmak ciddi bir davet; içecek ya da et getirmek âdet. Saat esnek ama gelmemek öyle değil.",
-          en: "Being asked to a braai is a real invitation, and bringing drink or meat is the custom. The hour is flexible; not turning up is not.",
-        },
-      },
-      {
         name: { tr: "Bahşiş", en: "Tipping" },
         desc: {
           tr: "Restoranda yüzde on ile on beş arası; benzincide ve park yerinde yardım edene bozukluk veriliyor. Bu işler çoğu yerde bahşişle dönüyor.",
           en: "Ten to fifteen per cent in a restaurant, and small change for whoever helps at a petrol station or a car park. In many places that work runs on tips.",
+        },
+      },
+      {
+        name: { tr: "Braai daveti", en: "A braai invitation" },
+        desc: {
+          tr: "Braai'ye çağrılmak ciddi bir davet; içecek ya da et getirmek âdet. Saat esnek ama gelmemek öyle değil.",
+          en: "Being asked to a braai is a real invitation, and bringing drink or meat is the custom. The hour is flexible; not turning up is not.",
         },
       },
       {
@@ -1926,10 +2066,24 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Kiliseye omuz ve diz kapalı girilir; Guadalupe gibi hac yerlerinde bu daha sıkı. Plaj kıyafeti sahilde kalıyor. Yayla şehirlerinde gündüz sıcak, güneş battıktan sonra hızla soğuyor; ince bir katman gerekiyor.",
+          en: "Shoulders and knees are covered in a church, and more strictly at a pilgrimage site such as Guadalupe. Beachwear stays at the beach. In the highland cities the day is warm and the temperature drops fast after sunset, so a light layer is needed.",
+        },
+      },
+      {
         name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
           tr: "Tanışırken ve ayrılırken herkesle tek tek selamlaşılıyor; gruba toptan el sallamak eksik kalıyor. Kadınlarla ve tanıdıklar arasında yanaktan tek öpücük olağan.",
           en: "You greet and take leave of each person individually; one wave at the group falls short. A single kiss on the cheek is ordinary with women and between people who know each other.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on ile on beş arası; market poşetini taşıyana ve park görevlisine bozukluk veriliyor. Nakit bulundurmak gerekiyor.",
+          en: "Ten to fifteen per cent in a restaurant, and small change for whoever bags your shopping or watches the car. You need to carry cash.",
         },
       },
       {
@@ -1944,13 +2098,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Sosyal davette söylenen saat yaklaşık; yarım saat sonra gelmek normal. İş randevusunda aynı esneklik geçerli değil.",
           en: "For a social invitation the hour given is approximate, and arriving half an hour later is normal. The same flexibility does not apply to a business appointment.",
-        },
-      },
-      {
-        name: { tr: "Bahşiş", en: "Tipping" },
-        desc: {
-          tr: "Restoranda yüzde on ile on beş arası; market poşetini taşıyana ve park görevlisine bozukluk veriliyor. Nakit bulundurmak gerekiyor.",
-          en: "Ten to fifteen per cent in a restaurant, and small change for whoever bags your shopping or watches the car. You need to carry cash.",
         },
       },
     ],
@@ -2059,17 +2206,24 @@ export const countryTravel: Record<string, CountryTravel> = {
     },
     etiquette: [
       {
-        name: { tr: "İki elle", en: "With both hands" },
+        name: { tr: "Giyim", en: "What to wear" },
         desc: {
-          tr: "Para, kart, hediye ve içecek iki elle veriliyor ve alınıyor; tek elle uzatmak özensiz sayılıyor. Yaşça büyükle bu daha belirgin.",
-          en: "Money, cards, gifts and drinks are given and received with both hands; one hand reads as careless. With an older person it matters more.",
+          tr: "Giyim derli toplu; üstte kapalı kalmak, altta kısa olmak sorun değil, tersi dikkat çekiyor: derin dekolte ve açık omuz seyrek. Tapınakta omuz ve diz kapanıyor. Eve, hanok konağa ve yer sofralı lokantaya ayakkabıyla girilmediği için çıkarması kolay ayakkabı ve delik olmayan çorap işi kolaylaştırıyor.",
+          en: "Dress is neat; covered on top and short below is unremarkable, the reverse less so: a deep neckline or a bare shoulder is rare. Shoulders and knees are covered at a temple. Shoes come off at homes, hanok houses and floor-seated restaurants, so shoes that slip off and socks without holes make life easier.",
         },
       },
       {
-        name: { tr: "İçki âdeti", en: "Pouring and drinking" },
+        name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
-          tr: "Kendi bardağını kendin doldurmazsın, karşındakininkini doldurursun. Büyüğünün yanında içerken baş hafifçe yana çevriliyor.",
-          en: "You do not fill your own glass but the other person's. Drinking beside someone older, you turn your head slightly away.",
+          tr: "Hafif bir eğilme temel selam; el sıkışılacaksa sol el sağ bileği ya da dirseği destekliyor. Para, kart, hediye ve içecek iki elle veriliyor ve alınıyor. Yaş hitabı belirlediği için tanışmada yaşın sorulması merak değil, nasıl konuşulacağını bulma yolu.",
+          en: "A slight bow is the basic greeting, and if hands are shaken the left hand supports the right wrist or elbow. Money, cards, gifts and drinks are given and taken with two hands. Age decides how people address one another, so being asked your age on meeting is not nosiness but a way of working out how to speak to you.",
+        },
+      },
+      {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Bahşiş âdetten değil ve bırakılan para peşinden getirilebiliyor. Hesap masada değil çıkışta kasada ödeniyor. Grupta hesap bölünmek yerine genelde bir kişi tarafından ödeniyor, sıradaki buluşmada başkası ödüyor.",
+          en: "Tipping is not the custom and money left behind may be brought after you. The bill is paid at the counter on the way out, not at the table. In a group one person usually pays the whole bill rather than splitting it, and someone else pays next time.",
         },
       },
       {
@@ -2080,10 +2234,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Yaş ve hitap", en: "Age and address" },
+        name: { tr: "İçki âdeti", en: "Pouring and drinking" },
         desc: {
-          tr: "Yaş hitabı belirliyor; bu yüzden tanışmada yaş sorulması meraktan değil. İsimle değil unvanla seslenmek yaygın.",
-          en: "Age sets the form of address, which is why it is asked on meeting and is not idle curiosity. People are called by title rather than by name.",
+          tr: "Kendi bardağını kendin doldurmazsın, karşındakininkini doldurursun. Büyüğünün yanında içerken baş hafifçe yana çevriliyor.",
+          en: "You do not fill your own glass but the other person's. Drinking beside someone older, you turn your head slightly away.",
         },
       },
     ],
@@ -2296,6 +2450,20 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Tanışırken el sıkışılır; tanıdıkla iki yanaktan öpüşülür. Yaşça büyüğün eli öpülüp alna götürülüyor, özellikle bayramda. Karşı cinsten biriyle tokalaşmak her çevrede âdet değil, el uzatılmasını beklemek güvenli.",
+          en: "A handshake on being introduced, two cheek kisses with someone you know. An elder's hand is kissed and touched to the forehead, especially at a religious holiday. Shaking hands across genders is not the custom in every circle, so waiting for the hand to be offered is safe.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Lokantada hesabın yüzde onu nakit bırakılır, kartla eklenmez. Taksi ve kahvede yuvarlamak yeter.",
+          en: "In a restaurant, ten per cent in cash, left on the table rather than added to the card. Rounding up is enough for a taxi or a coffee.",
+        },
+      },
+      {
         name: { tr: "Çay ikramı", en: "The offer of tea" },
         desc: {
           tr: "Dükkânda ya da evde gelen çay satış değil ağırlamadır. Kabul etmek nazik sayılır; içmek istemiyorsan teşekkür edip bırakmak da sorun değil.",
@@ -2307,13 +2475,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Eve ayakkabıyla girilmez; kapıda terlik hazır bekler. Bu kural ev sahibinin söylemesini beklemeden uygulanır.",
           en: "Shoes are not worn inside a home; slippers wait at the door. You do this without being asked.",
-        },
-      },
-      {
-        name: { tr: "Bahşiş", en: "Tipping" },
-        desc: {
-          tr: "Lokantada hesabın yüzde onu nakit bırakılır, kartla eklenmez. Taksi ve kahvede yuvarlamak yeter.",
-          en: "In a restaurant, ten per cent in cash, left on the table rather than added to the card. Rounding up is enough for a taxi or a coffee.",
         },
       },
     ],
@@ -2422,6 +2583,13 @@ export const countryTravel: Record<string, CountryTravel> = {
     ],
     etiquette: [
       {
+        name: { tr: "Kilisede kıyafet", en: "Dress in a church" },
+        desc: {
+          tr: "İbadete açık kiliselerde omuz ve diz kapalı olur, şapka çıkarılır. Turistik olanlarda da ayin saatinde sessizlik bekleniyor.",
+          en: "In churches still used for worship, shoulders and knees stay covered and hats come off. Even in the touristed ones, silence is expected during a service.",
+        },
+      },
+      {
         name: { tr: "Önce selam", en: "Greet before you speak" },
         desc: {
           tr: "Dükkâna, fırına ya da asansöre girince önce bonjour denir, sonra konuşulur. Bunu atlamak sorunun kendisinden daha kaba bulunuyor.",
@@ -2429,10 +2597,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Kilisede kıyafet", en: "Dress in a church" },
+        name: { tr: "Bahşiş", en: "Tipping" },
         desc: {
-          tr: "İbadete açık kiliselerde omuz ve diz kapalı olur, şapka çıkarılır. Turistik olanlarda da ayin saatinde sessizlik bekleniyor.",
-          en: "In churches still used for worship, shoulders and knees stay covered and hats come off. Even in the touristed ones, silence is expected during a service.",
+          tr: "Servis yasa gereği hesaba dahil; ayrıca bırakmak zorunlu değil. Memnun kaldıysan birkaç euro yuvarlanıyor.",
+          en: "Service is included by law, so nothing extra is required. If you were pleased, a couple of euros is the usual gesture.",
         },
       },
       {
@@ -2443,10 +2611,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Bahşiş", en: "Tipping" },
+        name: { tr: "Dükkânın düzeni", en: "How a shop works" },
         desc: {
-          tr: "Servis yasa gereği hesaba dahil; ayrıca bırakmak zorunlu değil. Memnun kaldıysan birkaç euro yuvarlanıyor.",
-          en: "Service is included by law, so nothing extra is required. If you were pleased, a couple of euros is the usual gesture.",
+          tr: "Pazarda ve manavda ürüne elle dokunulmuyor, satıcıdan isteniyor. Küçük dükkânda vitrindeki her şeyin bir sırası var ve sıra atlanmıyor. Çıkarken au revoir demek girerken bonjour demek kadar bekleniyor.",
+          en: "At a market or a greengrocer you do not handle the produce yourself; you ask for it. In a small shop everything in the window has its turn and the queue is not jumped. Saying au revoir on the way out is expected as much as bonjour on the way in.",
         },
       },
     ],
@@ -2555,10 +2723,17 @@ export const countryTravel: Record<string, CountryTravel> = {
     ],
     etiquette: [
       {
-        name: { tr: "Ayakkabı", en: "Shoes" },
+        name: { tr: "Giyim", en: "What to wear" },
         desc: {
-          tr: "Eve, geleneksel konağa, tapınağın tahta zeminine ve bazı lokantalara ayakkabıyla girilmiyor. Delik olmayan çorapla gezmek işi kolaylaştırıyor.",
-          en: "Shoes come off at a home, a traditional inn, a temple's wooden floor and some restaurants. Socks without holes make the day easier.",
+          tr: "Giyim sade ve derli toplu; gösterişli olan dikkat çekiyor. Eve, geleneksel konağa, tapınağın tahta zeminine ve bazı lokantalara ayakkabıyla girilmiyor — çıkarması kolay ayakkabı ve delik olmayan çorap günü kurtarıyor. Tapınakta omuz kapalı tutuluyor.",
+          en: "Dress is plain and tidy; anything showy draws attention. Shoes do not go into a house, a traditional inn, the wooden floor of a temple or some restaurants, so shoes that slip off and socks without holes save the day. Shoulders are kept covered at a temple.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Eğilme selamı: ne kadar eğildiğin karşındakine göre değişiyor, ziyaretçiden hafif bir baş eğme bekleniyor ve fazlası aranmıyor. El sıkışma yaygın değil, karşı taraf uzatırsa yapılıyor. Kartvizit iki elle veriliyor, alınınca okunuyor ve hemen cebe konmuyor.",
+          en: "The bow is the greeting: how far you bend depends on who is in front of you, and a slight nod of the head is all that is asked of a visitor. Handshakes are uncommon and happen only if the other person offers. A business card is given with two hands, read when received, and not put straight into a pocket.",
         },
       },
       {
@@ -2566,6 +2741,13 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Bahşiş verilmiyor ve bırakılan para çoğu zaman peşinden getiriliyor. İyi hizmetin karşılığı ücretin içinde sayılıyor.",
           en: "Tips are not given, and money left behind is usually brought after you. Good service is considered part of the price.",
+        },
+      },
+      {
+        name: { tr: "Ayakkabı", en: "Shoes" },
+        desc: {
+          tr: "Eve, geleneksel konağa, tapınağın tahta zeminine ve bazı lokantalara ayakkabıyla girilmiyor. Delik olmayan çorapla gezmek işi kolaylaştırıyor.",
+          en: "Shoes come off at a home, a traditional inn, a temple's wooden floor and some restaurants. Socks without holes make the day easier.",
         },
       },
       {
@@ -2688,6 +2870,27 @@ export const countryTravel: Record<string, CountryTravel> = {
     ],
     etiquette: [
       {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Şehirde giyim serbest ve çeşitli; tapınak ve manastırda omuz ve diz kapanıyor, bazı yerlerde şapka çıkarılıyor. Kuzeyde kış sert, içerisi ise ısıtmalı: dışarıda kalın, içeride ince katman işe yarıyor. Güneşten korunmak için şemsiye yaygın ve tuhaf karşılanmıyor.",
+          en: "Dress in the cities is free and varied; shoulders and knees are covered at a temple or monastery and hats come off in some. Winter in the north is hard while interiors are heated, so a thick layer outside over a thin one inside works. Using an umbrella against the sun is common and nobody finds it odd.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Hafif bir baş selamı ya da kısa bir el sıkışma yeterli; sarılma ve öpüşme beklenmiyor. Grupta en yaşlı ya da en kıdemli kişiyle önce selamlaşılıyor. Hitapta soyadı önce geliyor, yani Wang Wei'ye Bay Wang denir.",
+          en: "A slight nod or a short handshake is enough; hugging and kissing are not expected. In a group the oldest or most senior person is greeted first. The family name comes first, so Wang Wei is addressed as Mr Wang.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Genel olarak beklenmiyor ve bazı yerlerde geri veriliyor. Turist otelleri ve rehberler bunun dışında kalıyor.",
+          en: "Generally not expected, and in some places handed back. Tourist hotels and guides are the exception.",
+        },
+      },
+      {
         name: { tr: "Ödeme", en: "Paying" },
         desc: {
           tr: "Günlük ödemelerin neredeyse tamamı telefon uygulamasıyla; nakit kabul ediliyor ama para üstü sorun olabiliyor. Gitmeden ödeme yöntemini çözmek gerekiyor.",
@@ -2706,13 +2909,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Kartvizit ve belge iki elle veriliyor, alınınca hemen cebe konmayıp okunuyor. Bu iş hayatında belirgin bir incelik.",
           en: "A business card or document is handed over with both hands, and is read rather than pocketed at once. In working life this is a noticed courtesy.",
-        },
-      },
-      {
-        name: { tr: "Bahşiş", en: "Tipping" },
-        desc: {
-          tr: "Genel olarak beklenmiyor ve bazı yerlerde geri veriliyor. Turist otelleri ve rehberler bunun dışında kalıyor.",
-          en: "Generally not expected, and in some places handed back. Tourist hotels and guides are the exception.",
         },
       },
     ],
@@ -2828,17 +3024,24 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Sağ el", en: "The right hand" },
-        desc: {
-          tr: "Yemek yemek, para vermek ve bir şey uzatmak sağ elle yapılıyor. Sol el temizlik için ayrılmış sayılıyor.",
-          en: "Eating, handing over money and passing anything are done with the right hand. The left is considered reserved for washing.",
-        },
-      },
-      {
         name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
           tr: "Avuçları birleştirip namaste demek her durumda işe yarıyor ve dokunma gerektirmiyor. Kadınlarla tokalaşma karşı taraf elini uzatmadıkça yapılmıyor.",
           en: "Palms together with namaste works in any situation and needs no contact. You do not offer a handshake to a woman unless she extends her hand first.",
+        },
+      },
+      {
+        name: { tr: "Hesap ve bahşiş", en: "The bill and the tip" },
+        desc: {
+          tr: "Büyük restoranda hesaba servis ücreti eklenebiliyor; eklenmişse ayrıca bahşiş gerekmiyor, eklenmemişse yüzde beş on. Küçük lokantada ve sokak tezgâhında beklenmiyor. Taksi ve otoda yolculuktan önce fiyat konuşmak ya da taksimetre istemek karışıklığı önlüyor.",
+          en: "A large restaurant may add a service charge; where it is added no tip is needed, and where it is not, five to ten per cent. It is not expected at a small eatery or a street stall. In a taxi or an auto, agreeing the fare before setting off, or asking for the meter, saves confusion.",
+        },
+      },
+      {
+        name: { tr: "Sağ el", en: "The right hand" },
+        desc: {
+          tr: "Yemek yemek, para vermek ve bir şey uzatmak sağ elle yapılıyor. Sol el temizlik için ayrılmış sayılıyor.",
+          en: "Eating, handing over money and passing anything are done with the right hand. The left is considered reserved for washing.",
         },
       },
       {
@@ -2954,10 +3157,24 @@ export const countryTravel: Record<string, CountryTravel> = {
     ],
     etiquette: [
       {
-        name: { tr: "Yakınlık", en: "Closeness" },
+        name: { tr: "Plaj kıyafeti", en: "Beachwear" },
         desc: {
-          tr: "Konuşurken mesafe kısa, dokunmak ve kucaklamak olağan. Geri çekilmek mesafe koymak gibi okunabiliyor.",
-          en: "People stand close, and touching and hugging are ordinary. Stepping back can read as putting up distance.",
+          tr: "Mayo ve şort plajda ve sahil yolunda kalıyor; market ve lokantaya girerken üstüne bir şey giyiliyor. Bu Rio'da bile geçerli.",
+          en: "Swimwear stays on the beach and the seafront; you put something on to enter a shop or a restaurant. That holds even in Rio.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Kadınlar arasında ve karışık selamlaşmada yanak öpücüğü; sayısı şehre göre değişiyor, Rio'da iki, São Paulo'da bir. İki erkek arasında el sıkışma ya da sırta vuruşlu bir kucaklaşma. Konuşurken mesafe kısa; geri çekilmek soğukluk gibi okunuyor.",
+          en: "Cheek kisses between women and in mixed company, and the number changes by city: two in Rio, one in São Paulo. Between two men a handshake or a hug with a pat on the back. People stand close while talking, and stepping back reads as coldness.",
+        },
+      },
+      {
+        name: { tr: "Hesap", en: "The bill" },
+        desc: {
+          tr: "Hesaba genellikle yüzde on servis ekleniyor ve ödenmesi bekleniyor. Üstüne ayrıca bırakmak gerekmiyor.",
+          en: "A ten per cent service charge is usually added and is expected to be paid. Nothing further is needed on top.",
         },
       },
       {
@@ -2968,17 +3185,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Plaj kıyafeti", en: "Beachwear" },
+        name: { tr: "Yakınlık", en: "Closeness" },
         desc: {
-          tr: "Mayo ve şort plajda ve sahil yolunda kalıyor; market ve lokantaya girerken üstüne bir şey giyiliyor. Bu Rio'da bile geçerli.",
-          en: "Swimwear stays on the beach and the seafront; you put something on to enter a shop or a restaurant. That holds even in Rio.",
-        },
-      },
-      {
-        name: { tr: "Hesap", en: "The bill" },
-        desc: {
-          tr: "Hesaba genellikle yüzde on servis ekleniyor ve ödenmesi bekleniyor. Üstüne ayrıca bırakmak gerekmiyor.",
-          en: "A ten per cent service charge is usually added and is expected to be paid. Nothing further is needed on top.",
+          tr: "Konuşurken mesafe kısa, dokunmak ve kucaklamak olağan. Geri çekilmek mesafe koymak gibi okunabiliyor.",
+          en: "People stand close, and touching and hugging are ordinary. Stepping back can read as putting up distance.",
         },
       },
     ],
@@ -3087,6 +3297,20 @@ export const countryTravel: Record<string, CountryTravel> = {
     ],
     etiquette: [
       {
+        name: { tr: "Giyim", en: "What to wear" },
+        desc: {
+          tr: "Gündelik giyim çok serbest; spor ayakkabı neredeyse her yere giriyor. İki istisna var: bazı lokanta ve tiyatrolarda yazılı kıyafet kuralı, ve kilisede sadelik. Yazın içerisi klimadan buz gibi oluyor, dışarısı sıcak olsa bile yanına ince bir katman alınıyor.",
+          en: "Everyday dress is very relaxed and trainers go almost everywhere. There are two exceptions: a written dress code at some restaurants and theatres, and modesty in a church. In summer interiors are freezing with air conditioning, so a light layer goes in the bag even when it is hot outside.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "Sıkı bir el sıkışma ve göz teması; öpüşme beklenmiyor, sarılma yakın çevreye ait. Adla hitap tanışır tanışmaz başlıyor. Kasiyerin ya da yanındaki yolcunun \"how are you\" demesi sohbet açma değil selam; kısa bir karşılık yeterli.",
+          en: "A firm handshake with eye contact; kissing is not expected and hugging belongs to the close circle. First names start from the moment you meet. A cashier or the passenger beside you saying \"how are you\" is a greeting rather than an opening for conversation, and a short answer is enough.",
+        },
+      },
+      {
         name: { tr: "Bahşiş", en: "Tipping" },
         desc: {
           tr: "Restoranda yüzde on sekiz ile yirmi arası zorunlu sayılıyor; çalışanın gelirinin bir parçası. Bar, taksi, kuaför ve otel görevlisi için de geçerli.",
@@ -3098,13 +3322,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "Raftaki fiyata satış vergisi dahil değil; kasada üstüne ekleniyor ve oran eyaletten eyalete değişiyor. Bahşişle birlikte hesap şaşırtabiliyor.",
           en: "Sales tax is not in the shelf price; it is added at the till and the rate changes from state to state. With the tip on top, the total can surprise you.",
-        },
-      },
-      {
-        name: { tr: "Küçük konuşma", en: "Small talk" },
-        desc: {
-          tr: "Kasiyerin ya da yanındaki yolcunun sohbet açması olağan ve samimiyet talebi değil. Kısa bir karşılık yeterli.",
-          en: "A cashier or the person beside you starting a conversation is ordinary and is not a bid for closeness. A short answer is enough.",
         },
       },
       {
@@ -3220,6 +3437,27 @@ export const countryTravel: Record<string, CountryTravel> = {
     ],
     etiquette: [
       {
+        name: { tr: "Kışa hazırlık", en: "Dressing for the cold" },
+        desc: {
+          tr: "Eksi yirmide kıyafet tercih değil güvenlik; katman, rüzgâr kesen dış kat ve kapalı ayakkabı gerekiyor. Yerliler bunu ciddiye almayanı uyarıyor.",
+          en: "At minus twenty, clothing is safety rather than preference: layers, a windproof shell and closed boots. People will tell you if you are not taking it seriously.",
+        },
+      },
+      {
+        name: { tr: "Selamlaşma", en: "Greeting" },
+        desc: {
+          tr: "El sıkışma ve göz teması; Quebec'te tanıdıkla iki yanak öpücüğü de olağan. Özür dilemek sık ve çoğu zaman bir suçu değil nezaketi gösteriyor: biri sana çarpınca bile duyabilirsin. Sıra ve kişisel alan korunuyor.",
+          en: "A handshake with eye contact, and in Quebec two cheek kisses with someone you know are ordinary too. Apologising is frequent and usually marks courtesy rather than fault: you may hear it even from the person who bumped into you. Queues and personal space are kept.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Restoranda yüzde on beş ile yirmi arası; ödeme ekranı seçenekleri kendisi öneriyor. Vergi de raf fiyatına dahil değil.",
+          en: "Fifteen to twenty per cent in a restaurant, and the payment screen will suggest the options. Tax is likewise not in the shelf price.",
+        },
+      },
+      {
         name: { tr: "Quebec'te dil", en: "Language in Quebec" },
         desc: {
           tr: "Montreal ve çevresinde konuşmaya bonjour ile başlamak fark yaratıyor; karşı taraf çoğu zaman İngilizceye geçiyor. Varsayarak İngilizce başlamak soğuk karşılanabiliyor.",
@@ -3231,20 +3469,6 @@ export const countryTravel: Record<string, CountryTravel> = {
         desc: {
           tr: "First Nations, Inuit ve Métis denir; eski terimler kullanılmıyor. Pek çok etkinlik toprağın kime ait olduğunun anılmasıyla başlıyor.",
           en: "First Nations, Inuit and Métis are the terms used; older words are not. Many events open by naming whose land it is.",
-        },
-      },
-      {
-        name: { tr: "Bahşiş", en: "Tipping" },
-        desc: {
-          tr: "Restoranda yüzde on beş ile yirmi arası; ödeme ekranı seçenekleri kendisi öneriyor. Vergi de raf fiyatına dahil değil.",
-          en: "Fifteen to twenty per cent in a restaurant, and the payment screen will suggest the options. Tax is likewise not in the shelf price.",
-        },
-      },
-      {
-        name: { tr: "Kışa hazırlık", en: "Dressing for the cold" },
-        desc: {
-          tr: "Eksi yirmide kıyafet tercih değil güvenlik; katman, rüzgâr kesen dış kat ve kapalı ayakkabı gerekiyor. Yerliler bunu ciddiye almayanı uyarıyor.",
-          en: "At minus twenty, clothing is safety rather than preference: layers, a windproof shell and closed boots. People will tell you if you are not taking it seriously.",
         },
       },
     ],
@@ -3353,17 +3577,24 @@ export const countryTravel: Record<string, CountryTravel> = {
     ],
     etiquette: [
       {
-        name: { tr: "Güneş", en: "The sun" },
+        name: { tr: "Giyim", en: "What to wear" },
         desc: {
-          tr: "Ultraviyole seviyesi yazın tehlikeli boyutta; güneş kremi, şapka ve gölge ciddiye alınıyor. Bulutlu günde de yanma oluyor.",
-          en: "The ultraviolet level is dangerous in summer, so sunscreen, a hat and shade are taken seriously. You burn on an overcast day too.",
+          tr: "Gündelik ve rahat; şort ve parmak arası terlik çoğu yere giriyor ama bazı bar ve lokantada akşam kuralı var. Mayo plajda kalıyor. Ultraviyole yazın tehlikeli boyutta: geniş kenarlı şapka, kol kapatan bir şey ve gölgede bile krem gerekiyor.",
+          en: "Casual and relaxed; shorts and thongs go most places, though some bars and restaurants have an evening rule. Swimwear stays at the beach. Ultraviolet is dangerous in summer: a wide-brimmed hat, something over the arms and sunscreen even in the shade.",
         },
       },
       {
-        name: { tr: "Eşitlik tonu", en: "A level tone" },
+        name: { tr: "Selamlaşma", en: "Greeting" },
         desc: {
-          tr: "Taksiye binince öne oturmak, unvan yerine isimle hitap etmek olağan. Üstten konuşmak hızla mesafe yaratıyor.",
-          en: "Sitting in the front of a taxi and using first names rather than titles is ordinary. Talking down creates distance fast.",
+          tr: "El sıkışma ve adla hitap; unvan kullanılmıyor. Taksiye binince öne oturmak olağan, arkaya geçmek mesafe koymak gibi okunuyor. \"How ya going\" bir soru değil selam. Resmiyet ve hava atmak hoş karşılanmıyor.",
+          en: "A handshake and first names; titles are not used. Sitting in the front of a taxi is ordinary and taking the back seat reads as keeping your distance. \"How ya going\" is a greeting rather than a question. Formality and showing off are not well received.",
+        },
+      },
+      {
+        name: { tr: "Bahşiş", en: "Tipping" },
+        desc: {
+          tr: "Beklenmiyor; ücretler buna göre belirlenmiş. Memnunsan yuvarlamak ya da yüzde on yeterli.",
+          en: "Not expected, as wages are set accordingly. Rounding up or ten per cent is enough if you were pleased.",
         },
       },
       {
@@ -3374,10 +3605,10 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
-        name: { tr: "Bahşiş", en: "Tipping" },
+        name: { tr: "Güneş", en: "The sun" },
         desc: {
-          tr: "Beklenmiyor; ücretler buna göre belirlenmiş. Memnunsan yuvarlamak ya da yüzde on yeterli.",
-          en: "Not expected, as wages are set accordingly. Rounding up or ten per cent is enough if you were pleased.",
+          tr: "Ultraviyole seviyesi yazın tehlikeli boyutta; güneş kremi, şapka ve gölge ciddiye alınıyor. Bulutlu günde de yanma oluyor.",
+          en: "The ultraviolet level is dangerous in summer, so sunscreen, a hat and shade are taken seriously. You burn on an overcast day too.",
         },
       },
     ],

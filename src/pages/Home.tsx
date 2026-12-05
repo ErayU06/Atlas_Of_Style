@@ -199,8 +199,8 @@ export default function HomePage() {
             </p>
             <LanguageSwitcher />
           </div>
-          <h1 className="mt-3 max-w-[11ch] font-serif text-[34px] font-semibold leading-[1.05] text-atlas-ink">
-            {t("timeTravelTitle", lang)}
+          <h1 className="mt-3 max-w-[13ch] font-serif text-[34px] font-semibold leading-[1.05] text-atlas-ink">
+            {t("heroPromise", lang)}
           </h1>
         </div>
 

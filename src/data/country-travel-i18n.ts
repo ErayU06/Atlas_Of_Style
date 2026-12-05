@@ -43,6 +43,34 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "与陌生人握手，与熟人贴面两下，从右脸开始。进店要先打招呼，上来就提问显得唐突。",
+          hi: "अनजान से हाथ मिलाया जाता है, परिचित से दाईं गाल से शुरू करके दो बार गाल मिलाए जाते हैं। दुकान में घुसते ही अभिवादन अपेक्षित है; सीधे सवाल से शुरू करना रूखा लगता है।",
+          es: "Un apretón de manos con quien no conoces y dos besos empezando por la mejilla derecha con quien sí. Al entrar en una tienda se espera un saludo; empezar con una pregunta suena brusco.",
+          ar: "مصافحة مع من لا تعرفه، وقبلتان على الخدّين تبدآن من اليمين مع من تعرفه. والتحية متوقّعة عند دخول المحل، أما البدء بسؤال مباشر فيبدو جافًّا.",
+        },
+      },
+      {
+        name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "菜上在桌子中间，账单按总额分摊而不是各付各的。服务费多半已含，给百分之五到十或抹零即可。面包和餐位可能另收一小笔。",
+          hi: "खाना बीच में आता है और बिल प्रति व्यक्ति नहीं, कुल मिलाकर बाँटा जाता है। सेवा शुल्क आमतौर पर शामिल है; पाँच से दस प्रतिशत या राशि गोल कर देना काफ़ी है। रोटी के लिए छोटा कवर चार्ज लग सकता है।",
+          es: "Los platos van al centro y la cuenta se reparte entera, no por persona. El servicio suele estar incluido, así que basta con un cinco o diez por ciento o redondear. Puede aparecer un pequeño cubierto por el pan.",
+          ar: "تُقدَّم الأطباق في الوسط ويُقسَّم الحساب إجمالًا لا على كل شخص. والخدمة مشمولة غالبًا، فيكفي خمسة إلى عشرة بالمئة أو تقريب المبلغ. وقد تظهر رسوم صغيرة للخبز.",
+        },
+      },
+      {
+        name: {
           zh: "摊开的手掌",
           hi: "खुली हथेली",
           es: "La palma abierta",
@@ -57,20 +85,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "分食",
-          hi: "मिल-बाँटकर खाना",
-          es: "Compartir en la mesa",
-          ar: "المشاركة على المائدة",
-        },
-        desc: {
-          zh: "菜端到中间，大家从同一些盘子里取；点自己那一份并不是常态。账也常常不分摊。",
-          hi: "व्यंजन बीच में आते हैं और सब एक ही थालियों से खाते हैं; अपनी अलग प्लेट मँगाना अपेक्षित नहीं। बिल भी अक्सर बाँटा नहीं जाता।",
-          es: "Los platos llegan al centro y todos comen de ellos; pedir tu propia ración no es lo esperado. La cuenta también suele pagarse entera.",
-          ar: "تصل الأطباق إلى الوسط ويأكل الجميع منها؛ وطلب حصّتك الخاصة ليس المتوقَّع. والفاتورة غالبًا تُدفع كاملة دون تقسيم.",
-        },
-      },
-      {
-        name: {
           zh: "午后的停顿",
           hi: "दोपहर का विराम",
           es: "La pausa de la tarde",
@@ -81,6 +95,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "दोपहर तीन से पाँच के बीच छोटी दुकानें बंद हो सकती हैं और इस समय फ़ोन नहीं किया जाता। कार्यक्रम इसी हिसाब से बनाना बेहतर है।",
           es: "Entre las tres y las cinco de la tarde las tiendas pequeñas pueden estar cerradas y no se llama por teléfono. Conviene planificar alrededor de eso.",
           ar: "بين الثالثة والخامسة بعد الظهر قد تُغلق المحال الصغيرة ولا تُجرى المكالمات. ويُستحسن ترتيب البرنامج حول ذلك.",
+        },
+      },
+      {
+        name: {
+          zh: "分食",
+          hi: "मिल-बाँटकर खाना",
+          es: "Compartir en la mesa",
+          ar: "المشاركة على المائدة",
+        },
+        desc: {
+          zh: "菜端到中间，大家从同一些盘子里取；点自己那一份并不是常态。账也常常不分摊。",
+          hi: "व्यंजन बीच में आते हैं और सब एक ही थालियों से खाते हैं; अपनी अलग प्लेट मँगाना अपेक्षित नहीं। बिल भी अक्सर बाँटा नहीं जाता।",
+          es: "Los platos llegan al centro y todos comen de ellos; pedir tu propia ración no es lo esperado. La cuenta también suele pagarse entera.",
+          ar: "تصل الأطباق إلى الوسط ويأكل الجميع منها؛ وطلب حصّتك الخاصة ليس المتوقَّع. والفاتورة غالبًا تُدفع كاملة دون تقسيم.",
         },
       },
     ],
@@ -251,6 +279,48 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
+        },
+        desc: {
+          zh: "进教堂要遮住肩膀和膝盖。泳装留在海滩，进城要加一件。里斯本和波尔图磨光的石板路对细跟和光滑鞋底毫不留情，一定要穿抓地的鞋。",
+          hi: "गिरजाघर में कंधे और घुटने ढके जाते हैं। समुद्रतट के कपड़े तट पर ही रहते हैं, शहर में ऊपर कुछ पहना जाता है। लिस्बन और पोर्तो के चिकने पत्थर पतली एड़ी और सपाट तलवे को नहीं बख़्शते; पकड़ वाले जूते ज़रूरी हैं।",
+          es: "En una iglesia se cubren hombros y rodillas. La ropa de playa se queda en la playa; en la ciudad se pone algo encima. Los adoquines pulidos de Lisboa y Oporto castigan el tacón fino y la suela lisa: hace falta calzado con agarre.",
+          ar: "تُغطّى الأكتاف والركب في الكنيسة. وثياب الشاطئ تبقى على الشاطئ، ويُلبس فوقها شيء في المدينة. وحجارة لشبونة وبورتو المصقولة لا ترحم الكعب الرفيع ولا النعل الأملس؛ فالحذاء الثابت ضرورة.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "女性之间以及男女之间贴面两下，从右脸开始；两位男士则握手。进店、进电梯、进候诊室都要说一声 bom dia 或 boa tarde。",
+          hi: "महिलाओं के बीच और मिश्रित समूह में दाईं गाल से शुरू कर दो बार गाल मिलाए जाते हैं; दो पुरुषों के बीच हाथ मिलाया जाता है। दुकान, लिफ़्ट या प्रतीक्षा कक्ष में घुसते समय bom dia या boa tarde कहा जाता है।",
+          es: "Dos besos empezando por la derecha entre mujeres y en grupo mixto, apretón de manos entre dos hombres. Se dice bom dia o boa tarde al entrar en una tienda, un ascensor o una sala de espera.",
+          ar: "قبلتان على الخدّين تبدآن من اليمين بين النساء وفي المجالس المختلطة، ومصافحة بين رجلين. ويُقال bom dia أو boa tarde عند دخول محل أو مصعد أو غرفة انتظار.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "百分之五到十，或者干脆凑整就够。咖啡配点心留些零钱。",
+          hi: "पाँच से दस प्रतिशत, या बस रक़म पूरी कर देना काफ़ी है। कॉफ़ी और पेस्ट्री के लिए छुट्टे छोड़े जाते हैं।",
+          es: "Entre un cinco y un diez por ciento, o simplemente redondear, es suficiente. Para un café con un pastel se dejan monedas.",
+          ar: "من خمسة إلى عشرة بالمئة، أو مجرّد تقريب المبلغ، يكفي. وتُترك الفكّة للقهوة والمعجّنات.",
+        },
+      },
+      {
+        name: {
           zh: "桌上自己来的那几碟",
           hi: "बिन माँगे आई थालियाँ",
           es: "Lo que llega sin pedirlo",
@@ -261,20 +331,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "बिना ऑर्डर आई रोटी, ज़ैतून और पनीर का पैसा लगता है; न छुएँ तो बिल से हट जाता है। न चाहिए तो लौटा देना बिलकुल सामान्य है।",
           es: "El pan, las aceitunas y el queso que llegan sin pedirlos se cobran; si no los tocas, salen de la cuenta. Devolverlos es de lo más normal.",
           ar: "الخبز والزيتون والجبن التي تصل دون طلب تُحتسب؛ وإن لم تُمسّ تُرفع من الفاتورة. وردّها أمر عادي تمامًا.",
-        },
-      },
-      {
-        name: {
-          zh: "说西班牙语",
-          hi: "स्पेनिश बोलना",
-          es: "Hablar español",
-          ar: "التحدّث بالإسبانية",
-        },
-        desc: {
-          zh: "不会葡萄牙语的话，试英语比讲西班牙语更受欢迎。把两种语言当成一回事，不是受欢迎的假设。",
-          hi: "पुर्तगाली न आती हो तो अंग्रेज़ी आज़माना स्पेनिश बोलने से बेहतर लगता है। दोनों भाषाओं को एक मान लेना स्वागतयोग्य धारणा नहीं है।",
-          es: "Si no sabes portugués, probar en inglés cae mejor que hablar español. Tratar las dos lenguas como intercambiables no es una suposición bien recibida.",
-          ar: "إن لم تعرف البرتغالية فتجربة الإنجليزية أفضل من التحدّث بالإسبانية. واعتبار اللغتين واحدة افتراض غير مرحَّب به.",
         },
       },
       {
@@ -293,16 +349,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
+          zh: "说西班牙语",
+          hi: "स्पेनिश बोलना",
+          es: "Hablar español",
+          ar: "التحدّث بالإسبانية",
         },
         desc: {
-          zh: "百分之五到十，或者干脆凑整就够。咖啡配点心留些零钱。",
-          hi: "पाँच से दस प्रतिशत, या बस रक़म पूरी कर देना काफ़ी है। कॉफ़ी और पेस्ट्री के लिए छुट्टे छोड़े जाते हैं।",
-          es: "Entre un cinco y un diez por ciento, o simplemente redondear, es suficiente. Para un café con un pastel se dejan monedas.",
-          ar: "من خمسة إلى عشرة بالمئة، أو مجرّد تقريب المبلغ، يكفي. وتُترك الفكّة للقهوة والمعجّنات.",
+          zh: "不会葡萄牙语的话，试英语比讲西班牙语更受欢迎。把两种语言当成一回事，不是受欢迎的假设。",
+          hi: "पुर्तगाली न आती हो तो अंग्रेज़ी आज़माना स्पेनिश बोलने से बेहतर लगता है। दोनों भाषाओं को एक मान लेना स्वागतयोग्य धारणा नहीं है।",
+          es: "Si no sabes portugués, probar en inglés cae mejor que hablar español. Tratar las dos lenguas como intercambiables no es una suposición bien recibida.",
+          ar: "إن لم تعرف البرتغالية فتجربة الإنجليزية أفضل من التحدّث بالإسبانية. واعتبار اللغتين واحدة افتراض غير مرحَّب به.",
         },
       },
     ],
@@ -473,16 +529,44 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "寺庙与家里",
-          hi: "मंदिर और घर",
-          es: "Templo y casa",
-          ar: "المعبد والبيت",
+          zh: "在寺庙和家中的穿着",
+          hi: "मंदिर और घर में पहनावा",
+          es: "Cómo vestir en un templo y en una casa",
+          ar: "اللباس في المعبد والبيت",
         },
         desc: {
           zh: "进寺庙和进家门都要脱鞋，寺庙里肩膀和膝盖要遮住。不背对着神坛坐。",
           hi: "मंदिर और घर में घुसते समय जूते उतरते हैं, और मंदिर के भीतर कंधे तथा घुटने ढके रहते हैं। वेदी की ओर पीठ करके बैठने से बचा जाता है।",
           es: "Los zapatos se quitan en un templo y en una casa, y dentro del templo hombros y rodillas van cubiertos. Se evita sentarse de espaldas al altar.",
           ar: "تُخلع الأحذية في المعبد والبيت، ويبقى الكتفان والركبتان مغطّيين داخل المعبد. ويُتجنّب الجلوس مُديرًا ظهرك للمذبح.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "微微点头加一个微笑到哪儿都行；城里也常握手，对长辈要用双手。称呼不单用名字，前面要加一个按年龄对应的亲属称谓。",
+          hi: "सिर हल्का झुकाना और मुस्कुराना हर जगह काम करता है; शहरों में हाथ मिलाना आम है, बड़ों को दोनों हाथों से। नाम अकेले नहीं लिया जाता: उससे पहले उम्र के मुताबिक़ एक रिश्ते का शब्द लगता है।",
+          es: "Una leve inclinación de cabeza y una sonrisa valen en todas partes; en las ciudades también se da la mano, con las dos a alguien mayor. El nombre no se usa solo: delante va una palabra de parentesco acorde a la edad.",
+          ar: "إيماءة خفيفة بالرأس وابتسامة تكفيان في كل مكان؛ والمصافحة شائعة في المدن، وتُقدَّم بكلتا اليدين لمن هو أكبر سنًا. ولا يُستعمل الاسم وحده: تسبقه كلمة قرابة تناسب عمر الشخص.",
+        },
+      },
+      {
+        name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "路边摊和小饭馆不兴给小费，抹个零就行。酒店和游客餐厅可能加收百分之五到十的服务费，加了就不必再另给。",
+          hi: "ठेले पर और छोटे भोजनालय में टिप का रिवाज़ नहीं, बस खुल्ले गोल कर दिए जाते हैं। होटल और पर्यटक रेस्तराँ में पाँच से दस प्रतिशत सेवा शुल्क जुड़ सकता है; जुड़ा हो तो अलग से देने की ज़रूरत नहीं।",
+          es: "En un puesto callejero o un comedor pequeño la propina no es costumbre; se redondea el cambio. En hoteles y restaurantes turísticos puede añadirse un cinco o diez por ciento de servicio, y si está, no hace falta dejar más.",
+          ar: "في بسطة الشارع والمطعم الصغير ليس البقشيش عادة، بل يُقرَّب الباقي. وفي الفنادق والمطاعم السياحية قد تُضاف خدمة من خمسة إلى عشرة بالمئة، وإن أُضيفت فلا حاجة لترك المزيد.",
         },
       },
       {
@@ -695,16 +779,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "马黛茶的规矩",
-          hi: "माते के नियम",
-          es: "Las reglas del mate",
-          ar: "قواعد المتة",
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
         },
         desc: {
-          zh: "吸管不搅动，葫芦按顺序传。递到你手上时说谢谢，意思是你退出这一轮。",
-          hi: "नली हिलाई नहीं जाती और लौकी क्रम से घूमती है। जब आपके पास आए और आप शुक्रिया कह दें, तो इसका अर्थ है कि आप इस दौर से बाहर हैं।",
-          es: "La bombilla no se revuelve y el mate va en orden. Decir gracias cuando te llega significa que te sales de la ronda.",
-          ar: "لا تُحرَّك الماصّة وتدور القرعة بالترتيب. وقول شكرًا حين تصلك يعني أنك خرجت من الجولة.",
+          zh: "城里成年人很少穿短裤；长裤配一件素净上衣哪里都能去。进教堂要遮肩。探戈舞厅里的鞋是带进去换的，街上走过的鞋底不上舞池。",
+          hi: "शहर में वयस्कों पर शॉर्ट्स कम दिखते हैं; लंबी पतलून और सादा ऊपरी कपड़ा हर जगह चल जाता है। गिरजाघर में कंधे ढके जाते हैं। टैंगो हॉल में जूते साथ ले जाकर वहीं बदले जाते हैं; सड़क पर चला तलवा डांस फ़्लोर पर नहीं जाता।",
+          es: "El pantalón corto es raro en adultos en la ciudad; pantalón largo y una prenda sencilla entran en cualquier sitio. En una iglesia se cubren los hombros. En una milonga los zapatos se llevan y se cambian allí: una suela que ha pisado la calle no baila en la pista.",
+          ar: "الشورت نادر على البالغين في المدينة؛ والبنطال الطويل مع قطعة بسيطة يدخلان كل مكان. وتُغطّى الأكتاف في الكنيسة. وفي صالة التانغو يُحمل الحذاء ويُبدَّل هناك؛ فالنعل الذي مشى في الشارع لا يرقص على الحلبة.",
         },
       },
       {
@@ -723,20 +807,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "晚饭的时间",
-          hi: "रात के खाने का वक़्त",
-          es: "La hora de cenar",
-          ar: "ساعة العشاء",
-        },
-        desc: {
-          zh: "晚饭九点半到十点才开始，八点的餐厅通常是空的。按整点到人家家里算早到。",
-          hi: "रात का खाना साढ़े नौ से दस के बीच शुरू होता है, और आठ बजे भोजनालय अक्सर ख़ाली रहते हैं। निमंत्रण पर ठीक समय पर पहुँचना जल्दी माना जाता है।",
-          es: "La cena empieza entre las nueve y media y las diez, y a las ocho un comedor suele estar vacío. Llegar a una invitación en punto se considera temprano.",
-          ar: "يبدأ العشاء بين التاسعة والنصف والعاشرة، وفي الثامنة تكون الصالة فارغة غالبًا. والوصول إلى دعوة في الموعد تمامًا يُعدّ مبكرًا.",
-        },
-      },
-      {
-        name: {
           zh: "小费",
           hi: "बख़्शीश",
           es: "Propina",
@@ -747,6 +817,34 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "दस प्रतिशत नक़द, क्योंकि कई जगह कार्ड में जोड़ना मुमकिन नहीं। बिल में cubierto नाम का अलग मेज़-शुल्क भी आ सकता है।",
           es: "Un diez por ciento en efectivo, porque añadirlo a la tarjeta muchas veces no se puede. La cuenta puede traer además un cubierto aparte.",
           ar: "عشرة بالمئة نقدًا، لأن إضافتها إلى البطاقة غالبًا غير ممكنة. وقد تحمل الفاتورة أيضًا رسم طاولة باسم cubierto.",
+        },
+      },
+      {
+        name: {
+          zh: "马黛茶的规矩",
+          hi: "माते के नियम",
+          es: "Las reglas del mate",
+          ar: "قواعد المتة",
+        },
+        desc: {
+          zh: "吸管不搅动，葫芦按顺序传。递到你手上时说谢谢，意思是你退出这一轮。",
+          hi: "नली हिलाई नहीं जाती और लौकी क्रम से घूमती है। जब आपके पास आए और आप शुक्रिया कह दें, तो इसका अर्थ है कि आप इस दौर से बाहर हैं।",
+          es: "La bombilla no se revuelve y el mate va en orden. Decir gracias cuando te llega significa que te sales de la ronda.",
+          ar: "لا تُحرَّك الماصّة وتدور القرعة بالترتيب. وقول شكرًا حين تصلك يعني أنك خرجت من الجولة.",
+        },
+      },
+      {
+        name: {
+          zh: "晚饭的时间",
+          hi: "रात के खाने का वक़्त",
+          es: "La hora de cenar",
+          ar: "ساعة العشاء",
+        },
+        desc: {
+          zh: "晚饭九点半到十点才开始，八点的餐厅通常是空的。按整点到人家家里算早到。",
+          hi: "रात का खाना साढ़े नौ से दस के बीच शुरू होता है, और आठ बजे भोजनालय अक्सर ख़ाली रहते हैं। निमंत्रण पर ठीक समय पर पहुँचना जल्दी माना जाता है।",
+          es: "La cena empieza entre las nueve y media y las diez, y a las ocho un comedor suele estar vacío. Llegar a una invitación en punto se considera temprano.",
+          ar: "يبدأ العشاء بين التاسعة والنصف والعاشرة، وفي الثامنة تكون الصالة فارغة غالبًا. والوصول إلى دعوة في الموعد تمامًا يُعدّ مبكرًا.",
         },
       },
     ],
@@ -917,10 +1015,10 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "进教堂",
-          hi: "चर्च में प्रवेश",
-          es: "Entrar en una iglesia",
-          ar: "دخول الكنيسة",
+          zh: "教堂里的穿着",
+          hi: "गिरजाघर में पहनावा",
+          es: "Cómo vestir en una iglesia",
+          ar: "اللباس في الكنيسة",
         },
         desc: {
           zh: "肩膀或膝盖裸露不让进，大教堂门口都贴着告示。随身带条围巾最实用。",
@@ -931,16 +1029,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "什么时候喝咖啡",
-          hi: "कॉफ़ी का समय",
-          es: "Cuándo se toma café",
-          ar: "وقت القهوة",
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
         },
         desc: {
-          zh: "加奶的咖啡算早餐饮品，午饭后喝的是浓缩。站在吧台喝比坐下便宜。",
-          hi: "दूध वाली कॉफ़ी सुबह का पेय मानी जाती है; दोपहर के बाद एस्प्रेसो पिया जाता है। बार पर खड़े होकर पीना बैठने से सस्ता पड़ता है।",
-          es: "El café con leche es bebida de mañana; después de comer se toma espresso. De pie en la barra cuesta menos que sentado.",
-          ar: "القهوة بالحليب مشروب صباحي؛ وبعد الغداء يُشرب الإسبريسو. والشرب واقفًا عند البار أرخص من الجلوس.",
+          zh: "进店、进电梯、进餐厅要说 buongiorno 或 buonasera。与陌生人握手；ciao 和贴面两下只用于熟人。",
+          hi: "दुकान, लिफ़्ट या रेस्तराँ में घुसते समय buongiorno या buonasera कहा जाता है। अनजान से हाथ मिलाया जाता है; ciao और दो बार गाल मिलाना सिर्फ़ जान-पहचान वालों के लिए है।",
+          es: "Se dice buongiorno o buonasera al entrar en una tienda, un ascensor o un restaurante. Apretón de manos con quien no conoces; ciao y dos besos son para quien ya conoces.",
+          ar: "يُقال buongiorno أو buonasera عند دخول محل أو مصعد أو مطعم. ومصافحة مع من لا تعرفه؛ أما ciao والقبلتان فللمعارف.",
         },
       },
       {
@@ -955,6 +1053,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "बिल में coperto नाम का मेज़-शुल्क आ सकता है; यह टिप नहीं है। इसके ऊपर कुछ और देने की ज़रूरत नहीं।",
           es: "En la cuenta puede aparecer el coperto, un cargo por cubierto más que una propina. No hace falta añadir nada encima.",
           ar: "قد يظهر في الفاتورة بند coperto، وهو رسم طاولة لا بقشيش. ولا يلزم إضافة شيء فوقه.",
+        },
+      },
+      {
+        name: {
+          zh: "什么时候喝咖啡",
+          hi: "कॉफ़ी का समय",
+          es: "Cuándo se toma café",
+          ar: "وقت القهوة",
+        },
+        desc: {
+          zh: "加奶的咖啡算早餐饮品，午饭后喝的是浓缩。站在吧台喝比坐下便宜。",
+          hi: "दूध वाली कॉफ़ी सुबह का पेय मानी जाती है; दोपहर के बाद एस्प्रेसो पिया जाता है। बार पर खड़े होकर पीना बैठने से सस्ता पड़ता है।",
+          es: "El café con leche es bebida de mañana; después de comer se toma espresso. De pie en la barra cuesta menos que sentado.",
+          ar: "القهوة بالحليب مشروب صباحي؛ وبعد الغداء يُشرب الإسبريسو. والشرب واقفًا عند البار أرخص من الجلوس.",
         },
       },
       {
@@ -1104,6 +1216,48 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
+        },
+        desc: {
+          zh: "日常穿着朴素实用，招摇反而惹眼。看歌剧和戏剧要穿得正式。进教堂遮肩。慕尼黑啤酒节上的传统服装是当真的，廉价戏服式的并不受欢迎。",
+          hi: "रोज़मर्रा का पहनावा सादा और उपयोगी है; दिखावा ध्यान खींचता है। ओपेरा और थिएटर के लिए सज-धज कर जाया जाता है। गिरजाघर में कंधे ढके जाते हैं। ऑक्टोबरफ़ेस्ट में पारंपरिक पोशाक को गंभीरता से लिया जाता है, सस्ती नक़ल पसंद नहीं की जाती।",
+          es: "La ropa diaria es sobria y funcional; el alarde llama la atención. A la ópera y al teatro se va arreglado. En una iglesia se cubren los hombros. En el Oktoberfest el traje tradicional se toma en serio y la versión de disfraz no se recibe bien.",
+          ar: "اللباس اليومي بسيط وعملي؛ والتباهي يلفت الأنظار. ويُتأنّق للأوبرا والمسرح. وتُغطّى الأكتاف في الكنيسة. وفي الأوكتوبرفست يُؤخذ الزيّ التقليدي على محمل الجدّ، ولا تُستحسن نسخته الرخيصة.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "握手要有力并对视，进屋的人要和在场每个人逐一握手。称呼用姓加 Herr 或 Frau；改用名字和非正式的“你”，要等对方先提。",
+          hi: "मज़बूत हाथ मिलाना और आँख मिलाना अपेक्षित है; कमरे में आने वाला हर एक से बारी-बारी हाथ मिलाता है। संबोधन उपनाम के साथ Herr या Frau से शुरू होता है; नाम लेकर और अनौपचारिक संबोधन पर तब तक नहीं जाते जब तक सामने वाला न कहे।",
+          es: "Se espera un apretón firme con contacto visual, y quien entra en una sala saluda a todos uno por uno. El trato empieza por el apellido con Herr o Frau; al nombre de pila y al tuteo se pasa solo cuando el otro lo ofrece.",
+          ar: "تُتوقَّع مصافحة حازمة مع تواصل بالعينين، والداخل إلى الغرفة يصافح الجميع واحدًا واحدًا. ويبدأ المخاطبة باللقب مع Herr أو Frau؛ ولا يُنتقل إلى الاسم الأول وصيغة المخاطبة غير الرسمية إلا حين يعرض الطرف الآخر ذلك.",
+        },
+      },
+      {
+        name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "在桌边付账，小费不是留在桌上，而是直接说出你要付的总数：十八欧元就说二十。百分之五到十足够。账单可以按人分开，这样要求很常见。一些小店至今只收现金。",
+          hi: "भुगतान मेज़ पर होता है और टिप छोड़ी नहीं जाती, बल्कि आप कुल रक़म बोलते हैं: अठारह यूरो के बिल पर बीस कहा जाता है। पाँच से दस प्रतिशत काफ़ी है। बिल प्रति व्यक्ति बाँटा जा सकता है और यह माँगना आम है। कुछ छोटी दुकानें आज भी सिर्फ़ नक़द लेती हैं।",
+          es: "Se paga en la mesa y la propina no se deja encima: dices el total que quieres pagar, así dieciocho euros se vuelven veinte. Con un cinco o diez por ciento basta. La cuenta puede dividirse por persona y pedirlo es normal. Algunos sitios pequeños siguen siendo solo efectivo.",
+          ar: "يُدفع على الطاولة ولا يُترك البقشيش خلفك: تقول المبلغ الذي تريد دفعه، فثمانية عشر يورو تصير عشرين. وخمسة إلى عشرة بالمئة تكفي. ويمكن تقسيم الحساب على الأشخاص وطلب ذلك أمر عادي. وبعض المحال الصغيرة لا تزال نقدًا فقط.",
+        },
+      },
+      {
+        name: {
           zh: "准时",
           hi: "समय की पाबंदी",
           es: "Puntualidad",
@@ -1142,20 +1296,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "पैदल बत्ती लाल हो तो सड़क पार नहीं की जाती, चाहे कोई गाड़ी न हो; पास बच्चे हों तो टोक दिया जाता है। साइकिल लेन पर न चलना भी उतना ही ज़रूरी है।",
           es: "No se cruza con el semáforo peatonal en rojo aunque no venga ningún coche, y te lo dirán si hay niños cerca. Mantenerse fuera del carril bici importa igual.",
           ar: "لا تُعبَر الطريق والإشارة حمراء ولو لم تأتِ سيارة، وسيُنبّهك أحدهم إن كان حولك أطفال. والابتعاد عن مسار الدرّاجات لا يقلّ أهمية.",
-        },
-      },
-      {
-        name: {
-          zh: "现金",
-          hi: "नक़दी",
-          es: "Efectivo",
-          ar: "النقد",
-        },
-        desc: {
-          zh: "不少小店至今只收现金。身上带点钱，比到了柜台才发现卡不能用省事。",
-          hi: "अच्छी-ख़ासी संख्या में छोटी दुकानें आज भी सिर्फ़ नक़द लेती हैं। कुछ पैसे साथ रखना, काउंटर पर कार्ड न चलने से आसान है।",
-          es: "Bastantes sitios pequeños siguen aceptando solo efectivo. Llevar algo encima es más fácil que descubrir en la caja que la tarjeta no vale.",
-          ar: "ما زال عدد لا بأس به من المحال الصغيرة يقبل النقد فقط. وحمل بعض المال أيسر من اكتشاف رفض البطاقة عند الصندوق.",
         },
       },
     ],
@@ -1291,20 +1431,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "吃饭的时间",
-          hi: "खाने का समय",
-          es: "Las horas de comer",
-          ar: "أوقات الطعام",
-        },
-        desc: {
-          zh: "午饭两点开始，晚饭九点半。八点想找开张的厨房，在游客街之外多半不成。",
-          hi: "दोपहर का खाना दो बजे और रात का साढ़े नौ बजे शुरू होता है। आठ बजे खुली रसोई ढूँढ़ना पर्यटक गलियों के बाहर शायद ही काम आता है।",
-          es: "La comida empieza a las dos y la cena a las nueve y media. Buscar una cocina abierta a las ocho rara vez funciona fuera de las calles turísticas.",
-          ar: "يبدأ الغداء عند الثانية والعشاء عند التاسعة والنصف. والبحث عن مطبخ مفتوح في الثامنة نادرًا ما ينجح خارج شوارع السيّاح.",
-        },
-      },
-      {
-        name: {
           zh: "大教堂里的穿着",
           hi: "कैथेड्रल में पहनावा",
           es: "Vestir en una catedral",
@@ -1319,16 +1445,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "说话的音量",
-          hi: "आवाज़ की ऊँचाई",
-          es: "El volumen",
-          ar: "مستوى الصوت",
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
         },
         desc: {
-          zh: "酒吧里和街上说话声音大，这不算无礼。但夜深时在楼里的天井要安静。",
-          hi: "बार में और सड़क पर आवाज़ें ऊँची रहती हैं, और यह बदतमीज़ी नहीं है। लेकिन देर रात इमारत के आँगन में चुप्पी अपेक्षित है।",
-          es: "Las voces son altas en un bar y en la calle, y eso no es mala educación. En el patio de un edificio de madrugada, en cambio, se espera silencio.",
-          ar: "الأصوات مرتفعة في الحانة والشارع، وليس ذلك قلّة أدب. أما في فناء العمارة ليلًا فيُنتظر الهدوء.",
+          zh: "被介绍时，女性之间以及男女之间贴面两下，从左脸开始；两位男士握手。进店或进电梯要说 hola 或 buenos días。",
+          hi: "परिचय के समय महिलाओं के बीच और मिश्रित समूह में बाईं गाल से शुरू कर दो बार गाल मिलाए जाते हैं; दो पुरुषों के बीच हाथ मिलाया जाता है। दुकान या लिफ़्ट में घुसते समय hola या buenos días कहा जाता है।",
+          es: "Al presentarse, dos besos empezando por la izquierda entre mujeres y en grupo mixto, apretón de manos entre dos hombres. Se dice hola o buenos días al entrar en una tienda o un ascensor.",
+          ar: "عند التعارف، قبلتان على الخدّين تبدآن من اليسار بين النساء وفي المجالس المختلطة، ومصافحة بين رجلين. ويُقال hola أو buenos días عند دخول محل أو مصعد.",
         },
       },
       {
@@ -1343,6 +1469,34 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "अनिवार्य नहीं; बिल पूरा कर देना या दो-तीन यूरो छोड़ना काफ़ी है। कॉफ़ी और तापास के लिए छुट्टे छोड़ने का चलन है।",
           es: "No es obligatoria: redondear la cuenta o dejar un par de euros la cubre. Para un café o unas tapas lo habitual son las monedas sueltas.",
           ar: "ليس إلزاميًا: يكفي تقريب الفاتورة أو ترك يورو أو اثنين. والعادة ترك الفكّة للقهوة والتاباس.",
+        },
+      },
+      {
+        name: {
+          zh: "吃饭的时间",
+          hi: "खाने का समय",
+          es: "Las horas de comer",
+          ar: "أوقات الطعام",
+        },
+        desc: {
+          zh: "午饭两点开始，晚饭九点半。八点想找开张的厨房，在游客街之外多半不成。",
+          hi: "दोपहर का खाना दो बजे और रात का साढ़े नौ बजे शुरू होता है। आठ बजे खुली रसोई ढूँढ़ना पर्यटक गलियों के बाहर शायद ही काम आता है।",
+          es: "La comida empieza a las dos y la cena a las nueve y media. Buscar una cocina abierta a las ocho rara vez funciona fuera de las calles turísticas.",
+          ar: "يبدأ الغداء عند الثانية والعشاء عند التاسعة والنصف. والبحث عن مطبخ مفتوح في الثامنة نادرًا ما ينجح خارج شوارع السيّاح.",
+        },
+      },
+      {
+        name: {
+          zh: "说话的音量",
+          hi: "आवाज़ की ऊँचाई",
+          es: "El volumen",
+          ar: "مستوى الصوت",
+        },
+        desc: {
+          zh: "酒吧里和街上说话声音大，这不算无礼。但夜深时在楼里的天井要安静。",
+          hi: "बार में और सड़क पर आवाज़ें ऊँची रहती हैं, और यह बदतमीज़ी नहीं है। लेकिन देर रात इमारत के आँगन में चुप्पी अपेक्षित है।",
+          es: "Las voces son altas en un bar y en la calle, y eso no es mala educación. En el patio de un edificio de madrugada, en cambio, se espera silencio.",
+          ar: "الأصوات مرتفعة في الحانة والشارع، وليس ذلك قلّة أدب. أما في فناء العمارة ليلًا فيُنتظر الهدوء.",
         },
       },
     ],
@@ -1478,6 +1632,48 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "着装规定",
+          hi: "पहनावे के नियम",
+          es: "Códigos de vestimenta",
+          ar: "قواعد اللباس",
+        },
+        desc: {
+          zh: "有些俱乐部、剧院和餐厅写明着装要求，运动鞋和短裤可能在门口被挡下。出发前先看一眼比较妥。",
+          hi: "कुछ क्लब, थिएटर और भोजनालय लिखित पहनावा-नियम रखते हैं, और स्नीकर या शॉर्ट्स दरवाज़े से लौटाए जा सकते हैं। जाने से पहले देख लेना बेहतर है।",
+          es: "Algunos clubes, teatros y comedores tienen código escrito, y las zapatillas o los pantalones cortos pueden quedarse en la puerta. Conviene mirarlo antes de ir.",
+          ar: "بعض النوادي والمسارح والمطاعم لها قواعد لباس مكتوبة، وقد يُردّ الحذاء الرياضي أو الشورت عند الباب. ويُستحسن التحقّق قبل الذهاب.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "握手很短；亲吻和拥抱留给熟朋友，初次见面并不期待。天气不是话题，而是问候的延续。道谢说得非常频繁，不说会被察觉。",
+          hi: "हाथ मिलाना छोटा होता है; चुंबन और गले लगना क़रीबी दोस्तों के लिए है, पहली मुलाक़ात में अपेक्षित नहीं। मौसम कोई विषय नहीं, अभिवादन का ही अगला हिस्सा है। धन्यवाद बहुत बार कहा जाता है, और न कहना ध्यान में आ जाता है।",
+          es: "El apretón es breve; los besos y los abrazos se reservan para los amigos cercanos y no se esperan en un primer encuentro. El tiempo no es un tema, es la continuación del saludo. Las gracias se dan muy a menudo y no darlas se nota.",
+          ar: "المصافحة قصيرة؛ والقبلات والعناق للأصدقاء المقرّبين ولا تُتوقّع في أول لقاء. والطقس ليس موضوعًا بل تتمّة للتحية. ويُقال الشكر كثيرًا جدًا، وعدم قوله يُلاحَظ.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "坐下来吃饭约一成二五；在吧台买酒不给小费。账单上若有服务费，就不再另加。",
+          hi: "बैठकर खाने पर लगभग साढ़े बारह प्रतिशत; बार पर पेय के लिए कुछ नहीं। बिल में सेवा शुल्क हो तो ऊपर से कुछ नहीं जोड़ा जाता।",
+          es: "Alrededor de un doce y medio por ciento donde te sientas a comer; nada por una copa en la barra. Si la cuenta trae cargo por servicio, no se añade más.",
+          ar: "نحو اثني عشر ونصف بالمئة حيث تجلس للأكل؛ ولا شيء على مشروب عند البار. وإن كان في الفاتورة رسم خدمة فلا يُضاف غيره.",
+        },
+      },
+      {
+        name: {
           zh: "排队",
           hi: "क़तार",
           es: "La cola",
@@ -1502,34 +1698,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "कोई मेज़ पर सेवा देने नहीं आता; आप बार पर जाकर ऑर्डर करते और वहीं भुगतान करते हैं। समूह में लोग बारी-बारी सबके लिए ख़रीदते हैं।",
           es: "Nadie viene a la mesa; se pide y se paga en la barra. En grupo, cada uno invita una ronda por turno.",
           ar: "لا أحد يأتي إلى الطاولة؛ تطلب وتدفع عند البار. وفي المجموعة يشتري كل واحد جولة بدوره.",
-        },
-      },
-      {
-        name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
-        },
-        desc: {
-          zh: "坐下来吃饭约一成二五；在吧台买酒不给小费。账单上若有服务费，就不再另加。",
-          hi: "बैठकर खाने पर लगभग साढ़े बारह प्रतिशत; बार पर पेय के लिए कुछ नहीं। बिल में सेवा शुल्क हो तो ऊपर से कुछ नहीं जोड़ा जाता।",
-          es: "Alrededor de un doce y medio por ciento donde te sientas a comer; nada por una copa en la barra. Si la cuenta trae cargo por servicio, no se añade más.",
-          ar: "نحو اثني عشر ونصف بالمئة حيث تجلس للأكل؛ ولا شيء على مشروب عند البار. وإن كان في الفاتورة رسم خدمة فلا يُضاف غيره.",
-        },
-      },
-      {
-        name: {
-          zh: "着装规定",
-          hi: "पहनावे के नियम",
-          es: "Códigos de vestimenta",
-          ar: "قواعد اللباس",
-        },
-        desc: {
-          zh: "有些俱乐部、剧院和餐厅写明着装要求，运动鞋和短裤可能在门口被挡下。出发前先看一眼比较妥。",
-          hi: "कुछ क्लब, थिएटर और भोजनालय लिखित पहनावा-नियम रखते हैं, और स्नीकर या शॉर्ट्स दरवाज़े से लौटाए जा सकते हैं। जाने से पहले देख लेना बेहतर है।",
-          es: "Algunos clubes, teatros y comedores tienen código escrito, y las zapatillas o los pantalones cortos pueden quedarse en la puerta. Conviene mirarlo antes de ir.",
-          ar: "بعض النوادي والمسارح والمطاعم لها قواعد لباس مكتوبة، وقد يُردّ الحذاء الرياضي أو الشورت عند الباب. ويُستحسن التحقّق قبل الذهاب.",
         },
       },
     ],
@@ -1675,6 +1843,34 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "किल्ट शादी और समारोह की औपचारिक पोशाक है, पोशाक-नाटक नहीं। इसे किराए पर लिया जा सकता है, पर मज़ाक़ बनाना पसंद नहीं किया जाता।",
           es: "El kilt es traje formal de bodas y ceremonias, no un disfraz. Se puede alquilar, pero tomárselo a broma no sienta bien.",
           ar: "الكِلت لباس رسمي للأعراس والمناسبات لا زيّ تنكّري. ويمكن استئجاره، لكن المزاح به غير مستحبّ.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "握手短促，保持距离，不兴亲吻。在小镇或山路上擦肩而过要打声招呼，避开目光显得冷淡。开玩笑挖苦是闲谈的常态，不必往心里去。",
+          hi: "हाथ मिलाना छोटा होता है और दूरी बनी रहती है; चुंबन अपेक्षित नहीं। छोटे क़स्बे में या पगडंडी पर आमने-सामने आने पर अभिवादन रिवाज़ है, नज़र फेरना ठंडा लगता है। मज़ाक़ और चुटकी बातचीत का सामान्य हिस्सा है, बुरा मानना अपेक्षित नहीं।",
+          es: "El apretón es breve y la distancia se mantiene; no se esperan besos. En un pueblo pequeño o en un sendero se saluda al cruzarse, y apartar la mirada resulta frío. La guasa es parte normal de la conversación y no se espera que te ofendas.",
+          ar: "المصافحة قصيرة وتُحفظ المسافة؛ ولا تُتوقَّع القبلات. وفي بلدة صغيرة أو على درب، التحية عند العبور عادة، وتحويل النظر يبدو فاترًا. والمزاح اللاذع جزء عادي من الحديث ولا يُتوقَّع أن تنزعج منه.",
+        },
+      },
+      {
+        name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "坐下来吃的餐厅给百分之十；若账单已含服务费就不必再给。酒馆在吧台点单付款，酒水不给小费。坐出租车或理发抹个零即可。",
+          hi: "बैठकर खाने वाले रेस्तराँ में दस प्रतिशत; बिल में सेवा शुल्क लिखा हो तो अलग से नहीं। पब में बार पर जाकर ऑर्डर और भुगतान होता है, और पेय पर टिप नहीं दी जाती। टैक्सी और नाई के यहाँ राशि गोल कर देना काफ़ी है।",
+          es: "Un diez por ciento en un restaurante donde te sientas, y nada más si el servicio ya figura en la cuenta. En un pub se pide y se paga en la barra, y las bebidas no se propinan. Redondear basta en un taxi o en la peluquería.",
+          ar: "عشرة بالمئة في مطعم تجلس فيه، ولا شيء إضافي إن كانت الخدمة مدرجة في الحساب. وفي الحانة تطلب وتدفع عند البار، ولا بقشيش على المشروبات. ويكفي تقريب المبلغ في سيارة أجرة أو عند الحلّاق.",
         },
       },
       {
@@ -1852,6 +2048,48 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
+        },
+        desc: {
+          zh: "一天里天气能变四次；防水外套比雨伞管用，因为风会把伞吹翻。进教堂要遮肩。去酒馆不需要特别穿着，多数地方没有着装要求。",
+          hi: "मौसम एक ही दिन में चार बार बदलता है; छाते से बेहतर एक वॉटरप्रूफ़ बाहरी परत है, क्योंकि हवा छाता उलट देती है। गिरजाघर में कंधे ढके जाते हैं। पब के लिए कोई ख़ास पहनावा नहीं चाहिए, अधिकतर जगह ड्रेस कोड नहीं है।",
+          es: "El tiempo cambia cuatro veces en un día; una capa exterior impermeable gana al paraguas, porque el viento lo da la vuelta. En una iglesia se cubren los hombros. Para un pub no hace falta nada especial y casi ninguno tiene código de vestimenta.",
+          ar: "يتقلّب الطقس أربع مرات في اليوم؛ وطبقة خارجية مقاومة للماء أجدى من المظلّة، لأن الريح تقلبها. وتُغطّى الأكتاف في الكنيسة. ولا يلزم لباس خاص للحانة، ومعظمها بلا شروط على الباب.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "握手短促，亲吻留给熟朋友。“How are you” 是问候不是提问，不必长篇作答。与陌生人搭话很平常，排队或坐车时被搭话并不算打扰。",
+          hi: "हाथ मिलाना छोटा होता है और चुंबन क़रीबी दोस्तों के लिए है। “How are you” सवाल नहीं, अभिवादन है, लंबे जवाब की अपेक्षा नहीं। अजनबी से बात छेड़ना आम है; क़तार में या बस में कोई बोले तो वह दख़ल नहीं माना जाता।",
+          es: "El apretón es breve y los besos son para los amigos cercanos. “How are you” es un saludo, no una pregunta, y no se espera una respuesta larga. Entablar conversación con un desconocido es normal, y que te hablen en una cola o en el autobús no es una intromisión.",
+          ar: "المصافحة قصيرة والقبلات للأصدقاء المقرّبين. و“How are you” تحية لا سؤال، ولا يُنتظر جواب مطوّل. وبدء حديث مع غريب أمر عادي، وأن يكلّمك أحد في طابور أو في حافلة ليس تطفّلًا.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅一成；吧台的酒不给。账单上有服务费就不再加。",
+          hi: "रेस्तराँ में दस प्रतिशत; बार पर पेय के लिए कुछ नहीं। बिल में सेवा शुल्क हो तो ऊपर से कुछ नहीं।",
+          es: "Un diez por ciento en un restaurante; nada por una copa en la barra. Si el servicio está en la cuenta, no se añade más.",
+          ar: "عشرة بالمئة في المطعم؛ ولا شيء لمشروب عند البار. وإن كانت الخدمة في الفاتورة فلا يُضاف شيء.",
+        },
+      },
+      {
+        name: {
           zh: "轮流请客",
           hi: "बारी-बारी ख़रीदना",
           es: "Pagar rondas",
@@ -1876,34 +2114,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "गणराज्य और उत्तरी आयरलैंड अलग हैं, और एक को दूसरा मान लेना एक संवेदनशील विषय छू जाता है। संदेह हो तो द्वीप कहना सुरक्षित है।",
           es: "La República e Irlanda del Norte son distintas, y usar una por otra toca un asunto delicado. En la duda, decir la isla es lo seguro.",
           ar: "الجمهورية وأيرلندا الشمالية مختلفتان، واستعمال إحداهما مكان الأخرى يمسّ موضوعًا حسّاسًا. وعند الشكّ قُل الجزيرة.",
-        },
-      },
-      {
-        name: {
-          zh: "搭话",
-          hi: "बातचीत",
-          es: "La conversación",
-          ar: "الحديث",
-        },
-        desc: {
-          zh: "跟陌生人搭话很平常；在队里或公车上被攀谈不算冒犯。只是预期会简短而轻松。",
-          hi: "अजनबी से बात छेड़ना आम है; क़तार में या बस में कोई बोल पड़े तो यह दख़ल नहीं। बस अपेक्षा रहती है कि बात छोटी और हल्की हो।",
-          es: "Entablar conversación con un desconocido es corriente; que te hablen en la cola o en el autobús no es una intromisión. Se espera que sea breve y ligera.",
-          ar: "بدء حديث مع غريب أمر عادي؛ ومخاطبتك في الطابور أو الحافلة ليست تطفّلًا. لكن يُتوقَّع أن يكون قصيرًا وخفيفًا.",
-        },
-      },
-      {
-        name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
-        },
-        desc: {
-          zh: "餐厅一成；吧台的酒不给。账单上有服务费就不再加。",
-          hi: "रेस्तराँ में दस प्रतिशत; बार पर पेय के लिए कुछ नहीं। बिल में सेवा शुल्क हो तो ऊपर से कुछ नहीं।",
-          es: "Un diez por ciento en un restaurante; nada por una copa en la barra. Si el servicio está en la cuenta, no se añade más.",
-          ar: "عشرة بالمئة في المطعم؛ ولا شيء لمشروب عند البار. وإن كانت الخدمة في الفاتورة فلا يُضاف شيء.",
         },
       },
     ],
@@ -2039,30 +2249,44 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "距离",
-          hi: "दूरी",
-          es: "La distancia",
-          ar: "المسافة",
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
         },
         desc: {
-          zh: "公共交通上只要还有空座，就没人坐到你旁边，目光接触也很短。这不是冷淡，而是给空间的方式。",
-          hi: "सार्वजनिक परिवहन में जब तक कोई सीट ख़ाली है, कोई आपके बग़ल में नहीं बैठता और नज़रें भी ज़्यादा देर नहीं टिकतीं। यह रूखापन नहीं, जगह देने का तरीक़ा है।",
-          es: "En el transporte público nadie se sienta a tu lado mientras quede un asiento libre, y el contacto visual es breve. No es frialdad sino una forma de dar espacio.",
-          ar: "في النقل العام لا يجلس أحد بجوارك ما دام هناك مقعد فارغ، ويبقى تبادل النظرات قصيرًا. وليس هذا برودًا بل طريقة في منح المساحة.",
+          zh: "没有坏天气，只有穿错衣服：羊毛内层、保暖中层、防水外壳。棉质一湿就让人发冷。穿着朴素，张扬反而显眼。进屋要在门口脱鞋。",
+          hi: "ख़राब मौसम जैसी कोई चीज़ नहीं, ग़लत कपड़े होते हैं: ऊन की भीतरी परत, गर्मी रोकने वाली बीच की परत और वॉटरप्रूफ़ बाहरी खोल। सूती भीगते ही ठंडा कर देता है। पहनावा सादा है; भड़कीला ध्यान खींचता है। घर में घुसते समय जूते दरवाज़े पर उतरते हैं।",
+          es: "No hay mal tiempo, solo ropa equivocada: una base de lana, una capa aislante y una cáscara impermeable. El algodón enfría en cuanto se moja. El vestir es discreto y lo llamativo se nota. Los zapatos se quitan en la puerta de una casa.",
+          ar: "لا يوجد طقس سيّئ، بل ثياب خاطئة: طبقة صوف داخلية، وطبقة عازلة، وقشرة خارجية مقاومة للماء. والقطن يُبرّدك ما إن يبتلّ. واللباس متحفّظ، واللافت منه يُلاحَظ. وتُخلع الأحذية عند باب البيت.",
         },
       },
       {
         name: {
-          zh: "漫游权",
-          hi: "घूमने का अधिकार",
-          es: "El derecho a transitar",
-          ar: "حقّ التجوال",
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
         },
         desc: {
-          zh: "法律允许在开阔土地上行走与扎营；代价是带进去什么就带出来什么。留下垃圾是最严重的违背。",
-          hi: "क़ानून खुली ज़मीन पर चलने और डेरा डालने की इजाज़त देता है; बदले में जो भीतर ले गए वही बाहर लाना होता है। कचरा छोड़ना सबसे बड़ा उल्लंघन है।",
-          es: "La ley permite caminar y acampar en terreno abierto; a cambio, lo que entra contigo sale contigo. Dejar basura es la peor infracción.",
-          ar: "يسمح القانون بالمشي والتخييم في الأرض المفتوحة؛ وفي المقابل تُخرج ما أدخلته. وترك النفايات أسوأ خرق له.",
+          zh: "握手加点头就够了；拥抱和亲吻属于亲近的人。公共交通上只要还有空位，没人会坐到你旁边，也不会攀谈，这是距离而非失礼。但在山间小路上遇见要打招呼，那里规矩正好相反。",
+          hi: "हाथ मिलाना और सिर हिलाना काफ़ी है; गले लगना और चुंबन क़रीबी दायरे के लिए हैं। सार्वजनिक वाहन में जब तक सीटें ख़ाली हैं कोई आपके पास नहीं बैठता और न बात छेड़ता है — यह दूरी है, रूखापन नहीं। पर पहाड़ी पगडंडी पर मिलने वाले हर किसी को अभिवादन किया जाता है; वहाँ नियम उलट जाता है।",
+          es: "Basta un apretón y un gesto con la cabeza; los abrazos y besos son del círculo cercano. En el transporte público nadie se sienta a tu lado mientras haya asientos libres ni entabla conversación, y eso es distancia, no descortesía. En un sendero de montaña se saluda a quien te cruzas: allí la regla se invierte.",
+          ar: "تكفي مصافحة وإيماءة بالرأس؛ أما العناق والقبلات فللدائرة القريبة. وفي النقل العام لا يجلس أحد بجوارك ما دامت هناك مقاعد شاغرة ولا يبدأ حديثًا، وهذه مسافة لا جفاء. أما على درب الجبل فتُلقى التحية على كل من تعبر بجانبه؛ هناك تنقلب القاعدة.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "不作预期，因为工资就是照这个定的。满意的话把账单凑整就够。",
+          hi: "अपेक्षित नहीं, क्योंकि वेतन उसी हिसाब से तय हैं। संतुष्ट हों तो बिल पूरा कर देना काफ़ी है।",
+          es: "No se espera, porque los sueldos están fijados en consecuencia. Si quedaste contento, redondear la cuenta basta.",
+          ar: "غير متوقَّع، لأن الأجور محدَّدة على هذا الأساس. وإن أعجبك المكان فتقريب الفاتورة يكفي.",
         },
       },
       {
@@ -2081,16 +2305,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
+          zh: "漫游权",
+          hi: "घूमने का अधिकार",
+          es: "El derecho a transitar",
+          ar: "حقّ التجوال",
         },
         desc: {
-          zh: "不作预期，因为工资就是照这个定的。满意的话把账单凑整就够。",
-          hi: "अपेक्षित नहीं, क्योंकि वेतन उसी हिसाब से तय हैं। संतुष्ट हों तो बिल पूरा कर देना काफ़ी है।",
-          es: "No se espera, porque los sueldos están fijados en consecuencia. Si quedaste contento, redondear la cuenta basta.",
-          ar: "غير متوقَّع، لأن الأجور محدَّدة على هذا الأساس. وإن أعجبك المكان فتقريب الفاتورة يكفي.",
+          zh: "法律允许在开阔土地上行走与扎营；代价是带进去什么就带出来什么。留下垃圾是最严重的违背。",
+          hi: "क़ानून खुली ज़मीन पर चलने और डेरा डालने की इजाज़त देता है; बदले में जो भीतर ले गए वही बाहर लाना होता है। कचरा छोड़ना सबसे बड़ा उल्लंघन है।",
+          es: "La ley permite caminar y acampar en terreno abierto; a cambio, lo que entra contigo sale contigo. Dejar basura es la peor infracción.",
+          ar: "يسمح القانون بالمشي والتخييم في الأرض المفتوحة؛ وفي المقابل تُخرج ما أدخلته. وترك النفايات أسوأ خرق له.",
         },
       },
     ],
@@ -2226,20 +2450,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "进清真寺",
-          hi: "मस्जिद में प्रवेश",
-          es: "Entrar en una mezquita",
-          ar: "دخول المسجد",
-        },
-        desc: {
-          zh: "在用的清真寺一般不对非穆斯林开放，卡萨布兰卡那座大清真寺是明显的例外。能参观庭院或经学院的建筑另当别论。",
-          hi: "चालू मस्जिदें आम तौर पर ग़ैर-मुस्लिमों के लिए नहीं खुलतीं; कासाब्लांका की बड़ी मस्जिद स्पष्ट अपवाद है। जिन इमारतों का आँगन या मदरसा देखा जा सकता है, वे अलग मामला हैं।",
-          es: "Las mezquitas en uso no suelen abrirse a no musulmanes, con la gran mezquita de Casablanca como excepción clara. Los edificios cuyo patio o madraza se pueden visitar son otra cosa.",
-          ar: "المساجد العاملة لا تُفتح عادةً لغير المسلمين، ومسجد الدار البيضاء الكبير استثناء واضح. أما المباني التي يمكن زيارة صحنها أو مدرستها فأمر آخر.",
-        },
-      },
-      {
-        name: {
           zh: "穿什么",
           hi: "क्या पहनें",
           es: "Qué ponerse",
@@ -2250,6 +2460,48 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "कंधे और घुटने ढके रखना हर जगह सहूलियत देता है, ख़ासकर छोटे शहरों में। तटीय रिसॉर्ट में अपेक्षा ढीली रहती है।",
           es: "Llevar hombros y rodillas cubiertos hace todo más fácil, sobre todo en los pueblos. En los complejos de la costa la exigencia es menor.",
           ar: "تغطية الكتفين والركبتين تجعل كل مكان أيسر، خصوصًا في البلدات الصغيرة. وفي منتجعات الساحل تكون التوقّعات أخفّ.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "用右手轻握致意，之后常把手放到胸前。异性之间握手并非到处通行：等对方先伸手最稳妥。不先寒暄就直奔主题是不行的。",
+          hi: "अभिवादन दाएँ हाथ से और हल्की पकड़ से किया जाता है; उसके बाद हाथ को दिल पर रखना आम है। विपरीत लिंग से हाथ मिलाना हर जगह रिवाज़ नहीं: हाथ बढ़ाए जाने का इंतज़ार करना सबसे सुरक्षित है। हाल-चाल पूछे बिना मुद्दे पर नहीं आया जाता।",
+          es: "El saludo se da con la mano derecha y un apretón suave, seguido a menudo de llevarse la mano al corazón. Dar la mano entre hombres y mujeres no es costumbre en todas partes: lo más seguro es esperar a que te la tiendan. Nadie va al grano sin preguntar antes cómo estás.",
+          ar: "تُقدَّم التحية باليد اليمنى وبقبضة ليّنة، ويتبعها غالبًا وضع اليد على القلب. والمصافحة بين الجنسين ليست عادة في كل مكان: والأسلم انتظار أن تُمدّ اليد. ولا يُدخل في الموضوع قبل السؤال عن الحال.",
+        },
+      },
+      {
+        name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "餐厅给百分之十，咖啡馆抹零即可。市集里讲价是流程的一部分，第一个价不是最终价；不打算买就别久磨，这样更得体。有人主动带路或当向导通常是收费的，一开始就问清楚。",
+          hi: "रेस्तराँ में दस प्रतिशत, कैफ़े में खुल्ले गोल कर दिए जाते हैं। बाज़ार में मोल-भाव प्रक्रिया का हिस्सा है और पहला दाम आख़िरी नहीं; जो ख़रीदना नहीं है उसके लिए लंबा मोल-भाव न करना ज़्यादा शिष्ट है। रास्ता दिखाने या गाइड करने की पेशकश आमतौर पर शुल्क वाली होती है, शुरू में ही पूछ लें।",
+          es: "Un diez por ciento en un restaurante y redondear las monedas en un café. En el zoco regatear es parte del proceso y el primer precio no es el último; es más cortés no regatear largo por algo que no vas a comprar. Ofrecerse a guiarte o enseñarte el camino suele ser de pago: pregunta al principio.",
+          ar: "عشرة بالمئة في المطعم وتقريب الفكّة في المقهى. وفي السوق المساومة جزء من العملية وأول سعر ليس الأخير؛ والأذوق ألّا تطيل المساومة على ما لن تشتريه. وعرض المرافقة أو الدلالة على الطريق مدفوع غالبًا، فاسأل من البداية.",
+        },
+      },
+      {
+        name: {
+          zh: "进清真寺",
+          hi: "मस्जिद में प्रवेश",
+          es: "Entrar en una mezquita",
+          ar: "دخول المسجد",
+        },
+        desc: {
+          zh: "在用的清真寺一般不对非穆斯林开放，卡萨布兰卡那座大清真寺是明显的例外。能参观庭院或经学院的建筑另当别论。",
+          hi: "चालू मस्जिदें आम तौर पर ग़ैर-मुस्लिमों के लिए नहीं खुलतीं; कासाब्लांका की बड़ी मस्जिद स्पष्ट अपवाद है। जिन इमारतों का आँगन या मदरसा देखा जा सकता है, वे अलग मामला हैं।",
+          es: "Las mezquitas en uso no suelen abrirse a no musulmanes, con la gran mezquita de Casablanca como excepción clara. Los edificios cuyo patio o madraza se pueden visitar son otra cosa.",
+          ar: "المساجد العاملة لا تُفتح عادةً لغير المسلمين، ومسجد الدار البيضاء الكبير استثناء واضح. أما المباني التي يمكن زيارة صحنها أو مدرستها فأمر آخر.",
         },
       },
       {
@@ -2413,6 +2665,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "为场合穿衣",
+          hi: "मौक़े के लिए पहनावा",
+          es: "Vestirse para la ocasión",
+          ar: "اللباس للمناسبة",
+        },
+        desc: {
+          zh: "婚礼和庆典上盛装是预期之内，穿得随便反而可能被当作对主人的轻慢。有时还会请宾客用同一块布做衣服。",
+          hi: "शादी या जश्न में सज-धजकर आना अपेक्षित है, और सादा रह जाना मेज़बान की उपेक्षा लग सकता है। कभी-कभी मेहमानों से एक ही कपड़े से पोशाक सिलवाने को कहा जाता है।",
+          es: "En una boda o una celebración se espera que vayas arreglado, y ir sencillo puede leerse como un desaire al anfitrión. A veces se pide a los invitados que se hagan un traje con la misma tela.",
+          ar: "في العرس أو الاحتفال يُتوقَّع التأنّق، وقد يُقرأ البساطة استخفافًا بالمضيف. وأحيانًا يُطلب من الضيوف تفصيل ثياب من القماش نفسه.",
+        },
+      },
+      {
+        name: {
           zh: "打招呼要花的时间",
           hi: "अभिवादन में लगने वाला समय",
           es: "El tiempo del saludo",
@@ -2427,6 +2693,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "酒店和大餐厅可能在账单上加服务费和税，值得看一眼小票。没加的话给百分之五到十。市场里讲价很正常。刷卡并非处处可行，带些现金会省事。",
+          hi: "होटल और बड़े रेस्तराँ बिल में सेवा शुल्क और कर जोड़ सकते हैं, रसीद देख लेना ठीक रहता है। न जुड़ा हो तो पाँच से दस प्रतिशत। बाज़ार में मोल-भाव आम है। कार्ड हर जगह नहीं चलता, नक़द साथ रखना काम आसान करता है।",
+          es: "Los hoteles y los restaurantes grandes pueden añadir servicio e impuestos a la cuenta, así que conviene leer el recibo. Si no está añadido, un cinco o diez por ciento. Regatear es normal en un mercado. La tarjeta no se acepta en todas partes y llevar efectivo facilita las cosas.",
+          ar: "قد تضيف الفنادق والمطاعم الكبيرة الخدمة والضريبة إلى الحساب، فيُستحسن قراءة الفاتورة. وإن لم تُضَف فخمسة إلى عشرة بالمئة. والمساومة عادية في السوق. والبطاقة لا تُقبل في كل مكان، وحمل النقد يسهّل الأمور.",
+        },
+      },
+      {
+        name: {
           zh: "对年长者的尊重",
           hi: "बड़ों के प्रति आदर",
           es: "Deferencia a los mayores",
@@ -2437,20 +2717,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "बड़ों को नाम से नहीं, aunty या uncle कहकर पुकारा जाता है। योरूबा रिवाज़ में अभिवादन के साथ हल्का झुकना या घुटना मोड़ना भी होता है।",
           es: "A las personas mayores se las llama aunty o uncle y no por su nombre. En la costumbre yoruba, el saludo va con una leve inclinación o una rodilla doblada.",
           ar: "يُنادى الأكبر سنًّا بـ aunty أو uncle لا باسمه. وفي عرف اليوروبا تصاحب التحية انحناءة خفيفة أو ثني ركبة.",
-        },
-      },
-      {
-        name: {
-          zh: "为场合穿衣",
-          hi: "मौक़े के लिए पहनावा",
-          es: "Vestirse para la ocasión",
-          ar: "اللباس للمناسبة",
-        },
-        desc: {
-          zh: "婚礼和庆典上盛装是预期之内，穿得随便反而可能被当作对主人的轻慢。有时还会请宾客用同一块布做衣服。",
-          hi: "शादी या जश्न में सज-धजकर आना अपेक्षित है, और सादा रह जाना मेज़बान की उपेक्षा लग सकता है। कभी-कभी मेहमानों से एक ही कपड़े से पोशाक सिलवाने को कहा जाता है।",
-          es: "En una boda o una celebración se espera que vayas arreglado, y ir sencillo puede leerse como un desaire al anfitrión. A veces se pide a los invitados que se hagan un traje con la misma tela.",
-          ar: "في العرس أو الاحتفال يُتوقَّع التأنّق، وقد يُقرأ البساطة استخفافًا بالمضيف. وأحيانًا يُطلب من الضيوف تفصيل ثياب من القماش نفسه.",
         },
       },
       {
@@ -2600,6 +2866,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
+        },
+        desc: {
+          zh: "白天暖、傍晚凉：开普敦即便夏天也得带一件外搭，风还很大。日照毒辣，帽子和遮住手臂的衣服有用。在城里建议不要显露贵重首饰或手机。",
+          hi: "दिन में गर्म, शाम को ठंडा: केप टाउन में गर्मियों में भी एक परत चाहिए और हवा तेज़ चलती है। धूप जलाती है, इसलिए टोपी और बाँह ढकने वाला कपड़ा काम आता है। शहर में भड़कीले गहने और फ़ोन खुले में न रखने की सलाह दी जाती है।",
+          es: "Cálido de día y fresco al anochecer: incluso en verano Ciudad del Cabo pide una capa, y el viento sopla fuerte. El sol quema, así que ayudan un sombrero y los brazos cubiertos. En la ciudad se aconseja no llevar joyas llamativas ni el móvil a la vista.",
+          ar: "دافئ نهارًا وبارد مساءً: حتى في الصيف تطلب كيب تاون طبقة إضافية، والريح قوية. والشمس حارقة، فالقبّعة وتغطية الذراعين تساعدان. ويُنصح في المدينة بعدم حمل حليّ لافتة أو إظهار الهاتف.",
+        },
+      },
+      {
+        name: {
           zh: "打招呼",
           hi: "अभिवादन",
           es: "El saludo",
@@ -2614,20 +2894,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "被请去 braai",
-          hi: "ब्राई का न्योता",
-          es: "Una invitación a un braai",
-          ar: "دعوة إلى براي",
-        },
-        desc: {
-          zh: "被叫去 braai 是正经的邀请，带上酒或肉是惯例。时间有弹性，不去可没有。",
-          hi: "ब्राई में बुलाया जाना असली निमंत्रण है, और पेय या मांस ले जाना रिवाज़ है। समय लचीला है, न पहुँचना नहीं।",
-          es: "Que te inviten a un braai es una invitación de verdad, y llevar bebida o carne es la costumbre. La hora es flexible; no aparecer no lo es.",
-          ar: "الدعوة إلى براي دعوة حقيقية، والعادة أن تحمل شرابًا أو لحمًا. والساعة مرنة، أما التخلّف فلا.",
-        },
-      },
-      {
-        name: {
           zh: "小费",
           hi: "बख़्शीश",
           es: "Propina",
@@ -2638,6 +2904,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "रेस्तराँ में दस से पंद्रह प्रतिशत, और पेट्रोल पंप या पार्किंग में मदद करने वाले को छुट्टे। कई जगह यह काम बख़्शीश पर ही चलता है।",
           es: "Entre un diez y un quince por ciento en el restaurante, y monedas para quien ayuda en la gasolinera o el aparcamiento. En muchos sitios ese trabajo vive de la propina.",
           ar: "من عشرة إلى خمسة عشر بالمئة في المطعم، وفكّة لمن يساعدك في محطة الوقود أو الموقف. وفي أماكن كثيرة يقوم هذا العمل على البقشيش.",
+        },
+      },
+      {
+        name: {
+          zh: "被请去 braai",
+          hi: "ब्राई का न्योता",
+          es: "Una invitación a un braai",
+          ar: "دعوة إلى براي",
+        },
+        desc: {
+          zh: "被叫去 braai 是正经的邀请，带上酒或肉是惯例。时间有弹性，不去可没有。",
+          hi: "ब्राई में बुलाया जाना असली निमंत्रण है, और पेय या मांस ले जाना रिवाज़ है। समय लचीला है, न पहुँचना नहीं।",
+          es: "Que te inviten a un braai es una invitación de verdad, y llevar bebida o carne es la costumbre. La hora es flexible; no aparecer no lo es.",
+          ar: "الدعوة إلى براي دعوة حقيقية، والعادة أن تحمل شرابًا أو لحمًا. والساعة مرنة، أما التخلّف فلا.",
         },
       },
       {
@@ -2787,6 +3067,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
+        },
+        desc: {
+          zh: "进教堂要遮住肩膀和膝盖，像瓜达卢佩这样的朝圣地更严格。泳装留在海滩。高原城市白天暖和，日落后气温骤降，需要一件薄外搭。",
+          hi: "गिरजाघर में कंधे और घुटने ढके जाते हैं; ग्वादालूपे जैसे तीर्थ स्थलों पर यह और सख़्त है। समुद्रतट के कपड़े तट पर रहते हैं। पठारी शहरों में दिन गर्म रहता है और सूरज ढलते ही तापमान तेज़ी से गिरता है; एक हल्की परत चाहिए।",
+          es: "En una iglesia se cubren hombros y rodillas, y con más rigor en un lugar de peregrinación como Guadalupe. La ropa de playa se queda en la playa. En las ciudades del altiplano el día es cálido y la temperatura cae rápido al ponerse el sol: hace falta una capa ligera.",
+          ar: "تُغطّى الأكتاف والركب في الكنيسة، وبصرامة أكبر في موضع حجّ مثل غوادالوبي. وثياب الشاطئ تبقى على الشاطئ. وفي مدن الهضبة يكون النهار دافئًا وتهبط الحرارة سريعًا بعد الغروب، فتلزم طبقة خفيفة.",
+        },
+      },
+      {
+        name: {
           zh: "打招呼",
           hi: "अभिवादन",
           es: "El saludo",
@@ -2797,6 +3091,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "मिलते और विदा लेते समय हर व्यक्ति से अलग-अलग अभिवादन होता है; समूह को एक बार हाथ हिला देना कम पड़ता है। महिलाओं के साथ और परिचितों के बीच गाल पर एक चुंबन आम है।",
           es: "Se saluda y se despide a cada persona por separado; un solo gesto al grupo se queda corto. Un beso en la mejilla es normal con mujeres y entre conocidos.",
           ar: "يُسلَّم ويُودَّع كلُّ شخص على حدة؛ وتلويحة واحدة للمجموعة لا تكفي. وقبلة واحدة على الخدّ أمر عادي مع النساء وبين المعارف.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅一成到一成五，给装袋的人和看车的人一点零钱。身上要带现金。",
+          hi: "रेस्तराँ में दस से पंद्रह प्रतिशत, और सामान बाँधने या गाड़ी देखने वाले को छुट्टे। नक़द साथ रखना पड़ता है।",
+          es: "Entre un diez y un quince por ciento en el restaurante, y monedas para quien empaca la compra o cuida el coche. Hay que llevar efectivo.",
+          ar: "من عشرة إلى خمسة عشر بالمئة في المطعم، وفكّة لمن يعبّئ مشترياتك أو يحرس سيارتك. ويلزم حمل النقد.",
         },
       },
       {
@@ -2825,20 +3133,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "सामाजिक निमंत्रण में बताया गया समय अनुमानित होता है, और आधा घंटा देर से पहुँचना सामान्य है। कारोबारी भेंट पर यही छूट लागू नहीं होती।",
           es: "En una invitación social la hora es aproximada y llegar media hora después es normal. Esa flexibilidad no vale para una cita de trabajo.",
           ar: "في الدعوة الاجتماعية تكون الساعة تقريبية، والوصول بعد نصف ساعة عادي. ولا تنطبق هذه المرونة على موعد العمل.",
-        },
-      },
-      {
-        name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
-        },
-        desc: {
-          zh: "餐厅一成到一成五，给装袋的人和看车的人一点零钱。身上要带现金。",
-          hi: "रेस्तराँ में दस से पंद्रह प्रतिशत, और सामान बाँधने या गाड़ी देखने वाले को छुट्टे। नक़द साथ रखना पड़ता है।",
-          es: "Entre un diez y un quince por ciento en el restaurante, y monedas para quien empaca la compra o cuida el coche. Hay que llevar efectivo.",
-          ar: "من عشرة إلى خمسة عشر بالمئة في المطعم، وفكّة لمن يعبّئ مشترياتك أو يحرس سيارتك. ويلزم حمل النقد.",
         },
       },
     ],
@@ -2974,30 +3268,44 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "用双手",
-          hi: "दोनों हाथों से",
-          es: "Con las dos manos",
-          ar: "بكلتا اليدين",
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
         },
         desc: {
-          zh: "钱、卡、礼物和酒都用双手递与接；单手会显得随便。对年长的人更是如此。",
-          hi: "पैसा, कार्ड, उपहार और पेय दोनों हाथों से दिए और लिए जाते हैं; एक हाथ लापरवाह लगता है। बुज़ुर्ग के साथ यह और ज़्यादा मायने रखता है।",
-          es: "El dinero, las tarjetas, los regalos y las bebidas se dan y se reciben con las dos manos; con una sola parece descuidado. Con alguien mayor importa más.",
-          ar: "يُعطى المال والبطاقات والهدايا والمشروبات ويُؤخذ بكلتا اليدين؛ واليد الواحدة تبدو إهمالًا. ومع من هو أكبر سنًّا يزداد الأمر أهمية.",
+          zh: "穿着讲究整洁；上身遮、下身短很常见，反过来则少见：低胸和露肩不多。进寺庙要遮肩盖膝。进屋、进韩屋、进席地而坐的餐厅都要脱鞋，所以好穿脱的鞋和没破洞的袜子很实用。",
+          hi: "पहनावा सुथरा होता है; ऊपर ढका और नीचे छोटा सामान्य है, उल्टा कम: गहरा गला या खुला कंधा कम दिखता है। मंदिर में कंधे और घुटने ढके जाते हैं। घर, हानोक और ज़मीन पर बैठने वाले रेस्तराँ में जूते उतारे जाते हैं, इसलिए आसानी से निकलने वाले जूते और बिना छेद के मोज़े काम आसान करते हैं।",
+          es: "El vestir es pulcro; cubierto arriba y corto abajo no llama la atención, al revés sí: un escote profundo o un hombro al aire son raros. En un templo se cubren hombros y rodillas. Los zapatos se quitan en las casas, en las hanok y en los restaurantes de suelo, así que un calzado fácil de sacar y calcetines sin agujeros ayudan.",
+          ar: "اللباس مرتّب؛ التغطية في الأعلى والقِصر في الأسفل أمر عادي، والعكس أقلّ: فالياقة الغائرة والكتف العاري نادران. وتُغطّى الأكتاف والركب في المعبد. وتُخلع الأحذية في البيوت وبيوت الهانوك والمطاعم ذات الجلوس الأرضي، فحذاء سهل الخلع وجوارب بلا ثقوب يسهّلان الأمر.",
         },
       },
       {
         name: {
-          zh: "斟酒与喝酒",
-          hi: "डालना और पीना",
-          es: "Servir y beber",
-          ar: "الصبّ والشرب",
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
         },
         desc: {
-          zh: "自己的杯子不自己倒，而是倒给对方。和长辈同席喝酒时，头要略微转开。",
-          hi: "अपना गिलास ख़ुद नहीं भरते, सामने वाले का भरते हैं। बुज़ुर्ग के पास बैठकर पीते समय सिर थोड़ा बग़ल कर लिया जाता है।",
-          es: "No te llenas tu propio vaso sino el del otro. Al beber junto a alguien mayor, se gira un poco la cabeza.",
-          ar: "لا تملأ كأسك بل كأس الآخر. وعند الشرب بجوار من هو أكبر سنًّا تُدار الرأس قليلًا جانبًا.",
+          zh: "微微鞠躬是基本礼节；若要握手，左手托住右腕或右肘。递接钱、卡、礼物和酒水都用双手。年龄决定称呼方式，所以初次见面被问年纪不是好奇，而是在确定该怎么跟你说话。",
+          hi: "हल्का झुकना बुनियादी अभिवादन है; हाथ मिलाना हो तो बायाँ हाथ दाईं कलाई या कोहनी को सहारा देता है। पैसा, कार्ड, उपहार और पेय दोनों हाथों से दिए-लिए जाते हैं। उम्र तय करती है कि कौन किसे कैसे संबोधित करे, इसलिए मुलाक़ात में उम्र पूछा जाना जिज्ञासा नहीं, आपसे कैसे बात करनी है यह तय करने का तरीक़ा है।",
+          es: "Una leve inclinación es el saludo básico; si se da la mano, la izquierda sostiene la muñeca o el codo derechos. El dinero, las tarjetas, los regalos y las bebidas se dan y se reciben con las dos manos. La edad decide el trato, así que que te pregunten la edad al conocerte no es curiosidad sino la forma de saber cómo hablarte.",
+          ar: "الانحناء الخفيف هو التحية الأساسية؛ وإن صافحت، تسند اليد اليسرى الرسغَ أو المرفقَ الأيمن. ويُعطى المال والبطاقات والهدايا والمشروبات ويُؤخذ بكلتا اليدين. والعمر يحدّد صيغة المخاطبة، فسؤالك عن عمرك عند التعارف ليس فضولًا بل طريقة لمعرفة كيف يُحدَّث إليك.",
+        },
+      },
+      {
+        name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "不兴给小费，留下的钱可能会被追着还给你。账在出门时到柜台结，不在桌上付。一群人吃饭通常由一个人请客而不是分摊，下次换别人请。",
+          hi: "टिप का रिवाज़ नहीं और छोड़ा हुआ पैसा पीछे से लौटाया जा सकता है। बिल मेज़ पर नहीं, बाहर निकलते समय काउंटर पर चुकाया जाता है। समूह में बिल बाँटने के बजाय आमतौर पर एक व्यक्ति पूरा देता है, और अगली बार कोई और।",
+          es: "La propina no es costumbre y el dinero que dejas puede salir detrás de ti. La cuenta se paga en el mostrador al salir, no en la mesa. En grupo suele pagar una sola persona en vez de dividir, y la próxima vez paga otra.",
+          ar: "البقشيش ليس عادة، وقد يُلحق بك المال الذي تتركه. ويُدفع الحساب عند الكاشير أثناء الخروج لا على الطاولة. وفي المجموعة يدفع شخص واحد عادةً بدل التقسيم، ويدفع غيره في المرة التالية.",
         },
       },
       {
@@ -3016,16 +3324,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "年龄与称呼",
-          hi: "उम्र और संबोधन",
-          es: "La edad y el trato",
-          ar: "العمر والمخاطبة",
+          zh: "斟酒与喝酒",
+          hi: "डालना और पीना",
+          es: "Servir y beber",
+          ar: "الصبّ والشرب",
         },
         desc: {
-          zh: "年龄决定称呼方式，所以初见时问年龄不是闲扯。称呼多用头衔而不是名字。",
-          hi: "उम्र संबोधन का रूप तय करती है, इसीलिए पहली भेंट में उम्र पूछना बेकार की जिज्ञासा नहीं। लोगों को नाम से नहीं, पदवी से पुकारा जाता है।",
-          es: "La edad fija la forma de tratamiento, y por eso se pregunta al conocerse y no es mera curiosidad. A la gente se la llama por el título antes que por el nombre.",
-          ar: "العمر يحدّد صيغة المخاطبة، ولذلك يُسأل عنه عند التعارف وليس فضولًا. ويُنادى الناس بألقابهم لا بأسمائهم.",
+          zh: "自己的杯子不自己倒，而是倒给对方。和长辈同席喝酒时，头要略微转开。",
+          hi: "अपना गिलास ख़ुद नहीं भरते, सामने वाले का भरते हैं। बुज़ुर्ग के पास बैठकर पीते समय सिर थोड़ा बग़ल कर लिया जाता है।",
+          es: "No te llenas tu propio vaso sino el del otro. Al beber junto a alguien mayor, se gira un poco la cabeza.",
+          ar: "لا تملأ كأسك بل كأس الآخر. وعند الشرب بجوار من هو أكبر سنًّا تُدار الرأس قليلًا جانبًا.",
         },
       },
     ],
@@ -3362,6 +3670,34 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "初次见面握手，熟人之间贴面两下。对长辈要亲手背再贴到额头，节庆时尤其如此。异性之间握手并非在所有圈子里通行，等对方先伸手比较稳妥。",
+          hi: "परिचय पर हाथ मिलाया जाता है; परिचित से दो बार गाल मिलाए जाते हैं। बड़ों का हाथ चूमकर माथे से लगाया जाता है, ख़ासकर त्योहार पर। विपरीत लिंग से हाथ मिलाना हर हलक़े में रिवाज़ नहीं, इसलिए हाथ बढ़ाए जाने का इंतज़ार सुरक्षित है।",
+          es: "Apretón de manos al presentarse y dos besos con alguien conocido. A un mayor se le besa la mano y se lleva a la frente, sobre todo en las fiestas religiosas. Dar la mano entre hombres y mujeres no es costumbre en todos los círculos: esperar a que te la tiendan es lo seguro.",
+          ar: "مصافحة عند التعارف، وقبلتان على الخدّين مع من تعرفه. وتُقبَّل يد الكبير وتُرفع إلى الجبين، خاصة في العيد. والمصافحة بين الجنسين ليست عادة في كل الأوساط، فانتظار أن تُمدّ اليد هو الأسلم.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅留账单的一成现金，放在桌上而不是加在卡上。出租车和咖啡凑个整就够。",
+          hi: "रेस्तराँ में बिल का दस प्रतिशत नक़द, मेज़ पर छोड़ा जाता है, कार्ड में जोड़ा नहीं जाता। टैक्सी और कॉफ़ी के लिए रक़म पूरी कर देना काफ़ी है।",
+          es: "En un restaurante, un diez por ciento en efectivo dejado en la mesa y no añadido a la tarjeta. Para un taxi o un café basta con redondear.",
+          ar: "في المطعم عشرة بالمئة نقدًا تُترك على الطاولة لا تُضاف إلى البطاقة. ويكفي تقريب المبلغ في سيارة الأجرة والقهوة.",
+        },
+      },
+      {
+        name: {
           zh: "请你喝茶",
           hi: "चाय की पेशकश",
           es: "El té que te ofrecen",
@@ -3386,20 +3722,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "घर के भीतर जूते नहीं पहने जाते; दरवाज़े पर चप्पलें रखी रहती हैं। यह बिना कहे ख़ुद किया जाता है।",
           es: "No se entra con zapatos en una casa; en la puerta esperan unas zapatillas. Esto se hace sin que nadie lo pida.",
           ar: "لا يُدخَل البيت بالحذاء؛ وتنتظر الشباشب عند الباب. ويُفعل هذا دون أن يُطلَب.",
-        },
-      },
-      {
-        name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
-        },
-        desc: {
-          zh: "餐厅留账单的一成现金，放在桌上而不是加在卡上。出租车和咖啡凑个整就够。",
-          hi: "रेस्तराँ में बिल का दस प्रतिशत नक़द, मेज़ पर छोड़ा जाता है, कार्ड में जोड़ा नहीं जाता। टैक्सी और कॉफ़ी के लिए रक़म पूरी कर देना काफ़ी है।",
-          es: "En un restaurante, un diez por ciento en efectivo dejado en la mesa y no añadido a la tarjeta. Para un taxi o un café basta con redondear.",
-          ar: "في المطعم عشرة بالمئة نقدًا تُترك على الطاولة لا تُضاف إلى البطاقة. ويكفي تقريب المبلغ في سيارة الأجرة والقهوة.",
         },
       },
     ],
@@ -3600,6 +3922,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "教堂里的穿着",
+          hi: "चर्च में पहनावा",
+          es: "Vestir en una iglesia",
+          ar: "اللباس في الكنيسة",
+        },
+        desc: {
+          zh: "仍在举行礼拜的教堂里，肩膀与膝盖要遮住，帽子要摘下。就算是游客多的教堂，弥撒时间也要安静。",
+          hi: "जिन गिरजाघरों में आज भी उपासना होती है, वहाँ कंधे और घुटने ढके रहते हैं और टोपी उतारी जाती है। पर्यटक वाले गिरजाघरों में भी प्रार्थना के समय चुप्पी अपेक्षित है।",
+          es: "En las iglesias que siguen en uso, hombros y rodillas van cubiertos y el sombrero se quita. Incluso en las más turísticas se espera silencio durante la misa.",
+          ar: "في الكنائس التي ما زالت تُقام فيها الصلوات يبقى الكتفان والركبتان مغطّيين وتُخلع القبّعة. وحتى في المزدحمة بالسيّاح يُنتظر الصمت أثناء القدّاس.",
+        },
+      },
+      {
+        name: {
           zh: "先问好",
           hi: "पहले अभिवादन",
           es: "Saluda antes de hablar",
@@ -3614,16 +3950,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "教堂里的穿着",
-          hi: "चर्च में पहनावा",
-          es: "Vestir en una iglesia",
-          ar: "اللباس في الكنيسة",
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
         },
         desc: {
-          zh: "仍在举行礼拜的教堂里，肩膀与膝盖要遮住，帽子要摘下。就算是游客多的教堂，弥撒时间也要安静。",
-          hi: "जिन गिरजाघरों में आज भी उपासना होती है, वहाँ कंधे और घुटने ढके रहते हैं और टोपी उतारी जाती है। पर्यटक वाले गिरजाघरों में भी प्रार्थना के समय चुप्पी अपेक्षित है।",
-          es: "En las iglesias que siguen en uso, hombros y rodillas van cubiertos y el sombrero se quita. Incluso en las más turísticas se espera silencio durante la misa.",
-          ar: "في الكنائس التي ما زالت تُقام فيها الصلوات يبقى الكتفان والركبتان مغطّيين وتُخلع القبّعة. وحتى في المزدحمة بالسيّاح يُنتظر الصمت أثناء القدّاس.",
+          zh: "服务费依法已含在账单里，不必另给。若觉得满意，凑个两三欧元是惯常的表示。",
+          hi: "क़ानूनन सेवा शुल्क बिल में शामिल है, इसलिए अलग से कुछ देना ज़रूरी नहीं। संतुष्ट हों तो दो-तीन यूरो छोड़ना आम तरीक़ा है।",
+          es: "El servicio va incluido por ley, así que no hace falta nada extra. Si quedaste contento, un par de euros es el gesto habitual.",
+          ar: "الخدمة مشمولة بالقانون، فلا يلزم شيء إضافي. وإن أعجبك المكان فتَرْك يورو أو اثنين هو المعتاد.",
         },
       },
       {
@@ -3642,16 +3978,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
+          zh: "店里的规矩",
+          hi: "दुकान का तरीक़ा",
+          es: "Cómo funciona una tienda",
+          ar: "نظام المتجر",
         },
         desc: {
-          zh: "服务费依法已含在账单里，不必另给。若觉得满意，凑个两三欧元是惯常的表示。",
-          hi: "क़ानूनन सेवा शुल्क बिल में शामिल है, इसलिए अलग से कुछ देना ज़रूरी नहीं। संतुष्ट हों तो दो-तीन यूरो छोड़ना आम तरीक़ा है।",
-          es: "El servicio va incluido por ley, así que no hace falta nada extra. Si quedaste contento, un par de euros es el gesto habitual.",
-          ar: "الخدمة مشمولة بالقانون، فلا يلزم شيء إضافي. وإن أعجبك المكان فتَرْك يورو أو اثنين هو المعتاد.",
+          zh: "在集市和果蔬店不自己挑拣，要请店家拿。小店里橱窗中的东西都有次序，不插队。出门说 au revoir，和进门说 bonjour 一样是本分。",
+          hi: "बाज़ार और सब्ज़ी की दुकान पर सामान ख़ुद नहीं छुआ जाता, दुकानदार से माँगा जाता है। छोटी दुकान में शोकेस की हर चीज़ की अपनी बारी है और क़तार नहीं तोड़ी जाती। निकलते समय au revoir कहना उतना ही अपेक्षित है जितना घुसते समय bonjour।",
+          es: "En un mercado o una frutería no se toca el género: se pide. En una tienda pequeña todo lo del escaparate tiene su turno y no se cuela nadie. Decir au revoir al salir se espera tanto como bonjour al entrar.",
+          ar: "في السوق أو عند الخضري لا تلمس البضاعة بنفسك، بل تطلبها. وفي المحل الصغير لكل ما في الواجهة دوره ولا يُتخطّى الطابور. وقول au revoir عند الخروج متوقَّع بقدر bonjour عند الدخول.",
         },
       },
     ],
@@ -3852,16 +4188,30 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "鞋",
-          hi: "जूते",
-          es: "Los zapatos",
-          ar: "الأحذية",
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
         },
         desc: {
-          zh: "进家门、传统旅馆、寺院的木地板和一些餐厅都要脱鞋。穿没有破洞的袜子会让这一天省心。",
-          hi: "घर, पारंपरिक सराय, मंदिर के लकड़ी के फ़र्श और कुछ भोजनालयों में जूते उतर जाते हैं। बिना छेद वाले मोज़े दिन आसान कर देते हैं।",
-          es: "Los zapatos se quitan en una casa, una posada tradicional, el suelo de madera de un templo y algunos restaurantes. Unos calcetines sin agujeros facilitan el día.",
-          ar: "تُخلع الأحذية في البيت والنزل التقليدي وأرضية المعبد الخشبية وبعض المطاعم. والجوارب السليمة تجعل اليوم أيسر.",
+          zh: "穿着朴素整洁，张扬反而显眼。进住宅、传统旅馆、寺庙木地板和部分餐厅都不能穿鞋，所以好穿脱的鞋和没破洞的袜子能救急。寺庙里要遮肩。",
+          hi: "पहनावा सादा और सुथरा होता है; भड़कीला ध्यान खींचता है। घर, पारंपरिक सराय, मंदिर के लकड़ी के फ़र्श और कुछ रेस्तराँ में जूते नहीं जाते, इसलिए आसानी से उतरने वाले जूते और बिना छेद के मोज़े दिन बचा लेते हैं। मंदिर में कंधे ढके रखे जाते हैं।",
+          es: "El vestir es sencillo y pulcro; lo llamativo destaca. Los zapatos no entran en una casa, en una posada tradicional, en el suelo de madera de un templo ni en algunos restaurantes, así que un calzado fácil de quitar y calcetines sin agujeros salvan el día. En un templo se llevan los hombros cubiertos.",
+          ar: "اللباس بسيط ومرتّب؛ واللافت منه يُلاحَظ. ولا تدخل الأحذية البيوت ولا النزل التقليدية ولا أرضية المعبد الخشبية ولا بعض المطاعم، فحذاء سهل الخلع وجوارب بلا ثقوب ينقذان اليوم. وتبقى الأكتاف مغطّاة في المعبد.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "鞠躬是问候：弯多少取决于对方是谁，对访客来说微微点头就够了。握手不常见，只有对方先伸手才握。名片要双手递上，接过后要先看，不立刻塞进口袋。",
+          hi: "झुककर अभिवादन किया जाता है: कितना झुकेंगे यह सामने वाले पर निर्भर है, और मेहमान से सिर का हल्का झुकाव ही अपेक्षित है। हाथ मिलाना आम नहीं, सामने वाला बढ़ाए तभी। विज़िटिंग कार्ड दोनों हाथों से दिया जाता है, लेते ही पढ़ा जाता है और सीधे जेब में नहीं रखा जाता।",
+          es: "La reverencia es el saludo: cuánto te inclinas depende de quién tienes delante, y a un visitante solo se le pide una leve inclinación de cabeza. Darse la mano es poco común y solo ocurre si el otro la tiende. La tarjeta se entrega con las dos manos, se lee al recibirla y no se guarda enseguida en el bolsillo.",
+          ar: "الانحناء هو التحية: ومقداره يتبع من أمامك، ولا يُطلب من الزائر سوى إيماءة خفيفة بالرأس. والمصافحة غير شائعة ولا تحدث إلا إن مدّ الآخر يده. وتُعطى بطاقة العمل بكلتا اليدين، وتُقرأ عند استلامها، ولا تُوضع في الجيب فورًا.",
         },
       },
       {
@@ -3876,6 +4226,20 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "बख़्शीश नहीं दी जाती, और छोड़ा हुआ पैसा अक्सर पीछे आकर लौटा दिया जाता है। अच्छी सेवा को क़ीमत का हिस्सा माना जाता है।",
           es: "No se dan propinas, y el dinero que dejas suele devolvértelo alguien que te alcanza. El buen servicio se considera parte del precio.",
           ar: "لا يُعطى بقشيش، والمال المتروك يُلحَق بك ويُعاد إليك غالبًا. والخدمة الجيدة تُعدّ جزءًا من السعر.",
+        },
+      },
+      {
+        name: {
+          zh: "鞋",
+          hi: "जूते",
+          es: "Los zapatos",
+          ar: "الأحذية",
+        },
+        desc: {
+          zh: "进家门、传统旅馆、寺院的木地板和一些餐厅都要脱鞋。穿没有破洞的袜子会让这一天省心。",
+          hi: "घर, पारंपरिक सराय, मंदिर के लकड़ी के फ़र्श और कुछ भोजनालयों में जूते उतर जाते हैं। बिना छेद वाले मोज़े दिन आसान कर देते हैं।",
+          es: "Los zapatos se quitan en una casa, una posada tradicional, el suelo de madera de un templo y algunos restaurantes. Unos calcetines sin agujeros facilitan el día.",
+          ar: "تُخلع الأحذية في البيت والنزل التقليدي وأرضية المعبد الخشبية وبعض المطاعم. والجوارب السليمة تجعل اليوم أيسر.",
         },
       },
       {
@@ -4104,6 +4468,48 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
+        },
+        desc: {
+          zh: "城市里穿着自由多样；进寺庙和道观要遮肩盖膝，有些地方还要脱帽。北方冬天严寒而室内有暖气，外面厚、里面薄的分层最合适。用伞遮阳很常见，没人觉得奇怪。",
+          hi: "शहरों में पहनावा स्वतंत्र और विविध है; मंदिर या मठ में कंधे और घुटने ढके जाते हैं, कहीं-कहीं टोपी भी उतारी जाती है। उत्तर में सर्दी कड़ी होती है जबकि भीतर हीटिंग रहती है, इसलिए बाहर मोटी और भीतर पतली परत ठीक रहती है। धूप से बचने के लिए छाता आम है और कोई इसे अजीब नहीं मानता।",
+          es: "En las ciudades el vestir es libre y variado; en un templo o monasterio se cubren hombros y rodillas y en algunos se quita el sombrero. El invierno del norte es duro y los interiores van con calefacción, así que una capa gruesa fuera sobre una fina dentro funciona. Usar paraguas contra el sol es común y a nadie le extraña.",
+          ar: "اللباس في المدن حرّ ومتنوّع؛ وتُغطّى الأكتاف والركب في المعابد والأديرة وتُخلع القبّعات في بعضها. وشتاء الشمال قاسٍ بينما الدواخل مدفّأة، فطبقة سميكة في الخارج فوق أخرى رقيقة في الداخل تفي بالغرض. واستخدام المظلّة ضدّ الشمس شائع ولا يستغربه أحد.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "点头致意或短促握手就够了，不兴拥抱和亲吻。一群人里先问候年长或职位最高的。姓在前，所以王伟要称王先生。",
+          hi: "हल्का सिर हिलाना या छोटा-सा हाथ मिलाना काफ़ी है; गले लगना और चुंबन अपेक्षित नहीं। समूह में सबसे बड़े या सबसे वरिष्ठ व्यक्ति का अभिवादन पहले होता है। उपनाम पहले आता है, यानी वांग वेई को मिस्टर वांग कहा जाता है।",
+          es: "Basta un leve gesto con la cabeza o un apretón corto; no se esperan abrazos ni besos. En un grupo se saluda primero a la persona de más edad o más rango. El apellido va delante, así que a Wang Wei se le llama señor Wang.",
+          ar: "تكفي إيماءة خفيفة بالرأس أو مصافحة قصيرة؛ ولا يُتوقَّع العناق أو التقبيل. وفي المجموعة يُحيَّا الأكبر سنًا أو الأعلى رتبة أولًا. واسم العائلة يأتي أولًا، فيُنادى وانغ وي بالسيد وانغ.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "一般不作预期，有些地方还会退回来。旅游酒店和导游是例外。",
+          hi: "आम तौर पर अपेक्षित नहीं और कुछ जगह लौटा भी दी जाती है। पर्यटक होटल और गाइड इसका अपवाद हैं।",
+          es: "En general no se espera, y en algunos sitios te la devuelven. Los hoteles turísticos y los guías son la excepción.",
+          ar: "غير متوقَّع عمومًا، وفي بعض الأماكن يُعاد إليك. وفنادق السيّاح والمرشدون استثناء.",
+        },
+      },
+      {
+        name: {
           zh: "付款",
           hi: "भुगतान",
           es: "Pagar",
@@ -4142,20 +4548,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "विज़िटिंग कार्ड या दस्तावेज़ दोनों हाथों से दिया जाता है, और लेकर तुरंत जेब में रखने के बजाय पढ़ा जाता है। कामकाजी जीवन में यह ध्यान दी जाने वाली शिष्टता है।",
           es: "Una tarjeta o un documento se entrega con las dos manos, y se lee en lugar de guardarlo al instante. En el trabajo es una cortesía que se nota.",
           ar: "تُسلَّم البطاقة أو الوثيقة بكلتا اليدين، وتُقرأ بدل وضعها في الجيب فورًا. وفي بيئة العمل مجاملة ملحوظة.",
-        },
-      },
-      {
-        name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
-        },
-        desc: {
-          zh: "一般不作预期，有些地方还会退回来。旅游酒店和导游是例外。",
-          hi: "आम तौर पर अपेक्षित नहीं और कुछ जगह लौटा भी दी जाती है। पर्यटक होटल और गाइड इसका अपवाद हैं।",
-          es: "En general no se espera, y en algunos sitios te la devuelven. Los hoteles turísticos y los guías son la excepción.",
-          ar: "غير متوقَّع عمومًا، وفي بعض الأماكن يُعاد إليك. وفنادق السيّاح والمرشدون استثناء.",
         },
       },
     ],
@@ -4370,20 +4762,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "右手",
-          hi: "दायाँ हाथ",
-          es: "La mano derecha",
-          ar: "اليد اليمنى",
-        },
-        desc: {
-          zh: "吃饭、递钱和传递东西都用右手。左手被视为留给清洁的。",
-          hi: "खाना, पैसे देना और कोई चीज़ बढ़ाना दाएँ हाथ से होता है। बायाँ हाथ सफ़ाई के लिए माना जाता है।",
-          es: "Comer, dar dinero y pasar cualquier cosa se hace con la mano derecha. La izquierda se considera reservada al aseo.",
-          ar: "الأكل ومناولة المال وتمرير أي شيء تكون باليد اليمنى. وتُعدّ اليسرى مخصَّصة للنظافة.",
-        },
-      },
-      {
-        name: {
           zh: "打招呼",
           hi: "अभिवादन",
           es: "El saludo",
@@ -4394,6 +4772,34 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "हथेलियाँ जोड़कर नमस्ते कहना हर स्थिति में काम आता है और इसमें छूना नहीं पड़ता। महिला से हाथ तब तक नहीं मिलाया जाता जब तक वह ख़ुद हाथ न बढ़ाए।",
           es: "Juntar las palmas y decir namaste sirve en cualquier situación y no requiere contacto. A una mujer no se le ofrece la mano salvo que la extienda ella primero.",
           ar: "ضمّ الكفّين وقول ناماستي يصلح في أي موقف ولا يحتاج ملامسة. ولا تُمدّ اليد لامرأة ما لم تمدّها هي أولًا.",
+        },
+      },
+      {
+        name: {
+          zh: "账单与小费",
+          hi: "बिल और टिप",
+          es: "La cuenta y la propina",
+          ar: "الحساب والبقشيش",
+        },
+        desc: {
+          zh: "大餐厅可能收服务费；收了就不必再给小费，没收则给百分之五到十。小饭馆和路边摊不兴给。坐出租车或三轮车，出发前谈好价钱或要求打表，可以省去纠纷。",
+          hi: "बड़े रेस्तराँ में सेवा शुल्क जुड़ सकता है; जुड़ा हो तो टिप की ज़रूरत नहीं, न जुड़ा हो तो पाँच से दस प्रतिशत। छोटे भोजनालय और ठेले पर अपेक्षित नहीं। टैक्सी या ऑटो में चलने से पहले किराया तय करना या मीटर माँगना उलझन से बचाता है।",
+          es: "Un restaurante grande puede añadir un cargo por servicio; si está, no hace falta propina, y si no, un cinco o diez por ciento. No se espera en un comedor pequeño ni en un puesto callejero. En un taxi o un auto, acordar el precio antes de salir o pedir el taxímetro evita líos.",
+          ar: "قد يضيف المطعم الكبير رسم خدمة؛ فإن أُضيف فلا حاجة لبقشيش، وإن لم يُضف فخمسة إلى عشرة بالمئة. ولا يُتوقَّع في مطعم صغير أو بسطة شارع. وفي سيارة الأجرة أو التوك توك، الاتفاق على الأجرة قبل الانطلاق أو طلب العدّاد يوفّر اللبس.",
+        },
+      },
+      {
+        name: {
+          zh: "右手",
+          hi: "दायाँ हाथ",
+          es: "La mano derecha",
+          ar: "اليد اليمنى",
+        },
+        desc: {
+          zh: "吃饭、递钱和传递东西都用右手。左手被视为留给清洁的。",
+          hi: "खाना, पैसे देना और कोई चीज़ बढ़ाना दाएँ हाथ से होता है। बायाँ हाथ सफ़ाई के लिए माना जाता है।",
+          es: "Comer, dar dinero y pasar cualquier cosa se hace con la mano derecha. La izquierda se considera reservada al aseo.",
+          ar: "الأكل ومناولة المال وتمرير أي شيء تكون باليد اليمنى. وتُعدّ اليسرى مخصَّصة للنظافة.",
         },
       },
       {
@@ -4608,16 +5014,44 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "亲近",
-          hi: "नज़दीकी",
-          es: "La cercanía",
-          ar: "القرب",
+          zh: "沙滩装",
+          hi: "समुद्र-तट का पहनावा",
+          es: "La ropa de playa",
+          ar: "لباس الشاطئ",
         },
         desc: {
-          zh: "说话时站得近，碰触和拥抱都很自然。往后退一步可能被读成在拉开距离。",
-          hi: "बात करते समय लोग पास खड़े होते हैं, और छूना या गले लगना सामान्य है। पीछे हट जाना दूरी बनाने जैसा पढ़ा जा सकता है।",
-          es: "Al hablar la gente se acerca, y tocar y abrazar es corriente. Dar un paso atrás puede leerse como poner distancia.",
-          ar: "يقف الناس قريبين أثناء الحديث، واللمس والعناق أمر عادي. والتراجع خطوة قد يُقرأ وضعًا للمسافة.",
+          zh: "泳装留在沙滩和海滨路上；进店或进餐厅要加件衣服。在里约也一样。",
+          hi: "तैराकी के कपड़े समुद्र-तट और तटीय सड़क तक ही रहते हैं; दुकान या रेस्तराँ में घुसते समय ऊपर कुछ पहना जाता है। यह रियो में भी लागू है।",
+          es: "El bañador se queda en la playa y el paseo marítimo; para entrar en una tienda o un restaurante te pones algo encima. Eso vale también en Río.",
+          ar: "ملابس السباحة تبقى على الشاطئ والكورنيش؛ ولدخول محل أو مطعم تُلبَس فوقها قطعة. وهذا سارٍ حتى في ريو.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "女性之间以及男女之间贴面亲吻，次数因城市而异：里约两下，圣保罗一下。两位男士之间握手或拍背式拥抱。交谈时距离很近，往后退会被看作冷淡。",
+          hi: "महिलाओं के बीच और मिश्रित समूह में गाल पर चुंबन; संख्या शहर के हिसाब से बदलती है — रियो में दो, साओ पाउलो में एक। दो पुरुषों के बीच हाथ मिलाना या पीठ थपथपाकर गले लगना। बात करते समय दूरी कम होती है; पीछे हटना ठंडेपन जैसा लगता है।",
+          es: "Besos en la mejilla entre mujeres y en grupo mixto, y el número cambia según la ciudad: dos en Río, uno en São Paulo. Entre dos hombres, apretón de manos o abrazo con palmada en la espalda. Se habla a poca distancia y echarse atrás se lee como frialdad.",
+          ar: "قبلات على الخدّ بين النساء وفي المجالس المختلطة، وعددها يتبدّل بحسب المدينة: اثنتان في ريو وواحدة في ساو باولو. وبين رجلين مصافحة أو عناق مع ربتة على الظهر. والمسافة قريبة أثناء الحديث، والتراجع للخلف يُقرأ فتورًا.",
+        },
+      },
+      {
+        name: {
+          zh: "账单",
+          hi: "बिल",
+          es: "La cuenta",
+          ar: "الفاتورة",
+        },
+        desc: {
+          zh: "账单通常已加一成服务费，而且预期是要付的。上面不必再加。",
+          hi: "बिल में आम तौर पर दस प्रतिशत सेवा शुल्क जुड़ा होता है और उसे चुकाना अपेक्षित है। ऊपर से कुछ और देने की ज़रूरत नहीं।",
+          es: "Suele añadirse un diez por ciento de servicio y se espera que se pague. No hace falta nada más encima.",
+          ar: "يُضاف عادةً عشرة بالمئة رسم خدمة ويُتوقَّع دفعه. ولا يلزم شيء فوقه.",
         },
       },
       {
@@ -4636,30 +5070,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "沙滩装",
-          hi: "समुद्र-तट का पहनावा",
-          es: "La ropa de playa",
-          ar: "لباس الشاطئ",
+          zh: "亲近",
+          hi: "नज़दीकी",
+          es: "La cercanía",
+          ar: "القرب",
         },
         desc: {
-          zh: "泳装留在沙滩和海滨路上；进店或进餐厅要加件衣服。在里约也一样。",
-          hi: "तैराकी के कपड़े समुद्र-तट और तटीय सड़क तक ही रहते हैं; दुकान या रेस्तराँ में घुसते समय ऊपर कुछ पहना जाता है। यह रियो में भी लागू है।",
-          es: "El bañador se queda en la playa y el paseo marítimo; para entrar en una tienda o un restaurante te pones algo encima. Eso vale también en Río.",
-          ar: "ملابس السباحة تبقى على الشاطئ والكورنيش؛ ولدخول محل أو مطعم تُلبَس فوقها قطعة. وهذا سارٍ حتى في ريو.",
-        },
-      },
-      {
-        name: {
-          zh: "账单",
-          hi: "बिल",
-          es: "La cuenta",
-          ar: "الفاتورة",
-        },
-        desc: {
-          zh: "账单通常已加一成服务费，而且预期是要付的。上面不必再加。",
-          hi: "बिल में आम तौर पर दस प्रतिशत सेवा शुल्क जुड़ा होता है और उसे चुकाना अपेक्षित है। ऊपर से कुछ और देने की ज़रूरत नहीं।",
-          es: "Suele añadirse un diez por ciento de servicio y se espera que se pague. No hace falta nada más encima.",
-          ar: "يُضاف عادةً عشرة بالمئة رسم خدمة ويُتوقَّع دفعه. ولا يلزم شيء فوقه.",
+          zh: "说话时站得近，碰触和拥抱都很自然。往后退一步可能被读成在拉开距离。",
+          hi: "बात करते समय लोग पास खड़े होते हैं, और छूना या गले लगना सामान्य है। पीछे हट जाना दूरी बनाने जैसा पढ़ा जा सकता है।",
+          es: "Al hablar la gente se acerca, y tocar y abrazar es corriente. Dar un paso atrás puede leerse como poner distancia.",
+          ar: "يقف الناس قريبين أثناء الحديث، واللمس والعناق أمر عادي. والتراجع خطوة قد يُقرأ وضعًا للمسافة.",
         },
       },
     ],
@@ -4860,6 +5280,34 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
+        },
+        desc: {
+          zh: "日常穿着非常随意，运动鞋几乎哪儿都能穿。两个例外：部分餐厅和剧院有明文着装要求，教堂里要得体。夏天室内空调冷得厉害，外面再热也要带一件薄外搭。",
+          hi: "रोज़मर्रा का पहनावा बहुत सहज है; स्नीकर्स लगभग हर जगह चल जाते हैं। दो अपवाद हैं: कुछ रेस्तराँ और थिएटर में लिखित ड्रेस कोड, और गिरजाघर में शालीनता। गर्मियों में भीतर एसी से बर्फ़ जैसा ठंडा रहता है, इसलिए बाहर गर्मी हो तब भी एक हल्की परत साथ रखी जाती है।",
+          es: "La ropa diaria es muy relajada y las zapatillas entran casi en todas partes. Hay dos excepciones: un código de vestimenta escrito en algunos restaurantes y teatros, y la discreción en una iglesia. En verano los interiores están helados por el aire acondicionado, así que se lleva una capa ligera aunque fuera haga calor.",
+          ar: "اللباس اليومي مُرِن جدًا، والحذاء الرياضي يدخل كل مكان تقريبًا. وثمّة استثناءان: قواعد لباس مكتوبة في بعض المطاعم والمسارح، والاحتشام في الكنيسة. وفي الصيف تكون الدواخل شديدة البرودة بالتكييف، فتُحمل طبقة خفيفة ولو كان الخارج حارًّا.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "握手有力并对视；不兴亲吻，拥抱属于亲近的人。一见面就直呼其名。收银员或邻座说 “how are you” 是问候而不是要攀谈，简短回一句就行。",
+          hi: "मज़बूत हाथ मिलाना और आँख मिलाना; चुंबन अपेक्षित नहीं, गले लगना क़रीबी दायरे के लिए है। मिलते ही नाम से संबोधन शुरू हो जाता है। कैशियर या बग़ल का यात्री “how are you” कहे तो वह अभिवादन है, बातचीत का न्योता नहीं; छोटा-सा जवाब काफ़ी है।",
+          es: "Apretón firme con contacto visual; no se esperan besos y los abrazos son del círculo cercano. El nombre de pila se usa desde el primer momento. Que un cajero o el pasajero de al lado diga “how are you” es un saludo, no una invitación a conversar, y basta una respuesta breve.",
+          ar: "مصافحة حازمة مع تواصل بالعينين؛ ولا تُتوقَّع القبلات، والعناق للدائرة القريبة. ويُستعمل الاسم الأول منذ أول لقاء. وقول الكاشير أو الراكب المجاور “how are you” تحية لا دعوة لحديث، ويكفي ردّ قصير.",
+        },
+      },
+      {
+        name: {
           zh: "小费",
           hi: "बख़्शीश",
           es: "Propina",
@@ -4884,20 +5332,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "रैक की क़ीमत में बिक्री कर शामिल नहीं होता; वह काउंटर पर जुड़ता है और दर राज्य-दर-राज्य बदलती है। ऊपर से बख़्शीश मिलाकर कुल रक़म चौंका सकती है।",
           es: "El impuesto no está en el precio de la estantería; se suma en la caja y el tipo cambia de un estado a otro. Con la propina encima, el total puede sorprender.",
           ar: "الضريبة ليست في سعر الرفّ؛ تُضاف عند الصندوق وتختلف نسبتها من ولاية إلى أخرى. ومع البقشيش قد يفاجئك المجموع.",
-        },
-      },
-      {
-        name: {
-          zh: "闲聊",
-          hi: "हल्की बातचीत",
-          es: "La charla breve",
-          ar: "الحديث العابر",
-        },
-        desc: {
-          zh: "收银员或旁边的人搭话很平常，这不是在要求亲近。简短回一句就够。",
-          hi: "कैशियर या बग़ल में बैठा व्यक्ति बात छेड़ दे तो यह सामान्य है और नज़दीकी की माँग नहीं। छोटा-सा जवाब काफ़ी है।",
-          es: "Que el cajero o quien tienes al lado te hable es corriente y no es una petición de cercanía. Basta una respuesta breve.",
-          ar: "أن يبدأ أمين الصندوق أو جارك في الحديث أمر عادي وليس طلبًا للقرب. ويكفي ردّ قصير.",
         },
       },
       {
@@ -5112,6 +5546,48 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
+          zh: "为寒冷穿衣",
+          hi: "ठंड के लिए पहनावा",
+          es: "Vestirse para el frío",
+          ar: "اللباس للبرد",
+        },
+        desc: {
+          zh: "零下二十度时，衣服是安全而不是喜好：多层、挡风外壳和包住脚的靴子。没当回事的话，当地人会提醒你。",
+          hi: "शून्य से बीस नीचे कपड़े पसंद नहीं, सुरक्षा हैं: परतें, हवा रोकने वाला बाहरी कोट और बंद बूट। गंभीरता से न लें तो लोग टोक देंगे।",
+          es: "A veinte bajo cero la ropa es seguridad y no preferencia: capas, una capa exterior cortaviento y botas cerradas. Si no te lo tomas en serio, te lo dirán.",
+          ar: "عند عشرين تحت الصفر يكون اللباس أمانًا لا تفضيلًا: طبقات، وقشرة تصدّ الريح، وحذاء مغلق. وإن لم تأخذ الأمر بجدّية سينبّهك الناس.",
+        },
+      },
+      {
+        name: {
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
+        },
+        desc: {
+          zh: "握手并对视；在魁北克，对熟人贴面两下也很常见。道歉很频繁，多半表示客气而非认错：连撞到你的人也可能先说抱歉。排队和个人空间都要遵守。",
+          hi: "हाथ मिलाना और आँख मिलाना; क्यूबेक में परिचित से दो बार गाल मिलाना भी आम है। माफ़ी बार-बार माँगी जाती है और अक्सर यह ग़लती नहीं, शिष्टाचार दर्शाती है: जो आपसे टकराया हो वह भी कह सकता है। क़तार और निजी दूरी का ख़याल रखा जाता है।",
+          es: "Apretón de manos con contacto visual, y en Quebec dos besos con alguien conocido también son normales. Pedir perdón es frecuente y suele señalar cortesía más que culpa: puedes oírlo incluso de quien te ha chocado. Se respetan las colas y el espacio personal.",
+          ar: "مصافحة مع تواصل بالعينين، وفي كيبك تُعدّ قبلتان على الخدّين مع من تعرفه أمرًا عاديًا أيضًا. والاعتذار متكرّر ويدلّ غالبًا على اللباقة لا على الخطأ: قد تسمعه حتى ممن اصطدم بك. وتُحترم الطوابير والمساحة الشخصية.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "餐厅一成五到两成，付款屏幕会自己给出选项。税同样不含在货架价里。",
+          hi: "रेस्तराँ में पंद्रह से बीस प्रतिशत, और भुगतान स्क्रीन ख़ुद विकल्प सुझा देती है। कर भी रैक की क़ीमत में शामिल नहीं होता।",
+          es: "Entre un quince y un veinte por ciento en el restaurante, y la pantalla de pago ya propone las opciones. El impuesto tampoco está en el precio de la estantería.",
+          ar: "من خمسة عشر إلى عشرين بالمئة في المطعم، وشاشة الدفع تقترح الخيارات. والضريبة كذلك ليست في سعر الرفّ.",
+        },
+      },
+      {
+        name: {
           zh: "魁北克的语言",
           hi: "क्यूबेक में भाषा",
           es: "El idioma en Quebec",
@@ -5136,34 +5612,6 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
           hi: "प्रयुक्त शब्द हैं First Nations, Inuit और Métis; पुराने शब्द नहीं चलते। कई आयोजन यह बताकर शुरू होते हैं कि यह भूमि किसकी है।",
           es: "Los términos usados son First Nations, Inuit y Métis; las palabras antiguas no. Muchos actos empiezan nombrando de quién es la tierra.",
           ar: "المصطلحات المستعملة هي First Nations وInuit وMétis؛ أما الكلمات القديمة فلا. وتبدأ فعاليات كثيرة بذكر لمن تعود هذه الأرض.",
-        },
-      },
-      {
-        name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
-        },
-        desc: {
-          zh: "餐厅一成五到两成，付款屏幕会自己给出选项。税同样不含在货架价里。",
-          hi: "रेस्तराँ में पंद्रह से बीस प्रतिशत, और भुगतान स्क्रीन ख़ुद विकल्प सुझा देती है। कर भी रैक की क़ीमत में शामिल नहीं होता।",
-          es: "Entre un quince y un veinte por ciento en el restaurante, y la pantalla de pago ya propone las opciones. El impuesto tampoco está en el precio de la estantería.",
-          ar: "من خمسة عشر إلى عشرين بالمئة في المطعم، وشاشة الدفع تقترح الخيارات. والضريبة كذلك ليست في سعر الرفّ.",
-        },
-      },
-      {
-        name: {
-          zh: "为寒冷穿衣",
-          hi: "ठंड के लिए पहनावा",
-          es: "Vestirse para el frío",
-          ar: "اللباس للبرد",
-        },
-        desc: {
-          zh: "零下二十度时，衣服是安全而不是喜好：多层、挡风外壳和包住脚的靴子。没当回事的话，当地人会提醒你。",
-          hi: "शून्य से बीस नीचे कपड़े पसंद नहीं, सुरक्षा हैं: परतें, हवा रोकने वाला बाहरी कोट और बंद बूट। गंभीरता से न लें तो लोग टोक देंगे।",
-          es: "A veinte bajo cero la ropa es seguridad y no preferencia: capas, una capa exterior cortaviento y botas cerradas. Si no te lo tomas en serio, te lo dirán.",
-          ar: "عند عشرين تحت الصفر يكون اللباس أمانًا لا تفضيلًا: طبقات، وقشرة تصدّ الريح، وحذاء مغلق. وإن لم تأخذ الأمر بجدّية سينبّهك الناس.",
         },
       },
     ],
@@ -5364,30 +5812,44 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
     etiquette: [
       {
         name: {
-          zh: "太阳",
-          hi: "धूप",
-          es: "El sol",
-          ar: "الشمس",
+          zh: "穿着",
+          hi: "पहनावा",
+          es: "Cómo vestir",
+          ar: "اللباس",
         },
         desc: {
-          zh: "夏天的紫外线强到危险，防晒、帽子和阴凉都被当真。阴天一样会晒伤。",
-          hi: "गर्मियों में पराबैंगनी स्तर ख़तरनाक होता है, इसलिए सनस्क्रीन, टोपी और छाया को गंभीरता से लिया जाता है। बादल वाले दिन भी त्वचा जलती है।",
-          es: "El nivel ultravioleta es peligroso en verano, así que la crema, el sombrero y la sombra se toman en serio. También te quemas con nubes.",
-          ar: "مستوى الأشعة فوق البنفسجية خطر في الصيف، لذا تُؤخذ الواقية والقبّعة والظلّ بجدّية. وتحترق البشرة في يوم غائم أيضًا.",
+          zh: "随意轻松；短裤和人字拖大多数地方都能穿，不过有些酒吧和餐厅晚上有规矩。泳装留在海滩。夏天紫外线强到危险：宽檐帽、遮住手臂的衣物，哪怕在阴影里也要涂防晒。",
+          hi: "सहज और आरामदेह; शॉर्ट्स और चप्पल ज़्यादातर जगह चल जाते हैं, हालाँकि कुछ बार और रेस्तराँ में शाम का नियम होता है। तैराकी के कपड़े समुद्रतट पर रहते हैं। गर्मियों में पराबैंगनी किरणें ख़तरनाक स्तर पर होती हैं: चौड़े किनारे वाली टोपी, बाँह ढकने वाला कपड़ा और छाँव में भी सनस्क्रीन ज़रूरी।",
+          es: "Informal y cómodo; los pantalones cortos y las chanclas entran casi en todas partes, aunque algunos bares y restaurantes tienen norma para la noche. El bañador se queda en la playa. En verano el ultravioleta es peligroso: sombrero de ala ancha, algo que cubra los brazos y crema incluso a la sombra.",
+          ar: "عمليّ ومريح؛ الشورت والشبشب يدخلان معظم الأماكن، وإن كان لبعض الحانات والمطاعم قاعدة مسائية. وثياب السباحة تبقى على الشاطئ. والأشعة فوق البنفسجية خطرة صيفًا: قبّعة عريضة الحافة، وما يغطّي الذراعين، وواقٍ شمسي حتى في الظل.",
         },
       },
       {
         name: {
-          zh: "平等的语气",
-          hi: "बराबरी का लहजा",
-          es: "Un tono llano",
-          ar: "نبرة متساوية",
+          zh: "打招呼",
+          hi: "अभिवादन",
+          es: "El saludo",
+          ar: "التحية",
         },
         desc: {
-          zh: "上出租车坐前排、称呼用名字而不是头衔，都很平常。居高临下说话会很快拉开距离。",
-          hi: "टैक्सी में आगे बैठना और उपाधि के बजाय नाम से पुकारना आम है। ऊपर से बोलना तेज़ी से दूरी बना देता है।",
-          es: "Sentarse delante en un taxi y usar el nombre de pila en vez del título es corriente. Hablar por encima crea distancia rápido.",
-          ar: "الجلوس في المقعد الأمامي في سيارة الأجرة ومناداة الناس بأسمائهم بدل الألقاب أمر عادي. والتحدّث بفوقية يصنع مسافة بسرعة.",
+          zh: "握手、直呼其名，不用头衔。坐出租车坐副驾很平常，坐后排反而显得见外。“How ya going” 是问候不是提问。摆架子和炫耀都不受欢迎。",
+          hi: "हाथ मिलाना और नाम से संबोधन; उपाधियाँ इस्तेमाल नहीं होतीं। टैक्सी में आगे बैठना आम है, पीछे बैठना दूरी रखने जैसा लगता है। “How ya going” सवाल नहीं, अभिवादन है। औपचारिकता और दिखावा पसंद नहीं किए जाते।",
+          es: "Apretón de manos y nombre de pila; no se usan títulos. Sentarse delante en un taxi es lo normal y ponerse atrás se lee como marcar distancia. “How ya going” es un saludo, no una pregunta. La formalidad y el alarde no caen bien.",
+          ar: "مصافحة ومناداة بالاسم الأول؛ ولا تُستعمل الألقاب. والجلوس في المقعد الأمامي لسيارة الأجرة أمر عادي، والجلوس خلفًا يُقرأ تحفّظًا. و“How ya going” تحية لا سؤال. والرسميّة والتباهي لا يُستحسنان.",
+        },
+      },
+      {
+        name: {
+          zh: "小费",
+          hi: "बख़्शीश",
+          es: "Propina",
+          ar: "البقشيش",
+        },
+        desc: {
+          zh: "不作预期，工资就是按这个定的。满意的话凑整或给一成就够。",
+          hi: "अपेक्षित नहीं, क्योंकि वेतन उसी हिसाब से तय हैं। संतुष्ट हों तो रक़म पूरी कर देना या दस प्रतिशत काफ़ी है।",
+          es: "No se espera, ya que los sueldos están fijados en consecuencia. Redondear o un diez por ciento basta si quedaste contento.",
+          ar: "غير متوقَّع، فالأجور محدَّدة على هذا الأساس. ويكفي التقريب أو عشرة بالمئة إن أعجبك المكان.",
         },
       },
       {
@@ -5406,16 +5868,16 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       },
       {
         name: {
-          zh: "小费",
-          hi: "बख़्शीश",
-          es: "Propina",
-          ar: "البقشيش",
+          zh: "太阳",
+          hi: "धूप",
+          es: "El sol",
+          ar: "الشمس",
         },
         desc: {
-          zh: "不作预期，工资就是按这个定的。满意的话凑整或给一成就够。",
-          hi: "अपेक्षित नहीं, क्योंकि वेतन उसी हिसाब से तय हैं। संतुष्ट हों तो रक़म पूरी कर देना या दस प्रतिशत काफ़ी है।",
-          es: "No se espera, ya que los sueldos están fijados en consecuencia. Redondear o un diez por ciento basta si quedaste contento.",
-          ar: "غير متوقَّع، فالأجور محدَّدة على هذا الأساس. ويكفي التقريب أو عشرة بالمئة إن أعجبك المكان.",
+          zh: "夏天的紫外线强到危险，防晒、帽子和阴凉都被当真。阴天一样会晒伤。",
+          hi: "गर्मियों में पराबैंगनी स्तर ख़तरनाक होता है, इसलिए सनस्क्रीन, टोपी और छाया को गंभीरता से लिया जाता है। बादल वाले दिन भी त्वचा जलती है।",
+          es: "El nivel ultravioleta es peligroso en verano, así que la crema, el sombrero y la sombra se toman en serio. También te quemas con nubes.",
+          ar: "مستوى الأشعة فوق البنفسجية خطر في الصيف، لذا تُؤخذ الواقية والقبّعة والظلّ بجدّية. وتحترق البشرة في يوم غائم أيضًا.",
         },
       },
     ],
