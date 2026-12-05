@@ -179,16 +179,18 @@ export default function CountryTravelPage() {
       )}
 
       {/* ---- Şehre yönlendirme ------------------------------------------
-          Sayfanın neden burada bittiğini söyler; şehir listesini burada
-          tekrarlamaz, ülke sayfasındaki bölüme gönderir. */}
-      {!detailed && cityCount > 0 && (
+          Şehir listesini burada tekrarlamaz, ülke sayfasındaki bölüme
+          gönderir. Metin iki hâle göre değişiyor: ülkenin kendi yemek ve
+          durak listesi yoksa sayfanın neden burada bittiğini söyler, varsa
+          şehirlerde ayrıca rota olduğunu haber verir. */}
+      {cityCount > 0 && (
         <section className="mt-8 px-5">
           <Link
             to={`/country/${country.slug}`}
             className="tap flex items-center gap-3 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
           >
             <span className="min-w-0 flex-1 text-[14px] leading-relaxed text-atlas-body">
-              {t("cityProgrammeNote", lang)}
+              {t(detailed ? "cityRoutesNote" : "cityProgrammeNote", lang)}
             </span>
             <span className="flex shrink-0 items-center gap-1 text-[13px] font-semibold text-atlas-clay">
               {t("seeCities", lang)}

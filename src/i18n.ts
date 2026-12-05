@@ -337,6 +337,14 @@ export const ui = {
     es: 'En este país, qué comer y qué hacer se cuenta ciudad por ciudad.',
     ar: 'في هذا البلد يُروى ماذا تأكل وماذا تفعل مدينةً بمدينة.',
   },
+  cityRoutesNote: {
+    tr: 'Bu ülkenin şehirlerinde ayrıca gün gün rota var.',
+    en: 'The cities in this country also have day-by-day routes of their own.',
+    zh: '这个国家的城市还各有自己逐日的行程。',
+    hi: 'इस देश के शहरों के अपने दिन-ब-दिन के रास्ते भी हैं।',
+    es: 'Las ciudades de este país tienen además sus propias rutas día a día.',
+    ar: 'ولمدن هذا البلد أيضًا مسارات يومية خاصة بها.',
+  },
   seeCities: {
     tr: 'Şehirleri gör',
     en: 'See the cities',

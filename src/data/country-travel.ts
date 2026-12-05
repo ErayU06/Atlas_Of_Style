@@ -2192,6 +2192,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Mayıs ve Eylül-Ekim en dengeli dönem. Temmuz-Ağustos'ta kıyı hem 35 dereceyi hem kalabalığı birlikte getiriyor; İç Anadolu aynı günlerde kuru sıcak. Doğu'da kış sert geçiyor, Kapadokya karla bambaşka görünüyor. İstanbul her ay gezilebilir ama Kasım-Mart arası yağmurlu ve rüzgârlı.",
       en: "April-May and September-October are the steadiest. In July and August the coast brings 35°C and the crowds together, while central Anatolia is dry-hot on the same days. Winter is hard in the east, and Cappadocia looks like another place under snow. Istanbul works in any month, though November to March is wet and windy.",
     },
+    food: [
+      {
+        name: { tr: "Mantı", en: "Mantı" },
+        desc: {
+          tr: "Avuç içine sığacak kadar küçük kıymalı hamurlar haşlanır, üstüne sarımsaklı yoğurt ve kızdırılmış tereyağı dökülür. Hamurun inceliği ev hanımının marifeti sayılır.",
+          en: "Dough parcels small enough to sit in a palm, filled with minced meat, boiled and covered with garlic yoghurt and browned butter. How thin the dough is counts as the cook's signature.",
+        },
+      },
+      {
+        name: { tr: "Lahmacun", en: "Lahmacun" },
+        desc: {
+          tr: "Kâğıt inceliğinde hamura kıyma, biber ve maydanoz sürülüp taş fırında dakikalar içinde pişirilir. Limon sıkılıp roka konur ve dürülerek yenir.",
+          en: "Minced meat, pepper and parsley spread over paper-thin dough and baked in a stone oven in minutes. Lemon is squeezed over it, rocket is laid on, and it is rolled up to eat.",
+        },
+      },
+      {
+        name: { tr: "Menemen", en: "Menemen" },
+        desc: {
+          tr: "Sivri biber ve domates yağda ezilene kadar pişirilir, üstüne yumurta kırılır. Katı mı akışkan mı olacağı sofranın en eski tartışmasıdır.",
+          en: "Long green peppers and tomatoes cooked down in oil until they collapse, with eggs broken in on top. Whether it should be set or runny is the oldest argument at the table.",
+        },
+      },
+      {
+        name: { tr: "Zeytinyağlılar", en: "The olive-oil dishes" },
+        desc: {
+          tr: "Enginar, taze fasulye, yaprak sarma ve imam bayıldı gibi sebze yemekleri zeytinyağıyla pişirilip soğuk yenir. Ege mutfağının omurgası budur ve çoğu etsizdir.",
+          en: "Artichoke, green beans, stuffed vine leaves and stuffed aubergine, cooked in olive oil and eaten cold. This is the backbone of Aegean cooking and most of it has no meat in it.",
+        },
+      },
+      {
+        name: { tr: "Pide", en: "Pide" },
+        desc: {
+          tr: "Kayık biçiminde açılan hamurun içine kıyma, kaşar ya da pastırma konup fırınlanır. Dilimlenip elle alınır, çatal beklenmez.",
+          en: "Dough opened into a boat shape and baked with minced meat, cheese or cured beef inside. It is cut into strips and picked up by hand; no one waits for a fork.",
+        },
+      },
+      {
+        name: { tr: "Künefe", en: "Künefe" },
+        desc: {
+          tr: "Tel tel kadayıfın arasına tuzsuz peynir konup bakır tepside iki yüzü de kızartılır, sıcakken şerbetlenir. Peynirin uzaması tazeliğin işareti sayılır.",
+          en: "Shredded pastry packed around unsalted cheese, fried on both sides in a copper tray and soaked in syrup while hot. Cheese that pulls into threads is read as the sign it was made fresh.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Camide kıyafet", en: "Dress at a mosque" },
@@ -2230,6 +2274,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mayıs-Haziran ve Eylül. Ağustos'ta Parisliler şehri boşaltıyor: küçük esnafın çoğu kapalı, kıyı ise tam tersi dolu. Eylül'de bağ bozumu başlıyor, hava hâlâ ılık ve müze sıraları kısalıyor. Aralık'ta doğuda Noel pazarları kuruluyor; kış bunun dışında gri ve kısa günlü.",
       en: "May-June and September. In August Parisians empty the city: most small shops are shut while the coast is the opposite, packed. September brings the grape harvest, the air is still mild and the museum queues shorten. In December the Christmas markets appear in the east; otherwise winter is grey and short on daylight.",
     },
+    food: [
+      {
+        name: { tr: "Kruvasan ve viennoiserie", en: "Croissant and viennoiserie" },
+        desc: {
+          tr: "Hamurun arasına kat kat tereyağı katlanıp dinlendirilir; iyi yapılanı dışı çıtır, içi bal peteği gibi delikli olur. Sabah ayakta, kahveyle alınır.",
+          en: "Butter folded into dough layer by layer and left to rest; a good one is crisp outside and honeycombed inside. It is taken standing up in the morning, with coffee.",
+        },
+      },
+      {
+        name: { tr: "Galette", en: "Galette" },
+        desc: {
+          tr: "Bretanya'nın karabuğday krebi: tuzlu, gri renkli ve ince. İçine yumurta, jambon ve peynir konup dört kenarı katlanır, tatlı krepin aksine öğün yerine geçer.",
+          en: "Brittany's buckwheat crêpe: savoury, grey and thin. Egg, ham and cheese go in and the four edges are folded over; unlike the sweet crêpe it stands in for a meal.",
+        },
+      },
+      {
+        name: { tr: "Bœuf bourguignon", en: "Bœuf bourguignon" },
+        desc: {
+          tr: "Sığır eti kırmızı şarapta, soğan ve mantarla saatlerce ağır ateşte pişirilir. Burgonya'nın köy yemeğiyken restoran menülerine taşındı.",
+          en: "Beef braised for hours in red wine with onions and mushrooms over a low flame. It began as Burgundy village cooking and moved onto restaurant menus.",
+        },
+      },
+      {
+        name: { tr: "Bouillabaisse", en: "Bouillabaisse" },
+        desc: {
+          tr: "Marsilya'nın balıkçı çorbası: satılmayan kaya balıkları, safran ve rezeneyle kaynatılır. Suyu önce ekmekle, balığı sonra ayrı tabakta gelir.",
+          en: "Marseille's fishermen's soup: the rock fish that did not sell, simmered with saffron and fennel. The broth comes first with bread, the fish after it on its own plate.",
+        },
+      },
+      {
+        name: { tr: "Eritilmiş peynir sofraları", en: "The melted-cheese table" },
+        desc: {
+          tr: "Alplerde kış yemeği: tekerlek peynir ateşte eritilip patates ve turşunun üstüne kazınır ya da tencerede eritilip ekmek batırılır. Masada birlikte pişirilir, servis beklenmez.",
+          en: "Winter food in the Alps: a wheel of cheese melted at the fire and scraped over potatoes and pickles, or melted in a pot for bread to be dipped in. It is cooked at the table together; nobody waits to be served.",
+        },
+      },
+      {
+        name: { tr: "Tarte Tatin", en: "Tarte Tatin" },
+        desc: {
+          tr: "Elmalar tereyağı ve şekerde karamelize edilip üstüne hamur örtülür, fırından çıkınca tepsi ters çevrilir. Adı, kazayla ters pişirdiği söylenen iki kız kardeşten gelir.",
+          en: "Apples caramelised in butter and sugar, covered with pastry and turned out upside down after baking. It is named after two sisters said to have baked it the wrong way round by accident.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Önce selam", en: "Greet before you speak" },
@@ -2268,6 +2356,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Mart sonu-Nisan kiraz çiçeği, Kasım kırmızı akçaağaç. İkisi de en güzel ve en kalabalık dönem; Kasım biraz daha sakin ve gökyüzü daha berrak oluyor. Haziran tsuyu yağmur mevsimi, Ağustos nemli ve 35 derece, Eylül tayfun ihtimali taşıyor. Nisan sonu ile Mayıs başındaki Altın Hafta'da ülke içi ulaşım ve konaklama doluyor.",
       en: "Late March and April for cherry blossom, November for red maple. Both are the finest and the busiest; November is a little quieter and the sky is clearer. June is the tsuyu rains, August is humid at 35°C and September carries a typhoon risk. Over Golden Week at the end of April and start of May, domestic transport and rooms fill up.",
     },
+    food: [
+      {
+        name: { tr: "Suşi", en: "Sushi" },
+        desc: {
+          tr: "Sirkelenmiş pirincin üstüne çiğ balık konur; ustanın işi balıktan çok pirincin sıcaklığı ve sıkılığıdır. Tezgâhta tek lokma, elle de alınabilir.",
+          en: "Raw fish laid over vinegared rice; the craft is less in the fish than in the warmth and press of the rice. At the counter it is one mouthful, and taking it by hand is fine.",
+        },
+      },
+      {
+        name: { tr: "Ramen", en: "Ramen" },
+        desc: {
+          tr: "Saatlerce kaynatılan et ya da balık suyunda erişte; her bölgenin kendi suyu ve tuzu var. Hızlı yenir, sesli içilmesi kusur sayılmaz.",
+          en: "Noodles in a broth simmered for hours from meat or fish; every region has its own stock and its own salt. It is eaten fast, and slurping is not a fault.",
+        },
+      },
+      {
+        name: { tr: "Okonomiyaki", en: "Okonomiyaki" },
+        desc: {
+          tr: "Lahana ve hamur karışımı sacda pişirilen kalın gözleme. Adı \"ne istersen\" demek; içine konacak malzemeyi yiyen seçer, çoğu yerde masadaki sacda kendi pişirir.",
+          en: "A thick savoury pancake of cabbage and batter cooked on a hot plate. The name means \"what you like\": the eater picks what goes in, and in many places cooks it on the plate set into the table.",
+        },
+      },
+      {
+        name: { tr: "Tempura", en: "Tempura" },
+        desc: {
+          tr: "Karides ve sebze buz gibi sulu hamura batırılıp kısa sürede kızartılır; hamur ince ve neredeyse renksiz kalmalı. Tuz ya da hafif sosla yenir.",
+          en: "Prawns and vegetables dipped in an ice-cold thin batter and fried briefly; the coating should stay light and almost colourless. It is eaten with salt or a light dipping sauce.",
+        },
+      },
+      {
+        name: { tr: "Soba", en: "Soba" },
+        desc: {
+          tr: "Karabuğday eriştesi; kışın sıcak suda, yazın soğuk ve tahta tepside, yanında batırılacak sosla gelir. Erişteyi kaynatan su sonunda içecek olarak sunulur.",
+          en: "Buckwheat noodles; hot in broth in winter, cold on a wooden tray in summer with a sauce to dip them in. The water the noodles were boiled in is served at the end as a drink.",
+        },
+      },
+      {
+        name: { tr: "Wagashi ve matça", en: "Wagashi and matcha" },
+        desc: {
+          tr: "Fasulye ezmesi ve pirinç unundan yapılan küçük tatlılar mevsime göre biçim ve renk değiştirir. Çayın acısını dengelemek için önce tatlı yenir.",
+          en: "Small sweets of bean paste and rice flour that change shape and colour with the season. The sweet is eaten first, to balance the bitterness of the tea.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Ayakkabı", en: "Shoes" },
@@ -2306,6 +2438,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Nisan-Mayıs ve Eylül-Ekim. 1-7 Ekim'deki ulusal tatilde trenler ve tanınmış yerler ülke ölçeğinde doluyor; o haftadan kaçınmak gerekiyor, aynısı Ocak ya da Şubat'taki Bahar Bayramı için de geçerli. Ülke kıtasal: kuzeyde kış eksi yirmiye iniyor, güneyde yaz nemli ve 35 derece oluyor.",
       en: "April-May and September-October. During the national holiday from 1 to 7 October, trains and the well-known sites fill up nationwide, so avoid that week; the same goes for Spring Festival in January or February. The country is continental: winter drops to minus twenty in the north while southern summers are humid at 35°C.",
     },
+    food: [
+      {
+        name: { tr: "Pekin ördeği", en: "Peking duck" },
+        desc: {
+          tr: "Derisi havayla şişirilip kurutulan ördek fırında asılı pişirilir; masada ince dilimlenir. Deri, ince krep, pırasa ve koyu sosla sarılarak yenir.",
+          en: "Duck inflated with air, dried and roasted hanging in the oven, then sliced thin at the table. The skin is wrapped in a thin pancake with spring onion and a dark sauce.",
+        },
+      },
+      {
+        name: { tr: "Dim sum", en: "Dim sum" },
+        desc: {
+          tr: "Bambu sepetlerde buharda pişen küçük tabaklar sabah ve öğlen çayla gelir. Kantonca \"yam cha\" yani çay içmek denir; asıl olan sofrada geçirilen süredir.",
+          en: "Small plates steamed in bamboo baskets, brought with tea through the morning and midday. In Cantonese it is called yam cha, drinking tea: the point is the time spent at the table.",
+        },
+      },
+      {
+        name: { tr: "Mapo tofu", en: "Mapo tofu" },
+        desc: {
+          tr: "Siçuan'ın imzası: tofu, fermente bakla ezmesi ve Siçuan biberiyle pişer. Biber acıyı, Siçuan tanesi dilde uyuşmayı verir; ikisi birlikte \"málà\" diye anılır.",
+          en: "Sichuan's signature: tofu cooked with fermented broad bean paste and Sichuan pepper. The chilli gives heat, the peppercorn gives a numbing tingle; together they are called málà.",
+        },
+      },
+      {
+        name: { tr: "Xiaolongbao", en: "Xiaolongbao" },
+        desc: {
+          tr: "Buharda pişen küçük börekler içinde et suyu taşır: jöleleşmiş suyu hamura koyup pişirince sıvıya döner. Kaşıkta açıp suyunu içmeden ısırmamak gerekir.",
+          en: "Small steamed parcels that carry broth inside: the stock is set to jelly, folded into the dough and turns liquid as it cooks. Open it on a spoon and drink the broth before biting.",
+        },
+      },
+      {
+        name: { tr: "Hot pot", en: "Hot pot" },
+        desc: {
+          tr: "Masanın ortasındaki kaynar tencereye herkes kendi etini ve sebzesini daldırır. Tencere çoğu yerde ikiye bölünür: bir yanı acı, bir yanı sade.",
+          en: "Everyone dips their own meat and vegetables into a pot boiling in the middle of the table. In most places the pot is split in two: one side fiery, one side plain.",
+        },
+      },
+      {
+        name: { tr: "El çekme erişte", en: "Hand-pulled noodles" },
+        desc: {
+          tr: "Tek parça hamur defalarca ikiye katlanıp çekilerek yüzlerce tele ayrılır. Kuzeybatıda sığır suyu, kişniş ve acı yağla gelir; sipariş verirken erişte kalınlığı seçilir.",
+          en: "One piece of dough folded and pulled again and again until it becomes hundreds of strands. In the north-west it comes in beef broth with coriander and chilli oil, and you choose the thickness when you order.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Ödeme", en: "Paying" },
@@ -2344,6 +2520,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Kasım-Şubat kuzeyde ve ovalarda en rahat dönem. Nisan-Haziran arasında muson öncesi sıcaklar 45 dereceyi bulabiliyor; Haziran-Eylül muson. Güneyde ve Kerala'da muson takvimi farklı işliyor, orada Ekim-Mart daha güvenli. Ekim sonu ya da Kasım'daki Diwali'de şehirler aydınlanıyor ama ulaşım doluyor.",
       en: "November to February is the easiest in the north and on the plains. Between April and June the pre-monsoon heat can reach 45°C, and June to September is the monsoon. The south and Kerala run on a different monsoon calendar, where October to March is safer. At Diwali in late October or November the cities light up but transport fills.",
     },
+    food: [
+      {
+        name: { tr: "Thali", en: "Thali" },
+        desc: {
+          tr: "Yuvarlak bir tepside küçük kâselerle gelen tam öğün: pirinç, ekmek, baklagil, sebze, turşu ve tatlı bir arada. Eyaletten eyalete içeriği baştan aşağı değişir.",
+          en: "A whole meal on a round tray in small bowls: rice, bread, pulses, vegetables, pickle and something sweet at once. What is on it changes completely from state to state.",
+        },
+      },
+      {
+        name: { tr: "Masala dosa", en: "Masala dosa" },
+        desc: {
+          tr: "Pirinç ve mercimek hamuru bir gece mayalanıp sacda kâğıt inceliğinde pişirilir, içine baharatlı patates konur. Güneyin kahvaltısıdır, yanında hindistancevizi ezmesi gelir.",
+          en: "Rice and lentil batter left overnight to ferment, then spread paper-thin on a griddle and folded over spiced potato. It is the breakfast of the south, served with coconut chutney.",
+        },
+      },
+      {
+        name: { tr: "Biryani", en: "Biryani" },
+        desc: {
+          tr: "Baharatlı et ya da sebze basmati pirinciyle kat kat dizilip ağzı hamurla kapatılan tencerede buharında pişirilir. Her şehrin kendi tarifi ve o tarifi savunan bir tarafı var.",
+          en: "Spiced meat or vegetables layered with basmati rice and steamed in a pot sealed shut with dough. Every city has its own version, and a side that will defend it.",
+        },
+      },
+      {
+        name: { tr: "Chaat", en: "Chaat" },
+        desc: {
+          tr: "Sokak atıştırmalığı ailesi: çıtır hamur, patates, nohut, yoğurt, demirhindi ve nane sosu bir arada. Ekşi, tatlı, acı ve tuzlu aynı lokmada bulunur.",
+          en: "A family of street snacks: crisp pastry, potato, chickpea, yoghurt, tamarind and mint sauce together. Sour, sweet, hot and salty all land in the same mouthful.",
+        },
+      },
+      {
+        name: { tr: "Tandır ekmekleri", en: "The tandoor breads" },
+        desc: {
+          tr: "Naan, roti, paratha ve kulça: kimi kil fırının duvarına yapıştırılır, kimi sacda katlanarak pişer. Yemek çatalla değil, ekmeğin parçasıyla alınır.",
+          en: "Naan, roti, paratha and kulcha: some slapped onto the wall of a clay oven, some folded and cooked on a griddle. Food is lifted with a piece of bread, not a fork.",
+        },
+      },
+      {
+        name: { tr: "Masala chai", en: "Masala chai" },
+        desc: {
+          tr: "Çay, süt, şeker, zencefil ve kakule birlikte kaynatılır, yükseklerden bardağa aktarılarak köpürtülür. Günün her saatinde ve küçük bardaklarda içilir.",
+          en: "Tea, milk, sugar, ginger and cardamom boiled together, then poured from a height to froth it. It is drunk at any hour of the day and in small glasses.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Tapınak kıyafeti", en: "Dress at a temple" },
@@ -2382,6 +2602,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Güney yarımküre, mevsimler ters ve ülke kıta büyüklüğünde. Rio ve güneyde yaz Aralık-Mart: sıcak, nemli ve en kalabalık dönem; karnaval Şubat ya da Mart'ta oluyor. Nisan-Mayıs ile Eylül-Ekim daha dengeli. Amazon'da yağmur yıl boyu var, Haziran-Kasım görece kuru. Kuzeydoğu kıyısı neredeyse her ay sıcak.",
       en: "Southern hemisphere, so the seasons invert, and the country is the size of a continent. In Rio and the south, summer runs December to March: hot, humid and the busiest, with carnival falling in February or March. April-May and September-October are steadier. In the Amazon it rains all year, with June to November relatively dry. The north-east coast is warm in almost any month.",
     },
+    food: [
+      {
+        name: { tr: "Feijoada", en: "Feijoada" },
+        desc: {
+          tr: "Siyah fasulye ve çeşitli domuz parçaları saatlerce birlikte pişer; yanında pirinç, portakal dilimi ve kavrulmuş manyok unu gelir. Geleneksel olarak öğlen ve haftanın ortasında yenir.",
+          en: "Black beans and several cuts of pork cooked together for hours, served with rice, orange slices and toasted cassava flour. It is traditionally a midday meal, eaten mid-week.",
+        },
+      },
+      {
+        name: { tr: "Pão de queijo", en: "Pão de queijo" },
+        desc: {
+          tr: "Manyok nişastası ve peynirle yapılan küçük yuvarlak ekmekler; içi lastik gibi esner, dışı ince kabuk tutar. Un içermez, kahvaltıda sıcak yenir.",
+          en: "Small round breads of cassava starch and cheese; the inside is springy and chewy, the outside takes a thin crust. There is no wheat in them, and they are eaten warm at breakfast.",
+        },
+      },
+      {
+        name: { tr: "Moqueca", en: "Moqueca" },
+        desc: {
+          tr: "Balık ya da karides hindistancevizi sütü, dendê yağı, domates ve kişnişle kil güveçte pişirilir. Bahia ile Espírito Santo bu yemeğin asıl hâli üzerine hâlâ tartışır.",
+          en: "Fish or prawns cooked in a clay pot with coconut milk, dendê palm oil, tomato and coriander. Bahia and Espírito Santo still argue over which version is the real one.",
+        },
+      },
+      {
+        name: { tr: "Churrasco", en: "Churrasco" },
+        desc: {
+          tr: "Güneyin çoban geleneği: kalın et parçaları kaba tuzla şişe geçirilip köz üstünde yavaş çevrilir. Masaya şişle gelir, istediğin kadar kesilir.",
+          en: "The south's herding tradition: thick cuts salted coarsely, run onto a skewer and turned slowly over embers. It comes to the table on the skewer and is carved as much as you want.",
+        },
+      },
+      {
+        name: { tr: "Açaí kâsesi", en: "Açaí bowl" },
+        desc: {
+          tr: "Amazon palmiyesinin donmuş meyvesi ezilip kâsede yenir. Kuzeyde tuzlu, balık ve manyokla; güney sahilinde tatlı, muz ve granolayla gelir.",
+          en: "The frozen fruit of an Amazon palm, pulped and eaten from a bowl. In the north it is savoury, with fish and cassava; on the southern coast it is sweet, with banana and granola.",
+        },
+      },
+      {
+        name: { tr: "Brigadeiro", en: "Brigadeiro" },
+        desc: {
+          tr: "Yoğunlaştırılmış süt, kakao ve tereyağı koyulaşana kadar pişirilip yuvarlanır, çikolata tanesine bulanır. Doğum günü sofrasının değişmez parçasıdır.",
+          en: "Condensed milk, cocoa and butter cooked down until thick, rolled into balls and coated in chocolate sprinkles. No birthday table is laid without it.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Yakınlık", en: "Closeness" },
@@ -2420,6 +2684,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Ülke bir kıta; tek bir cevap yok. Kuzeydoğu ve Ortabatı için Mayıs-Haziran ile Eylül-Ekim, Ekim'de sonbahar rengi. Güneybatı ve çöl kışın geziliyor, yazın 45 dereceyi buluyor. Florida ve Körfez kıyısında Haziran-Kasım kasırga mevsimi. Temmuz başındaki ve Kasım sonundaki tatillerde her yer pahalı ve dolu.",
       en: "The country is a continent; there is no single answer. For the north-east and midwest, May-June and September-October, with autumn colour in October. The south-west and the desert are winter travel and reach 45°C in summer. Florida and the Gulf coast have a hurricane season from June to November. Around the holidays in early July and late November, everywhere is expensive and full.",
     },
+    food: [
+      {
+        name: { tr: "Barbekü", en: "Barbecue" },
+        desc: {
+          tr: "Et saatlerce düşük ısıda odun dumanında pişirilir. Teksas'ta sığır döşü sade tuz ve karabiberle, Carolina'da domuz sirkeli sosla; hangisinin asıl olduğu bitmeyen bir kavga.",
+          en: "Meat cooked for hours at low heat in wood smoke. In Texas it is beef brisket with nothing but salt and pepper, in Carolina pork with a vinegar sauce; which one counts as the real thing is a fight with no end.",
+        },
+      },
+      {
+        name: { tr: "Clam chowder", en: "Clam chowder" },
+        desc: {
+          tr: "New England'ın deniz tarağı çorbası: süt, patates ve tuzlu domuzla koyulaştırılır, kraker ufalanıp üstüne dökülür. Manhattan usulü domatesli olanı kuzeyde hakaret sayılır.",
+          en: "New England's clam soup, thickened with milk, potato and salt pork, with crackers crumbled over it. The Manhattan version, made with tomato, is taken as an insult further north.",
+        },
+      },
+      {
+        name: { tr: "Gumbo", en: "Gumbo" },
+        desc: {
+          tr: "Louisiana'nın güveci: un ve yağ koyu kahve rengi olana kadar kavrulur, üstüne bamya, biber ve deniz ürünü ya da sucuk eklenir. Batı Afrika, Fransız ve yerli mutfağın kesiştiği yer.",
+          en: "Louisiana's stew: flour and fat stirred until the roux goes dark brown, then okra, peppers and either seafood or sausage. It is where West African, French and Indigenous cooking meet.",
+        },
+      },
+      {
+        name: { tr: "Burger ve lokanta tabağı", en: "The burger and the diner plate" },
+        desc: {
+          tr: "Yol kenarı lokantası bir mutfak türü: ızgarada ezilen köfte, çırpılmış yumurta, krep ve dipsiz kahve. Sabah menüsü çoğu yerde gün boyu açıktır.",
+          en: "The roadside diner is a cuisine of its own: a patty pressed onto the griddle, scrambled eggs, pancakes and bottomless coffee. In most of them the breakfast menu runs all day.",
+        },
+      },
+      {
+        name: { tr: "Mısır ekmeği ve güney sofrası", en: "Cornbread and the Southern table" },
+        desc: {
+          tr: "Dökme demir tavada pişen mısır ekmeğinin yanında uzun pişmiş yeşil yapraklar, kırmızı bezelye ve kızarmış tavuk gelir. Kökeni köleleştirilmiş Afrikalıların mutfağına dayanır.",
+          en: "Cornbread baked in a cast-iron pan, beside long-cooked greens, field peas and fried chicken. Its roots are in the cooking of enslaved Africans.",
+        },
+      },
+      {
+        name: { tr: "Turtalar", en: "The pies" },
+        desc: {
+          tr: "Elmalı, balkabaklı, vişneli ya da pekanlı; her bölgenin ve her ailenin kendi hamur tarifi var. Şükran Günü sofrasında tatlı yerine tartışma konusu olur.",
+          en: "Apple, pumpkin, cherry or pecan; every region and every family has its own crust. At the Thanksgiving table it functions less as dessert than as a subject of argument.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Bahşiş", en: "Tipping" },
@@ -2458,6 +2766,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Haziran-Eylül ülkenin açık olduğu dönem; Eylül'de sivrisinek bitiyor, sonbahar rengi başlıyor ve kalabalık dağılıyor. Ekim sonundan Nisan'a kadar pek çok dağ yolu ve park kapalı. Kış sporu ve kuzey ışığı için Ocak-Mart uygun ama eksi yirmiye hazırlık şart. Mart-Nisan ile Kasım ara mevsim: ne kar ne yeşil.",
       en: "June to September is when the country is open; in September the mosquitoes finish, the colour starts and the crowds thin. From late October to April many mountain roads and parks are closed. January to March suits winter sport and the northern lights, but you have to be ready for minus twenty. March-April and November are the in-between: neither snow nor green.",
     },
+    food: [
+      {
+        name: { tr: "Poutine", en: "Poutine" },
+        desc: {
+          tr: "Patates kızartmasının üstüne taze peynir topakları ve sıcak et sosu dökülür. Peynirin ısırınca çıtırdaması tazeliğin ölçüsü sayılır; Québec'in kır lokantalarında doğdu.",
+          en: "Chips covered with fresh cheese curds and hot gravy. Curds that squeak when you bite them are the measure of freshness; it was born in the country diners of Québec.",
+        },
+      },
+      {
+        name: { tr: "Tourtière", en: "Tourtière" },
+        desc: {
+          tr: "Québec'in baharatlı kıymalı turtası: domuz ya da karışık et, tarçın ve karanfille hamur içinde fırınlanır. Noel gecesi sofrasının değişmez yemeğidir.",
+          en: "Québec's spiced meat pie: pork or mixed meat baked in pastry with cinnamon and clove. It is the fixed dish of the Christmas Eve table.",
+        },
+      },
+      {
+        name: { tr: "Akçaağaç şurubu", en: "Maple syrup" },
+        desc: {
+          tr: "İlkbaharda ağaçtan akan öz kaynatılarak koyulaştırılır; kırk litre öz bir litre şurup eder. Mart ve Nisan'da kaynatma kulübeleri halka açılır, kar üstünde dondurularak yenir.",
+          en: "Sap that runs from the tree in spring is boiled down; forty litres of sap make one of syrup. In March and April the sugar shacks open to visitors, and it is poured on snow to set and eaten.",
+        },
+      },
+      {
+        name: { tr: "Butter tart", en: "Butter tart" },
+        desc: {
+          tr: "Küçük hamur kabuğun içinde tereyağı, şeker ve yumurta karışımı pişirilir. İçinin akışkan mı sıkı mı olacağı, kuru üzüm konup konmayacağı ülke çapında bir tartışmadır.",
+          en: "Butter, sugar and egg baked inside a small pastry shell. Whether the filling should be runny or firm, and whether raisins belong in it, is a country-wide argument.",
+        },
+      },
+      {
+        name: { tr: "Montréal usulü simit", en: "The Montréal-style bagel" },
+        desc: {
+          tr: "New York'takinden küçük, daha tatlı ve ortası geniş: ballı suda haşlanıp odun fırınında pişirilir. Susam ya da haşhaşla kaplanır ve sıcak alınır.",
+          en: "Smaller and sweeter than the New York kind, with a wide hole: boiled in honeyed water and baked in a wood-fired oven. It is coated in sesame or poppy seed and taken warm.",
+        },
+      },
+      {
+        name: { tr: "Nanaimo bar", en: "Nanaimo bar" },
+        desc: {
+          tr: "Üç katlı, fırınsız tatlı: altta kakaolu bisküvi tabanı, ortada vanilyalı krema, üstte çikolata. Adını British Columbia'daki bir kıyı kasabasından alır.",
+          en: "A three-layer no-bake square: a cocoa biscuit base, a vanilla custard middle and chocolate on top. It takes its name from a coastal town in British Columbia.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Quebec'te dil", en: "Language in Quebec" },
@@ -2496,6 +2848,50 @@ export const countryTravel: Record<string, CountryTravel> = {
       tr: "Güney yarımküre. Güneyde, yani Sydney ve Melbourne çevresinde ilkbahar Eylül-Kasım ile sonbahar Mart-Mayıs en dengeli dönem. Kuzey ise tropik: Kasım-Nisan yağmur ve nem mevsimi, Mayıs-Ekim kuru ve gezilebilir. Yani kuzey ile güney neredeyse zıt takvimle çalışıyor. Aralık-Ocak yerli tatil sezonu; iç bölgede sıcaklık 40 dereceyi aşıyor.",
       en: "Southern hemisphere. In the south, around Sydney and Melbourne, spring from September to November and autumn from March to May are the steadiest. The north is tropical: November to April is the wet and the humidity, May to October is dry and travellable. North and south therefore run on nearly opposite calendars. December and January are the local holidays, and the interior passes 40°C.",
     },
+    food: [
+      {
+        name: { tr: "Et böreği", en: "The meat pie" },
+        desc: {
+          tr: "Avuç içine sığan, koyu soslu kıymayla doldurulmuş hamur. Ayakta, elde ve çoğu zaman üstüne domates sosu sıkılarak yenir; maç günü klasiğidir.",
+          en: "A palm-sized pastry filled with minced meat in a dark gravy. It is eaten standing, in one hand, usually with tomato sauce squeezed over it; it is the classic of a match day.",
+        },
+      },
+      {
+        name: { tr: "Barramundi", en: "Barramundi" },
+        desc: {
+          tr: "Kuzeyin nehir ve haliçlerinde yaşayan beyaz etli balık; derisi çıtır olacak şekilde ızgarada pişirilir. Adı yerli bir dilde \"büyük pullu balık\" anlamına gelir.",
+          en: "A white-fleshed fish from the rivers and estuaries of the north, grilled so the skin goes crisp. Its name comes from an Aboriginal language and means large-scaled fish.",
+        },
+      },
+      {
+        name: { tr: "Lamington", en: "Lamington" },
+        desc: {
+          tr: "Kare kesilmiş sünger kek çikolataya batırılıp hindistancevizine bulanır, bazen ortasına reçel konur. Okul ve dernek pazarlarının para toplama tatlısıdır.",
+          en: "Squares of sponge cake dipped in chocolate and rolled in desiccated coconut, sometimes with jam through the middle. It is the fundraising cake of school and community stalls.",
+        },
+      },
+      {
+        name: { tr: "Pavlova", en: "Pavlova" },
+        desc: {
+          tr: "Dışı gevrek, içi lokum gibi yumuşak beze; üstüne krema ve meyve konur. Yeni Zelanda ile kimin icadı olduğu üzerine yüz yıllık bir anlaşmazlık var.",
+          en: "A meringue crisp outside and marshmallow-soft within, topped with cream and fruit. Who invented it is a hundred-year disagreement with New Zealand.",
+        },
+      },
+      {
+        name: { tr: "Flat white", en: "Flat white" },
+        desc: {
+          tr: "Espressonun üstüne ince köpüklü buharlanmış süt: cappuccinodan az köpüklü, latteden küçük. Melbourne ve Sydney kahve kültürünün ihraç ettiği içecek budur.",
+          en: "Espresso under steamed milk with a thin layer of microfoam: less foam than a cappuccino, smaller than a latte. This is the drink the coffee culture of Melbourne and Sydney sent out into the world.",
+        },
+      },
+      {
+        name: { tr: "Yerli malzemeler", en: "Native ingredients" },
+        desc: {
+          tr: "Macadamia, parmak limon, akasya tohumu, kakadu eriği ve limon mersin kırk bin yıllık bir mutfaktan geliyor ve son yıllarda tabaklara geri döndü. Birçoğu yerli topluluklarca yetiştirilip toplanıyor.",
+          en: "Macadamia, finger lime, wattleseed, kakadu plum and lemon myrtle come from a forty-thousand-year-old cuisine and have returned to restaurant plates in recent years. Much of it is grown and harvested by Aboriginal communities.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: { tr: "Güneş", en: "The sun" },

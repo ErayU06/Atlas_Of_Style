@@ -3159,6 +3159,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Abril-mayo y septiembre-octubre son lo más estable. En julio y agosto la costa trae a la vez 35°C y la multitud, mientras que Anatolia central es calor seco esos mismos días. El invierno es duro en el este y Capadocia parece otro lugar bajo la nieve. Estambul funciona cualquier mes, aunque de noviembre a marzo es lluvioso y ventoso.",
       ar: "أبريل-مايو وسبتمبر-أكتوبر أكثر الفترات اتزانًا. وفي يوليو وأغسطس يجلب الساحل 35 درجة والزحام معًا، بينما يكون وسط الأناضول حارًّا جافًّا في الأيام نفسها. والشتاء قاسٍ في الشرق، وتبدو كابادوكيا مكانًا آخر تحت الثلج. وإسطنبول تصلح في أي شهر، غير أن ما بين نوفمبر ومارس ممطر وعاصف.",
     },
+    food: [
+      {
+        name: {
+          zh: "曼蒂饺",
+          hi: "मांती",
+          es: "Mantı",
+          ar: "المانتي",
+        },
+        desc: {
+          zh: "小到能放进掌心的肉馅面饺，煮熟后浇上蒜酸奶和焦化黄油。面皮擀得多薄，是厨娘的手艺标志。",
+          hi: "हथेली में समा जाने लायक़ छोटे क़ीमा-भरे पकौड़े उबाले जाते हैं, ऊपर लहसुनी दही और भुना मक्खन डाला जाता है। आटा कितना बारीक़ है, यही पकाने वाले की पहचान मानी जाती है।",
+          es: "Paquetitos de masa lo bastante pequeños para caber en la palma, rellenos de carne picada, hervidos y cubiertos de yogur con ajo y mantequilla tostada. Lo fina que sea la masa es la firma de quien cocina.",
+          ar: "عجينة صغيرة تكفي راحة اليد محشوّة باللحم المفروم، تُسلق ويُسكب فوقها لبن بالثوم وزبدة مُحمّرة. ورِقّة العجين هي توقيع الطاهية.",
+        },
+      },
+      {
+        name: {
+          zh: "土耳其肉馅薄饼",
+          hi: "लहमाजुन",
+          es: "Lahmacun",
+          ar: "اللحم بعجين",
+        },
+        desc: {
+          zh: "纸一样薄的面饼抹上肉馅、辣椒和欧芹，在石窑里几分钟就烤好。挤上柠檬、放上芝麻菜，卷起来吃。",
+          hi: "काग़ज़-सी पतली रोटी पर क़ीमा, मिर्च और अजमोद फैलाकर पत्थर के तंदूर में मिनटों में सेंका जाता है। नींबू निचोड़कर, रॉकेट पत्ते रखकर, लपेटकर खाया जाता है।",
+          es: "Carne picada, pimiento y perejil extendidos sobre una masa fina como el papel y horneados en horno de piedra en minutos. Se exprime limón, se pone rúcula y se come enrollado.",
+          ar: "لحم مفروم وفلفل وبقدونس تُفرد على عجين رقيق كالورق وتُخبز في فرن حجري خلال دقائق. يُعصر عليها الليمون ويُوضع الجرجير وتُلفّ لتؤكل.",
+        },
+      },
+      {
+        name: {
+          zh: "番茄青椒炒蛋",
+          hi: "मेनेमेन",
+          es: "Menemen",
+          ar: "المنمن",
+        },
+        desc: {
+          zh: "尖椒和番茄用油炒到软烂，再打进鸡蛋。要炒老还是要留汁，是餐桌上最经久的争论。",
+          hi: "हरी लंबी मिर्च और टमाटर तेल में गलने तक पकाए जाते हैं, ऊपर अंडे तोड़े जाते हैं। यह जमा हुआ हो या बहता हुआ — मेज़ की सबसे पुरानी बहस यही है।",
+          es: "Pimientos verdes largos y tomates cocinados en aceite hasta deshacerse, con huevos cascados encima. Si debe quedar cuajado o jugoso es la discusión más vieja de la mesa.",
+          ar: "فلفل أخضر طويل وطماطم تُطهى بالزيت حتى تذوب، ثم يُكسر فوقها البيض. وهل يُترك متماسكًا أم سائلًا؟ ذاك أقدم جدال على المائدة.",
+        },
+      },
+      {
+        name: {
+          zh: "橄榄油冷菜",
+          hi: "ज़ैतून-तेल के व्यंजन",
+          es: "Los platos al aceite de oliva",
+          ar: "أطباق زيت الزيتون",
+        },
+        desc: {
+          zh: "朝鲜蓟、四季豆、葡萄叶卷和酿茄子，用橄榄油煮好后放凉吃。这是爱琴海菜系的骨架，大多不含肉。",
+          hi: "आर्टिचोक, हरी फलियाँ, अंगूर-पत्ते के रोल और भरे बैंगन — ज़ैतून तेल में पकाकर ठंडे खाए जाते हैं। यही ईजियन रसोई की रीढ़ है और अधिकतर में माँस नहीं होता।",
+          es: "Alcachofa, judías verdes, hojas de parra rellenas y berenjena rellena, cocinadas en aceite de oliva y comidas frías. Son la columna de la cocina egea y en su mayoría no llevan carne.",
+          ar: "خرشوف وفاصولياء خضراء وورق عنب محشي وباذنجان محشي، تُطهى بزيت الزيتون وتُؤكل باردة. هذا عمود المطبخ الإيجي، ومعظمه بلا لحم.",
+        },
+      },
+      {
+        name: {
+          zh: "土耳其船形烤饼",
+          hi: "पीदे",
+          es: "Pide",
+          ar: "البيدة",
+        },
+        desc: {
+          zh: "面团擀成小船形，里面放肉馅、奶酪或风干牛肉后烘烤。切条用手拿着吃，没人等叉子。",
+          hi: "नाव के आकार में बेली गई रोटी में क़ीमा, पनीर या सूखा गोमांस भरकर सेंका जाता है। पट्टियों में काटकर हाथ से उठाया जाता है, काँटे का इंतज़ार कोई नहीं करता।",
+          es: "Masa abierta en forma de barca y horneada con carne picada, queso o cecina dentro. Se corta en tiras y se coge con la mano; nadie espera un tenedor.",
+          ar: "عجين يُفرد على شكل قارب ويُخبز بداخله لحم مفروم أو جبن أو بسطرمة. يُقطّع شرائح ويُؤخذ باليد، ولا أحد ينتظر شوكة.",
+        },
+      },
+      {
+        name: {
+          zh: "酥丝奶酪甜点",
+          hi: "कुनेफ़े",
+          es: "Künefe",
+          ar: "الكنافة",
+        },
+        desc: {
+          zh: "细丝酥皮里夹无盐奶酪，在铜盘里两面煎透，趁热浇糖浆。奶酪能拉出丝，被看作现做的证明。",
+          hi: "बारीक़ सेवइयों के बीच बिना नमक का पनीर रखकर ताँबे की थाली में दोनों तरफ़ सेंका जाता है, गरम रहते ही चाशनी डाली जाती है। पनीर का तार खिंचना ताज़गी की निशानी मानी जाती है।",
+          es: "Pasta en hebras rellena de queso sin sal, dorada por ambas caras en una bandeja de cobre y bañada en almíbar en caliente. Que el queso se estire en hilos se lee como señal de que es recién hecho.",
+          ar: "عجين مفتول يُحشى بجبن غير مملّح ويُحمّر على وجهيه في صينية نحاسية ثم يُسقى بالقطر ساخنًا. وتمطّط الجبن خيوطًا دليل أنها طازجة.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3225,6 +3311,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Mayo-junio y septiembre. En agosto los parisinos vacían la ciudad: la mayoría de los comercios pequeños cierran mientras la costa va al revés, abarrotada. Septiembre trae la vendimia, el aire sigue templado y las colas de los museos se acortan. En diciembre aparecen los mercados navideños en el este; por lo demás el invierno es gris y de días cortos.",
       ar: "مايو-يونيو وسبتمبر. في أغسطس يُفرغ الباريسيون مدينتهم: تُغلق معظم المحال الصغيرة بينما يفعل الساحل العكس فيمتلئ. وفي سبتمبر يبدأ قطاف العنب، ويبقى الجوّ معتدلًا وتقصر طوابير المتاحف. وفي ديسمبر تُقام أسواق الميلاد في الشرق؛ وما عدا ذلك فالشتاء رمادي قصير النهار.",
     },
+    food: [
+      {
+        name: {
+          zh: "可颂与维也纳酥点",
+          hi: "क्रोसां और वियनोज़री",
+          es: "Cruasán y bollería",
+          ar: "الكرواسان والمعجّنات",
+        },
+        desc: {
+          zh: "黄油一层层叠进面团再醒发；做得好的外酥内似蜂巢。早晨站着吃，配咖啡。",
+          hi: "आटे में परत-दर-परत मक्खन मोड़कर रखा जाता है; अच्छा बना हो तो बाहर कुरकुरा और भीतर मधुमक्खी के छत्ते जैसा छिद्रदार होता है। सुबह खड़े-खड़े, कॉफ़ी के साथ।",
+          es: "Mantequilla plegada capa a capa en la masa y dejada reposar; uno bueno queda crujiente por fuera y alveolado por dentro. Se toma de pie por la mañana, con café.",
+          ar: "زبدة تُطوى في العجين طبقةً طبقة ثم يرتاح؛ والجيّد منه مقرمش من الخارج ومسامي كخليّة النحل من الداخل. يُؤخذ واقفًا صباحًا مع القهوة.",
+        },
+      },
+      {
+        name: {
+          zh: "荞麦薄饼",
+          hi: "गलेत",
+          es: "Galette",
+          ar: "الغاليت",
+        },
+        desc: {
+          zh: "布列塔尼的荞麦薄饼：咸口、灰色、很薄。里面放鸡蛋、火腿和奶酪，四边折起；与甜可丽饼不同，它顶一顿饭。",
+          hi: "ब्रिटनी का कुट्टू का क्रेप: नमकीन, धूसर और पतला। भीतर अंडा, हैम और पनीर रखकर चारों किनारे मोड़े जाते हैं; मीठे क्रेप से अलग, यह पूरा भोजन है।",
+          es: "La crepe de alforfón de Bretaña: salada, grisácea y fina. Dentro van huevo, jamón y queso, y se doblan los cuatro bordes; a diferencia de la crepe dulce, hace las veces de comida.",
+          ar: "كريب الحنطة السوداء في بريتاني: مالح، رماديّ، رقيق. يُوضع فيه بيض وجامبون وجبن وتُطوى حوافه الأربع؛ وخلافًا للكريب الحلو يقوم مقام وجبة.",
+        },
+      },
+      {
+        name: {
+          zh: "勃艮第红酒炖牛肉",
+          hi: "बोफ़ बुर्गिन्यों",
+          es: "Bœuf bourguignon",
+          ar: "بوف بورغينيون",
+        },
+        desc: {
+          zh: "牛肉配洋葱和蘑菇，在红酒里小火慢炖数小时。本是勃艮第的乡村菜，后来进了餐厅菜单。",
+          hi: "गोमांस को लाल शराब में प्याज़ और मशरूम के साथ घंटों धीमी आँच पर पकाया जाता है। यह बरगंडी का गाँव का खाना था, बाद में रेस्तराँ की सूची में पहुँचा।",
+          es: "Ternera estofada durante horas en vino tinto con cebolla y champiñones a fuego lento. Nació como cocina de pueblo en Borgoña y pasó a las cartas de restaurante.",
+          ar: "لحم بقر يُطهى ساعات على نار هادئة في نبيذ أحمر مع بصل وفطر. بدأ طبخًا قرويًا في بورغوندي ثم انتقل إلى قوائم المطاعم.",
+        },
+      },
+      {
+        name: {
+          zh: "马赛鱼汤",
+          hi: "बुयाबेस",
+          es: "Bullabesa",
+          ar: "البويابيس",
+        },
+        desc: {
+          zh: "马赛渔民的汤：卖不掉的礁石鱼，加藏红花和茴香慢煮。先上汤配面包，鱼随后单独上一盘。",
+          hi: "मार्से के मछुआरों का सूप: जो चट्टानी मछलियाँ बिकीं नहीं, उन्हें केसर और सौंफ़ के साथ उबाला जाता है। पहले शोरबा रोटी के साथ आता है, मछली बाद में अलग थाली में।",
+          es: "La sopa de los pescadores de Marsella: el pescado de roca que no se vendió, hervido con azafrán e hinojo. Primero llega el caldo con pan y después el pescado en plato aparte.",
+          ar: "حساء صيّادي مرسيليا: سمك الصخور الذي لم يُبَع، يُغلى بالزعفران والشمر. يأتي المرق أولًا مع الخبز، ثم السمك بعده في طبق منفصل.",
+        },
+      },
+      {
+        name: {
+          zh: "融化奶酪餐",
+          hi: "पिघले पनीर की मेज़",
+          es: "La mesa del queso fundido",
+          ar: "مائدة الجبن المذاب",
+        },
+        desc: {
+          zh: "阿尔卑斯的冬季食物：整轮奶酪在火边融化后刮到土豆和腌菜上，或在锅里化开蘸面包。大家在桌边一起做，不等人上菜。",
+          hi: "आल्प्स का सर्दियों का खाना: पनीर का पहिया आग पर पिघलाकर आलू और अचार पर खुरचा जाता है, या बर्तन में पिघलाकर उसमें रोटी डुबोई जाती है। मेज़ पर सब मिलकर पकाते हैं, परोसे जाने का इंतज़ार नहीं होता।",
+          es: "Comida de invierno en los Alpes: una rueda de queso fundida al fuego y raspada sobre patatas y encurtidos, o derretida en una olla para mojar pan. Se cocina en la mesa entre todos; nadie espera a que le sirvan.",
+          ar: "طعام الشتاء في الألب: عجلة جبن تُذاب على النار وتُكشط فوق البطاطس والمخلّل، أو تُذاب في قِدر ليُغمس فيها الخبز. يُطهى على المائدة معًا، ولا أحد ينتظر أن يُخدَم.",
+        },
+      },
+      {
+        name: {
+          zh: "翻转苹果塔",
+          hi: "तार्त तातां",
+          es: "Tarta Tatin",
+          ar: "تارت تاتان",
+        },
+        desc: {
+          zh: "苹果用黄油和糖焦糖化，盖上面皮烤好后把盘子倒扣。名字来自据说不小心把它做反了的两姐妹。",
+          hi: "सेब मक्खन और चीनी में कैरेमल किए जाते हैं, ऊपर आटा ढककर सेंकने के बाद थाली उलट दी जाती है। नाम उन दो बहनों से आया है जिन्होंने कथित तौर पर इसे ग़लती से उलटा बनाया था।",
+          es: "Manzanas caramelizadas en mantequilla y azúcar, cubiertas con masa y volcadas al salir del horno. Lleva el nombre de dos hermanas que, se dice, la hornearon del revés por accidente.",
+          ar: "تفّاح يُكرمل بالزبدة والسكر ويُغطّى بالعجين، ثم تُقلب الصينية بعد الخَبز. سُمّي على أختين يُقال إنهما خبزتاه مقلوبًا بالخطأ.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3291,6 +3463,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Finales de marzo y abril para los cerezos, noviembre para el arce rojo. Ambos son lo más bonito y lo más concurrido; noviembre está algo más tranquilo y el cielo más limpio. Junio es la lluvia tsuyu, agosto es húmedo a 35°C y septiembre trae riesgo de tifón. Durante la Golden Week de finales de abril y principios de mayo, el transporte interno y el alojamiento se llenan.",
       ar: "أواخر مارس وأبريل لأزهار الكرز، ونوفمبر للقيقب الأحمر. وكلاهما الأجمل والأكثر ازدحامًا؛ ونوفمبر أهدأ قليلًا وسماؤه أصفى. ويونيو موسم أمطار التسويو، وأغسطس رطب عند 35 درجة، وسبتمبر يحمل احتمال الأعاصير. وفي الأسبوع الذهبي بين أواخر أبريل وأوائل مايو يمتلئ النقل الداخلي وأماكن الإقامة.",
     },
+    food: [
+      {
+        name: {
+          zh: "寿司",
+          hi: "सुशी",
+          es: "Sushi",
+          ar: "السوشي",
+        },
+        desc: {
+          zh: "醋饭上放生鱼；手艺不在鱼，而在饭的温度与松紧。在板前是一口一个，用手拿也可以。",
+          hi: "सिरके वाले चावल पर कच्ची मछली रखी जाती है; कारीगरी मछली से ज़्यादा चावल की गर्माहट और दबाव में है। काउंटर पर यह एक कौर है, और हाथ से उठाना भी ठीक है।",
+          es: "Pescado crudo sobre arroz avinagrado; el oficio está menos en el pescado que en la temperatura y la presión del arroz. En la barra es un solo bocado, y cogerlo con la mano está bien.",
+          ar: "سمك نيّئ يُوضع فوق أرز مخلّل بالخل؛ والحرفة في حرارة الأرز وضغطه أكثر منها في السمك. على الطاولة هو لقمة واحدة، وتناوله باليد مقبول.",
+        },
+      },
+      {
+        name: {
+          zh: "拉面",
+          hi: "रामेन",
+          es: "Ramen",
+          ar: "الرامن",
+        },
+        desc: {
+          zh: "面条浸在熬了几小时的肉汤或鱼汤里；每个地方有自己的汤底和咸度。吃得快，出声也不算失礼。",
+          hi: "घंटों उबाले गए माँस या मछली के शोरबे में नूडल्स; हर इलाक़े का अपना शोरबा और अपना नमक है। जल्दी खाया जाता है, और आवाज़ करना दोष नहीं माना जाता।",
+          es: "Fideos en un caldo cocido durante horas a partir de carne o pescado; cada región tiene su fondo y su punto de sal. Se come deprisa, y sorber no es un defecto.",
+          ar: "نودلز في مرق يُغلى ساعات من اللحم أو السمك؛ ولكل إقليم مرقه وملحه. يُؤكل سريعًا، وارتشافه بصوت ليس عيبًا.",
+        },
+      },
+      {
+        name: {
+          zh: "御好烧",
+          hi: "ओकोनोमियाकी",
+          es: "Okonomiyaki",
+          ar: "الأوكونوميياكي",
+        },
+        desc: {
+          zh: "卷心菜和面糊在铁板上煎成的厚饼。名字意思是\"随你喜欢\"：放什么由吃的人挑，很多店就在桌上的铁板自己煎。",
+          hi: "पत्तागोभी और घोल से तवे पर बनी मोटी नमकीन रोटी। नाम का अर्थ है \"जो आपको पसंद हो\": भरावन खाने वाला चुनता है, और कई जगह मेज़ में लगे तवे पर ख़ुद ही पकाता है।",
+          es: "Una torta salada y gruesa de col y masa hecha en plancha. El nombre significa \"lo que te guste\": quien come elige lo que lleva, y en muchos sitios lo cocina él mismo en la plancha de la mesa.",
+          ar: "فطيرة مالحة سميكة من الملفوف والعجين تُطهى على صفيحة ساخنة. والاسم يعني \"ما تحب\": الآكل يختار الحشو، وفي أماكن كثيرة يطهوها بنفسه على الصفيحة المثبتة في الطاولة.",
+        },
+      },
+      {
+        name: {
+          zh: "天妇罗",
+          hi: "तेंपुरा",
+          es: "Tempura",
+          ar: "التمبورا",
+        },
+        desc: {
+          zh: "虾和蔬菜裹上冰凉的稀面糊短时油炸；外衣要薄而几乎无色。蘸盐或清淡的汁吃。",
+          hi: "झींगे और सब्ज़ियाँ बर्फ़-ठंडे पतले घोल में डुबोकर थोड़ी देर तली जाती हैं; परत हल्की और लगभग बेरंग रहनी चाहिए। नमक या हल्की चटनी के साथ खाया जाता है।",
+          es: "Gambas y verduras rebozadas en una masa muy fría y ligera y fritas brevemente; la capa debe quedar fina y casi incolora. Se come con sal o una salsa suave.",
+          ar: "جمبري وخضار تُغمس في عجين سائل مثلّج وتُقلى سريعًا؛ ويجب أن تبقى الطبقة رقيقة تكاد تكون بلا لون. تُؤكل بالملح أو بصلصة خفيفة.",
+        },
+      },
+      {
+        name: {
+          zh: "荞麦面",
+          hi: "सोबा",
+          es: "Soba",
+          ar: "السوبا",
+        },
+        desc: {
+          zh: "荞麦面条；冬天泡在热汤里，夏天盛在木屉上配蘸汁。最后会把煮面的水当饮品端上来。",
+          hi: "कुट्टू के नूडल्स; सर्दियों में गरम शोरबे में, गर्मियों में लकड़ी की ट्रे पर ठंडे, साथ में डुबोने की चटनी। अंत में नूडल्स उबालने का पानी पेय की तरह परोसा जाता है।",
+          es: "Fideos de alforfón; calientes en caldo en invierno, fríos en bandeja de madera en verano con una salsa para mojar. Al final se sirve como bebida el agua en que se cocieron.",
+          ar: "نودلز الحنطة السوداء؛ ساخنة في مرق شتاءً، وباردة على صينية خشبية صيفًا مع صلصة للغمس. ويُقدَّم في النهاية ماء سلقها كمشروب.",
+        },
+      },
+      {
+        name: {
+          zh: "和菓子与抹茶",
+          hi: "वागाशी और मात्चा",
+          es: "Wagashi y matcha",
+          ar: "الواغاشي والماتشا",
+        },
+        desc: {
+          zh: "用豆沙和米粉做的小点心，随季节换形状和颜色。先吃点心，用来平衡茶的苦。",
+          hi: "फलियों की लेई और चावल के आटे से बनी छोटी मिठाइयाँ, जो मौसम के साथ आकार और रंग बदलती हैं। चाय की कड़वाहट संतुलित करने के लिए मिठाई पहले खाई जाती है।",
+          es: "Dulces pequeños de pasta de judía y harina de arroz que cambian de forma y color con la estación. El dulce se come primero, para equilibrar el amargor del té.",
+          ar: "حلويات صغيرة من معجون الفاصولياء ودقيق الأرز تتبدّل أشكالها وألوانها مع الفصول. تُؤكل الحلوى أولًا لموازنة مرارة الشاي.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3357,6 +3615,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Abril-mayo y septiembre-octubre. En la fiesta nacional del 1 al 7 de octubre los trenes y los sitios conocidos se llenan en todo el país, así que conviene evitar esa semana; lo mismo con la Fiesta de la Primavera en enero o febrero. El país es continental: el invierno baja a veinte bajo cero en el norte mientras los veranos del sur son húmedos a 35°C.",
       ar: "أبريل-مايو وسبتمبر-أكتوبر. وفي العطلة الوطنية من 1 إلى 7 أكتوبر تمتلئ القطارات والمواقع المشهورة في عموم البلاد، فتجنّب ذلك الأسبوع؛ والأمر نفسه في عيد الربيع في يناير أو فبراير. والبلد قارّي: ينزل الشتاء إلى عشرين تحت الصفر في الشمال، بينما صيف الجنوب رطب عند 35 درجة.",
     },
+    food: [
+      {
+        name: {
+          zh: "北京烤鸭",
+          hi: "पेकिंग बत्तख़",
+          es: "Pato pekinés",
+          ar: "بطّ بكين",
+        },
+        desc: {
+          zh: "鸭子充气晾干后挂在炉中烤，上桌现片。皮用薄饼卷上葱和甜面酱吃。",
+          hi: "बत्तख़ में हवा भरकर सुखाया जाता है और भट्टी में लटकाकर भूना जाता है, फिर मेज़ पर पतला काटा जाता है। खाल को पतली रोटी में हरे प्याज़ और गाढ़ी चटनी के साथ लपेटकर खाया जाता है।",
+          es: "Pato inflado con aire, secado y asado colgado en el horno, y después cortado fino en la mesa. La piel se envuelve en una crepe fina con cebolleta y una salsa oscura.",
+          ar: "بطّ يُنفخ بالهواء ويُجفّف ثم يُشوى معلّقًا في الفرن، ويُقطّع رقيقًا على المائدة. يُلفّ الجلد في رقاقة رفيعة مع البصل الأخضر وصلصة داكنة.",
+        },
+      },
+      {
+        name: {
+          zh: "点心",
+          hi: "दिम सम",
+          es: "Dim sum",
+          ar: "الديم سم",
+        },
+        desc: {
+          zh: "竹笼里蒸的小碟，上午到中午配着茶一道上。广东话叫\"饮茶\"，重点在于在桌边消磨的时间。",
+          hi: "बाँस की टोकरियों में भाप से बनी छोटी तश्तरियाँ, सुबह से दोपहर तक चाय के साथ आती हैं। कैंटोनीज़ में इसे यम चा यानी चाय पीना कहते हैं: असल बात मेज़ पर बिताया गया समय है।",
+          es: "Platillos cocidos al vapor en cestas de bambú, servidos con té durante la mañana y el mediodía. En cantonés se llama yam cha, beber té: lo importante es el rato que se pasa en la mesa.",
+          ar: "أطباق صغيرة تُطهى بالبخار في سلال خيزران، تُقدَّم مع الشاي صباحًا وظهرًا. تُسمّى بالكانتونية يام تشا أي شرب الشاي: والمقصود هو الوقت الذي يُقضى على المائدة.",
+        },
+      },
+      {
+        name: {
+          zh: "麻婆豆腐",
+          hi: "मापो तोफ़ू",
+          es: "Mapo tofu",
+          ar: "مابو توفو",
+        },
+        desc: {
+          zh: "川菜的招牌：豆腐配豆瓣酱和花椒同烧。辣椒给辣，花椒给麻；二者合称\"麻辣\"。",
+          hi: "सिचुआन की पहचान: तोफ़ू को किण्वित बाक़ला लेई और सिचुआन काली मिर्च के साथ पकाया जाता है। मिर्च तीखापन देती है, सिचुआन दाना ज़बान को सुन्न करता है; दोनों को मिलाकर माला कहते हैं।",
+          es: "La firma de Sichuan: tofu cocinado con pasta de haba fermentada y pimienta de Sichuan. El chile da el picante y el grano da el cosquilleo adormecedor; juntos se llaman málà.",
+          ar: "توقيع سيتشوان: توفو يُطهى بمعجون الفول المخمَّر وفلفل سيتشوان. الفلفل الحار يعطي الحرارة، وحبّة سيتشوان تعطي خدرًا واخزًا؛ ويُسمّى الاثنان معًا مالا.",
+        },
+      },
+      {
+        name: {
+          zh: "小笼包",
+          hi: "शाओलोंगबाओ",
+          es: "Xiaolongbao",
+          ar: "شياو لونغ باو",
+        },
+        desc: {
+          zh: "蒸制的小包子里裹着汤：汤冻包进面皮，一蒸就化成汤水。先在勺上开口喝汤，再咬。",
+          hi: "भाप से बने छोटे पोटले भीतर शोरबा लिए होते हैं: शोरबे को जमाकर आटे में भरा जाता है और पकते ही वह तरल हो जाता है। चम्मच पर खोलकर पहले शोरबा पिएँ, फिर काटें।",
+          es: "Pequeños paquetes al vapor que llevan caldo dentro: el caldo se cuaja, se pliega en la masa y se vuelve líquido al cocerse. Ábrelo sobre una cuchara y bebe el caldo antes de morder.",
+          ar: "لفائف صغيرة تُطهى بالبخار تحمل مرقًا في داخلها: يُجمَّد المرق هلامًا ويُطوى في العجين فيعود سائلًا بالطهي. افتحها على ملعقة واشرب المرق قبل القضم.",
+        },
+      },
+      {
+        name: {
+          zh: "火锅",
+          hi: "हॉट पॉट",
+          es: "Olla caliente",
+          ar: "القِدر الساخنة",
+        },
+        desc: {
+          zh: "桌子中间一锅滚汤，各人把自己的肉和菜涮进去。多数店用鸳鸯锅：一边辣，一边清。",
+          hi: "मेज़ के बीच उबलते बर्तन में हर कोई अपना माँस और सब्ज़ी डुबोता है। ज़्यादातर जगह बर्तन दो हिस्सों में बँटा होता है: एक तरफ़ तीखा, एक तरफ़ सादा।",
+          es: "Cada cual sumerge su carne y sus verduras en una olla que hierve en el centro de la mesa. En casi todos los sitios la olla está dividida en dos: un lado picante y otro suave.",
+          ar: "يغمس كلٌّ لحمه وخضاره في قِدر يغلي وسط المائدة. وفي معظم الأماكن يُقسَم القِدر نصفين: جانب حارّ وجانب عاديّ.",
+        },
+      },
+      {
+        name: {
+          zh: "手工拉面",
+          hi: "हाथ से खींचे नूडल्स",
+          es: "Fideos estirados a mano",
+          ar: "النودلز المسحوبة يدويًا",
+        },
+        desc: {
+          zh: "一块面团反复对折拉扯，抻成数百根面丝。西北一带配牛肉汤、香菜和辣油，点餐时自己选粗细。",
+          hi: "आटे का एक लोंदा बार-बार मोड़कर खींचा जाता है जब तक सैकड़ों लच्छे न बन जाएँ। उत्तर-पश्चिम में यह गोमांस के शोरबे, धनिया और मिर्च के तेल के साथ आता है, और ऑर्डर देते समय मोटाई आप चुनते हैं।",
+          es: "Una bola de masa plegada y estirada una y otra vez hasta volverse cientos de hebras. En el noroeste se sirve en caldo de ternera con cilantro y aceite de chile, y eliges el grosor al pedir.",
+          ar: "كتلة عجين تُطوى وتُسحب مرارًا حتى تصير مئات الخيوط. في الشمال الغربي تُقدَّم في مرق لحم بقر مع الكزبرة وزيت الفلفل، وتختار السماكة عند الطلب.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3423,6 +3767,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De noviembre a febrero es lo más cómodo en el norte y en las llanuras. Entre abril y junio el calor previo al monzón puede llegar a 45°C, y de junio a septiembre llueve el monzón. El sur y Kerala van con otro calendario monzónico, donde de octubre a marzo es más seguro. En Diwali, a finales de octubre o en noviembre, las ciudades se iluminan pero el transporte se llena.",
       ar: "من نوفمبر إلى فبراير الأيسر في الشمال والسهول. وبين أبريل ويونيو قد يبلغ حرّ ما قبل الموسم 45 درجة، ومن يونيو إلى سبتمبر تهطل الأمطار الموسمية. أما الجنوب وكيرالا فلهما تقويم موسمي آخر، وفيهما أكتوبر إلى مارس أكثر أمانًا. وفي ديوالي أواخر أكتوبر أو في نوفمبر تتلألأ المدن لكن يمتلئ النقل.",
     },
+    food: [
+      {
+        name: {
+          zh: "塔利拼盘",
+          hi: "थाली",
+          es: "Thali",
+          ar: "الثالي",
+        },
+        desc: {
+          zh: "圆盘上用小碗盛的整顿饭：米饭、饼、豆类、蔬菜、腌菜和甜点一并上桌。内容逐邦不同，差别极大。",
+          hi: "गोल थाली में छोटी कटोरियों के साथ पूरा भोजन: चावल, रोटी, दाल, सब्ज़ी, अचार और मीठा एक साथ। इसमें क्या होगा, यह राज्य-दर-राज्य पूरी तरह बदल जाता है।",
+          es: "Una comida completa en una bandeja redonda con cuencos pequeños: arroz, pan, legumbres, verdura, encurtido y algo dulce a la vez. Lo que lleva cambia por completo de un estado a otro.",
+          ar: "وجبة كاملة على صينية مستديرة في أوعية صغيرة: أرز وخبز وبقول وخضار ومخلّل وشيء حلو معًا. ومحتواها يتبدّل كليًا من ولاية إلى أخرى.",
+        },
+      },
+      {
+        name: {
+          zh: "马萨拉多萨",
+          hi: "मसाला डोसा",
+          es: "Masala dosa",
+          ar: "ماسالا دوسا",
+        },
+        desc: {
+          zh: "米和扁豆的面糊隔夜发酵，在铁板上摊成纸一样薄，裹上香料土豆。这是南方的早餐，配椰子酱。",
+          hi: "चावल और दाल का घोल रातभर ख़मीर उठाकर तवे पर काग़ज़-सा पतला फैलाया जाता है और मसालेदार आलू भरा जाता है। यह दक्षिण का नाश्ता है, साथ में नारियल की चटनी।",
+          es: "Masa de arroz y lentejas fermentada toda la noche, extendida fina como el papel en una plancha y doblada sobre patata especiada. Es el desayuno del sur, con chutney de coco.",
+          ar: "عجين من الأرز والعدس يُخمَّر ليلة، ثم يُفرد رقيقًا كالورق على صاج ويُطوى على بطاطس متبّلة. فطور الجنوب، ويُقدَّم مع صلصة جوز الهند.",
+        },
+      },
+      {
+        name: {
+          zh: "比尔亚尼饭",
+          hi: "बिरयानी",
+          es: "Biryani",
+          ar: "البرياني",
+        },
+        desc: {
+          zh: "香料腌过的肉或蔬菜与巴斯马蒂米层层相叠，锅口用面封死后焖熟。每座城市都有自己的版本，也都有人为之辩护。",
+          hi: "मसालेदार माँस या सब्ज़ियाँ बासमती चावल के साथ परतों में रखकर आटे से मुँह बंद किए बर्तन में दम पर पकाई जाती हैं। हर शहर का अपना रूप है, और उसकी पैरवी करने वाला एक पक्ष भी।",
+          es: "Carne o verduras especiadas en capas con arroz basmati, cocinadas al vapor en una olla sellada con masa. Cada ciudad tiene su versión y alguien que la defiende.",
+          ar: "لحم أو خضار متبّلة تُرصّ طبقات مع أرز البسمتي وتُطهى بالبخار في قِدر يُغلق بالعجين. لكل مدينة نسختها، ولكل نسخة من يدافع عنها.",
+        },
+      },
+      {
+        name: {
+          zh: "恰特小吃",
+          hi: "चाट",
+          es: "Chaat",
+          ar: "الشاط",
+        },
+        desc: {
+          zh: "街头小吃的一大家族：脆皮、土豆、鹰嘴豆、酸奶、罗望子和薄荷酱混在一起。酸、甜、辣、咸都在同一口里。",
+          hi: "सड़क के नाश्तों का एक पूरा कुनबा: कुरकुरी पापड़ी, आलू, छोले, दही, इमली और पुदीने की चटनी एक साथ। खट्टा, मीठा, तीखा और नमकीन एक ही कौर में मिलते हैं।",
+          es: "Toda una familia de aperitivos callejeros: masa crujiente, patata, garbanzo, yogur, tamarindo y salsa de menta juntos. Ácido, dulce, picante y salado caen en el mismo bocado.",
+          ar: "عائلة من وجبات الشارع: عجين مقرمش وبطاطس وحمّص ولبن وتمر هندي وصلصة نعناع معًا. الحامض والحلو والحارّ والمالح كلها في لقمة واحدة.",
+        },
+      },
+      {
+        name: {
+          zh: "坦都炉烤饼",
+          hi: "तंदूरी रोटियाँ",
+          es: "Los panes del tandoor",
+          ar: "أخباز التنّور",
+        },
+        desc: {
+          zh: "馕、罗提、帕拉塔和库尔恰：有的贴在泥炉壁上烤，有的在铁板上折叠着煎。吃饭是用掰下的饼夹，不是用叉子。",
+          hi: "नान, रोटी, पराठा और कुलचा: कुछ मिट्टी के तंदूर की दीवार पर चिपकाए जाते हैं, कुछ तवे पर तह करके सेंके जाते हैं। खाना काँटे से नहीं, रोटी के टुकड़े से उठाया जाता है।",
+          es: "Naan, roti, paratha y kulcha: unos se pegan a la pared de un horno de barro, otros se pliegan y se hacen en plancha. La comida se recoge con un trozo de pan, no con tenedor.",
+          ar: "النان والروتي والبراثا والكُلتشا: بعضها يُلصق على جدار تنّور طيني، وبعضها يُطوى ويُطهى على صاج. ويُلتقط الطعام بقطعة خبز لا بشوكة.",
+        },
+      },
+      {
+        name: {
+          zh: "马萨拉奶茶",
+          hi: "मसाला चाय",
+          es: "Masala chai",
+          ar: "شاي الماسالا",
+        },
+        desc: {
+          zh: "茶叶、牛奶、糖、姜和小豆蔻一起煮开，再从高处倒下打出泡沫。一天任何时辰都喝，用小杯。",
+          hi: "चाय, दूध, चीनी, अदरक और इलायची एक साथ उबाले जाते हैं, फिर ऊँचाई से डालकर झाग उठाया जाता है। दिन के किसी भी पहर, छोटे गिलासों में।",
+          es: "Té, leche, azúcar, jengibre y cardamomo hervidos juntos y luego vertidos desde alto para que hagan espuma. Se bebe a cualquier hora y en vasos pequeños.",
+          ar: "شاي وحليب وسكر وزنجبيل وهيل تُغلى معًا، ثم تُسكب من علٍ لترغي. تُشرب في أي ساعة من النهار وفي أكواب صغيرة.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3489,6 +3919,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Hemisferio sur, estaciones invertidas, y un país del tamaño de un continente. En Río y el sur el verano va de diciembre a marzo: caluroso, húmedo y el más concurrido, con el carnaval en febrero o marzo. Abril-mayo y septiembre-octubre son más estables. En la Amazonia llueve todo el año, con junio a noviembre relativamente seco. La costa nordeste es cálida casi cualquier mes.",
       ar: "نصف الكرة الجنوبي، فتنقلب الفصول، والبلد بحجم قارّة. في ريو والجنوب يمتدّ الصيف من ديسمبر إلى مارس: حارّ ورطب وأكثر ازدحامًا، ويقع الكرنفال في فبراير أو مارس. وأبريل-مايو وسبتمبر-أكتوبر أكثر اتزانًا. وفي الأمازون يمطر طوال العام، ويونيو إلى نوفمبر أجفّ نسبيًا. أما الساحل الشمالي الشرقي فدافئ في كل شهر تقريبًا.",
     },
+    food: [
+      {
+        name: {
+          zh: "黑豆炖肉",
+          hi: "फ़ेइजोआदा",
+          es: "Feijoada",
+          ar: "الفيجوادا",
+        },
+        desc: {
+          zh: "黑豆与数种猪肉部位同炖数小时，配米饭、橙片和炒木薯粉。传统上是午餐，在一周中段吃。",
+          hi: "काली फलियाँ और सूअर के कई हिस्से घंटों साथ पकाए जाते हैं; साथ में चावल, संतरे की फाँकें और भुना कसावा आटा। परंपरागत रूप से यह दोपहर का भोजन है, सप्ताह के बीच में।",
+          es: "Alubias negras y varios cortes de cerdo cocidos juntos durante horas, con arroz, gajos de naranja y harina de mandioca tostada. Tradicionalmente es comida de mediodía, entre semana.",
+          ar: "فاصولياء سوداء وقطع عدّة من لحم الخنزير تُطهى معًا ساعات، وتُقدَّم مع الأرز وشرائح البرتقال ودقيق الكسافا المحمَّص. وهي تقليديًا وجبة ظهيرة في منتصف الأسبوع.",
+        },
+      },
+      {
+        name: {
+          zh: "巴西奶酪球",
+          hi: "पाओं दे केइजो",
+          es: "Pão de queijo",
+          ar: "باو دي كيجو",
+        },
+        desc: {
+          zh: "用木薯淀粉和奶酪做的小圆面包；内里弹牙，外面结一层薄壳。不含小麦，早餐趁热吃。",
+          hi: "कसावा स्टार्च और पनीर से बनी छोटी गोल रोटियाँ; भीतर रबड़-सी लचीली, बाहर पतली पपड़ी। इनमें गेहूँ नहीं होता, नाश्ते में गरम खाई जाती हैं।",
+          es: "Panecillos redondos de almidón de mandioca y queso; por dentro elásticos y chiclosos, por fuera con una costra fina. No llevan trigo y se comen calientes en el desayuno.",
+          ar: "أرغفة صغيرة مستديرة من نشا الكسافا والجبن؛ داخلها مطّاطيّ وخارجها قشرة رقيقة. لا قمح فيها، وتُؤكل دافئة على الفطور.",
+        },
+      },
+      {
+        name: {
+          zh: "巴西海鲜炖锅",
+          hi: "मोकेका",
+          es: "Moqueca",
+          ar: "الموكيكا",
+        },
+        desc: {
+          zh: "鱼或虾在陶锅里用椰奶、棕榈油、番茄和香菜同煮。巴伊亚和圣埃斯皮里图至今仍在争哪一版才算正宗。",
+          hi: "मछली या झींगे मिट्टी के बर्तन में नारियल के दूध, ताड़ के तेल, टमाटर और धनिये के साथ पकाए जाते हैं। बाहिया और एस्पिरितु सांतो आज भी बहस करते हैं कि असली रूप कौन-सा है।",
+          es: "Pescado o gambas cocinados en cazuela de barro con leche de coco, aceite de dendê, tomate y cilantro. Bahía y Espírito Santo siguen discutiendo cuál es la versión auténtica.",
+          ar: "سمك أو جمبري يُطهى في قِدر فخّاري مع حليب جوز الهند وزيت النخيل والطماطم والكزبرة. ولا تزال باهيا وإسبيريتو سانتو تتجادلان أيّ النسختين الأصل.",
+        },
+      },
+      {
+        name: {
+          zh: "巴西烤肉",
+          hi: "शुहास्को",
+          es: "Churrasco",
+          ar: "الشوراسكو",
+        },
+        desc: {
+          zh: "南方牧人的传统：厚切肉块撒粗盐串上铁钎，在炭火上缓慢转动。连钎子一起上桌，要多少切多少。",
+          hi: "दक्षिण की चरवाहा परंपरा: मोटे टुकड़ों पर मोटा नमक लगाकर सीख में पिरोया जाता है और अंगारों पर धीरे-धीरे घुमाया जाता है। सीख समेत मेज़ पर आता है और जितना चाहो उतना काटा जाता है।",
+          es: "La tradición ganadera del sur: cortes gruesos salados en grano, ensartados en un espetón y girados despacio sobre brasas. Llega a la mesa en el espetón y se corta lo que quieras.",
+          ar: "تقليد الرعاة في الجنوب: قطع سميكة تُملّح بملح خشن وتُنظَم في سيخ وتُدار ببطء فوق الجمر. تصل المائدة على السيخ ويُقتطع منها ما تشاء.",
+        },
+      },
+      {
+        name: {
+          zh: "阿萨伊果碗",
+          hi: "असाई बाउल",
+          es: "Bol de açaí",
+          ar: "طبق الأساي",
+        },
+        desc: {
+          zh: "亚马孙棕榈的冷冻果实打成泥盛在碗里。北部吃咸的，配鱼和木薯；南部海岸吃甜的，配香蕉和燕麦脆。",
+          hi: "अमेज़न के ताड़ का जमा हुआ फल पीसकर कटोरे में खाया जाता है। उत्तर में यह नमकीन होता है, मछली और कसावा के साथ; दक्षिणी तट पर मीठा, केले और ग्रेनोला के साथ।",
+          es: "El fruto congelado de una palmera amazónica, triturado y comido en bol. En el norte es salado, con pescado y mandioca; en la costa sur es dulce, con plátano y granola.",
+          ar: "ثمرة نخيل أمازونية مجمَّدة تُهرس وتُؤكل في طبق. في الشمال تُقدَّم مالحة مع السمك والكسافا، وعلى الساحل الجنوبي حلوة مع الموز والغرانولا.",
+        },
+      },
+      {
+        name: {
+          zh: "巧克力球",
+          hi: "ब्रिगदेइरो",
+          es: "Brigadeiro",
+          ar: "البريغاديرو",
+        },
+        desc: {
+          zh: "炼乳、可可和黄油熬稠后搓成球，裹上巧克力碎。生日餐桌上少不了它。",
+          hi: "गाढ़ा दूध, कोको और मक्खन गाढ़ा होने तक पकाकर गोलियाँ बनाई जाती हैं और चॉकलेट के दानों में लपेटी जाती हैं। जन्मदिन की मेज़ इसके बिना नहीं सजती।",
+          es: "Leche condensada, cacao y mantequilla cocidos hasta espesar, formados en bolitas y rebozados en fideos de chocolate. No hay mesa de cumpleaños sin ellos.",
+          ar: "حليب مكثّف وكاكاو وزبدة تُطهى حتى تثخن، ثم تُكوَّر وتُغلَّف بحبيبات الشوكولاتة. ولا تُعدّ مائدة عيد ميلاد من دونها.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3555,6 +4071,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "El país es un continente en sí mismo; no hay una sola respuesta. Para el noreste y el medio oeste, mayo-junio y septiembre-octubre, con el color del otoño en octubre. El suroeste y el desierto son viaje de invierno y llegan a 45°C en verano. Florida y la costa del Golfo tienen temporada de huracanes de junio a noviembre. En las fiestas de principios de julio y finales de noviembre, todo está caro y lleno.",
       ar: "البلد قارّة بذاته؛ فلا جواب واحد. للشمال الشرقي والغرب الأوسط: مايو-يونيو وسبتمبر-أكتوبر، وألوان الخريف في أكتوبر. أما الجنوب الغربي والصحراء فسفر شتوي، ويبلغان 45 درجة في الصيف. ولفلوريدا وساحل الخليج موسم أعاصير من يونيو إلى نوفمبر. وفي عطلات أوائل يوليو وأواخر نوفمبر يصير كل مكان غاليًا وممتلئًا.",
     },
+    food: [
+      {
+        name: {
+          zh: "慢熏烤肉",
+          hi: "बारबेक्यू",
+          es: "Barbacoa",
+          ar: "الشواء البطيء",
+        },
+        desc: {
+          zh: "肉在木柴烟里低温慢烤数小时。德州是只用盐和胡椒的牛胸肉，卡罗来纳是配醋汁的猪肉；谁才算正宗，吵不完。",
+          hi: "माँस घंटों तक कम आँच पर लकड़ी के धुएँ में पकाया जाता है। टेक्सस में सिर्फ़ नमक-काली मिर्च वाला गोमांस का ब्रिस्केट, कैरोलाइना में सिरके की चटनी वाला सूअर; असली कौन-सा है, यह झगड़ा कभी ख़त्म नहीं होता।",
+          es: "Carne cocinada horas a baja temperatura en humo de leña. En Texas es pecho de ternera con sal y pimienta y nada más; en Carolina, cerdo con salsa de vinagre. Cuál es el auténtico es una pelea sin final.",
+          ar: "لحم يُطهى ساعات على حرارة منخفضة في دخان الحطب. في تكساس صدر بقر بالملح والفلفل فقط، وفي كارولاينا لحم خنزير بصلصة الخلّ؛ وأيّهما الأصل خصومة لا تنتهي.",
+        },
+      },
+      {
+        name: {
+          zh: "蛤蜊浓汤",
+          hi: "क्लैम चाउडर",
+          es: "Sopa de almejas",
+          ar: "شوربة المحار",
+        },
+        desc: {
+          zh: "新英格兰的蛤蜊汤：用牛奶、土豆和腌猪肉熬稠，上面撒碎饼干。曼哈顿那种加番茄的做法，在北边被当成冒犯。",
+          hi: "न्यू इंग्लैंड का क्लैम सूप: दूध, आलू और नमकीन सूअर से गाढ़ा किया जाता है, ऊपर क्रैकर चूरकर डाले जाते हैं। मैनहैटन वाला टमाटर वाला रूप उत्तर में अपमान माना जाता है।",
+          es: "La sopa de almejas de Nueva Inglaterra, espesada con leche, patata y panceta salada, con galletas saladas desmenuzadas encima. La versión de Manhattan, con tomate, se toma como una ofensa más al norte.",
+          ar: "شوربة المحار في نيو إنغلاند: تُثخَّن بالحليب والبطاطس ولحم الخنزير المملّح، ويُفتّ فوقها البسكويت المالح. ونسخة مانهاتن بالطماطم تُعدّ إهانة في الشمال.",
+        },
+      },
+      {
+        name: {
+          zh: "秋葵浓汤",
+          hi: "गंबो",
+          es: "Gumbo",
+          ar: "الغامبو",
+        },
+        desc: {
+          zh: "路易斯安那的炖菜：面粉与油炒到深褐色，再加秋葵、辣椒和海鲜或香肠。这是西非、法国与原住民烹饪交汇之处。",
+          hi: "लुइज़ियाना का स्ट्यू: आटा और चर्बी गहरे भूरे होने तक भूने जाते हैं, फिर भिंडी, मिर्च और समुद्री भोजन या सॉसेज। यह वह जगह है जहाँ पश्चिम अफ़्रीक़ी, फ़्रांसीसी और मूल-निवासी रसोई मिलती हैं।",
+          es: "El guiso de Luisiana: harina y grasa removidas hasta que el roux se vuelve marrón oscuro, y luego okra, pimientos y marisco o salchicha. Es donde se cruzan la cocina africana occidental, la francesa y la indígena.",
+          ar: "يخنة لويزيانا: دقيق ودهن يُقلَّبان حتى تصير العجينة بنّية داكنة، ثم البامية والفلفل ومأكولات بحرية أو سجق. هنا يلتقي المطبخ الإفريقي الغربي والفرنسي والأصلاني.",
+        },
+      },
+      {
+        name: {
+          zh: "汉堡与路边餐馆",
+          hi: "बर्गर और डाइनर की थाली",
+          es: "La hamburguesa y el plato de diner",
+          ar: "البرغر وطبق المطعم الشعبي",
+        },
+        desc: {
+          zh: "路边餐馆本身就是一种菜系：在铁板上压扁的肉饼、炒蛋、薄煎饼和续杯不停的咖啡。多数店里早餐菜单全天供应。",
+          hi: "सड़क किनारे का डाइनर अपने आप में एक रसोई है: तवे पर दबाया गया पैटी, फेंटे अंडे, पैनकेक और बिना गिनती की कॉफ़ी। ज़्यादातर जगह नाश्ते की सूची दिनभर चलती है।",
+          es: "El diner de carretera es una cocina en sí misma: una hamburguesa aplastada en la plancha, huevos revueltos, tortitas y café sin fondo. En casi todos, el menú de desayuno dura todo el día.",
+          ar: "المطعم الشعبي على الطريق مطبخ قائم بذاته: قرص لحم يُضغط على الصاج، بيض مخفوق، بان كيك، وقهوة بلا نهاية. وفي معظمها تُقدَّم قائمة الفطور طوال اليوم.",
+        },
+      },
+      {
+        name: {
+          zh: "玉米面包与南方餐桌",
+          hi: "कॉर्नब्रेड और दक्षिणी मेज़",
+          es: "Pan de maíz y la mesa del sur",
+          ar: "خبز الذرة والمائدة الجنوبية",
+        },
+        desc: {
+          zh: "铸铁锅里烤的玉米面包，配久煮的青菜、豇豆和炸鸡。它的根在被奴役的非洲人的厨房里。",
+          hi: "ढलवाँ लोहे की कड़ाही में सेंका कॉर्नब्रेड, साथ में देर तक पकी हरी पत्तियाँ, मटर और तली मुर्ग़ी। इसकी जड़ें ग़ुलाम बनाए गए अफ़्रीक़ी लोगों की रसोई में हैं।",
+          es: "Pan de maíz horneado en sartén de hierro, junto a verduras cocidas largo rato, guisantes de campo y pollo frito. Sus raíces están en la cocina de los africanos esclavizados.",
+          ar: "خبز ذرة يُخبز في مقلاة حديدية، إلى جانب خضار مطهوّة طويلًا وبازلاء حقلية ودجاج مقلي. وجذوره في مطبخ الأفارقة المستعبَدين.",
+        },
+      },
+      {
+        name: {
+          zh: "派",
+          hi: "पाई",
+          es: "Las tartas",
+          ar: "الفطائر الحلوة",
+        },
+        desc: {
+          zh: "苹果、南瓜、樱桃或山核桃；每个地区、每个家庭都有自己的酥皮配方。感恩节餐桌上，它与其说是甜点，不如说是争论的题目。",
+          hi: "सेब, कद्दू, चेरी या पीकन; हर इलाक़े और हर परिवार का अपना पपड़ी का नुस्ख़ा है। थैंक्सगिविंग की मेज़ पर यह मिठाई से ज़्यादा बहस का विषय होती है।",
+          es: "De manzana, calabaza, cereza o pacana; cada región y cada familia tiene su masa. En la mesa de Acción de Gracias funciona menos como postre que como tema de discusión.",
+          ar: "بالتفّاح أو اليقطين أو الكرز أو البيكان؛ ولكل إقليم وكل عائلة عجينتها. وعلى مائدة عيد الشكر هي موضوع جدال أكثر منها حلوى.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3621,6 +4223,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "De junio a septiembre es cuando el país está abierto; en septiembre se acaban los mosquitos, empieza el color y se dispersa el gentío. De finales de octubre a abril hay muchas carreteras de montaña y parques cerrados. De enero a marzo va bien para el deporte de invierno y las auroras, pero hay que venir preparado para veinte bajo cero. Marzo-abril y noviembre son el intermedio: ni nieve ni verde.",
       ar: "من يونيو إلى سبتمبر تكون البلاد مفتوحة؛ وفي سبتمبر ينتهي البعوض ويبدأ اللون وتتفرّق الحشود. ومن أواخر أكتوبر إلى أبريل تُغلق طرق جبلية ومنتزهات كثيرة. ويناسب يناير-مارس الرياضات الشتوية والشفق القطبي، لكن يلزم الاستعداد لعشرين تحت الصفر. ومارس-أبريل ونوفمبر هي الفترة البينية: لا ثلج ولا خُضرة.",
     },
+    food: [
+      {
+        name: {
+          zh: "肉汁奶酪薯条",
+          hi: "पुतीन",
+          es: "Poutine",
+          ar: "البوتين",
+        },
+        desc: {
+          zh: "薯条上浇新鲜奶酪块和热肉汁。咬下去奶酪会吱吱响，这是新鲜的标准；它诞生在魁北克的乡村餐馆。",
+          hi: "फ़्रेंच फ़्राइज़ पर ताज़े पनीर के टुकड़े और गरम ग्रेवी डाली जाती है। काटने पर पनीर का चरमराना ताज़गी की कसौटी है; इसका जन्म क्यूबेक के देहाती भोजनालयों में हुआ।",
+          es: "Patatas fritas cubiertas de cuajada de queso fresca y salsa caliente. Que la cuajada chirríe al morderla es la medida de su frescura; nació en los comedores rurales de Quebec.",
+          ar: "بطاطس مقلية تُغطّى بخثارة جبن طازجة ومرق ساخن. وصرير الخثارة تحت الأسنان مقياس طزاجتها؛ وُلد في مطاعم أرياف كيبك.",
+        },
+      },
+      {
+        name: {
+          zh: "魁北克肉饼",
+          hi: "तुर्तिएर",
+          es: "Tourtière",
+          ar: "التورتيير",
+        },
+        desc: {
+          zh: "魁北克的香料肉馅派：猪肉或混合肉加肉桂和丁香，包在酥皮里烘烤。这是平安夜餐桌的固定菜。",
+          hi: "क्यूबेक की मसालेदार क़ीमा पाई: सूअर या मिला-जुला माँस, दालचीनी और लौंग के साथ आटे में सेंका जाता है। क्रिसमस की रात की मेज़ का तय व्यंजन।",
+          es: "El pastel de carne especiada de Quebec: cerdo o carne mezclada horneada en masa con canela y clavo. Es el plato fijo de la mesa de Nochebuena.",
+          ar: "فطيرة اللحم المتبّلة في كيبك: لحم خنزير أو لحم مشكّل يُخبز في عجين مع القرفة والقرنفل. وهي الطبق الثابت على مائدة ليلة الميلاد.",
+        },
+      },
+      {
+        name: {
+          zh: "枫糖浆",
+          hi: "मेपल सिरप",
+          es: "Jarabe de arce",
+          ar: "شراب القيقب",
+        },
+        desc: {
+          zh: "春天从树里流出的树液熬煮浓缩；四十升树液出一升糖浆。三四月糖屋对外开放，把糖浆浇在雪上凝住了吃。",
+          hi: "वसंत में पेड़ से बहने वाला रस उबालकर गाढ़ा किया जाता है; चालीस लीटर रस से एक लीटर सिरप बनता है। मार्च-अप्रैल में उबालने की झोंपड़ियाँ लोगों के लिए खुलती हैं, और इसे बर्फ़ पर डालकर जमाकर खाया जाता है।",
+          es: "La savia que mana del árbol en primavera se hierve hasta espesar; cuarenta litros de savia dan uno de jarabe. En marzo y abril las cabañas azucareras abren al público, y se vierte sobre la nieve para que cuaje y comerlo.",
+          ar: "عُصارة تسيل من الشجر في الربيع تُغلى حتى تثخن؛ أربعون لترًا من العُصارة تعطي لترًا من الشراب. وفي مارس وأبريل تُفتح أكواخ الغليان للزوّار، ويُسكب على الثلج ليتماسك ويُؤكل.",
+        },
+      },
+      {
+        name: {
+          zh: "黄油塔",
+          hi: "बटर टार्ट",
+          es: "Tarta de mantequilla",
+          ar: "تارت الزبدة",
+        },
+        desc: {
+          zh: "小酥皮壳里烤入黄油、糖和鸡蛋。馅该流心还是该凝固、要不要放葡萄干，是全国性的争论。",
+          hi: "छोटे आटे के खोल में मक्खन, चीनी और अंडा भरकर सेंका जाता है। भरावन बहता हो या जमा हुआ, और किशमिश डालें या नहीं — यह देशव्यापी बहस है।",
+          es: "Mantequilla, azúcar y huevo horneados dentro de una pequeña base de masa. Si el relleno debe quedar líquido o firme, y si llevan pasas, es una discusión nacional.",
+          ar: "زبدة وسكر وبيض تُخبز داخل قشرة عجين صغيرة. وهل يكون الحشو سائلًا أم متماسكًا، وهل يُوضع فيه الزبيب؟ جدال على مستوى البلاد.",
+        },
+      },
+      {
+        name: {
+          zh: "蒙特利尔式贝果",
+          hi: "मॉन्ट्रियल शैली का बेगल",
+          es: "El bagel al estilo de Montreal",
+          ar: "خبز البيغل على طريقة مونتريال",
+        },
+        desc: {
+          zh: "比纽约的小、更甜、中间的孔更大：在蜜水里煮过再进柴火炉烤。裹芝麻或罂粟籽，趁热买。",
+          hi: "न्यूयॉर्क वाले से छोटा, ज़्यादा मीठा और बीच का छेद चौड़ा: शहद वाले पानी में उबालकर लकड़ी के भट्ठे में सेंका जाता है। तिल या ख़सख़स में लपेटा जाता है और गरम लिया जाता है।",
+          es: "Más pequeño y más dulce que el de Nueva York, con el agujero ancho: hervido en agua con miel y horneado en horno de leña. Se reboza en sésamo o amapola y se compra caliente.",
+          ar: "أصغر من نظيره النيويوركي وأحلى وثقبه أوسع: يُسلق في ماء بالعسل ويُخبز في فرن حطب. يُغطّى بالسمسم أو بذر الخشخاش ويُؤخذ ساخنًا.",
+        },
+      },
+      {
+        name: {
+          zh: "纳奈莫方块",
+          hi: "ननाइमो बार",
+          es: "Barra de Nanaimo",
+          ar: "لوح نانايمو",
+        },
+        desc: {
+          zh: "三层免烤方块：底层可可饼干，中层香草奶油，上层巧克力。名字来自不列颠哥伦比亚的一座海滨小镇。",
+          hi: "तीन परतों वाली बिना-सेंके बनी मिठाई: नीचे कोको बिस्किट की तह, बीच में वनीला क्रीम, ऊपर चॉकलेट। नाम ब्रिटिश कोलंबिया के एक तटीय क़स्बे से आया है।",
+          es: "Un cuadrado de tres capas sin horno: base de galleta de cacao, crema de vainilla en medio y chocolate encima. Toma su nombre de un pueblo costero de Columbia Británica.",
+          ar: "مربّع من ثلاث طبقات بلا خَبز: قاعدة بسكويت بالكاكاو، وكريمة فانيليا في الوسط، وشوكولاتة في الأعلى. اسمه من بلدة ساحلية في كولومبيا البريطانية.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
@@ -3687,6 +4375,92 @@ export const travelExtras: Record<string, CountryTravelExtra> = {
       es: "Hemisferio sur. En el sur, alrededor de Sídney y Melbourne, la primavera de septiembre a noviembre y el otoño de marzo a mayo son lo más estable. El norte es tropical: de noviembre a abril es la estación húmeda, y de mayo a octubre está seco y se puede recorrer. Es decir, norte y sur van con calendarios casi opuestos. Diciembre y enero son las vacaciones locales, y el interior pasa de 40°C.",
       ar: "نصف الكرة الجنوبي. في الجنوب، حول سيدني وملبورن، الربيع من سبتمبر إلى نوفمبر والخريف من مارس إلى مايو أكثر الفترات اتزانًا. أما الشمال فمداري: من نوفمبر إلى أبريل موسم المطر والرطوبة، ومن مايو إلى أكتوبر جافّ وصالح للتنقّل. أي أن الشمال والجنوب يسيران على تقويمين متعاكسين تقريبًا. وديسمبر ويناير عطلات محلية، ويتجاوز الداخل 40 درجة.",
     },
+    food: [
+      {
+        name: {
+          zh: "肉派",
+          hi: "मीट पाई",
+          es: "El pastel de carne",
+          ar: "فطيرة اللحم",
+        },
+        desc: {
+          zh: "巴掌大的酥皮里裹着浓汁肉馅。站着、单手拿着吃，多半还要挤上番茄酱；是看比赛那天的经典。",
+          hi: "हथेली भर की पेस्ट्री, भीतर गाढ़ी ग्रेवी वाला क़ीमा। खड़े-खड़े, एक हाथ में, आमतौर पर ऊपर टमाटर की चटनी निचोड़कर खाया जाता है; मैच वाले दिन का क्लासिक।",
+          es: "Una empanada del tamaño de la palma rellena de carne picada en salsa oscura. Se come de pie, con una mano y casi siempre con salsa de tomate por encima; es el clásico de los días de partido.",
+          ar: "فطيرة بحجم الكفّ محشوّة بلحم مفروم في مرق داكن. تُؤكل واقفًا بيد واحدة، وغالبًا مع صلصة طماطم فوقها؛ كلاسيكيّ يوم المباراة.",
+        },
+      },
+      {
+        name: {
+          zh: "尖吻鲈",
+          hi: "बर्रामुंडी",
+          es: "Barramundi",
+          ar: "البراموندي",
+        },
+        desc: {
+          zh: "北部河流与河口的白肉鱼，烤到鱼皮酥脆。名字出自原住民语言，意为\"大鳞的鱼\"。",
+          hi: "उत्तर की नदियों और ज्वारनदमुखों की सफ़ेद माँस वाली मछली, जिसे खाल कुरकुरी होने तक ग्रिल किया जाता है। नाम एक आदिवासी भाषा से आया है और इसका अर्थ है बड़े शल्कों वाली मछली।",
+          es: "Un pescado de carne blanca de los ríos y estuarios del norte, hecho a la plancha hasta que la piel queda crujiente. Su nombre viene de una lengua aborigen y significa pez de escamas grandes.",
+          ar: "سمك أبيض اللحم من أنهار الشمال ومصبّاته، يُشوى حتى يصير جلده مقرمشًا. واسمه من لغة من لغات السكّان الأصليين ويعني السمك كبير الحراشف.",
+        },
+      },
+      {
+        name: {
+          zh: "椰蓉蛋糕块",
+          hi: "लैमिंग्टन",
+          es: "Lamington",
+          ar: "اللامينغتون",
+        },
+        desc: {
+          zh: "切成方块的海绵蛋糕蘸巧克力后裹椰丝，有时中间夹果酱。这是学校和社区义卖摊上筹款用的蛋糕。",
+          hi: "चौकोर कटा स्पंज केक चॉकलेट में डुबोकर नारियल के बुरादे में लपेटा जाता है, कभी बीच में जैम भी। यह स्कूल और मोहल्ले के मेलों में चंदा जुटाने वाली मिठाई है।",
+          es: "Cuadrados de bizcocho bañados en chocolate y rebozados en coco rallado, a veces con mermelada en medio. Es el pastel de las tómbolas escolares y vecinales.",
+          ar: "مربّعات من كعكة إسفنجية تُغمس في الشوكولاتة وتُقلَّب في جوز الهند المبشور، وأحيانًا بمربّى في الوسط. وهي كعكة جمع التبرّعات في بسطات المدارس والأحياء.",
+        },
+      },
+      {
+        name: {
+          zh: "帕芙洛娃",
+          hi: "पावलोवा",
+          es: "Pavlova",
+          ar: "البافلوفا",
+        },
+        desc: {
+          zh: "外脆内软如棉花糖的蛋白饼，上面放奶油和水果。它究竟由谁发明，与新西兰已争了一百年。",
+          hi: "बाहर से कुरकुरा और भीतर मार्शमैलो-सा नरम मेरिंग, ऊपर क्रीम और फल। इसे किसने बनाया, इस पर न्यूज़ीलैंड के साथ सौ साल पुराना मतभेद है।",
+          es: "Un merengue crujiente por fuera y tierno como nube por dentro, con nata y fruta encima. Quién lo inventó es una disputa centenaria con Nueva Zelanda.",
+          ar: "مرنغ مقرمش من الخارج طريّ كالمارشميلو من الداخل، يُغطّى بالقشطة والفاكهة. ومن اخترعه خلاف عمره مئة عام مع نيوزيلندا.",
+        },
+      },
+      {
+        name: {
+          zh: "馥芮白",
+          hi: "फ़्लैट व्हाइट",
+          es: "Flat white",
+          ar: "الفلات وايت",
+        },
+        desc: {
+          zh: "浓缩咖啡上覆一层细腻奶泡：泡沫比卡布奇诺少，杯量比拿铁小。这是墨尔本与悉尼咖啡文化输出到世界的饮品。",
+          hi: "एस्प्रेसो पर पतली माइक्रोफ़ोम वाली भाप-दूध की परत: कैपुचीनो से कम झाग, लाते से छोटा। यही वह पेय है जिसे मेलबर्न और सिडनी की कॉफ़ी संस्कृति ने दुनिया को भेजा।",
+          es: "Espresso bajo leche vaporizada con una capa fina de microespuma: menos espuma que un capuchino y más pequeño que un latte. Es la bebida que la cultura cafetera de Melbourne y Sídney exportó al mundo.",
+          ar: "إسبريسو تحت حليب مبخَّر بطبقة رقيقة من الرغوة الناعمة: رغوته أقلّ من الكابتشينو وحجمه أصغر من اللاتيه. هذا هو المشروب الذي صدّرته ثقافة القهوة في ملبورن وسيدني إلى العالم.",
+        },
+      },
+      {
+        name: {
+          zh: "本土食材",
+          hi: "देशज सामग्री",
+          es: "Los ingredientes nativos",
+          ar: "المكوّنات المحلّية",
+        },
+        desc: {
+          zh: "澳洲坚果、指橙、金合欢籽、卡卡杜李和柠檬香桃木来自一个四万年的饮食传统，近年重新回到餐盘上。其中许多由原住民社区种植和采收。",
+          hi: "मैकाडामिया, फ़िंगर लाइम, वॉटलसीड, ककाडू प्लम और लेमन मर्टल चालीस हज़ार साल पुरानी रसोई से आते हैं और हाल के वर्षों में फिर थालियों में लौटे हैं। इनमें से बहुत कुछ आदिवासी समुदाय उगाते और जमा करते हैं।",
+          es: "Macadamia, lima dedo, semilla de acacia, ciruela kakadu y mirto limón vienen de una cocina de cuarenta mil años y han vuelto a los platos en los últimos años. Buena parte la cultivan y recolectan comunidades aborígenes.",
+          ar: "المكاداميا والليمون الإصبعي وبذور الأكاسيا وبرقوق الكاكادو وآس الليمون تأتي من مطبخ عمره أربعون ألف سنة، وقد عادت إلى الأطباق في السنوات الأخيرة. وكثير منها تزرعه وتجمعه مجتمعات السكّان الأصليين.",
+        },
+      },
+    ],
     etiquette: [
       {
         name: {
