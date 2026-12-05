@@ -52,6 +52,8 @@ module.exports = {
           clay: "hsl(var(--atlas-clay) / <alpha-value>)",
           deep: "hsl(var(--atlas-clay-deep) / <alpha-value>)",
           gold: "hsl(var(--atlas-gold) / <alpha-value>)",
+          sage: "hsl(var(--atlas-sage) / <alpha-value>)",
+          sky: "hsl(var(--atlas-sky) / <alpha-value>)",
         },
         // Driven by the Time Travel screen, which swaps the era atmosphere.
         era: {

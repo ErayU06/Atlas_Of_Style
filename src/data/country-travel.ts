@@ -23,6 +23,12 @@ export type MonthRating = "ideal" | "ok" | "avoid";
 export interface TravelEntry {
   name: LocalizedText;
   desc: LocalizedText;
+  /**
+   * `public/images/food/<ad>.jpg` ya da `public/images/place/<ad>.jpg`
+   * dosyasının adı, uzantısız ve klasörsüz. Opsiyonel: görseli olmayan
+   * kayıt metin olarak çıkıyor, bir yere boş kutu düşmüyor.
+   */
+  image?: string;
 }
 
 export interface CountryTravel {
@@ -2353,6 +2359,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Avuç içine sığacak kadar küçük kıymalı hamurlar haşlanır, üstüne sarımsaklı yoğurt ve kızdırılmış tereyağı dökülür. Hamurun inceliği ev hanımının marifeti sayılır.",
           en: "Dough parcels small enough to sit in a palm, filled with minced meat, boiled and covered with garlic yoghurt and browned butter. How thin the dough is counts as the cook's signature.",
         },
+        image: "turkiye-manti",
       },
       {
         name: { tr: "Lahmacun", en: "Lahmacun" },
@@ -2388,6 +2395,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tel tel kadayıfın arasına tuzsuz peynir konup bakır tepside iki yüzü de kızartılır, sıcakken şerbetlenir. Peynirin uzaması tazeliğin işareti sayılır.",
           en: "Shredded pastry packed around unsalted cheese, fried on both sides in a copper tray and soaked in syrup while hot. Cheese that pulls into threads is read as the sign it was made fresh.",
         },
+        image: "turkiye-kunefe",
       },
     ],
     doThere: [
@@ -2633,6 +2641,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sirkelenmiş pirincin üstüne çiğ balık konur; ustanın işi balıktan çok pirincin sıcaklığı ve sıkılığıdır. Tezgâhta tek lokma, elle de alınabilir.",
           en: "Raw fish laid over vinegared rice; the craft is less in the fish than in the warmth and press of the rice. At the counter it is one mouthful, and taking it by hand is fine.",
         },
+        image: "japan-sushi",
       },
       {
         name: { tr: "Ramen", en: "Ramen" },
@@ -2640,6 +2649,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Saatlerce kaynatılan et ya da balık suyunda erişte; her bölgenin kendi suyu ve tuzu var. Hızlı yenir, sesli içilmesi kusur sayılmaz.",
           en: "Noodles in a broth simmered for hours from meat or fish; every region has its own stock and its own salt. It is eaten fast, and slurping is not a fault.",
         },
+        image: "japan-ramen",
       },
       {
         name: { tr: "Okonomiyaki", en: "Okonomiyaki" },
@@ -2647,6 +2657,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Lahana ve hamur karışımı sacda pişirilen kalın gözleme. Adı \"ne istersen\" demek; içine konacak malzemeyi yiyen seçer, çoğu yerde masadaki sacda kendi pişirir.",
           en: "A thick savoury pancake of cabbage and batter cooked on a hot plate. The name means \"what you like\": the eater picks what goes in, and in many places cooks it on the plate set into the table.",
         },
+        image: "japan-okonomiyaki",
       },
       {
         name: { tr: "Tempura", en: "Tempura" },
@@ -2654,6 +2665,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Karides ve sebze buz gibi sulu hamura batırılıp kısa sürede kızartılır; hamur ince ve neredeyse renksiz kalmalı. Tuz ya da hafif sosla yenir.",
           en: "Prawns and vegetables dipped in an ice-cold thin batter and fried briefly; the coating should stay light and almost colourless. It is eaten with salt or a light dipping sauce.",
         },
+        image: "japan-tempura",
       },
       {
         name: { tr: "Soba", en: "Soba" },
@@ -2661,6 +2673,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Karabuğday eriştesi; kışın sıcak suda, yazın soğuk ve tahta tepside, yanında batırılacak sosla gelir. Erişteyi kaynatan su sonunda içecek olarak sunulur.",
           en: "Buckwheat noodles; hot in broth in winter, cold on a wooden tray in summer with a sauce to dip them in. The water the noodles were boiled in is served at the end as a drink.",
         },
+        image: "japan-soba",
       },
       {
         name: { tr: "Wagashi ve matça", en: "Wagashi and matcha" },
@@ -2668,6 +2681,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Fasulye ezmesi ve pirinç unundan yapılan küçük tatlılar mevsime göre biçim ve renk değiştirir. Çayın acısını dengelemek için önce tatlı yenir.",
           en: "Small sweets of bean paste and rice flour that change shape and colour with the season. The sweet is eaten first, to balance the bitterness of the tea.",
         },
+        image: "japan-wagashi",
       },
     ],
     doThere: [
@@ -2677,6 +2691,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kinkaku-ji, Ryoan-ji ve Fushimi Inari'nin kapıları tek güne sığar ama sabah yedide başlamak gerekir. Fushimi'de yukarı tırmandıkça kalabalık azalıyor, tepeye kadar iki saat.",
           en: "Kinkaku-ji, Ryoan-ji and the gates of Fushimi Inari fit into one day if you start at seven. At Fushimi the crowd thins the higher you climb; the top is two hours up.",
         },
+        image: "japan-kyoto",
       },
       {
         name: { tr: "Tokyo'da mahalle yürüyüşü", en: "Walking Tokyo by neighbourhood" },
@@ -2684,6 +2699,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şehri bütün olarak gezmek mümkün değil; Yanaka'nın eski ahşap sokakları, Shimokitazawa'nın ikinci el dükkânları ve Meiji Jingu ormanı ayrı günler ister. Metro her yere ulaşıyor.",
           en: "The city cannot be taken as a whole: the old wooden streets of Yanaka, the second-hand shops of Shimokitazawa and the forest around Meiji Jingu each want their own day. The metro reaches all of them.",
         },
+        image: "japan-tokyo",
       },
       {
         name: { tr: "Shinkansen'le bölge değiştirmek", en: "Changing region by shinkansen" },
@@ -2691,6 +2707,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tokyo'dan Kyoto'ya iki saat on beş dakika, dakikası dakikasına. Çok şehir gezilecekse ülke dışından alınan demiryolu paketi tek tek biletten ucuza geliyor; rezervasyonsuz vagonlar da var.",
           en: "Tokyo to Kyoto is two hours fifteen, to the minute. If you are moving between several cities, the rail pass bought from abroad works out cheaper than single tickets, and there are unreserved carriages too.",
         },
+        image: "japan-shinkansen",
       },
       {
         name: { tr: "Onsen", en: "The onsen" },
@@ -2698,6 +2715,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Volkanik kaynak suyunda yıkanmak gündelik bir âdet. Havuza girmeden önce oturarak yıkanmak zorunlu, mayo giyilmiyor ve havlu suya sokulmuyor; dövme bazı yerlerde hâlâ kabul edilmiyor.",
           en: "Bathing in volcanic spring water is an everyday habit. You wash sitting down before entering, no swimwear is worn and the towel does not go into the water; tattoos are still refused in some places.",
         },
+        image: "japan-onsen",
       },
       {
         name: { tr: "Nara ve Miyajima", en: "Nara and Miyajima" },
@@ -2705,6 +2723,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İkisinde de geyikler serbest dolaşıyor ve kutsal sayılıyor; besleme bisküvisi satılıyor ama elde poşet taşımamak gerek. Miyajima'nın denizdeki kapısı gelgitle birlikte karada ya da suda kalıyor.",
           en: "Deer roam free in both and are treated as sacred; feeding biscuits are sold, but do not carry a bag in your hand. Miyajima's sea gate stands either in water or on dry sand depending on the tide.",
         },
+        image: "japan-torii",
       },
       {
         name: { tr: "Mevsimi izlemek", en: "Following the season" },
@@ -2712,6 +2731,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kiraz çiçeği güneyden kuzeye ilerliyor, sonbahar yaprağı tersine iniyor; ikisinin de tarihi her yıl haftalık tahminlerle duyuruluyor. Parkta oturup bakmak başlı başına bir etkinlik sayılıyor.",
           en: "Cherry blossom travels south to north and the autumn leaf runs the other way; the dates for both are forecast week by week each year. Sitting in a park and looking at them counts as an occasion in itself.",
         },
+        image: "japan-sakura",
       },
       {
         name: { tr: "Sanat adaları ve bahçeler", en: "The art islands and the gardens" },
@@ -2719,6 +2739,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Seto İç Denizi'ndeki adalarda terk edilmiş evler ve madenler çağdaş sanat mekânına çevrilmiş; feribotla geziliyor. Kanazawa ve Okayama'nın yüzyıllık bahçeleri de aynı dikkatle düzenlenmiş.",
           en: "On the islands of the Seto Inland Sea, abandoned houses and mines have been turned into contemporary art spaces, reached by ferry. The centuries-old gardens of Kanazawa and Okayama are composed with the same care.",
         },
+        image: "japan-garden",
       },
     ],
     etiquette: [

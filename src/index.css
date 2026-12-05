@@ -40,6 +40,12 @@
     --atlas-clay-deep: 17 57% 42%;
     --atlas-clay-tint: 17 55% 49%; /* used with /10 alpha */
     --atlas-gold: 38 62% 52%; /* premium */
+    /* Gezi rehberindeki üç sabit soruyu birbirinden ayıran yumuşak
+       vurgular. Kil ile aynı doygunlukta kalıyorlar ki marka tek parça
+       kalsın; amaç renk eklemek değil, aynı anda üç şey aranan bir
+       sayfada hangisinin hangisi olduğunu bir bakışta söylemek. */
+    --atlas-sage: 150 22% 38%; /* selamlaşma */
+    --atlas-sky: 205 28% 42%; /* hesap ve bahşiş */
 
     /* Era atmosphere — overwritten at runtime by the Time Travel screen. */
     --era-tint: 17 55% 49%;
@@ -91,6 +97,9 @@
     --atlas-clay-deep: 19 62% 52%;
     --atlas-clay-tint: 19 68% 60%;
     --atlas-gold: 40 68% 62%;
+    /* Koyu temada aynı iki vurgu, zemine karşı okunacak kadar açılıyor. */
+    --atlas-sage: 150 26% 58%;
+    --atlas-sky: 205 32% 62%;
 
     --era-tint: 19 68% 60%;
     --era-wash: 28 12% 8%;
