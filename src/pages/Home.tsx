@@ -107,7 +107,7 @@ export default function HomePage() {
       <header className="relative">
         <SmartImage
           src="/images/eras/atlas-hero.jpg"
-          alt="Garments from different decades displayed in a fashion museum"
+          alt="Three people in a gallery, each dressed in the clothes of a different decade"
           ratio="portrait"
           priority
         >

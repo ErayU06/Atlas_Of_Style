@@ -4,7 +4,7 @@ A travel and fashion guide app. Explore how people dress around the world, find 
 
 Built as a full-stack TypeScript app: a React frontend packaged for iOS and Android with Capacitor, and a Hono + tRPC backend on PostgreSQL.
 
-**Status:** submitted to the App Store, awaiting review.
+**Status:** live on the App Store. Development continues on a branch; `main` is the released code.
 
 ## Features
 

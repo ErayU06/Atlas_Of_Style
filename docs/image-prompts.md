@@ -2535,3 +2535,104 @@ No readable writing anywhere in the frame: no shop signs, no street name plates,
 
 Output: 3:4 portrait, 1536×2048.
 ```
+
+---
+
+# İkinci tur — ülke, imza ve dönem görselleri
+
+Şehir görselleri (yukarısı) tamamlandıktan sonra ülke sayfalarındaki beyaz
+mankenler kaldırıldı. Bu bölüm o turda kullanılan dört prompt iskeletini
+kaydediyor; üretim verisi ve betikleri oturumla birlikte silindiği için
+tekrar üretmek gerekirse başlangıç noktası burası.
+
+**API:** `POST https://generativelanguage.googleapis.com/v1beta/openai/images/generations`
+gövde `{"model":"gemini-2.5-flash-image","prompt":…,"n":1,"size":…}`.
+Model adı **önek almaz** (`models/` yazılmaz). Yanıt `data[0].b64_json`.
+İstenen boyut ne olursa olsun servis 3:4 için 864×1184, kare için 1024×1024
+döndürüyor; işlenerek hedef ölçüye indiriliyor.
+
+| Tür | Dosya | Hedef ölçü | Üst sınır |
+| --- | --- | --- | --- |
+| Ülke kapağı | `<slug>-1.jpg` | 896×1200 | 200 KB |
+| Ülke levhası | `<slug>-2.jpg` | 928×1152 | 200 KB |
+| İmza | `sig/<ad>.jpg` | 420×420 | 55 KB |
+| Dönem | `eras/era-<yıl>.jpg` | 896×1200 | 200 KB |
+
+## 1. Ülke kapağı
+
+Değişkenler: ülke adı, kıyafet (o ülkenin `country-signatures.ts` imzalarından
+türetilir), gerçek ve belirli bir kamusal yer, palet.
+
+Sabit kalan bölümler:
+
+- Tek kişi, tam boy, kadrajın tam ortasında, boyun büyük kısmını kaplar —
+  **özne kıyafet**, baştan ayağa okunmalı.
+- Yer gerçek ve belirli ama açıkça arkada ve yumuşak odak dışı.
+- "The person is entirely fictional and must not resemble any real,
+  identifiable individual: no celebrity likeness, no public figure, no
+  lookalike of any known person." Yetişkin, doğal oranlı, **yüz net ve
+  odakta**, rötuşsuz, sakin ifade. Çocuk yok.
+- Modern fotoğraf: sepya, film taklidi, ağır gren, solgun yıkama, HDR halesi
+  ve aşırı keskinleştirme açıkça yasak.
+- 3:4 dikey, bel dikey merkezde, baş üstünde ve ayak altında boşluk — görsel
+  4:5'e de kırpılıp küçük küçük resim olarak da gösteriliyor.
+- Uzun yazı yasağı: tabela, sokak levhası, afiş, pankart, araç yazısı, plaka,
+  reklam, duvar resmi, marka logosu/monogramı, dokuma etiket, yaka etiketi,
+  askı etiketi, filigran.
+
+## 2. Ülke levhası
+
+Kapakla aynı sabitler, üç farkla: **yakın üç çeyrek kadraj**, dizin üstünden
+kesilir; dokunun, dikişin, kenarın ve kopçanın öznesi olduğu bir detay
+fotoğrafı; arka plan 85 mm ve geniş diyaframla eritilir. Çıktı 4:5.
+
+## 3. İmza görseli — dörtlü ızgara
+
+İmza görselleri düz fonda stüdyo obje çekimi, insan yok. Dört ayrı obje **tek
+karede 2×2 ızgara** olarak üretilip dört parçaya kesiliyor: bir çağrı dört
+küçük resim veriyor, maliyet dörtte bire düşüyor.
+
+Sabitler: tek sürekli kemik beyazı sonsuz fon, yumuşak eşit ışık, her objenin
+altında doğal gölge; her çeyrekte tek obje, etrafında bolca boş fon; objeler
+birbirine değmez; dekor, el, insan, masa kenarı ve ufuk çizgisi yok.
+Çeyrekler `Top left / Top right / Bottom left / Bottom right` diye tek tek
+tarif ediliyor.
+
+Etiket maddesi burada **ayrı ve sert** yazılmalı, yoksa model giysilere
+kendiliğinden yaka etiketi ve marka işareti koyuyor:
+
+> CRITICAL: every garment in this picture is completely unlabelled and
+> unbranded. There is no neck label, no care label, no woven tab, no leather
+> patch, no pocket tab, no stitched badge, no embossed mark, no printed mark,
+> no hang tag, no logo and no monogram anywhere on any object. Where the
+> inside of a collar can be seen it is bare cloth. Any pattern in a fabric is
+> purely geometric and contains no letters, characters, numerals or glyphs.
+
+Bu madde yazılıyken bile kot cebine tescilli kırmızı etiket koyabiliyor; o
+tür işaretler üçüncü denemeye para harcamak yerine komşu dokudan yama alınıp
+elle boyandı.
+
+## 4. Dönem görseli
+
+Ülke kapağının aynısı, tek eklemeyle. Dönem kıyafeti görünce model otomatik
+olarak "eski fotoğraf" filtresi basıyor; şu madde onu kesiyor:
+
+> IMPORTANT: although the clothes are historical, the PHOTOGRAPH is modern.
+> Clean present-day digital photography, natural colour, clean shadows. This
+> is not a period photograph and not a film still: no sepia, no faded wash,
+> no colour cast, no film emulation, no heavy grain, no vignette, no
+> scratches, no soft nostalgic glow, no HDR halos.
+
+Ana sayfa kapağı (`eras/atlas-hero.jpg`) üç kişilik: başlık üstteki boş duvara
+bindiği için promptta "her baş kadrajın üst üçte birinin belirgin şekilde
+altında, her ayakkabı alt çeyreğin belirgin şekilde üstünde" denmeli.
+
+## Yinelenen hatalar
+
+| Belirti | Çözüm |
+| --- | --- |
+| Kumaş deseni harf benzeri şekillere dönüyor | Deseni tek tek say: "daire, nokta, çizgi, kare" + "no letters, characters or glyphs" |
+| Giysilerde yaka/marka etiketi | Yukarıdaki CRITICAL maddesi; yine çıkarsa elle boya |
+| Eşarp başa bağlanıyor | "on the shoulders only and the head is completely bare, no hood, no veil, no head wrap" |
+| Dönem görseli sepya çıkıyor | Yukarıdaki IMPORTANT maddesi |
+| Arka planda mağaza yazısı | Üretimde tam engellenemiyor; teslim öncesi %400 yakınlaştırarak tarayıp boya |

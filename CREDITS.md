@@ -77,19 +77,34 @@ Tokyo eklendi.
 | Grup | Adet | Nasıl üretildi | Durum |
 | --- | --- | --- | --- |
 | Şehir görselleri `city-*.jpg` | 23 | Gemini API (`gemini-2.5-flash-image`), bu oturumdan doğrudan | Filigran yok, okunabilir yazı yok, kurgusal figür |
+| Ülke kapakları `<slug>-1.jpg` | 25 | Gemini API (`gemini-2.5-flash-image`) | Kurgusal insan, yüz net; manken kaldırıldı |
+| Ülke levhaları `<slug>-2.jpg` | 25 | Gemini API (`gemini-2.5-flash-image`) | Yakın plan doku kadrajı, kurgusal insan |
+| İmza görselleri `sig/*.jpg` | 56 | Gemini API, dörtlü ızgara üretilip kırpıldı | Stüdyo obje çekimi, insan yok |
+| Dönem görselleri `eras/*.jpg` | 9 | Gemini API (`gemini-2.5-flash-image`) | Dönem kıyafeti, modern fotoğraf, kurgusal insan |
 
-**Tarz:** manken değil, kurgusal bir insan. Şehir kadrajın öznesi, kombin
-onun içindeki detay. Her prompt figürün **tamamen kurgusal olduğunu ve hiçbir
-gerçek kişiye benzememesi gerektiğini** söylüyor; yüz çoğunlukla profilden ve
-kadrajın küçük bir kısmını kaplıyor.
+**Tarz:** manken değil, kurgusal bir insan. Şehir görsellerinde kadrajın
+öznesi şehir, kombin onun içindeki detay; ülke görsellerinde tersi, kıyafet
+özne. Her prompt figürün **tamamen kurgusal olduğunu ve hiçbir gerçek kişiye,
+ünlüye ya da kamuya mal olmuş birine benzememesi gerektiğini** söylüyor.
+Şehir görsellerinde yüz çoğunlukla profilden ve küçük; ülke ve dönem
+görsellerinde net ve odakta — bu bilinçli bir tercih, ters görsel arama
+yükümlülüğünü de o yüzden artırıyor.
 
 **Görsel hakkı iddia edilen yapılar kadraj dışında tutuldu:** Sydney Opera
 Binası, Rio'daki Kurtarıcı İsa heykeli (telif 2031'e kadar), Vancouver'da
 totem ve yerli oymaları. Ayasofya, Galata, Yasak Şehir, Mughal anıtları gibi
 yüzyıllık yapılar serbest.
 
+**Elle temizlenenler:** üç işaret üretimden sonra komşu dokudan yama alınarak
+boyandı — Kanada imza görselindeki kot cebinde gerçek bir firmanın tescilli
+kırmızı etiketi, iki boş yaka etiketi ve 1950 dönem görselindeki bulanık bir
+mağaza yazısı. Bir adire deseni harf benzeri şekillerle, bir Türkiye levhası
+istenmeyen bir okumayla geldiği için yeniden üretildi.
+
 **Açık kalan kontrol:** üretilen yüzlerin tanınabilir gerçek bir kişiye
-benzeyip benzemediği **ters görsel aramayla** doğrulanmalı. Bu oturumun ağ
+benzeyip benzemediği **ters görsel aramayla** doğrulanmalı. Bu kontrol artık
+şehir görsellerini değil, insan içeren **82 görselin tamamını** kapsıyor: 23
+şehir, 25 ülke kapağı, 25 ülke levhası ve 9 dönem görseli. Bu oturumun ağ
 erişimi buna izin vermiyor; yayın öncesi elle yapılması gerekiyor.
 
 Projenin ilk sürümüyle gelen ve kaynağı gösterilemeyen fotoğrafların
