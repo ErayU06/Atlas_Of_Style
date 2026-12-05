@@ -8,12 +8,14 @@ import {
   ShieldCheck,
   Trash2,
   Hourglass,
+  Crown,
   Monitor,
   Moon,
   Sun,
 } from 'lucide-react'
 import { useApp } from '@/context/AppContext'
 import { useAuth } from '@/hooks/useAuth'
+import { usePremium } from '@/hooks/usePremium'
 import { useTheme } from '@/hooks/useThemeMode'
 import { t } from '@/i18n'
 import SectionHeading from '@/components/SectionHeading'
@@ -108,6 +110,7 @@ function ThemePicker() {
 export default function ProfilePage() {
   const { lang, favorites, notes, discovery, styleGender, setStyleGender } = useApp()
   const { user, isAuthenticated, isLoading, logout, deleteAccount, isDeletingAccount } = useAuth()
+  const { isPremium } = usePremium()
   const noteCount = Object.values(notes).filter((n) => n.trim()).length
   const [deleteError, setDeleteError] = useState<string | null>(null)
 
@@ -206,6 +209,26 @@ export default function ProfilePage() {
           </div>
         )
       )}
+
+      {/* ---- Üyelik ------------------------------------------------------
+          Hesap ile üyelik ayrı şeyler oldu; profilin kullanıcıya hangisinin
+          açık olduğunu söylemesi gerekiyor. */}
+      <Link
+        to="/premium"
+        className="tap mt-4 flex items-center gap-3.5 rounded-3xl border border-atlas-gold/30 bg-atlas-gold/[0.07] p-5 shadow-card"
+      >
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-atlas-gold text-white">
+          <Crown size={18} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-serif text-lead font-semibold leading-tight text-atlas-ink">
+            {isPremium ? t('premiumActive', lang) : t('premiumHeroTitle', lang)}
+          </span>
+          <span className="mt-0.5 block text-small leading-snug text-atlas-muted">
+            {isPremium ? t('premiumActiveDesc', lang) : t('premiumFeatureDesc', lang)}
+          </span>
+        </span>
+      </Link>
 
       {/* ---- What you have gathered ------------------------------------- */}
       <div className="mt-4 flex gap-2.5">

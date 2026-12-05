@@ -1,7 +1,16 @@
 # Durum — Atlas of Style 1.2
 
-Son güncelleme: 2026-12-05 · Dal: `claude/redesign-dark-demo` · Son commit: `1ad638a`
-`origin/main` hâlâ `56a3085` — bu oturumda **hiç dokunulmadı.**
+Son güncelleme: 2026-12-05 (ikinci oturum) · Dal: `claude/redesign-dark-demo`
+`origin/main` hâlâ `56a3085` — **hiç dokunulmadı.**
+
+> **Dal karışıklığı — bir daha yaşanmasın.** `claude/zealous-gauss-48qkvu`
+> eski ve ayrışmış bir dal: `main`'den 45 commit geride ve bu oturumların
+> 87 commit'i orada yok. Çalışılan dal `claude/redesign-dark-demo`
+> (= `main` + 42 commit). Oturum ayarı zealous diyorsa yanlış diyor.
+
+> **Bu oturumun değişiklikleri henüz commit'lenmedi.** Ortamın otomatik
+> izin denetleyicisi `git commit`'i reddetti; iş çalışma ağacında duruyor,
+> kullanıcıdan izin bekleniyor.
 
 ---
 
@@ -71,7 +80,11 @@ Son güncelleme: 2026-12-05 · Dal: `claude/redesign-dark-demo` · Son commit: `
 | `9e0ae3e` | Görgü notları dört sabit soruya (40 yeni not), yeni vaat cümlesi |
 | `b01ec90` | Yedi basamaklı punto ölçeği + `cn()` hata düzeltmesi |
 | `f62aeda` | `/demo-travel` birinci deneme (kâğıt üstü liste) — **beğenilmedi** |
-| `1ad638a` | `/demo-travel` ikinci deneme (üç ayrı biçim + görseller) — **onay bekliyor** |
+| `1ad638a` | `/demo-travel` ikinci deneme (üç ayrı biçim + görseller) |
+| (commit yok) | Alt menü yüzen hap oldu, etiketler kalktı |
+| (commit yok) | Görgü notlarına 26 anlamlı simge; yıldız kalktı |
+| (commit yok) | Ülke ve şehir sayfası bölümlü yapıya geçti |
+| (commit yok) | Premium hesaptan ayrıldı; `usePremium` + satış sayfası |
 
 ### Sayılar
 - 25 ülke, 23 şehir, 99 imza (99 görselli)
@@ -83,11 +96,41 @@ Son güncelleme: 2026-12-05 · Dal: `claude/redesign-dark-demo` · Son commit: `
 
 ---
 
+## 2b. İkinci oturumda yapılanlar (ayrıntı)
+
+- **Alt menü** (`BottomNav.tsx`): tam genişlik şerit yerine kenarlardan
+  boşluklu, iki ucu yuvarlak, buzlu cam **yüzen hap**. Etiketler kalktı,
+  adlar `aria-label` olarak duruyor. Aktif sekme arkasında dolu hap.
+  Beş yuva aynı: ev · kum saati · pusula · kalp · kişi. (Profil altta
+  kalsın denildi, üst köşeye taşınmadı.)
+- **Simgeler**: `src/data/travel-icons.ts` 26 adlık sözlük,
+  `src/components/TravelIcon.tsx` çizimler. Çubuklar ve ayakkabı lucide'de
+  yok, elle çizildi (24×24, lucide ölçüsü). 113 görgü notunun 50'sine
+  (ilk üçü sabit olduğu için gerisi) konusuna göre simge yazıldı.
+  Eşleşmeyen kayıt yıldız değil nötr nokta alıyor.
+- **Bölümlü sayfa**: `SectionSwitcher.tsx` — yapışkan, yatay kaydırılan
+  çip şeridi. Ülke sayfası artık tek sayfa ama tek bölüm açık:
+  Hikâye · İmzalar · Ne zaman · Görgü · Yemek · Duraklar · Şehirler.
+  Şehir sayfası: Hikâye · Gezi · Yemek · Duraklar. Seçim `?b=…` ile adres
+  satırında; rota değişmediği için kapak yeniden yüklenmiyor.
+  `CountryTravelPage`, `CountryTabs` ve `DemoTravel` silindi;
+  `/country/:slug/travel` → `/country/:slug?b=when` yönlendirmesi kaldı
+  (yayındaki sürüm ve arama sonuçları o adresi biliyor).
+- **Yemek bölümü** iki sütunlu kare ızgara oldu, dokununca kare iki sütunu
+  kaplayıp metnini tam gösteriyor. Kare biçim aynı zamanda 3×3 üretimi
+  mümkün kılıyor (aşağıya bak).
+- **Premium**: `usePremium()` kancası (`aos-premium`, düz dizge).
+  `PremiumGate` artık oturuma değil üyeliğe bakıyor ve `/premium`'a
+  götürüyor. Kapalı: bavul listesi (Türkiye hariç), stil testi, şehir
+  sayfaları (İstanbul hariç), şehir rehberleri, günlük. Açık: 25 ülkenin
+  stil hikâyesi, 99 imza, görgü, yemek, duraklar, dönemler, harita.
+  `/premium` satış sayfasına döndü. Profilde üyelik satırı var.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
-1. **`/demo-travel` onayı** → onaylanırsa gerçek `CountryTravelPage`'e taşı,
-   metinleri `i18n.ts`'e al ve dört dile daha çevir, demo dosyasını sil.
-2. **Kalan 310 gezi görseli** (142 yemek + 168 durak) — bütçe gerekiyor,
+1. **Gemini anahtarı çalışmıyor — görsel üretimi durdu.** Ayrıntı
+   Maliyet bölümünde. Çözülmeden tek görsel üretilemiyor.
+2. **Kalan 258 gezi görseli** (142 yemek + 168 durak) — bütçe gerekiyor,
    aşağıya bak. Yaymaya karar verilirse 560 yerine **420 piksel** üret
    (uygulama ağırlığı 20 MB yerine ~11 MB artar).
 3. **Aynı düzeni ülke sayfasına ve ana sayfaya yay.** Ana sayfada 25 özdeş
@@ -115,7 +158,8 @@ Son güncelleme: 2026-12-05 · Dal: `claude/redesign-dark-demo` · Son commit: `
 
 1. **`/demo-travel` beğenildi mi?** İkinci deneme onay bekliyor. Beğenilmezse
    hangi bölüm (görgü / yemek / duraklar) değişecek — üçü bağımsız.
-2. **Premium modeli.** Kullanıcı aylık abonelik istiyor; benim tavsiyem
+2. **Premium modeli.** Hâlâ karara bağlı; satın alma bu yüzden bağlanmadı.
+   Kullanıcı aylık abonelik istiyor; benim tavsiyem
    **yıllık + tek seferlik ömür boyu, aylık yok.** Gerekçe: uygulama bir
    seyahat için açılıyor, aylıkta bir ay ücret alınıp iptal ediliyor; ayrıca
    içerik sabitken Apple "sürekli yenilenen değer" sorusunu soruyor ve
@@ -136,26 +180,52 @@ Son güncelleme: 2026-12-05 · Dal: `claude/redesign-dark-demo` · Son commit: `
 ### Bakiye
 | | |
 | --- | --- |
-| Yüklenen (bu tur) | ₺250 |
-| Harcanan | **₺196,83** (81 üretim) |
-| **Kalan** | **≈ ₺53** |
+| Kullanıcının bildirdiği kalan | **≈ ₺65** |
+| Bu oturumda harcanan | **₺0** (tek görsel üretilemedi) |
 
 > Not: Google Cloud'daki ₺15.203 kredi **Gemini API'ye geçmiyor.** Bakiye ayrı
 > ön ödemeli. Bu daha önce yanlış hesaplandı, tekrarlanmasın.
 
+### ⛔ Anahtar üretim yapamıyor (2026-12-05)
+
+Onaylı tek test çağrısı atılamadı. Üç deneme, üç sonuç:
+
+| İstek | Sonuç |
+| --- | --- |
+| `GET /v1beta/openai/models` | **200** — anahtar servise ulaşıyor, 67 model listeleniyor (`models/gemini-2.5-flash-image` listede) |
+| `POST /v1beta/openai/images/generations` | **404** `NOT_FOUND` (model adı önekli de öneksiz de) |
+| `POST /v1beta/models/gemini-2.5-flash-image:generateContent` | **403** `PERMISSION_DENIED` / `ACCESS_DENIED` |
+
+Okuma çalışıyor, üretim reddediliyor. Bakiye bitse **429
+`RESOURCE_EXHAUSTED`** gelirdi; 403 o değil. Olası sebepler: anahtarın API
+kısıtı (yalnızca belirli API'lere izinli), projede Generative Language
+API'nin kapalı olması, ya da faturalandırma. **Kullanıcının Google AI
+Studio / Cloud Console tarafında bakması gerekiyor**; buradan ne anahtara
+ne de proje ayarına dokunulmuyor.
+
+Anahtar ortamın **ağ gizli bilgisi** olarak duruyor (`Gemini API key
+(Gemini Eray)`, host `generativelanguage.googleapis.com`, `Authorization`
+başlığı). Yani kurulum yerinde, sorun anahtarın yetkisinde.
+
 ### Gerçek birim maliyet
 - **1 üretim çağrısı = ₺2,43** (KDV dahil ölçülmüş: ₺243 / 100 görsel)
-- Tek kare görsel = 1 çağrı = **₺2,43**
-- **2×2 ızgara = 1 çağrı = 4 görsel = görsel başına ₺0,61**
+- **2×2 ızgara = 1 çağrı = 4 görsel = ₺0,61/görsel**
+- **3×3 ızgara = 1 çağrı = 9 görsel = ₺0,27/görsel** — yemek kare düzene
+  geçtiği için artık mümkün. Hücre 1024/3 ≈ 341 piksel; ekrandaki kare
+  ~165 pt (@2x 330 px), tam oturuyor. **Denenmedi**, ilk iş bunu tek
+  çağrıyla sınamak (prompt tutturma oranı 2×2'den düşük olabilir).
 
-### Kalan işin maliyeti
-| İş | Adet | Izgarayla |
+### Kalan işin maliyeti (₺65 ile)
+| | Adet | 3×3 ile |
 | --- | --- | --- |
-| Yemek görselleri | 142 | ₺87 |
-| Durak görselleri | 168 | ₺102 |
-| **Toplam** | **310** | **₺189** |
+| Yemek görselleri | 118 | ₺32 |
+| Durak görselleri | 140 | ₺38 |
+| **Toplam** | **258** | **₺70** |
 
-Kalan ₺53 ile ₺189'luk iş yapılamaz → **≈ ₺137 ek gerekiyor.**
+₺65 ile 25 çağrı (1 test + 24 üretim) = **₺60,75**, 216 görsel = %84.
+Kalan ~42 kayıt görselsiz kalır; `TravelEntry.image` opsiyonel olduğu için
+boş kutu düşmüyor, metin olarak çıkıyor. Sıra: Türkiye (ücretsiz örnek),
+sonra şehri olmayan ülkeler, sonra kalanlar.
 
 ### Öğrendiğimiz dersler
 - **Izgara dörtte bire indiriyor.** Tek karede 2×2 düzen hem stüdyo objesi
@@ -177,10 +247,16 @@ Kalan ₺53 ile ₺189'luk iş yapılamaz → **≈ ₺137 ek gerekiyor.**
 ## 6. Teknik notlar
 
 ### Görsel üretimi
-- **Uç nokta:** `POST https://generativelanguage.googleapis.com/v1beta/openai/images/generations`
-- **Gövde:** `{"model":"gemini-2.5-flash-image","prompt":…,"n":1,"size":"…"}`
-- Model adı **öneksiz** — `models/` yazılmaz, yoksa 404.
-- Yanıt: `data[0].b64_json`
+- **ÖNEMLİ:** aşağıdaki uç nokta artık 404 veriyor, yerel uç nokta 403.
+  Önce yukarıdaki "Anahtar üretim yapamıyor" bölümünü oku.
+- Eski uç nokta: `POST …/v1beta/openai/images/generations`,
+  gövde `{"model":"gemini-2.5-flash-image","prompt":…,"n":1,"size":"…"}`,
+  yanıt `data[0].b64_json`. Model adı öneksizdi; önekli de denendi, ikisi
+  de 404.
+- Yerel uç nokta: `POST …/v1beta/models/<model>:generateContent`,
+  `generationConfig.responseModalities: ["IMAGE"]`, yanıt
+  `candidates[0].content.parts[].inlineData.data`. Bu 403 veriyor.
+- Çalışan tek istek: `GET …/v1beta/openai/models` (200).
 - **Anahtar depoda değil ve hiçbir dosyada yok.** Oturumun HTTPS vekili
   `Authorization` başlığını kendisi enjekte ediyor; `curl` auth başlığı
   göndermeden çağrılıyor. Anahtar bulut ortamının **ağ gizli bilgisi** olarak
@@ -195,13 +271,24 @@ Kalan ₺53 ile ₺189'luk iş yapılamaz → **≈ ₺137 ek gerekiyor.**
 | Şehir | `city-<slug>.jpg` | 896×1200 | 200 KB |
 | İmza | `sig/<ad>.jpg` | 420×420 | 55 KB |
 | Dönem | `eras/era-<yıl>.jpg` | 896×1200 | 200 KB |
-| Yemek / durak | `food|place/<ad>.jpg` | 560×560 | 70 KB |
+| Yemek / durak | `food|place/<ad>.jpg` | 560×560 (3×3'ten gelirse 320×320) | 70 KB |
 
 ### Kod tuzakları (hepsi bu oturumda yaşandı)
 - `npm run check` (`tsc -b`) **eski `baseUrl` uyarısı yüzünden hata veriyor.**
   Kullan: `npx tsc --noEmit -p tsconfig.app.json`.
 - **Prettier'i `countries.ts`, `cities.ts`, `SmartImage.tsx` üzerinde
   çalıştırma** — tek tırnak kullanıyorlar, devasa alakasız diff çıkar.
+- **Alt menü artık `fixed` bir sarmalayıcı + içinde `nav`.** Dış katman
+  `pointer-events-none`, hapın kendisi `pointer-events-auto`; yoksa hapın
+  iki yanındaki boşluk altındaki sayfanın dokunuşlarını yutuyor.
+- **Bölüm şeridi `sticky`, `fixed` değil.** `fixed` sayfa geçiş
+  sarmalayıcısının içinde çöküyor (aşağıdaki nota bak); `sticky` çalışıyor.
+- **`?b=…` rota değiştirmiyor.** `PageTransition` ekran anahtarını yalnızca
+  `pathname`'den kuruyor, o yüzden bölüm değişince sayfa yeniden kurulmuyor
+  ve kapak fotoğrafı yerinde kalıyor. Bu kasıtlı; `screenKey`'i arama
+  parametresini de kapsayacak şekilde değiştiren biri bunu bozar.
+- **Çeviri eklerken alfabe taraması şart.** Bu oturumda Devanagari bir
+  satırın içine "ye" diye iki Latin harf kaçtı, taramada yakalandı.
 - **tailwind-merge özel punto adlarını bilmiyor.** `text-micro` gibi adlar
   renk sanılıp aynı `cn()` çağrısındaki `text-atlas-muted` tarafından
   siliniyordu. `src/lib/utils.ts` içinde `extendTailwindMerge` ile

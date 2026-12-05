@@ -4,7 +4,7 @@ import { getGuide } from "@/data/guides";
 import { isFreeGuide } from "@/data/free-preview";
 import { pick } from "@/types/country";
 import { useApp } from "@/context/AppContext";
-import { useAuth } from "@/hooks/useAuth";
+import { usePremium } from "@/hooks/usePremium";
 import { t } from "@/i18n";
 import SmartImage from "@/components/SmartImage";
 import { Button } from "@/components/ui/button";
@@ -12,13 +12,13 @@ import { Button } from "@/components/ui/button";
 export default function GuideDetailPage() {
   const { slug } = useParams();
   const { lang } = useApp();
-  const { isAuthenticated, isLoading } = useAuth();
+  const { isPremium } = usePremium();
   const guide = slug ? getGuide(slug) : undefined;
 
   if (!guide) return <Navigate to="/premium" replace />;
 
   // Örnek rota giriş duvarının dışında.
-  if (!isAuthenticated && !isLoading && !isFreeGuide(slug)) {
+  if (!isPremium && !isFreeGuide(slug)) {
     return (
       <div className="mx-auto flex min-h-[70vh] max-w-md flex-col items-center justify-center px-6 pb-[calc(7rem+var(--safe-bottom))] text-center">
         <div className="flex h-14 w-14 items-center justify-center rounded-full bg-atlas-clay/[0.12] text-atlas-clay">

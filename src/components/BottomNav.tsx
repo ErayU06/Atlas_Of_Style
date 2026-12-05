@@ -4,6 +4,22 @@ import { useApp } from '@/context/AppContext'
 import { t } from '@/i18n'
 import { cn } from '@/lib/utils'
 
+/**
+ * Yüzen hap biçiminde alt menü.
+ *
+ * Önceki sürüm ekranın tabanına yapışık, tam genişlikte, üstünde çizgi olan
+ * bir şeritti ve her sekmenin altında etiketi vardı. Kullanıcının istediği
+ * biçim bu değil: çubuk kenarlardan ayrılıyor, iki ucu yuvarlanıyor, buzlu
+ * cam oluyor ve etiketler kalkıyor.
+ *
+ * Etiket gidince sekmenin ne olduğunu yalnızca simge söylüyor, o yüzden
+ * beşi de tek anlamlı: ev, kum saati (dönem), pusula (araçlar), kalp
+ * (koleksiyon), kişi (profil). Ad `aria-label` olarak duruyor; ekran
+ * okuyucu ve erişilebilirlik denetimi hâlâ adı okuyor.
+ *
+ * Aktif sekme, arkasına kayarak gelen dolu bir hap ile işaretleniyor —
+ * eskiden ikonun üstünde duran tek noktanın yerine.
+ */
 export default function BottomNav() {
   const { lang } = useApp()
   const { pathname } = useLocation()
@@ -37,55 +53,49 @@ export default function BottomNav() {
   ]
 
   return (
-    <nav
-      className="fixed bottom-0 left-0 right-0 z-50 border-t border-atlas-line bg-atlas-paper/90 backdrop-blur-xl"
+    <div
+      // Dış katman tıklamayı yutmuyor: hapın solunda ve sağında kalan boşluk
+      // altındaki sayfaya ait kalsın diye `pointer-events-none`.
+      className="pointer-events-none fixed inset-x-0 bottom-0 z-50 px-5"
       style={{
-        // The home indicator sits inside the bar's own background, so the
-        // padding goes on the bar and the row of tabs lifts clear of it.
-        paddingBottom: 'var(--safe-bottom)',
-        // Landscape on a notched phone insets one side; without these the
-        // outermost tab disappears under the rounded corner.
+        // Hap ev göstergesinin üstünde duruyor; güvenli alan payının üstüne
+        // bir de kendi boşluğu biniyor ki tabana yapışmasın.
+        paddingBottom: 'calc(var(--safe-bottom) + 0.625rem)',
         paddingLeft: 'var(--safe-left)',
         paddingRight: 'var(--safe-right)',
       }}
     >
-      <div className="mx-auto flex max-w-md items-stretch justify-around py-1.5">
+      <nav
+        aria-label={t('tools', lang)}
+        className="pointer-events-auto mx-auto flex max-w-[21rem] items-center gap-1 rounded-full border border-white/40 bg-atlas-surface/75 p-1.5 shadow-lift backdrop-blur-2xl dark:border-white/10"
+      >
         {items.map(({ to, icon: Icon, label, active }) => (
           <Link
             key={to}
             to={to}
+            aria-label={label}
             aria-current={active ? 'page' : undefined}
-            className="tap relative flex flex-1 flex-col items-center gap-1 px-1 py-1.5"
+            className="tap relative flex h-12 flex-1 items-center justify-center rounded-full"
           >
-            {/* A single travelling pip marks the active tab. */}
+            {/* Dolu hap: aktif sekmenin arkasında büyüyerek beliriyor. */}
             <span
               className={cn(
-                'absolute -top-0.5 h-1 w-1 rounded-full bg-atlas-clay transition-all duration-300 ease-out',
-                active ? 'scale-100 opacity-100' : 'scale-0 opacity-0',
+                'absolute inset-0 rounded-full bg-atlas-ink/[0.07] transition-all duration-300 ease-out dark:bg-white/10',
+                active ? 'scale-100 opacity-100' : 'scale-75 opacity-0',
               )}
               aria-hidden
             />
             <Icon
-              size={21}
-              strokeWidth={active ? 2.2 : 1.7}
+              size={23}
+              strokeWidth={active ? 2.1 : 1.7}
               className={cn(
-                'transition-all duration-300 ease-out',
-                active ? 'scale-105 text-atlas-clay' : 'text-atlas-muted',
+                'relative transition-colors duration-300',
+                active ? 'text-atlas-ink' : 'text-atlas-muted',
               )}
             />
-            {/* Fixed height: a two-line label (Arabic "الملف الشخصي" at 320px)
-                must not shove this tab's icon out of line with the others. */}
-            <span
-              className={cn(
-                'flex h-6 items-start justify-center text-center text-micro leading-[1.15] transition-colors duration-300',
-                active ? 'font-semibold text-atlas-clay' : 'font-medium text-atlas-muted',
-              )}
-            >
-              {label}
-            </span>
           </Link>
         ))}
-      </div>
-    </nav>
+      </nav>
+    </div>
   )
 }

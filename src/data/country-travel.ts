@@ -1,4 +1,5 @@
 import type { LocalizedText } from "@/types/country";
+import type { TravelIconName } from "./travel-icons";
 
 /**
  * Ülke düzeyinde gezi rehberi: ne zaman gidilir, ne yenir, ne yapılır.
@@ -29,6 +30,12 @@ export interface TravelEntry {
    * kayıt metin olarak çıkıyor, bir yere boş kutu düşmüyor.
    */
   image?: string;
+  /**
+   * Görgü notlarında satırın simgesi. İlk üç not sabit sırayı izlediği
+   * için yazılmıyor; dördüncüden sonrası konusuna göre buradan geliyor.
+   * Sözlük `src/data/travel-icons.ts` içinde.
+   */
+  icon?: TravelIconName;
 }
 
 export interface CountryTravel {
@@ -91,6 +98,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "hand",
         name: { tr: "Avuç içi", en: "The open palm" },
         desc: {
           tr: "Beş parmağı açıp avucu birine doğru uzatmak hakaret sayılıyor. El sallarken avuç içini kendine çevirmek daha güvenli.",
@@ -98,6 +106,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "clock",
         name: { tr: "Siesta saati", en: "The afternoon pause" },
         desc: {
           tr: "Öğleden sonra üç ile beş arası küçük dükkânlar kapalı olabiliyor ve bu saatte telefon açılmıyor. Programı buna göre kurmak gerekiyor.",
@@ -105,6 +114,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "table",
         name: { tr: "Sofrada paylaşım", en: "Sharing at the table" },
         desc: {
           tr: "Yemekler ortaya gelir ve herkes aynı tabaklardan alır; kendi porsiyonunu sipariş etmek beklenmiyor. Hesap da çoğu zaman bölünmeden ödeniyor.",
@@ -238,6 +248,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "table",
         name: { tr: "Masaya gelen tabaklar", en: "What arrives at the table" },
         desc: {
           tr: "Sipariş etmeden gelen ekmek, zeytin ve peynir ücretli; dokunmazsan hesaba yazılmıyor. İstemiyorsan geri göndermek normal.",
@@ -245,6 +256,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "music",
         name: { tr: "Fado dinlerken", en: "While fado is played" },
         desc: {
           tr: "Şarkı başlayınca konuşma kesilir ve fotoğraf çekilmez. Alkış parça bitince gelir.",
@@ -252,6 +264,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "language",
         name: { tr: "İspanyolca", en: "Speaking Spanish" },
         desc: {
           tr: "Portekizce bilmiyorsan İngilizce denemek, İspanyolca konuşmaktan daha iyi karşılanıyor. İki dili karıştırmak hoş bir varsayım sayılmıyor.",
@@ -385,6 +398,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "avoid",
         name: { tr: "Başa dokunmak", en: "Touching the head" },
         desc: {
           tr: "Yetişkinin ya da çocuğun başına dokunulmuyor; baş vücudun en saygıdeğer yeri sayılıyor. Ayakla bir şey göstermek de hoş karşılanmıyor.",
@@ -392,6 +406,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "hand",
         name: { tr: "İki elle", en: "With both hands" },
         desc: {
           tr: "Para, hediye ve kart iki elle veriliyor. Yaşça büyüğe bir şey uzatırken bu daha belirgin.",
@@ -399,6 +414,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "price",
         name: { tr: "Pazarlık", en: "Haggling" },
         desc: {
           tr: "Sokak pazarında ve hediyelik tezgâhında pazarlık normal; fiyat etiketi olan dükkânda değil. Gülümseyerek ve ısrar etmeden yapılıyor.",
@@ -532,6 +548,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "drink",
         name: { tr: "Mate kuralları", en: "The rules of mate" },
         desc: {
           tr: "Pipet karıştırılmaz, kabak sırayla aynı yönde dolaşır. Uzatılınca teşekkür etmek sıradan çıktığın anlamına geliyor.",
@@ -539,6 +556,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "clock",
         name: { tr: "Akşam saati", en: "The hour of dinner" },
         desc: {
           tr: "Akşam yemeği dokuz buçuk ile on arasında başlıyor; sekizde lokanta çoğunlukla boş oluyor. Davete tam saatinde gitmek erken sayılıyor.",
@@ -672,6 +690,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "coffee",
         name: { tr: "Kahve saati", en: "When coffee is drunk" },
         desc: {
           tr: "Sütlü kahve sabah içeceği sayılır; öğleden sonra espresso içilir. Ayakta barda içmek oturmaktan ucuz.",
@@ -679,6 +698,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "table",
         name: { tr: "Yemek sırası", en: "The order of a meal" },
         desc: {
           tr: "Makarna ana yemek değil, ondan önce gelen ayrı bir aşama. Yanında ekmekle yenmez.",
@@ -812,6 +832,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "clock",
         name: { tr: "Dakiklik", en: "Punctuality" },
         desc: {
           tr: "Randevuya ve davete söylenen saatte gidilir; on dakika gecikme açıklama gerektiriyor. Tren ve otobüs de aynı mantıkla çalışıyor.",
@@ -819,6 +840,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "quiet",
         name: { tr: "Pazar sessizliği", en: "Quiet on Sunday" },
         desc: {
           tr: "Pazar günü market ve çoğu dükkân kapalı; apartmanda matkap, çamaşır makinesi ve yüksek ses hoş karşılanmıyor. Alışverişi cumartesiden yapmak gerekiyor.",
@@ -826,6 +848,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "flag",
         name: { tr: "Kırmızı ışık", en: "The red light" },
         desc: {
           tr: "Yaya ışığı kırmızıyken, araç gelmiyor olsa bile karşıya geçilmiyor; özellikle çocuk varken uyarı alırsın. Bisiklet yoluna basmamak da aynı derecede önemli.",
@@ -959,6 +982,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "clock",
         name: { tr: "Yemek saatleri", en: "Meal times" },
         desc: {
           tr: "Öğle yemeği ikide, akşam yemeği dokuz buçukta başlıyor. Sekizde açık lokanta aramak çoğu yerde sonuç vermiyor.",
@@ -966,6 +990,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "quiet",
         name: { tr: "Gürültü", en: "Volume" },
         desc: {
           tr: "Barda ve sokakta konuşma sesi yüksektir, bu kabalık sayılmıyor. Buna karşılık gece geç saatte binaların avlusunda sessizlik bekleniyor.",
@@ -1239,6 +1264,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "flag",
         name: { tr: "Hangi isim", en: "Which name" },
         desc: {
           tr: "İskoçya için İngiltere denmez; Britanya ya da İskoçya doğru olanı. Bu bir incelik değil, temel bir ayrım.",
@@ -1246,6 +1272,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "rounds",
         name: { tr: "Sırayla ısmarlama", en: "Buying rounds" },
         desc: {
           tr: "Pub'da grupta herkes sırayla bütün masaya ısmarlıyor. Sıranı atlamak fark ediliyor.",
@@ -1253,6 +1280,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "outdoors",
         name: { tr: "Yürüyüş hakkı", en: "The right to roam" },
         desc: {
           tr: "Yasa açık araziye girmeye izin veriyor ama sorumluluk da yüklüyor: kapılar kapatılır, sürüye yaklaşılmaz, çöp geri taşınır.",
@@ -1386,6 +1414,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "rounds",
         name: { tr: "Sırayla ısmarlama", en: "Buying rounds" },
         desc: {
           tr: "Grupta sırayla bütün masaya içki ısmarlanıyor; kendine almak ve oturmak tuhaf karşılanıyor. İçmesen de sıranı almak kabul görür.",
@@ -1393,6 +1422,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "flag",
         name: { tr: "Hangi ülke", en: "Which country" },
         desc: {
           tr: "Cumhuriyet ile Kuzey İrlanda ayrı; ikisini birbirinin yerine kullanmak dikkatli yaklaşılan bir konu. Emin değilsen ada demek güvenli.",
@@ -1526,6 +1556,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "shoes",
         name: { tr: "Evde ayakkabı", en: "Shoes indoors" },
         desc: {
           tr: "Eve ayakkabıyla girilmiyor, kışın kapıda çıkarılıyor. Bu kural resmî davetlerde de geçerli.",
@@ -1533,6 +1564,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "outdoors",
         name: { tr: "Doğada yürüme hakkı", en: "The right to roam" },
         desc: {
           tr: "Yasa açık araziye girmeye ve kamp kurmaya izin veriyor; karşılığında eve ne götürdüysen geri taşıyorsun. Çöp bırakmak en ağır ihlal.",
@@ -1666,6 +1698,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "sacred",
         name: { tr: "Camiye giriş", en: "Entering a mosque" },
         desc: {
           tr: "Çalışan camilere gayrimüslimler genelde alınmıyor; Kazablanka'daki büyük cami belirgin bir istisna. Medresesi ve avlusu gezilebilen yapılar ayrı.",
@@ -1673,6 +1706,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "hand",
         name: { tr: "Sağ el", en: "The right hand" },
         desc: {
           tr: "Yemek, para verme ve selamlaşma sağ elle yapılıyor. Ortak tabaktan sol elle almak hoş karşılanmıyor.",
@@ -1680,6 +1714,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "photo",
         name: { tr: "Fotoğraf", en: "Photographs" },
         desc: {
           tr: "İnsanı, özellikle çalışanı ve çocukları çekmeden önce izin isteniyor. Pazarda tezgâhın fotoğrafı için de aynısı geçerli.",
@@ -1813,6 +1848,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "people",
         name: { tr: "Yaşa saygı", en: "Deference to age" },
         desc: {
           tr: "Büyüklere adla değil, aunty ya da uncle gibi hitapla sesleniliyor. Yoruba geleneğinde selamlaşırken hafifçe eğilmek ya da diz kırmak yaygın.",
@@ -1820,6 +1856,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "photo",
         name: { tr: "Fotoğraf", en: "Photographs" },
         desc: {
           tr: "Havalimanı, köprü, askerî ve resmî binaların fotoğrafı yasak. İnsanı çekmeden önce de izin isteniyor.",
@@ -2093,6 +2130,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "festival",
         name: { tr: "Ölüler Günü", en: "Day of the Dead" },
         desc: {
           tr: "Bu bir yas değil anma günü, ama yine de özel bir gün. Mezarlıkta aileleri ve sunakları fotoğraflamadan önce izin isteniyor.",
@@ -2100,6 +2138,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "clock",
         name: { tr: "Esnek zaman", en: "Elastic time" },
         desc: {
           tr: "Sosyal davette söylenen saat yaklaşık; yarım saat sonra gelmek normal. İş randevusunda aynı esneklik geçerli değil.",
@@ -2472,6 +2511,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "coffee",
         name: { tr: "Çay ikramı", en: "The offer of tea" },
         desc: {
           tr: "Dükkânda ya da evde gelen çay satış değil ağırlamadır. Kabul etmek nazik sayılır; içmek istemiyorsan teşekkür edip bırakmak da sorun değil.",
@@ -2479,6 +2519,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "shoes",
         name: { tr: "Evde ayakkabı", en: "Shoes indoors" },
         desc: {
           tr: "Eve ayakkabıyla girilmez; kapıda terlik hazır bekler. Bu kural ev sahibinin söylemesini beklemeden uygulanır.",
@@ -2612,6 +2653,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "table",
         name: { tr: "Sofra düzeni", en: "At the table" },
         desc: {
           tr: "Eller masanın üstünde durur, kucakta değil. Ekmek tabağa değil masaya konur ve yemekle birlikte yenir.",
@@ -2619,6 +2661,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "shop",
         name: { tr: "Dükkânın düzeni", en: "How a shop works" },
         desc: {
           tr: "Pazarda ve manavda ürüne elle dokunulmuyor, satıcıdan isteniyor. Küçük dükkânda vitrindeki her şeyin bir sırası var ve sıra atlanmıyor. Çıkarken au revoir demek girerken bonjour demek kadar bekleniyor.",
@@ -2765,6 +2808,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "shoes",
         name: { tr: "Ayakkabı", en: "Shoes" },
         desc: {
           tr: "Eve, geleneksel konağa, tapınağın tahta zeminine ve bazı lokantalara ayakkabıyla girilmiyor. Delik olmayan çorapla gezmek işi kolaylaştırıyor.",
@@ -2772,6 +2816,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "chopsticks",
         name: { tr: "Çubuklar", en: "Chopsticks" },
         desc: {
           tr: "Çubuklar pirince dik saplanmaz ve çubuktan çubuğa yemek geçirilmez; ikisi de cenaze töreniyle ilişkili. Kullanılmadığında tabağın kenarına yatırılıyor.",
@@ -2779,6 +2824,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "quiet",
         name: { tr: "Sessizlik", en: "Quiet" },
         desc: {
           tr: "Trende ve metroda telefonla konuşulmuyor, ses kısık tutuluyor. Yürürken yemek yemek de pek yapılmıyor.",
@@ -2912,6 +2958,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "pay",
         name: { tr: "Ödeme", en: "Paying" },
         desc: {
           tr: "Günlük ödemelerin neredeyse tamamı telefon uygulamasıyla; nakit kabul ediliyor ama para üstü sorun olabiliyor. Gitmeden ödeme yöntemini çözmek gerekiyor.",
@@ -2919,6 +2966,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "chopsticks",
         name: { tr: "Çubuklar", en: "Chopsticks" },
         desc: {
           tr: "Çubuklar pirince dik saplanmıyor; bu sunuyu hatırlattığı için hoş karşılanmıyor. Ortak tabaktan alırken servis çubuğu varsa o kullanılıyor.",
@@ -2926,6 +2974,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "hand",
         name: { tr: "İki elle kart", en: "Cards with both hands" },
         desc: {
           tr: "Kartvizit ve belge iki elle veriliyor, alınınca hemen cebe konmayıp okunuyor. Bu iş hayatında belirgin bir incelik.",
@@ -3059,6 +3108,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "hand",
         name: { tr: "Sağ el", en: "The right hand" },
         desc: {
           tr: "Yemek yemek, para vermek ve bir şey uzatmak sağ elle yapılıyor. Sol el temizlik için ayrılmış sayılıyor.",
@@ -3066,6 +3116,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "headshake",
         name: { tr: "Baş hareketi", en: "The head movement" },
         desc: {
           tr: "Başın yana sallanması hayır değil; çoğu zaman anladım ya da olur demek. Hayır için net bir ifade bekleniyor.",
@@ -3199,6 +3250,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "hand",
         name: { tr: "El işareti", en: "A hand sign" },
         desc: {
           tr: "Başparmak ve işaret parmağıyla yapılan halka işareti kaba sayılıyor; tamam demek için başparmak kullanılıyor.",
@@ -3206,6 +3258,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "people",
         name: { tr: "Yakınlık", en: "Closeness" },
         desc: {
           tr: "Konuşurken mesafe kısa, dokunmak ve kucaklamak olağan. Geri çekilmek mesafe koymak gibi okunabiliyor.",
@@ -3479,6 +3532,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "language",
         name: { tr: "Quebec'te dil", en: "Language in Quebec" },
         desc: {
           tr: "Montreal ve çevresinde konuşmaya bonjour ile başlamak fark yaratıyor; karşı taraf çoğu zaman İngilizceye geçiyor. Varsayarak İngilizce başlamak soğuk karşılanabiliyor.",
@@ -3486,6 +3540,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "people",
         name: { tr: "Yerli halklar", en: "Indigenous peoples" },
         desc: {
           tr: "First Nations, Inuit ve Métis denir; eski terimler kullanılmıyor. Pek çok etkinlik toprağın kime ait olduğunun anılmasıyla başlıyor.",
@@ -3619,6 +3674,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "sacred",
         name: { tr: "Aborjin alanları", en: "Aboriginal sites" },
         desc: {
           tr: "Bazı kaya oluşumları ve bölgeler kutsal sayılıyor; tırmanma ve fotoğraf yasağı olabiliyor. Levhalara uymak kuralın kendisi.",
@@ -3626,6 +3682,7 @@ export const countryTravel: Record<string, CountryTravel> = {
         },
       },
       {
+        icon: "sun",
         name: { tr: "Güneş", en: "The sun" },
         desc: {
           tr: "Ultraviyole seviyesi yazın tehlikeli boyutta; güneş kremi, şapka ve gölge ciddiye alınıyor. Bulutlu günde de yanma oluyor.",

@@ -157,7 +157,7 @@ export function searchAll(
           hits.push({
             kind: "travel",
             id: `travel:${c.slug}:${pick(entry.name, "en")}`,
-            to: `/country/${c.slug}/travel`,
+            to: `/country/${c.slug}?b=when`,
             title: pick(entry.name, lang),
             context: countryName,
             snippet: snippetOf(q, body),

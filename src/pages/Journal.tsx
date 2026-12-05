@@ -9,6 +9,7 @@ import { trpc } from "@/providers/trpc";
 import { t } from "@/i18n";
 import SectionHeading from "@/components/SectionHeading";
 import PremiumGate from "@/components/PremiumGate";
+import { usePremium } from "@/hooks/usePremium";
 import EmptyState from "@/components/EmptyState";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -21,12 +22,14 @@ import { cn } from "@/lib/utils";
  * istediğin kadar kayıt alıyor ve hiçbiri ötekini silmiyor.
  *
  * Kayıtlar hesaba bağlı, çünkü telefon değişince kaybolmaları yazılan
- * şeyin değerine göre kötü bir takas olurdu. Giriş yapılmamışsa sayfa
- * mevcut PremiumGate ile kapanıyor.
+ * şeyin değerine göre kötü bir takas olurdu. İki ayrı koşul var: günlük
+ * Premium bölümü, ama yazılanın saklanabilmesi için ayrıca giriş gerek.
+ * Üyeliği olup girişi olmayan kişi duvarı değil giriş çağrısını görüyor.
  */
 export default function JournalPage() {
   const { lang } = useApp();
   const { isAuthenticated } = useAuth();
+  const { isPremium } = usePremium();
 
   return (
     <div className="mx-auto max-w-md pb-[calc(7rem+var(--safe-bottom))]">
@@ -51,7 +54,15 @@ export default function JournalPage() {
       </header>
 
       <div className="mt-7 px-5">
-        {isAuthenticated ? <JournalBody /> : <PremiumGate><Composer /></PremiumGate>}
+        {!isPremium ? (
+          <PremiumGate>
+            <Composer />
+          </PremiumGate>
+        ) : isAuthenticated ? (
+          <JournalBody />
+        ) : (
+          <SignInPrompt />
+        )}
       </div>
     </div>
   );
@@ -192,5 +203,26 @@ function JournalBody() {
         )}
       </section>
     </>
+  );
+}
+
+/**
+ * Üyeliği olup girişi olmayan kişi. Duvar göstermek yanlış olurdu —
+ * satın alınacak bir şey kalmadı; eksik olan, yazdığının saklanacağı yer.
+ */
+function SignInPrompt() {
+  const { lang } = useApp();
+  return (
+    <div className="rounded-3xl border border-atlas-line bg-atlas-surface p-6 text-center shadow-card">
+      <h2 className="font-serif text-title font-semibold text-atlas-ink">
+        {t("premiumLocked", lang)}
+      </h2>
+      <p className="mt-2 text-small leading-relaxed text-atlas-muted">
+        {t("premiumLockedDesc", lang)}
+      </p>
+      <Button asChild variant="atlas" size="pill-sm" className="mt-5">
+        <Link to="/login">{t("loginButton", lang)}</Link>
+      </Button>
+    </div>
   );
 }

@@ -272,7 +272,7 @@ export default function HomePage() {
             {inSeason.map((c, i) => (
               <FashionCard
                 key={c.slug}
-                to={`/country/${c.slug}/travel`}
+                to={`/country/${c.slug}?b=when`}
                 image={`/images/${c.slug}-1.jpg`}
                 imageFallback={flagPlate(c)}
                 imageAlt={`${c.name.en} everyday street style`}

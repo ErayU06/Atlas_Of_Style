@@ -1,5 +1,5 @@
 import { Suspense, lazy } from "react";
-import { Routes, Route, useLocation } from "react-router";
+import { Routes, Route, Navigate, useLocation, useParams } from "react-router";
 import { AppProvider } from "@/context/AppContext";
 import BottomNav from "@/components/BottomNav";
 import PageTransition from "@/components/PageTransition";
@@ -14,7 +14,6 @@ import HomePage from "@/pages/Home";
  * each — that most sessions never open.
  */
 const CountryDetailPage = lazy(() => import("@/pages/CountryDetail"));
-const CountryTravelPage = lazy(() => import("@/pages/CountryTravelPage"));
 const WorldMapPage = lazy(() => import("@/pages/WorldMap"));
 const JournalPage = lazy(() => import("@/pages/Journal"));
 const CityDetailPage = lazy(() => import("@/pages/CityDetail"));
@@ -32,7 +31,12 @@ const NotFound = lazy(() => import("@/pages/NotFound"));
 
 const DemoHomePage = lazy(() => import("@/pages/DemoHome"));
 const DemoTitlesPage = lazy(() => import("@/pages/DemoTitles"));
-const DemoTravelPage = lazy(() => import("@/pages/DemoTravel"));
+
+/** `/country/:slug/travel` → `/country/:slug?b=when` */
+function TravelRedirect() {
+  const { slug } = useParams();
+  return <Navigate to={`/country/${slug}?b=when`} replace />;
+}
 
 function Chrome() {
   const { pathname } = useLocation();
@@ -61,12 +65,13 @@ export default function App() {
               {/* Görsel yön denemesi — yalnızca bu dalda, /demo rotasında. */}
               <Route path="/demo" element={<DemoHomePage />} />
               <Route path="/demo-titles" element={<DemoTitlesPage />} />
-              <Route path="/demo-travel" element={<DemoTravelPage />} />
-              <Route path="/demo-travel/:slug" element={<DemoTravelPage />} />
               <Route path="/country/:slug" element={<CountryDetailPage />} />
+              {/* Gezi rehberi artık ülke sayfasının bir bölümü. Eski adres
+                  yayınlanmış sürümde ve arama sonuçlarında duruyor, o yüzden
+                  silinmiyor: aynı içeriğin yeni yerine yönleniyor. */}
               <Route
                 path="/country/:slug/travel"
-                element={<CountryTravelPage />}
+                element={<TravelRedirect />}
               />
               <Route path="/city/:slug" element={<CityDetailPage />} />
               <Route path="/time-travel" element={<TimeTravelPage />} />
