@@ -22,4 +22,10 @@ export const env = {
   kimiAuthUrl: optional("KIMI_AUTH_URL"),
   kimiOpenUrl: optional("KIMI_OPEN_URL"),
   ownerUnionId: process.env.OWNER_UNION_ID ?? "",
+  /**
+   * RevenueCat webhook'unun `Authorization` başlığına koyduğu ortak sır.
+   * Boşsa webhook uç noktası her isteği reddediyor — abonelik sunucusu
+   * kurulmadan önce açıkta duran bir yazma ucu bırakmamak için.
+   */
+  revenuecatWebhookSecret: optional("REVENUECAT_WEBHOOK_SECRET"),
 };

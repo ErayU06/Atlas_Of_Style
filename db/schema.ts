@@ -45,6 +45,31 @@ export const users = pgTable("users", {
    * should be signed out by an update. They age out on their own.
    */
   tokenVersion: integer("tokenVersion").default(0).notNull(),
+
+  /**
+   * Premium üyeliğin bittiği an. `null` ise üyelik hiç olmadı.
+   *
+   * Açık/kapalı bir bayrak yerine tarih tutuluyor: abonelik iptal edilince
+   * erişim o anda değil, ödenmiş dönemin sonunda bitiyor. Bayrak olsaydı
+   * iptal anında kapatmak ya da ayrı bir "ne zaman" alanı eklemek
+   * gerekirdi.
+   *
+   * Dördü de nullable ve varsayılansız: PostgreSQL'de böyle bir sütun
+   * eklemek tabloyu yeniden yazmıyor, yalnızca katalog güncelleniyor.
+   * App Store'daki eski sürüm bu alanları hiç okumuyor, fazladan alan
+   * gelmesi onu etkilemiyor.
+   */
+  premiumUntil: timestamp("premiumUntil"),
+  /** "app_store" — ileride "play_store" ya da elle verilen erişim. */
+  premiumSource: varchar("premiumSource", { length: 32 }),
+  /** Satın alınan ürünün kimliği, hangi basamakta olduğunu bilmek için. */
+  premiumProductId: varchar("premiumProductId", { length: 64 }),
+  /**
+   * Apple'ın ilk işlem kimliği. Abonelik yenilendikçe işlem kimliği
+   * değişiyor, bu sabit kalıyor; aynı aboneliğin iki hesaba bağlanmasını
+   * yakalamanın tek yolu bu.
+   */
+  premiumOriginalTxId: varchar("premiumOriginalTxId", { length: 64 }),
 });
 
 export type User = typeof users.$inferSelect;

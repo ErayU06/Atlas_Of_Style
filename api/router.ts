@@ -1,6 +1,7 @@
 import { authRouter } from "./auth-router";
 import { localAuthRouter } from "./localAuthRouter";
 import { travelerRouter } from "./travelerRouter";
+import { premiumRouter } from "./premiumRouter";
 import { createRouter, publicQuery } from "./middleware";
 import { checkSchema } from "./queries/health";
 
@@ -25,6 +26,7 @@ export const appRouter = createRouter({
   auth: authRouter,
   localAuth: localAuthRouter,
   traveler: travelerRouter,
+  premium: premiumRouter,
 });
 
 export type AppRouter = typeof appRouter;

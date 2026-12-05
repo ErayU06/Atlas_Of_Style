@@ -14,9 +14,12 @@ import { Button } from "@/components/ui/button";
  */
 export default function PremiumGate({ children }: { children: ReactNode }) {
   const { lang } = useApp();
-  const { isPremium } = usePremium();
+  const { isPremium, isChecking } = usePremium();
 
-  if (isPremium) return <>{children}</>;
+  // İlk kontrol sürerken duvar gösterilmiyor. Mağaza yetkisi ağdan
+  // geliyor; beklemeden kilitlersek parasını ödemiş kullanıcı her
+  // açılışta bir an duvarı görüyor.
+  if (isPremium || isChecking) return <>{children}</>;
 
   return (
     <div className="relative">

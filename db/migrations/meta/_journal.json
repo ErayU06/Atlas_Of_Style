@@ -43,6 +43,13 @@
       "when": 1796341090407,
       "tag": "0005_add_journal_entries",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796496711586,
+      "tag": "0006_add_premium_to_users",
+      "breakpoints": true
     }
   ]
 }

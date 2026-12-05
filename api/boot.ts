@@ -5,6 +5,7 @@ import { fetchRequestHandler } from "@trpc/server/adapters/fetch";
 import { appRouter } from "./router";
 import { createContext } from "./context";
 import { env } from "./lib/env";
+import { createRevenueCatWebhookHandler } from "./revenuecatWebhook";
 import { createOAuthCallbackHandler } from "./kimi/auth";
 import { Paths } from "@contracts/constants";
 import { findPostgresError } from "./lib/pg-error";
@@ -71,6 +72,10 @@ app.use("/api/*", async (c, next) => {
 // memory and bandwidth with a single request.
 app.use(bodyLimit({ maxSize: 1024 * 1024 }));
 app.get(Paths.oauthCallback, createOAuthCallbackHandler());
+// Abonelik olayları sunucudan sunucuya geliyor; tRPC'nin oturum bağlamı
+// burada yok, kimlik ortak sırla doğrulanıyor. Yeni bir yol, mevcut
+// hiçbir uç noktaya dokunmuyor.
+app.post("/api/revenuecat/webhook", createRevenueCatWebhookHandler());
 app.use("/api/trpc/*", async (c) => {
   return fetchRequestHandler({
     endpoint: "/api/trpc",
