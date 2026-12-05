@@ -37,7 +37,7 @@ const buttonVariants = cva(
         "icon-sm": "size-8",
         "icon-lg": "size-10",
         pill: "h-11 rounded-full px-6 text-sm has-[>svg]:px-5",
-        "pill-sm": "h-9 rounded-full px-4 text-[13px] has-[>svg]:px-3.5",
+        "pill-sm": "h-9 rounded-full px-4 text-small has-[>svg]:px-3.5",
       },
     },
     defaultVariants: {

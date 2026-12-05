@@ -73,11 +73,11 @@ export default function FashionPassport({
         <div className="flex items-start justify-between gap-4">
           <div>
             <p className="kicker">{t('passport', lang)}</p>
-            <p className="mt-1.5 font-serif text-[22px] font-semibold leading-tight text-atlas-ink">
+            <p className="mt-1.5 font-serif text-title font-semibold leading-tight text-atlas-ink">
               {earned} {t('stampsCount', lang)}
             </p>
           </div>
-          <div className="shrink-0 rounded-full border border-atlas-clay/30 bg-atlas-clay/[0.07] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-atlas-clay">
+          <div className="shrink-0 rounded-full border border-atlas-clay/30 bg-atlas-clay/[0.07] px-3 py-1 text-micro font-semibold uppercase tracking-[0.16em] text-atlas-clay">
             {Math.round((earned / total) * 100)}%
           </div>
         </div>
@@ -96,7 +96,7 @@ export default function FashionPassport({
         </div>
 
         {earned === 0 && (
-          <p className="mt-5 text-[13px] leading-relaxed text-atlas-muted">
+          <p className="mt-5 text-small leading-relaxed text-atlas-muted">
             {t('passportEmpty', lang)}
           </p>
         )}

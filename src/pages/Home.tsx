@@ -45,7 +45,7 @@ function flagPlate(c: Country) {
       className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-atlas-clay/25 via-atlas-soft to-atlas-surface"
       aria-hidden
     >
-      <span className="text-[34px] leading-none opacity-85">{c.flag}</span>
+      <span className="text-display leading-none opacity-85">{c.flag}</span>
     </div>
   );
 }
@@ -72,13 +72,13 @@ function HitGroup({ label, hits }: { label: string; hits: SearchHit[] }) {
               className="tap group flex items-start gap-3 rounded-2xl border border-atlas-line bg-atlas-surface p-3.5 shadow-card transition-shadow hover:shadow-lift"
             >
               <div className="min-w-0 flex-1">
-                <h3 className="font-serif text-[16px] font-semibold leading-snug text-atlas-ink">
+                <h3 className="font-serif text-body font-semibold leading-snug text-atlas-ink">
                   {h.title}
                 </h3>
-                <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-atlas-clay">
+                <p className="mt-0.5 text-micro font-semibold uppercase tracking-[0.14em] text-atlas-clay">
                   {h.context}
                 </p>
-                <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-atlas-body">
+                <p className="mt-1.5 line-clamp-2 text-small leading-relaxed text-atlas-body">
                   {h.snippet}
                 </p>
               </div>
@@ -199,13 +199,13 @@ export default function HomePage() {
             </p>
             <LanguageSwitcher />
           </div>
-          <h1 className="mt-3 max-w-[13ch] font-serif text-[34px] font-semibold leading-[1.05] text-atlas-ink">
+          <h1 className="mt-3 max-w-[13ch] font-serif text-display font-semibold leading-[1.05] text-atlas-ink">
             {t("heroPromise", lang)}
           </h1>
         </div>
 
         <div className="relative -mt-3 px-6">
-          <p className="max-w-[34ch] text-[13px] leading-relaxed text-atlas-body">
+          <p className="max-w-[34ch] text-small leading-relaxed text-atlas-body">
             {t("heroSubtitle", lang)}
           </p>
           {/* Kapaktaki asıl düğme uygulamanın tek kendine özgü işine
@@ -220,7 +220,7 @@ export default function HomePage() {
             </Button>
             <Link
               to="/time-travel"
-              className="tap text-[13px] font-semibold text-atlas-clay"
+              className="tap text-small font-semibold text-atlas-clay"
             >
               {t("startTravelling", lang)}
             </Link>
@@ -246,7 +246,7 @@ export default function HomePage() {
           description={pick(story.tagline, lang)}
           cta={t("readStory", lang)}
           badge={
-            <span className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-atlas-clay backdrop-blur">
+            <span className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-micro font-bold uppercase tracking-[0.16em] text-atlas-clay backdrop-blur">
               <Sparkles size={11} />
               {t("featured", lang)}
             </span>
@@ -286,14 +286,14 @@ export default function HomePage() {
             ))}
           </div>
         ) : (
-          <p className="px-5 text-[14px] leading-relaxed text-atlas-body">
+          <p className="px-5 text-body leading-relaxed text-atlas-body">
             {t("thisMonthEmpty", lang)}
           </p>
         )}
         {month !== THIS_MONTH && (
           <button
             onClick={() => setMonth(THIS_MONTH)}
-            className="tap mt-2 flex items-center gap-1.5 px-5 text-[12px] font-semibold text-atlas-clay"
+            className="tap mt-2 flex items-center gap-1.5 px-5 text-small font-semibold text-atlas-clay"
           >
             <CalendarCheck size={14} />
             {monthNames[lang][THIS_MONTH]}
@@ -542,7 +542,7 @@ export default function HomePage() {
         <FashionPassport variant="preview" />
       </section>
 
-      <footer className="mt-10 px-5 text-center text-[11px] text-atlas-muted">
+      <footer className="mt-10 px-5 text-center text-micro text-atlas-muted">
         {t("footer", lang)}
       </footer>
     </div>

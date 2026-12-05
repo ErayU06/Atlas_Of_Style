@@ -77,7 +77,7 @@ export default function BottomNav() {
                 must not shove this tab's icon out of line with the others. */}
             <span
               className={cn(
-                'flex h-6 items-start justify-center text-center text-[10px] leading-[1.15] transition-colors duration-300',
+                'flex h-6 items-start justify-center text-center text-micro leading-[1.15] transition-colors duration-300',
                 active ? 'font-semibold text-atlas-clay' : 'font-medium text-atlas-muted',
               )}
             >

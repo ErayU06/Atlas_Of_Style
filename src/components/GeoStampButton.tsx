@@ -80,7 +80,7 @@ export default function GeoStampButton({ className }: { className?: string }) {
         type="button"
         onClick={run}
         disabled={state.kind === "busy"}
-        className="tap flex w-full items-center justify-center gap-2 rounded-full border border-atlas-clay/45 px-5 py-3 text-[13px] font-semibold text-atlas-clay disabled:opacity-60"
+        className="tap flex w-full items-center justify-center gap-2 rounded-full border border-atlas-clay/45 px-5 py-3 text-small font-semibold text-atlas-clay disabled:opacity-60"
       >
         {state.kind === "busy" ? (
           <Loader2 size={15} className="animate-spin" />
@@ -94,7 +94,7 @@ export default function GeoStampButton({ className }: { className?: string }) {
       <p
         aria-live="polite"
         className={cn(
-          "mt-2 min-h-[18px] px-1 text-center text-[12px] leading-relaxed",
+          "mt-2 min-h-[18px] px-1 text-center text-small leading-relaxed",
           state.kind === "hit" ? "text-atlas-clay" : "text-atlas-muted",
         )}
       >

@@ -49,13 +49,13 @@ export default function UnlockToast() {
           />
         </div>
         <div className="min-w-0">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-atlas-clay">
+          <p className="text-micro font-semibold uppercase tracking-[0.2em] text-atlas-clay">
             {t('newStamp', lang)}
           </p>
-          <p className="truncate font-serif text-[17px] font-semibold leading-tight text-atlas-ink">
+          <p className="truncate font-serif text-lead font-semibold leading-tight text-atlas-ink">
             {name}
           </p>
-          <p className="text-[11px] text-atlas-muted">{t('stampAdded', lang)}</p>
+          <p className="text-micro text-atlas-muted">{t('stampAdded', lang)}</p>
         </div>
       </div>
     </div>

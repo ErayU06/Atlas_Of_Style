@@ -52,7 +52,7 @@ export default function CountryDetailPage() {
   const Plate = () => (
     <figure className="mt-8">
       <SmartImage src={img(2)} alt={imgAlt} ratio="editorial" />
-      <figcaption className="flex items-center gap-1.5 px-6 pt-2.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-atlas-muted">
+      <figcaption className="flex items-center gap-1.5 px-6 pt-2.5 text-micro font-semibold uppercase tracking-[0.22em] text-atlas-muted">
         <Camera size={12} />
         {t("everydayStyle", lang)} · {pick(country.name, lang)}
       </figcaption>
@@ -93,12 +93,12 @@ export default function CountryDetailPage() {
         {/* Başlık bloğu: kil çizgi + bölge üstte, isim altta. Düz metin gibi
             durmasın diye iki katmanlı gölge ile fotoğraftan ayrılıyor. */}
         <div className="absolute inset-x-0 bottom-0 p-6 text-white">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-white/75">
+          <p className="flex items-center gap-2 text-micro font-semibold uppercase tracking-[0.28em] text-white/75">
             <span className="inline-block h-[2px] w-5 shrink-0 rounded-full bg-atlas-clay" />
             {regionLabel(country.region, lang)}
           </p>
           <h1
-            className="mt-2 flex items-start gap-2.5 font-serif text-[40px] font-semibold leading-[1.02]"
+            className="mt-2 flex items-start gap-2.5 font-serif text-display font-semibold leading-[1.02]"
             style={{
               textShadow: "0 2px 18px rgba(0,0,0,.6), 0 0 48px rgba(0,0,0,.45)",
             }}
@@ -117,10 +117,10 @@ export default function CountryDetailPage() {
 
       {/* ---- Standfirst: full-width, no card ---------------------------- */}
       <div className="px-6 pt-7">
-        <h2 className="font-serif text-[24px] font-semibold leading-snug text-atlas-ink">
+        <h2 className="font-serif text-section font-semibold leading-snug text-atlas-ink">
           {pick(country.tagline, lang)}
         </h2>
-        <p className="mt-3 text-[15px] leading-[1.65] text-atlas-body">
+        <p className="mt-3 text-body leading-[1.65] text-atlas-body">
           {pick(country.intro, lang)}
         </p>
       </div>
@@ -213,13 +213,13 @@ export default function CountryDetailPage() {
                   />
                 )}
                 <div className="min-w-0 flex-1">
-                  <h3 className="font-serif text-[17px] font-semibold leading-snug text-atlas-ink">
+                  <h3 className="font-serif text-lead font-semibold leading-snug text-atlas-ink">
                     {pick(sig.name, lang)}
                   </h3>
-                  <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-atlas-clay">
+                  <p className="mt-0.5 text-micro font-semibold uppercase tracking-[0.14em] text-atlas-clay">
                     {pick(sig.era, lang)}
                   </p>
-                  <p className="mt-1.5 text-[13px] leading-relaxed text-atlas-body">
+                  <p className="mt-1.5 text-small leading-relaxed text-atlas-body">
                     {pick(sig.desc, lang)}
                   </p>
                 </div>
@@ -247,15 +247,15 @@ export default function CountryDetailPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-serif text-[21px] font-semibold leading-tight text-atlas-ink">
+                    <h3 className="font-serif text-title font-semibold leading-tight text-atlas-ink">
                       {pick(meta.title, lang)}
                     </h3>
-                    <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-atlas-muted">
+                    <p className="mt-0.5 text-micro font-semibold uppercase tracking-[0.2em] text-atlas-muted">
                       {pick(meta.subtitle, lang)}
                     </p>
                   </div>
                 </div>
-                <p className="mt-3.5 text-[15px] leading-[1.65] text-atlas-body">
+                <p className="mt-3.5 text-body leading-[1.65] text-atlas-body">
                   {pick(s.text, lang)}
                 </p>
               </section>

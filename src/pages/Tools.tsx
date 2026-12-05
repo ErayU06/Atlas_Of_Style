@@ -59,7 +59,7 @@ export default function ToolsPage() {
     <div className="mx-auto max-w-md px-5 pb-[calc(7rem+var(--safe-bottom))] pt-[calc(2.5rem+var(--safe-top))]">
       <header>
         <p className="kicker">{t('appName', lang)}</p>
-        <h1 className="mt-2.5 font-serif text-[34px] font-semibold leading-[1.08] text-atlas-ink">
+        <h1 className="mt-2.5 font-serif text-display font-semibold leading-[1.08] text-atlas-ink">
           {t('tools', lang)}
         </h1>
         <p className="mt-2.5 text-sm leading-relaxed text-atlas-muted">
@@ -82,11 +82,11 @@ export default function ToolsPage() {
               </div>
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-2">
-                  <h3 className="font-serif text-[20px] font-semibold leading-tight text-atlas-ink">
+                  <h3 className="font-serif text-title font-semibold leading-tight text-atlas-ink">
                     {title}
                   </h3>
                 </div>
-                <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-atlas-muted">
+                <p className="mt-1 line-clamp-2 text-small leading-relaxed text-atlas-muted">
                   {desc}
                 </p>
               </div>

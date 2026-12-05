@@ -111,7 +111,7 @@ export default function Login() {
       </Link>
 
       <div className="flex flex-1 flex-col justify-center py-8">
-        <p className="text-center text-[11px] font-semibold uppercase tracking-[0.3em] text-atlas-muted">
+        <p className="text-center text-micro font-semibold uppercase tracking-[0.3em] text-atlas-muted">
           Atlas of Style
         </p>
         <h1 className="mt-3 text-center font-serif text-3xl font-semibold text-atlas-ink">
@@ -143,7 +143,7 @@ export default function Login() {
         <form onSubmit={submit} className="mx-auto mt-6 w-full max-w-xs space-y-3">
           {tab === "signup" && (
             <div>
-              <p className="mb-1.5 pl-4 text-[11px] text-atlas-muted/70">
+              <p className="mb-1.5 pl-4 text-micro text-atlas-muted/70">
                 {t("genderOptional", lang)}
               </p>
               <div className="flex w-full rounded-full border border-atlas-line bg-atlas-surface p-1 shadow-card">
@@ -164,7 +164,7 @@ export default function Login() {
                   </button>
                 ))}
               </div>
-              <p className="mt-1 pl-4 text-[11px] leading-relaxed text-atlas-muted/70">
+              <p className="mt-1 pl-4 text-micro leading-relaxed text-atlas-muted/70">
                 {t("genderWhy", lang)}
               </p>
             </div>
@@ -183,7 +183,7 @@ export default function Login() {
               />
             </div>
             {tab === "signup" && (
-              <p className="mt-1 pl-4 text-[11px] text-atlas-muted/70">{t("usernameHint", lang)}</p>
+              <p className="mt-1 pl-4 text-micro text-atlas-muted/70">{t("usernameHint", lang)}</p>
             )}
           </div>
           <div>
@@ -199,7 +199,7 @@ export default function Login() {
               />
             </div>
             {tab === "signup" && (
-              <p className="mt-1 pl-4 text-[11px] text-atlas-muted/70">{t("passwordHint", lang)}</p>
+              <p className="mt-1 pl-4 text-micro text-atlas-muted/70">{t("passwordHint", lang)}</p>
             )}
           </div>
 
@@ -209,7 +209,7 @@ export default function Login() {
               className="rounded-xl bg-red-50 px-4 py-2.5 text-center text-red-600"
             >
               <p className="text-sm">{error.message}</p>
-              <p className="mt-1 break-all font-mono text-[10px] leading-snug text-red-500/80">
+              <p className="mt-1 break-all font-mono text-micro leading-snug text-red-500/80">
                 {error.detail}
               </p>
             </div>
@@ -227,7 +227,7 @@ export default function Login() {
               visitor can only reach once they have already handed the data
               over — which is the only place it used to be linked from. */}
           {tab === "signup" && (
-            <p className="px-2 text-center text-[11px] leading-relaxed text-atlas-muted/80">
+            <p className="px-2 text-center text-micro leading-relaxed text-atlas-muted/80">
               {t("signupPrivacy", lang)}{" "}
               <Link to="/privacy" className="underline underline-offset-2">
                 {t("signupPrivacyLink", lang)}

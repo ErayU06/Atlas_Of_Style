@@ -27,8 +27,8 @@ export default function DemoTitlesPage() {
         className="pointer-events-none fixed inset-0 z-40"
         style={{ backgroundImage: GRAIN, opacity: 0.045, mixBlendMode: 'overlay' }}
       />
-      <h1 className="font-serif text-[24px] font-semibold text-white">Ülke adı — varyantlar</h1>
-      <p className="mt-1 text-[13px] text-white/50">Aynı kart, dört ayrı yazı yerleşimi.</p>
+      <h1 className="font-serif text-section font-semibold text-white">Ülke adı — varyantlar</h1>
+      <p className="mt-1 text-small text-white/50">Aynı kart, dört ayrı yazı yerleşimi.</p>
 
       {[
         { n: 'A', t: 'Editoryal — ince çizgi + gölgeli serif', C: VariantA },
@@ -40,12 +40,12 @@ export default function DemoTitlesPage() {
         <section key={n} className="mt-9">
           <div className="flex items-baseline gap-2">
             <span
-              className="grid h-6 w-6 place-items-center rounded-full text-[11px] font-bold text-white"
+              className="grid h-6 w-6 place-items-center rounded-full text-micro font-bold text-white"
               style={{ background: CLAY }}
             >
               {n}
             </span>
-            <h2 className="text-[13px] font-semibold text-white/80">{t}</h2>
+            <h2 className="text-small font-semibold text-white/80">{t}</h2>
           </div>
           <div className="no-scrollbar mt-3 flex gap-3 overflow-x-auto pb-1">
             {list.map((c) => (
@@ -80,11 +80,11 @@ function VariantA({ c, lang }: Props) {
       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 px-4 pb-4 pt-8">
         <span className="block h-[2px] w-7 rounded-full" style={{ background: CLAY }} />
-        <p className="mt-2 text-[9px] font-semibold uppercase tracking-[0.26em] text-white/65">
+        <p className="mt-2 text-micro font-semibold uppercase tracking-[0.26em] text-white/65">
           {regionLabel(c.region, lang)}
         </p>
         <h3
-          className="mt-1 font-serif text-[25px] font-semibold leading-none text-white"
+          className="mt-1 font-serif text-section font-semibold leading-none text-white"
           style={{ textShadow: '0 2px 22px rgba(0,0,0,.75)' }}
         >
           {pick(c.name, lang)}
@@ -107,19 +107,19 @@ function VariantB({ c, lang }: Props) {
           backdropFilter: 'blur(4px)',
         }}
       >
-        <span className="text-[13px] leading-none">{c.flag}</span>
-        <p className="mt-0.5 text-[7px] font-bold uppercase tracking-[0.18em] text-white/85">
+        <span className="text-small leading-none">{c.flag}</span>
+        <p className="mt-0.5 text-micro font-bold uppercase tracking-[0.18em] text-white/85">
           {regionLabel(c.region, lang)}
         </p>
       </div>
       <div className="absolute inset-x-0 bottom-0 px-4 pb-4 pt-8">
         <h3
-          className="font-serif text-[26px] font-semibold leading-none text-white"
+          className="font-serif text-section font-semibold leading-none text-white"
           style={{ textShadow: '0 2px 20px rgba(0,0,0,.8)' }}
         >
           {pick(c.name, lang)}
         </h3>
-        <p className="mt-1.5 line-clamp-1 text-[10px] text-white/60">{pick(c.tagline, lang)}</p>
+        <p className="mt-1.5 line-clamp-1 text-micro text-white/60">{pick(c.tagline, lang)}</p>
       </div>
     </Shell>
   )
@@ -139,12 +139,12 @@ function VariantC({ c, lang }: Props) {
         }}
       >
         <div className="flex items-center gap-1.5">
-          <span className="text-[11px] leading-none">{c.flag}</span>
-          <p className="text-[8px] font-semibold uppercase tracking-[0.2em] text-white/60">
+          <span className="text-micro leading-none">{c.flag}</span>
+          <p className="text-micro font-semibold uppercase tracking-[0.2em] text-white/60">
             {regionLabel(c.region, lang)}
           </p>
         </div>
-        <h3 className="mt-1 font-serif text-[21px] font-semibold leading-none text-white">
+        <h3 className="mt-1 font-serif text-title font-semibold leading-none text-white">
           {pick(c.name, lang)}
         </h3>
       </div>
@@ -166,12 +166,12 @@ function VariantD({ c, lang }: Props) {
       </Link>
       <div className="absolute inset-x-0 bottom-0 px-1">
         <h3
-          className="font-serif text-[27px] font-semibold leading-none text-white"
+          className="font-serif text-section font-semibold leading-none text-white"
           style={{ textShadow: '0 3px 16px rgba(12,17,22,.95)' }}
         >
           {pick(c.name, lang)}
         </h3>
-        <p className="mt-1 flex items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.2em] text-white/55">
+        <p className="mt-1 flex items-center gap-1.5 text-micro font-semibold uppercase tracking-[0.2em] text-white/55">
           <span className="inline-block h-[2px] w-4 rounded-full" style={{ background: CLAY }} />
           {regionLabel(c.region, lang)}
         </p>
@@ -192,7 +192,7 @@ function VariantE({ c, lang }: Props) {
         <img src={`/images/${c.slug}-1.jpg`} alt="" className="aspect-[3/4] w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
         <div className="absolute inset-x-0 bottom-3 px-3">
-          <p className="flex items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.22em] text-white/70">
+          <p className="flex items-center gap-1.5 text-micro font-semibold uppercase tracking-[0.22em] text-white/70">
             <span className="inline-block h-[2px] w-4 rounded-full" style={{ background: CLAY }} />
             {regionLabel(c.region, lang)}
           </p>
@@ -200,7 +200,7 @@ function VariantE({ c, lang }: Props) {
       </Link>
       {/* isim kartın alt kenarını keserek aşağı taşıyor */}
       <h3
-        className="pointer-events-none absolute inset-x-0 -bottom-0.5 px-2 font-serif text-[30px] font-semibold leading-none text-white"
+        className="pointer-events-none absolute inset-x-0 -bottom-0.5 px-2 font-serif text-display font-semibold leading-none text-white"
         style={{ textShadow: '0 2px 14px rgba(12,17,22,.9), 0 0 32px rgba(12,17,22,.7)' }}
       >
         {pick(c.name, lang)}

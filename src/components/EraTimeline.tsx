@@ -67,7 +67,7 @@ export default function EraTimeline({ eras, activeId, onSelect, label }: EraTime
               </span>
               <span
                 className={cn(
-                  'text-[11px] tabular-nums transition-colors duration-300',
+                  'text-micro tabular-nums transition-colors duration-300',
                   active
                     ? 'font-bold text-atlas-ink'
                     : 'font-medium text-atlas-muted/70 group-hover:text-atlas-muted',

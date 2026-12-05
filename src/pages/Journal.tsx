@@ -38,14 +38,14 @@ export default function JournalPage() {
           <ChevronLeft size={16} className="rtl:rotate-180" />
           {t("tools", lang)}
         </Link>
-        <p className="mt-5 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-atlas-muted">
+        <p className="mt-5 flex items-center gap-2 text-micro font-semibold uppercase tracking-[0.28em] text-atlas-muted">
           <span className="inline-block h-[2px] w-5 shrink-0 rounded-full bg-atlas-clay" />
           {t("journalKicker", lang)}
         </p>
-        <h1 className="mt-2 font-serif text-[34px] font-semibold leading-[1.05] text-atlas-ink">
+        <h1 className="mt-2 font-serif text-display font-semibold leading-[1.05] text-atlas-ink">
           {t("journalTitle", lang)}
         </h1>
-        <p className="mt-2 text-[15px] leading-relaxed text-atlas-body">
+        <p className="mt-2 text-body leading-relaxed text-atlas-body">
           {t("journalStandfirst", lang)}
         </p>
       </header>
@@ -94,7 +94,7 @@ function JournalBody() {
       <div className="rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card">
         <label
           htmlFor="journal-country"
-          className="text-[10px] font-semibold uppercase tracking-[0.18em] text-atlas-muted"
+          className="text-micro font-semibold uppercase tracking-[0.18em] text-atlas-muted"
         >
           {t("journalCountry", lang)}
         </label>
@@ -102,7 +102,7 @@ function JournalBody() {
           id="journal-country"
           value={slug}
           onChange={e => setSlug(e.target.value)}
-          className="mt-1.5 w-full rounded-xl border border-atlas-line bg-atlas-soft px-3 py-2.5 text-[15px] text-atlas-ink"
+          className="mt-1.5 w-full rounded-xl border border-atlas-line bg-atlas-soft px-3 py-2.5 text-body text-atlas-ink"
         >
           {countries.map(c => (
             <option key={c.slug} value={c.slug}>
@@ -113,7 +113,7 @@ function JournalBody() {
 
         <label
           htmlFor="journal-body"
-          className="mt-4 block text-[10px] font-semibold uppercase tracking-[0.18em] text-atlas-muted"
+          className="mt-4 block text-micro font-semibold uppercase tracking-[0.18em] text-atlas-muted"
         >
           {t("journalEntry", lang)}
         </label>
@@ -124,7 +124,7 @@ function JournalBody() {
           rows={4}
           maxLength={4000}
           placeholder={t("journalPlaceholder", lang)}
-          className="mt-1.5 w-full resize-y rounded-xl border border-atlas-line bg-atlas-soft px-3 py-2.5 text-[15px] leading-relaxed text-atlas-ink placeholder:text-atlas-muted/70"
+          className="mt-1.5 w-full resize-y rounded-xl border border-atlas-line bg-atlas-soft px-3 py-2.5 text-body leading-relaxed text-atlas-ink placeholder:text-atlas-muted/70"
         />
         <Button
           onClick={submit}
@@ -159,17 +159,17 @@ function JournalBody() {
                 >
                   <div className="flex items-baseline gap-2">
                     <span className="text-base leading-none">{c?.flag}</span>
-                    <h3 className="min-w-0 flex-1 font-serif text-[16px] font-semibold leading-snug text-atlas-ink">
+                    <h3 className="min-w-0 flex-1 font-serif text-body font-semibold leading-snug text-atlas-ink">
                       {c ? pick(c.name, lang) : e.countrySlug}
                     </h3>
                     <time
                       dateTime={new Date(e.createdAt).toISOString()}
-                      className="shrink-0 text-[11px] text-atlas-muted"
+                      className="shrink-0 text-micro text-atlas-muted"
                     >
                       {new Date(e.createdAt).toLocaleDateString(lang)}
                     </time>
                   </div>
-                  <p className="mt-2 whitespace-pre-wrap text-[14px] leading-relaxed text-atlas-body">
+                  <p className="mt-2 whitespace-pre-wrap text-body leading-relaxed text-atlas-body">
                     {e.body}
                   </p>
                   <button
@@ -178,7 +178,7 @@ function JournalBody() {
                     disabled={remove.isPending}
                     aria-label={t("journalDelete", lang)}
                     className={cn(
-                      "tap mt-3 inline-flex items-center gap-1.5 text-[12px] font-semibold text-atlas-muted",
+                      "tap mt-3 inline-flex items-center gap-1.5 text-small font-semibold text-atlas-muted",
                       "hover:text-atlas-clay"
                     )}
                   >

@@ -48,10 +48,10 @@ function Stat({
   const body = (
     <>
       <span className="text-atlas-clay">{icon}</span>
-      <p className="mt-2 font-serif text-[26px] font-semibold leading-none text-atlas-ink">
+      <p className="mt-2 font-serif text-section font-semibold leading-none text-atlas-ink">
         {value}
       </p>
-      <p className="mt-1.5 text-[11px] leading-tight text-atlas-muted">{label}</p>
+      <p className="mt-1.5 text-micro leading-tight text-atlas-muted">{label}</p>
     </>
   )
   const className =
@@ -89,7 +89,7 @@ function ThemePicker() {
               onClick={() => setTheme(key)}
               aria-pressed={active}
               className={cn(
-                'tap flex flex-1 flex-col items-center gap-1.5 rounded-xl border py-3 text-[11px] font-semibold transition-colors',
+                'tap flex flex-1 flex-col items-center gap-1.5 rounded-xl border py-3 text-micro font-semibold transition-colors',
                 active
                   ? 'border-atlas-clay/40 bg-atlas-clay/[0.08] text-atlas-clay'
                   : 'border-atlas-line bg-atlas-soft/40 text-atlas-muted',
@@ -127,7 +127,7 @@ export default function ProfilePage() {
           <p className="kicker mt-1">{t('profile', lang)}</p>
           <LanguageSwitcher />
         </div>
-        <h1 className="mt-2.5 font-serif text-[34px] font-semibold leading-[1.08] text-atlas-ink">
+        <h1 className="mt-2.5 font-serif text-display font-semibold leading-[1.08] text-atlas-ink">
           {t('fashionIdentity', lang)}
         </h1>
         <p className="mt-2.5 text-sm leading-relaxed text-atlas-muted">
@@ -140,8 +140,8 @@ export default function ProfilePage() {
           advice, so it has to be answerable late and changeable later — and
           a guest who never signed up needs it too. */}
       <section className="mt-6 rounded-3xl border border-atlas-line bg-atlas-surface p-5 shadow-card">
-        <p className="text-[13px] font-semibold text-atlas-ink">{t('stylePreference', lang)}</p>
-        <p className="mt-1 text-[11px] leading-relaxed text-atlas-muted">{t('genderWhy', lang)}</p>
+        <p className="text-small font-semibold text-atlas-ink">{t('stylePreference', lang)}</p>
+        <p className="mt-1 text-micro leading-relaxed text-atlas-muted">{t('genderWhy', lang)}</p>
         <div className="mt-3.5 flex w-full rounded-full border border-atlas-line bg-atlas-soft p-1">
           {([
             ['male', t('genderMale', lang)],
@@ -153,7 +153,7 @@ export default function ProfilePage() {
               type="button"
               aria-pressed={styleGender === value}
               onClick={() => setStyleGender(value)}
-              className={`flex-1 rounded-full py-2 text-[12px] font-medium transition-colors ${
+              className={`flex-1 rounded-full py-2 text-small font-medium transition-colors ${
                 styleGender === value
                   ? 'bg-atlas-clay text-white shadow-card'
                   : 'text-atlas-muted'
@@ -180,7 +180,7 @@ export default function ProfilePage() {
             </div>
           )}
           <div className="min-w-0">
-            <h2 className="truncate font-serif text-[21px] font-semibold text-atlas-ink">
+            <h2 className="truncate font-serif text-title font-semibold text-atlas-ink">
               {user.name || '—'}
             </h2>
             {user.email && (
@@ -194,10 +194,10 @@ export default function ProfilePage() {
             <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-atlas-soft text-atlas-muted">
               <UserRound size={24} />
             </div>
-            <h2 className="mt-3.5 font-serif text-[22px] font-semibold text-atlas-ink">
+            <h2 className="mt-3.5 font-serif text-title font-semibold text-atlas-ink">
               {t('guest', lang)}
             </h2>
-            <p className="mx-auto mt-2 max-w-xs text-[13px] leading-relaxed text-atlas-muted">
+            <p className="mx-auto mt-2 max-w-xs text-small leading-relaxed text-atlas-muted">
               {t('guestDesc', lang)}
             </p>
             <Button asChild variant="atlas" size="pill" className="mt-5">
@@ -292,7 +292,7 @@ export default function ProfilePage() {
         )}
       </section>
 
-      <footer className="mt-10 text-center text-[11px] text-atlas-muted">
+      <footer className="mt-10 text-center text-micro text-atlas-muted">
         {t('footer', lang)}
       </footer>
     </div>

@@ -166,7 +166,7 @@
 @layer components {
   /* Editorial eyebrow above a section title. */
   .kicker {
-    @apply text-[11px] font-semibold uppercase tracking-[0.28em] text-atlas-muted;
+    @apply text-micro font-semibold uppercase tracking-[0.28em] text-atlas-muted;
   }
   /* Scroll rows that must not show a scrollbar (chips, timelines). */
   .no-scrollbar {

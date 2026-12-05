@@ -24,10 +24,10 @@ export default function GuideDetailPage() {
         <div className="flex h-14 w-14 items-center justify-center rounded-full bg-atlas-clay/[0.12] text-atlas-clay">
           <Lock size={24} />
         </div>
-        <h1 className="mt-4 font-serif text-[26px] font-semibold leading-tight text-atlas-ink">
+        <h1 className="mt-4 font-serif text-section font-semibold leading-tight text-atlas-ink">
           {t("premiumLocked", lang)}
         </h1>
-        <p className="mx-auto mt-2.5 max-w-xs text-[13px] leading-relaxed text-atlas-muted">
+        <p className="mx-auto mt-2.5 max-w-xs text-small leading-relaxed text-atlas-muted">
           {t("premiumLockedDesc", lang)}
         </p>
         <Button asChild variant="atlas" size="pill" className="mt-6">
@@ -59,17 +59,17 @@ export default function GuideDetailPage() {
           {t("back", lang)}
         </Link>
         <div className="absolute inset-x-0 bottom-0 p-6 text-white">
-          <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.28em] text-white/80">
+          <div className="flex items-center gap-1.5 text-micro font-semibold uppercase tracking-[0.28em] text-white/80">
             <MapPin size={12} />
             {pick(guide.city, lang)}
           </div>
-          <h1 className="mt-2 font-serif text-[30px] font-semibold leading-[1.08] drop-shadow-sm">
+          <h1 className="mt-2 font-serif text-display font-semibold leading-[1.08] drop-shadow-sm">
             {pick(guide.title, lang)}
           </h1>
         </div>
       </div>
 
-      <p className="px-6 pt-[calc(1.5rem+var(--safe-top))] font-serif text-[18px] leading-[1.6] text-atlas-ink">
+      <p className="px-6 pt-[calc(1.5rem+var(--safe-top))] font-serif text-lead leading-[1.6] text-atlas-ink">
         {pick(guide.subtitle, lang)}
       </p>
 
@@ -80,7 +80,7 @@ export default function GuideDetailPage() {
               <p className="kicker">
                 {t("days", lang)} {di + 1}
               </p>
-              <h2 className="mt-1.5 font-serif text-[23px] font-semibold leading-tight text-atlas-ink">
+              <h2 className="mt-1.5 font-serif text-title font-semibold leading-tight text-atlas-ink">
                 {pick(day.title, lang)}
               </h2>
               <div className="mt-3 h-px w-full bg-atlas-line" />
@@ -96,10 +96,10 @@ export default function GuideDetailPage() {
                     {String(si + 1).padStart(2, "0")}
                   </span>
                   <div className="min-w-0">
-                    <h3 className="font-serif text-[18px] font-semibold leading-snug text-atlas-ink">
+                    <h3 className="font-serif text-lead font-semibold leading-snug text-atlas-ink">
                       {pick(stop.name, lang)}
                     </h3>
-                    <p className="mt-1.5 text-[14px] leading-relaxed text-atlas-body">
+                    <p className="mt-1.5 text-body leading-relaxed text-atlas-body">
                       {pick(stop.desc, lang)}
                     </p>
                   </div>

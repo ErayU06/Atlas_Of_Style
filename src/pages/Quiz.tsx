@@ -61,12 +61,12 @@ export default function QuizPage() {
             <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-atlas-clay/[0.09] text-atlas-clay">
               <Sparkles size={28} />
             </div>
-            <h1 className="mt-6 font-serif text-[34px] font-semibold leading-[1.08] text-atlas-ink">
+            <h1 className="mt-6 font-serif text-display font-semibold leading-[1.08] text-atlas-ink">
               {t('quizCard', lang)}
             </h1>
             <div className="mt-3 flex justify-center">
             </div>
-            <p className="mx-auto mt-3.5 max-w-[30ch] text-[13px] leading-relaxed text-atlas-muted">
+            <p className="mx-auto mt-3.5 max-w-[30ch] text-small leading-relaxed text-atlas-muted">
               {t('quizCardDesc', lang)}
             </p>
             <Button variant="atlas" size="pill" className="mt-8" onClick={() => setStep(0)}>
@@ -79,7 +79,7 @@ export default function QuizPage() {
         {step >= 0 && step < quizQuestions.length && (
           <div className="mt-9">
             <div className="mb-7">
-              <div className="flex justify-between text-[11px] font-semibold tabular-nums text-atlas-muted">
+              <div className="flex justify-between text-micro font-semibold tabular-nums text-atlas-muted">
                 <span>
                   {step + 1} / {quizQuestions.length}
                 </span>
@@ -94,7 +94,7 @@ export default function QuizPage() {
 
             {/* Keyed on the step so each question arrives with its own fade. */}
             <div key={step} className="animate-fade-up">
-              <h2 className="font-serif text-[26px] font-semibold leading-snug text-atlas-ink">
+              <h2 className="font-serif text-section font-semibold leading-snug text-atlas-ink">
                 {pick(quizQuestions[step].text, lang)}
               </h2>
               <div className="mt-6 space-y-3">
@@ -119,13 +119,13 @@ export default function QuizPage() {
             <p className="kicker text-center">{t('quizYourStyle', lang)}</p>
             <div className="animate-fade-up mt-4 rounded-3xl border border-atlas-line bg-atlas-surface p-7 text-center shadow-card">
               {/* The result lands like a stamp — one celebration, then still. */}
-              <div className="animate-stamp-in mx-auto flex h-20 w-20 items-center justify-center rounded-full border-2 border-dashed border-atlas-clay/45 bg-atlas-clay/[0.07] text-[34px]">
+              <div className="animate-stamp-in mx-auto flex h-20 w-20 items-center justify-center rounded-full border-2 border-dashed border-atlas-clay/45 bg-atlas-clay/[0.07] text-display">
                 {result.emoji}
               </div>
-              <h1 className="mt-5 font-serif text-[30px] font-semibold leading-tight text-atlas-ink">
+              <h1 className="mt-5 font-serif text-display font-semibold leading-tight text-atlas-ink">
                 {pick(result.name, lang)}
               </h1>
-              <p className="mt-3.5 text-[14px] leading-relaxed text-atlas-body">
+              <p className="mt-3.5 text-body leading-relaxed text-atlas-body">
                 {pick(result.description, lang)}
               </p>
             </div>

@@ -87,13 +87,13 @@ export default function FashionCard({
             imgClassName="transition-transform duration-500 group-hover:scale-[1.06]"
           />
           <div className="flex min-w-0 flex-1 flex-col justify-center py-0.5">
-            {kicker && <p className="kicker truncate text-[10px]">{kicker}</p>}
-            <h3 className="mt-1 flex items-center gap-1.5 truncate font-serif text-[19px] font-semibold leading-snug text-atlas-ink">
+            {kicker && <p className="kicker truncate text-micro">{kicker}</p>}
+            <h3 className="mt-1 flex items-center gap-1.5 truncate font-serif text-lead font-semibold leading-snug text-atlas-ink">
               {emblem && <span className="shrink-0 text-base">{emblem}</span>}
               <span className="truncate">{title}</span>
             </h3>
             {description && (
-              <p className="mt-0.5 truncate text-[13px] text-atlas-muted">
+              <p className="mt-0.5 truncate text-small text-atlas-muted">
                 {description}
               </p>
             )}
@@ -183,8 +183,8 @@ export default function FashionCard({
               className={cn(
                 "font-semibold uppercase text-white/75",
                 small
-                  ? "text-[9px] tracking-[0.2em]"
-                  : "text-[10px] tracking-[0.28em]"
+                  ? "text-micro tracking-[0.2em]"
+                  : "text-micro tracking-[0.28em]"
               )}
             >
               {kicker}
@@ -194,7 +194,7 @@ export default function FashionCard({
             <h3
               className={cn(
                 "flex items-center gap-1.5 font-serif font-semibold leading-tight drop-shadow-sm",
-                small ? "mt-1 text-[17px]" : "mt-1.5 gap-2 text-[27px]"
+                small ? "mt-1 text-lead" : "mt-1.5 gap-2 text-section"
               )}
             >
               {emblem && (
@@ -208,15 +208,15 @@ export default function FashionCard({
               className={cn(
                 "leading-relaxed text-white/85",
                 small
-                  ? "mt-0.5 line-clamp-1 text-[11px]"
-                  : "mt-1.5 line-clamp-2 max-w-[34ch] text-[13px]"
+                  ? "mt-0.5 line-clamp-1 text-micro"
+                  : "mt-1.5 line-clamp-2 max-w-[34ch] text-small"
               )}
             >
               {description}
             </p>
           )}
           {cta && (
-            <span className="mt-3.5 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-white ring-1 ring-inset ring-white/25 backdrop-blur-md transition-colors duration-200 group-hover:bg-white/25">
+            <span className="mt-3.5 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1.5 text-micro font-semibold uppercase tracking-[0.16em] text-white ring-1 ring-inset ring-white/25 backdrop-blur-md transition-colors duration-200 group-hover:bg-white/25">
               {cta}
               <ArrowRight
                 size={13}
@@ -233,7 +233,7 @@ export default function FashionCard({
           sığmıyor, kısaltmak da ülke adını okunmaz hâle getiriyor. */}
       {overhang &&
         (small ? (
-          <h3 className="mt-2 flex items-start gap-1.5 px-0.5 font-serif text-[18px] font-semibold leading-[1.18] text-atlas-ink">
+          <h3 className="mt-2 flex items-start gap-1.5 px-0.5 font-serif text-lead font-semibold leading-[1.18] text-atlas-ink">
             {emblem && (
               <span className="mt-0.5 shrink-0 text-xs">{emblem}</span>
             )}
@@ -241,7 +241,7 @@ export default function FashionCard({
           </h3>
         ) : (
           <h3
-            className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-2 px-3 font-serif text-[31px] font-semibold leading-none text-atlas-ink"
+            className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-2 px-3 font-serif text-display font-semibold leading-none text-atlas-ink"
             style={{
               textShadow:
                 "0 2px 14px hsl(var(--atlas-paper) / .85), 0 0 34px hsl(var(--atlas-paper) / .6)",

@@ -172,11 +172,11 @@ export default function DemoHomePage() {
               Merhaba, gezgin
             </h1>
             {!scrolled && (
-              <p className="mt-0.5 text-[13px] text-white/55">Bugün hangi stile bakalım?</p>
+              <p className="mt-0.5 text-small text-white/55">Bugün hangi stile bakalım?</p>
             )}
           </div>
           <div
-            className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-[13px] font-semibold text-white shadow-lg"
+            className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-small font-semibold text-white shadow-lg"
             style={{ background: CLAY, boxShadow: '0 6px 20px rgba(194,96,58,.35)' }}
           >
             {stamps}
@@ -196,7 +196,7 @@ export default function DemoHomePage() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Ülke, şehir, dönem ara…"
-              className="min-w-0 flex-1 bg-transparent text-[14px] text-white placeholder:text-white/35 focus:outline-none"
+              className="min-w-0 flex-1 bg-transparent text-body text-white placeholder:text-white/35 focus:outline-none"
             />
           </div>
           <button
@@ -247,15 +247,15 @@ export default function DemoHomePage() {
                 <div className="absolute inset-x-0 bottom-0 flex items-end gap-3 p-5">
                   <div className="min-w-0 flex-1">
                     <span
-                      className="inline-block rounded-full px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-white"
+                      className="inline-block rounded-full px-2.5 py-1 text-micro font-semibold uppercase tracking-[0.2em] text-white"
                       style={{ background: 'rgba(255,255,255,.14)', backdropFilter: 'blur(8px)' }}
                     >
                       {hero.flag} Bu haftanın stili
                     </span>
-                    <h2 className="mt-2 font-serif text-[32px] font-semibold leading-none text-white">
+                    <h2 className="mt-2 font-serif text-display font-semibold leading-none text-white">
                       {pick(hero.name, lang)}
                     </h2>
-                    <p className="mt-1.5 line-clamp-1 text-[12px] text-white/70">
+                    <p className="mt-1.5 line-clamp-1 text-small text-white/70">
                       {pick(hero.tagline, lang)}
                     </p>
                   </div>
@@ -304,7 +304,7 @@ export default function DemoHomePage() {
                     <img src={era.image} alt="" className="h-full w-full object-cover" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/45 to-transparent" />
                   </div>
-                  <p className="mt-2 text-center text-[11px] font-medium text-white/70">
+                  <p className="mt-2 text-center text-micro font-medium text-white/70">
                     {era.label}
                   </p>
                 </Link>
@@ -356,7 +356,7 @@ export default function DemoHomePage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-3">
-                    <p className="font-serif text-[15px] font-semibold leading-tight text-white">
+                    <p className="font-serif text-body font-semibold leading-tight text-white">
                       {pick(city.name, lang)}
                     </p>
                   </div>
@@ -391,10 +391,10 @@ export default function DemoHomePage() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/88 via-black/10 to-transparent" />
                       <div className="absolute inset-x-0 bottom-0 px-3 pb-3.5 pt-6">
-                        <h3 className="font-serif text-[17px] font-semibold leading-tight text-white">
+                        <h3 className="font-serif text-lead font-semibold leading-tight text-white">
                           {pick(c.name, lang)}
                         </h3>
-                        <p className="mt-0.5 line-clamp-1 text-[9px] font-semibold uppercase tracking-[0.14em] text-white/60">
+                        <p className="mt-0.5 line-clamp-1 text-micro font-semibold uppercase tracking-[0.14em] text-white/60">
                           {pick(c.tagline, lang)}
                         </p>
                       </div>
@@ -436,15 +436,15 @@ export default function DemoHomePage() {
               }}
             />
             <div className="absolute inset-x-0 bottom-0 p-6">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.24em]" style={{ color: CLAY }}>
+              <p className="text-micro font-semibold uppercase tracking-[0.24em]" style={{ color: CLAY }}>
                 Zaman yolculuğu
               </p>
-              <h3 className="mt-2 max-w-[18ch] font-serif text-[27px] font-semibold leading-[1.12] text-white">
+              <h3 className="mt-2 max-w-[18ch] font-serif text-section font-semibold leading-[1.12] text-white">
                 Bir yüzyıl, sekiz dönem, tek bir çizgi
               </h3>
               <Link
                 to="/time-travel"
-                className="mt-4 inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-[13px] font-semibold text-white transition active:scale-95"
+                className="mt-4 inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-small font-semibold text-white transition active:scale-95"
                 style={{ background: 'rgba(255,255,255,.13)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,.16)' }}
               >
                 Çizgide ilerle <ArrowRight size={15} />
@@ -469,8 +469,8 @@ export default function DemoHomePage() {
                 <Plane size={19} style={{ color: CLAY }} />
               </span>
               <div className="min-w-0 flex-1">
-                <p className="truncate text-[15px] font-semibold text-white">Ne giymeliyim?</p>
-                <p className="mt-0.5 truncate text-[12px] text-white/50">
+                <p className="truncate text-body font-semibold text-white">Ne giymeliyim?</p>
+                <p className="mt-0.5 truncate text-small text-white/50">
                   Ülke ve ay seç, bavul listeni al
                 </p>
               </div>
@@ -508,8 +508,8 @@ export default function DemoHomePage() {
 function Row({ title, to, inset = false }: { title: string; to: string; inset?: boolean }) {
   return (
     <div className={`flex items-baseline justify-between ${inset ? '' : 'px-5'}`}>
-      <h2 className="font-serif text-[20px] font-semibold text-white">{title}</h2>
-      <Link to={to} className="text-[12px] font-medium" style={{ color: CLAY }}>
+      <h2 className="font-serif text-title font-semibold text-white">{title}</h2>
+      <Link to={to} className="text-small font-medium" style={{ color: CLAY }}>
         Tümü
       </Link>
     </div>
@@ -537,7 +537,7 @@ function Tab({
         />
       )}
       {icon}
-      <span className="text-[10px] font-medium">{label}</span>
+      <span className="text-micro font-medium">{label}</span>
     </span>
   )
 }

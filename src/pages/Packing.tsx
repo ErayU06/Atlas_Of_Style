@@ -82,7 +82,7 @@ export default function PackingPage() {
 
       <header className="mt-5">
         <p className="kicker">{t('tools', lang)}</p>
-        <h1 className="mt-2.5 font-serif text-[34px] font-semibold leading-[1.08] text-atlas-ink">
+        <h1 className="mt-2.5 font-serif text-display font-semibold leading-[1.08] text-atlas-ink">
           {t('packingTitle', lang)}
         </h1>
         <p className="mt-2.5 text-sm leading-relaxed text-atlas-muted">
@@ -152,10 +152,10 @@ export default function PackingPage() {
                   <Luggage size={20} />
                 </div>
                 <div className="min-w-0">
-                  <h2 className="truncate font-serif text-[20px] font-semibold leading-tight text-atlas-ink">
+                  <h2 className="truncate font-serif text-title font-semibold leading-tight text-atlas-ink">
                     {country.flag} {city ? pick(city.name, lang) : pick(country.name, lang)}
                   </h2>
-                  <p className="mt-0.5 text-[11px] font-medium text-atlas-muted">
+                  <p className="mt-0.5 text-micro font-medium text-atlas-muted">
                     {monthNames[lang][month]} · {seasonNames[season][lang]}
                   </p>
                 </div>
@@ -165,7 +165,7 @@ export default function PackingPage() {
                   <li
                     key={item}
                     style={{ animationDelay: `${Math.min(i, 8) * 40}ms` }}
-                    className="animate-fade-in flex items-start gap-3 px-5 py-3.5 text-[14px] leading-relaxed text-atlas-body"
+                    className="animate-fade-in flex items-start gap-3 px-5 py-3.5 text-body leading-relaxed text-atlas-body"
                   >
                     <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-atlas-clay/[0.09] text-atlas-clay">
                       <Check size={12} />
@@ -184,7 +184,7 @@ export default function PackingPage() {
                       <li
                         key={item}
                         style={{ animationDelay: `${Math.min(i, 8) * 40}ms` }}
-                        className="animate-fade-in flex items-start gap-3 px-5 py-3.5 text-[14px] leading-relaxed text-atlas-body"
+                        className="animate-fade-in flex items-start gap-3 px-5 py-3.5 text-body leading-relaxed text-atlas-body"
                       >
                         <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-atlas-clay text-white">
                           <Sparkles size={11} />
@@ -193,7 +193,7 @@ export default function PackingPage() {
                       </li>
                     ))}
                   </ul>
-                  <p className="px-5 pb-4 pt-2.5 text-[11px] leading-relaxed text-atlas-muted">
+                  <p className="px-5 pb-4 pt-2.5 text-micro leading-relaxed text-atlas-muted">
                     {t('styleForYouHint', lang)}
                   </p>
                 </div>

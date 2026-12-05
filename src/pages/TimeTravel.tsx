@@ -80,7 +80,7 @@ export default function TimeTravelPage() {
           <p className="kicker">{t('timeTravel', lang)}</p>
           <LanguageSwitcher />
         </div>
-        <h1 className="mt-3 font-serif text-[34px] font-semibold leading-[1.1] text-atlas-ink">
+        <h1 className="mt-3 font-serif text-display font-semibold leading-[1.1] text-atlas-ink">
           {t('timeTravelTitle', lang)}
         </h1>
         <p className="mt-2.5 text-sm leading-relaxed text-atlas-muted">
@@ -124,10 +124,10 @@ export default function TimeTravelPage() {
           />
 
           <div key={`text-${era.id}`} className="animate-fade-up absolute inset-x-0 bottom-0 p-6 text-white">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-white/75">
+            <p className="text-micro font-semibold uppercase tracking-[0.3em] text-white/75">
               {era.span}
             </p>
-            <h2 className="mt-2 font-serif text-[38px] font-semibold leading-[1.05] drop-shadow-sm">
+            <h2 className="mt-2 font-serif text-display font-semibold leading-[1.05] drop-shadow-sm">
               {pick(era.title, lang)}
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-white/85">
@@ -161,7 +161,7 @@ export default function TimeTravelPage() {
 
       {/* --- Full-width editorial passage ------------------------------- */}
       <section key={`body-${era.id}`} className="animate-fade-in px-6 pt-8">
-        <p className="font-serif text-[19px] leading-[1.6] text-atlas-ink">
+        <p className="font-serif text-lead leading-[1.6] text-atlas-ink">
           {pick(era.description, lang)}
         </p>
       </section>
@@ -176,10 +176,10 @@ export default function TimeTravelPage() {
                 {String(i + 1).padStart(2, '0')}
               </span>
               <div className="min-w-0">
-                <h4 className="font-serif text-[18px] font-semibold leading-snug text-atlas-ink">
+                <h4 className="font-serif text-lead font-semibold leading-snug text-atlas-ink">
                   {pick(item.name, lang)}
                 </h4>
-                <p className="mt-1 text-[13px] leading-relaxed text-atlas-muted">
+                <p className="mt-1 text-small leading-relaxed text-atlas-muted">
                   {pick(item.note, lang)}
                 </p>
               </div>

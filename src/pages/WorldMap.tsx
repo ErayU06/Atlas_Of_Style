@@ -46,14 +46,14 @@ export default function WorldMapPage() {
           <ChevronLeft size={16} className="rtl:rotate-180" />
           {t("tools", lang)}
         </Link>
-        <p className="mt-5 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-atlas-muted">
+        <p className="mt-5 flex items-center gap-2 text-micro font-semibold uppercase tracking-[0.28em] text-atlas-muted">
           <span className="inline-block h-[2px] w-5 shrink-0 rounded-full bg-atlas-clay" />
           {t("mapKicker", lang)}
         </p>
-        <h1 className="mt-2 font-serif text-[34px] font-semibold leading-[1.05] text-atlas-ink">
+        <h1 className="mt-2 font-serif text-display font-semibold leading-[1.05] text-atlas-ink">
           {t("mapTitle", lang)}
         </h1>
-        <p className="mt-2 text-[15px] leading-relaxed text-atlas-body">
+        <p className="mt-2 text-body leading-relaxed text-atlas-body">
           {t("mapStandfirst", lang)}
         </p>
       </header>
@@ -119,10 +119,10 @@ export default function WorldMapPage() {
             >
               <span className="text-2xl leading-none">{current.flag}</span>
               <span className="min-w-0 flex-1">
-                <span className="block font-serif text-[17px] font-semibold leading-snug text-atlas-ink">
+                <span className="block font-serif text-lead font-semibold leading-snug text-atlas-ink">
                   {pick(current.name, lang)}
                 </span>
-                <span className="block text-[12px] text-atlas-muted">
+                <span className="block text-small text-atlas-muted">
                   {regionLabel(current.region, lang)}
                   {isDiscovered("country", current.slug)
                     ? ` · ${t("mapVisited", lang)}`
@@ -132,7 +132,7 @@ export default function WorldMapPage() {
               <MapPin size={16} className="shrink-0 text-atlas-clay" />
             </Link>
           ) : (
-            <p className="px-1 pt-2 text-[13px] leading-relaxed text-atlas-muted">
+            <p className="px-1 pt-2 text-small leading-relaxed text-atlas-muted">
               {t("mapHint", lang)}
             </p>
           )}
@@ -163,7 +163,7 @@ export default function WorldMapPage() {
                 onClick={() => setActive(c.slug)}
                 aria-pressed={active === c.slug}
                 className={cn(
-                  "tap rounded-full border px-3 py-1.5 text-[12px] font-semibold transition-colors",
+                  "tap rounded-full border px-3 py-1.5 text-small font-semibold transition-colors",
                   active === c.slug && "ring-1 ring-atlas-clay",
                   on
                     ? "border-atlas-clay/50 bg-atlas-clay/15 text-atlas-ink"

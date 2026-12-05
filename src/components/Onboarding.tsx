@@ -74,15 +74,15 @@ export default function Onboarding({ lang, onDone }: OnboardingProps) {
         <p className="kicker text-atlas-clay">{t("homeKicker", lang)}</p>
         <h1
           id="ob-title"
-          className="mt-2 font-serif text-[32px] font-semibold leading-tight text-atlas-ink"
+          className="mt-2 font-serif text-display font-semibold leading-tight text-atlas-ink"
         >
           {t("obTitle", lang)}
         </h1>
-        <p className="mt-3 text-[15px] leading-relaxed text-atlas-body">
+        <p className="mt-3 text-body leading-relaxed text-atlas-body">
           {t("obStandfirst", lang)}
         </p>
 
-        <h2 className="mt-9 text-[13px] font-semibold uppercase tracking-[0.14em] text-atlas-muted">
+        <h2 className="mt-9 text-small font-semibold uppercase tracking-[0.14em] text-atlas-muted">
           {t("obRegionQ", lang)}
         </h2>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -98,7 +98,7 @@ export default function Onboarding({ lang, onDone }: OnboardingProps) {
           ))}
         </div>
 
-        <h2 className="mt-8 text-[13px] font-semibold uppercase tracking-[0.14em] text-atlas-muted">
+        <h2 className="mt-8 text-small font-semibold uppercase tracking-[0.14em] text-atlas-muted">
           {t("obMonthQ", lang)}
         </h2>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -132,7 +132,7 @@ export default function Onboarding({ lang, onDone }: OnboardingProps) {
           </Button>
           <button
             onClick={() => finish({ region: "all", month: null })}
-            className="tap mt-3 w-full py-2 text-center text-[13px] font-semibold text-atlas-muted"
+            className="tap mt-3 w-full py-2 text-center text-small font-semibold text-atlas-muted"
           >
             {t("obSkip", lang)}
           </button>

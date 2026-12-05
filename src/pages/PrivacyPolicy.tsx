@@ -54,7 +54,7 @@ export default function PrivacyPolicyPage() {
         {t('back', lang)}
       </Link>
 
-      <h1 className="mt-6 font-serif text-[32px] font-semibold leading-tight text-atlas-ink">
+      <h1 className="mt-6 font-serif text-display font-semibold leading-tight text-atlas-ink">
         {t('privacyPolicy', lang)}
       </h1>
       <p className="mt-2 text-sm text-atlas-muted">
@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
       <div className="mt-6 space-y-6">
         {sections.map((s) => (
           <section key={s.title}>
-            <h2 className="font-serif text-[19px] font-semibold text-atlas-ink">
+            <h2 className="font-serif text-lead font-semibold text-atlas-ink">
               {t(s.title, lang)}
             </h2>
             <div className="mt-2 space-y-2">
@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
         {/* Last, and a real link rather than an address to copy out by hand:
             a contact nobody can reach is the same as no contact at all. */}
         <section>
-          <h2 className="font-serif text-[19px] font-semibold text-atlas-ink">
+          <h2 className="font-serif text-lead font-semibold text-atlas-ink">
             {t('ppContactT', lang)}
           </h2>
           <div className="mt-2 space-y-2">

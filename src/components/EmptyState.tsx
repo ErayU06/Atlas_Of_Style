@@ -71,10 +71,10 @@ export default function EmptyState({
       )}
     >
       <Illustration kind={illustration} />
-      <h3 className="mt-4 font-serif text-[21px] font-semibold leading-tight text-atlas-ink">
+      <h3 className="mt-4 font-serif text-title font-semibold leading-tight text-atlas-ink">
         {title}
       </h3>
-      <p className="mt-2 max-w-[30ch] text-[13px] leading-relaxed text-atlas-muted">
+      <p className="mt-2 max-w-[30ch] text-small leading-relaxed text-atlas-muted">
         {description}
       </p>
       {action && <div className="mt-6">{action}</div>}

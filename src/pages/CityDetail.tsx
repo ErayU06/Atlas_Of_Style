@@ -66,12 +66,12 @@ export default function CityDetailPage() {
         {/* Ülke detayıyla aynı başlık dili: kil çizgi + ülke adı üstte,
             şehir adı altta, fotoğraftan gölgeyle ayrılmış. */}
         <div className="absolute inset-x-0 bottom-0 p-6 text-white">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-white/75">
+          <p className="flex items-center gap-2 text-micro font-semibold uppercase tracking-[0.28em] text-white/75">
             <span className="inline-block h-[2px] w-5 shrink-0 rounded-full bg-atlas-clay" />
             {pick(country.name, lang)}
           </p>
           <h1
-            className="mt-2 flex items-start gap-2.5 font-serif text-[38px] font-semibold leading-[1.02]"
+            className="mt-2 flex items-start gap-2.5 font-serif text-display font-semibold leading-[1.02]"
             style={{
               textShadow: "0 2px 18px rgba(0,0,0,.6), 0 0 48px rgba(0,0,0,.45)",
             }}
@@ -87,10 +87,10 @@ export default function CityDetailPage() {
       <Gate>
         {/* ---- Standfirst ---------------------------------------------- */}
         <div className="px-6 pt-7">
-          <h2 className="font-serif text-[23px] font-semibold leading-snug text-atlas-ink">
+          <h2 className="font-serif text-title font-semibold leading-snug text-atlas-ink">
             {pick(city.tagline, lang)}
           </h2>
-          <p className="mt-3 text-[15px] leading-[1.65] text-atlas-body">
+          <p className="mt-3 text-body leading-[1.65] text-atlas-body">
             {pick(city.description, lang)}
           </p>
         </div>
@@ -103,7 +103,7 @@ export default function CityDetailPage() {
             </span>
             <div>
               <p className="kicker">{t("climateLabel", lang)}</p>
-              <p className="mt-1.5 text-[14px] leading-relaxed text-atlas-body">
+              <p className="mt-1.5 text-body leading-relaxed text-atlas-body">
                 {pick(city.climate, lang)}
               </p>
             </div>
@@ -124,10 +124,10 @@ export default function CityDetailPage() {
                 <Route size={18} />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-serif text-[17px] font-semibold leading-tight text-atlas-ink">
+                <span className="block font-serif text-lead font-semibold leading-tight text-atlas-ink">
                   {t("cityGuideCta", lang)}
                 </span>
-                <span className="mt-0.5 block text-[13px] text-atlas-muted">
+                <span className="mt-0.5 block text-small text-atlas-muted">
                   {t("cityGuideDesc", lang)}
                 </span>
               </span>
@@ -163,7 +163,7 @@ export default function CityDetailPage() {
               entries={programme.places}
               lang={lang}
             />
-            <p className="px-0.5 text-[11px] leading-relaxed text-atlas-muted">
+            <p className="px-0.5 text-micro leading-relaxed text-atlas-muted">
               {t("infoMayChange", lang)}
             </p>
           </div>
@@ -204,7 +204,7 @@ function ProgrammeSection({
     <section>
       <div className="flex items-center gap-2 text-atlas-clay">
         {icon}
-        <h2 className="font-serif text-[20px] font-semibold leading-tight text-atlas-ink">
+        <h2 className="font-serif text-title font-semibold leading-tight text-atlas-ink">
           {title}
         </h2>
       </div>
@@ -220,10 +220,10 @@ function ProgrammeSection({
               {String(i + 1).padStart(2, "0")}
             </span>
             <div className="min-w-0">
-              <h3 className="font-serif text-[16px] font-semibold leading-snug text-atlas-ink">
+              <h3 className="font-serif text-body font-semibold leading-snug text-atlas-ink">
                 {pick(e.name, lang)}
               </h3>
-              <p className="mt-1 text-[13px] leading-relaxed text-atlas-body">
+              <p className="mt-1 text-small leading-relaxed text-atlas-body">
                 {pick(e.desc, lang)}
               </p>
             </div>

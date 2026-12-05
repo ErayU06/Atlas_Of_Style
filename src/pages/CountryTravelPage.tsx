@@ -60,11 +60,11 @@ export default function CountryTravelPage() {
           {pick(country.name, lang)}
         </Link>
 
-        <p className="mt-5 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-atlas-muted">
+        <p className="mt-5 flex items-center gap-2 text-micro font-semibold uppercase tracking-[0.28em] text-atlas-muted">
           <span className="inline-block h-[2px] w-5 shrink-0 rounded-full bg-atlas-clay" />
           {detailed ? t("travelKicker", lang) : t("travelKickerSeason", lang)}
         </p>
-        <h1 className="mt-2 flex items-start gap-2.5 font-serif text-[34px] font-semibold leading-[1.05] text-atlas-ink">
+        <h1 className="mt-2 flex items-start gap-2.5 font-serif text-display font-semibold leading-[1.05] text-atlas-ink">
           <span className="mt-0.5 shrink-0 text-xl leading-none">
             {country.flag}
           </span>
@@ -88,14 +88,14 @@ export default function CountryTravelPage() {
               <li
                 key={i}
                 className={cn(
-                  "rounded-xl border px-2 py-2 text-center text-[12px] font-semibold leading-tight",
+                  "rounded-xl border px-2 py-2 text-center text-small font-semibold leading-tight",
                   monthStyle[rating],
                   best && "ring-1 ring-atlas-clay"
                 )}
               >
                 {months[i]}
                 {best && (
-                  <span className="mt-0.5 block text-[9px] font-semibold uppercase tracking-[0.14em] text-atlas-clay">
+                  <span className="mt-0.5 block text-micro font-semibold uppercase tracking-[0.14em] text-atlas-clay">
                     {t("bestMonthLabel", lang)}
                   </span>
                 )}
@@ -104,7 +104,7 @@ export default function CountryTravelPage() {
           })}
         </ol>
 
-        <ul className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] text-atlas-muted">
+        <ul className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-micro text-atlas-muted">
           {(
             [
               ["ideal", t("monthIdeal", lang)],
@@ -125,13 +125,13 @@ export default function CountryTravelPage() {
           ))}
         </ul>
 
-        <p className="mt-4 text-[15px] leading-[1.65] text-atlas-body">
+        <p className="mt-4 text-body leading-[1.65] text-atlas-body">
           {pick(travel.whenNote, lang)}
         </p>
 
         <Link
           to={`/packing/${country.slug}`}
-          className="tap mt-4 flex items-center justify-center gap-2 rounded-full border border-atlas-clay/45 px-5 py-3 text-[13px] font-semibold text-atlas-clay"
+          className="tap mt-4 flex items-center justify-center gap-2 rounded-full border border-atlas-clay/45 px-5 py-3 text-small font-semibold text-atlas-clay"
         >
           <CalendarDays size={15} />
           {t("packForMonth", lang)}
@@ -189,10 +189,10 @@ export default function CountryTravelPage() {
             to={`/country/${country.slug}`}
             className="tap flex items-center gap-3 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
           >
-            <span className="min-w-0 flex-1 text-[14px] leading-relaxed text-atlas-body">
+            <span className="min-w-0 flex-1 text-body leading-relaxed text-atlas-body">
               {t(detailed ? "cityRoutesNote" : "cityProgrammeNote", lang)}
             </span>
-            <span className="flex shrink-0 items-center gap-1 text-[13px] font-semibold text-atlas-clay">
+            <span className="flex shrink-0 items-center gap-1 text-small font-semibold text-atlas-clay">
               {t("seeCities", lang)}
               <ArrowRight size={15} className="rtl:rotate-180" />
             </span>
@@ -219,7 +219,7 @@ function TravelSection({
     <section>
       <div className="flex items-center gap-2 text-atlas-clay">
         {icon}
-        <h2 className="font-serif text-[20px] font-semibold leading-tight text-atlas-ink">
+        <h2 className="font-serif text-title font-semibold leading-tight text-atlas-ink">
           {title}
         </h2>
       </div>
@@ -235,10 +235,10 @@ function TravelSection({
               {String(i + 1).padStart(2, "0")}
             </span>
             <div className="min-w-0">
-              <h3 className="font-serif text-[16px] font-semibold leading-snug text-atlas-ink">
+              <h3 className="font-serif text-body font-semibold leading-snug text-atlas-ink">
                 {pick(e.name, lang)}
               </h3>
-              <p className="mt-1 text-[13px] leading-relaxed text-atlas-body">
+              <p className="mt-1 text-small leading-relaxed text-atlas-body">
                 {pick(e.desc, lang)}
               </p>
             </div>

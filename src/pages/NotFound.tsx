@@ -32,10 +32,10 @@ export default function NotFound() {
       </svg>
 
       <p className="kicker mt-5">404</p>
-      <h1 className="mt-2.5 font-serif text-[27px] font-semibold leading-tight text-atlas-ink">
+      <h1 className="mt-2.5 font-serif text-section font-semibold leading-tight text-atlas-ink">
         {t('notFoundTitle', lang)}
       </h1>
-      <p className="mt-2.5 max-w-[30ch] text-[13px] leading-relaxed text-atlas-muted">
+      <p className="mt-2.5 max-w-[30ch] text-small leading-relaxed text-atlas-muted">
         {t('notFoundDesc', lang)}
       </p>
       <Button asChild variant="atlas" size="pill" className="mt-7">

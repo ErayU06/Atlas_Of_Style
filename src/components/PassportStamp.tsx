@@ -57,7 +57,7 @@ export default function PassportStamp({
         <span
           className={cn(
             'leading-none',
-            kind === 'country' ? 'text-[19px]' : 'font-serif text-[15px] font-semibold',
+            kind === 'country' ? 'text-lead' : 'font-serif text-body font-semibold',
           )}
         >
           {emblem}
@@ -69,7 +69,7 @@ export default function PassportStamp({
           so a full-width label would spill over the border. */}
       <span
         className={cn(
-          'truncate text-[8px] font-semibold uppercase tracking-[0.12em]',
+          'truncate text-micro font-semibold uppercase tracking-[0.12em]',
           kind === 'country' ? 'w-[74%]' : 'w-[86%]',
         )}
       >

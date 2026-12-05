@@ -31,10 +31,10 @@ export default function PremiumGate({ children }: { children: ReactNode }) {
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-atlas-clay text-white shadow-card">
             <UserRoundPlus size={22} />
           </div>
-          <h3 className="mt-3.5 font-serif text-[20px] font-semibold text-atlas-ink">
+          <h3 className="mt-3.5 font-serif text-title font-semibold text-atlas-ink">
             {t("premiumFeature", lang)}
           </h3>
-          <p className="mt-2 text-[13px] leading-relaxed text-atlas-muted">
+          <p className="mt-2 text-small leading-relaxed text-atlas-muted">
             {t("premiumFeatureDesc", lang)}
           </p>
           <Button asChild variant="atlas" size="pill-sm" className="mt-5">

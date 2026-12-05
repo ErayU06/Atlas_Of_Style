@@ -26,7 +26,7 @@ function NoteEditor({ slug }: { slug: string }) {
 
   return (
     <div className="border-t border-atlas-line p-4">
-      <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-atlas-muted">
+      <div className="flex items-center gap-1.5 text-micro font-semibold uppercase tracking-[0.2em] text-atlas-muted">
         <StickyNote size={12} />
         {t('notesLabel', lang)}
         {/* The save confirmation is a fade-in, not a toast — it belongs to
@@ -74,10 +74,10 @@ function CollectionPiece({ country, index }: { country: Country; index: number }
           <FavoriteButton slug={country.slug} variant="glass" size={17} />
         </div>
         <div className="absolute inset-x-0 bottom-0 p-4 text-white">
-          <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-white/75">
+          <p className="text-micro font-semibold uppercase tracking-[0.22em] text-white/75">
             {regionLabel(country.region, lang)}
           </p>
-          <h3 className="mt-1 flex items-center gap-2 font-serif text-[23px] font-semibold leading-tight">
+          <h3 className="mt-1 flex items-center gap-2 font-serif text-title font-semibold leading-tight">
             <span>{country.flag}</span>
             {pick(country.name, lang)}
           </h3>
@@ -97,7 +97,7 @@ export default function FavoritesPage() {
     <div className="mx-auto max-w-md px-5 pb-[calc(7rem+var(--safe-bottom))] pt-[calc(2.5rem+var(--safe-top))]">
       <header>
         <p className="kicker">{t('collection', lang)}</p>
-        <h1 className="mt-2.5 font-serif text-[34px] font-semibold leading-[1.08] text-atlas-ink">
+        <h1 className="mt-2.5 font-serif text-display font-semibold leading-[1.08] text-atlas-ink">
           {t('yourCollection', lang)}
         </h1>
         <p className="mt-2.5 text-sm leading-relaxed text-atlas-muted">
@@ -109,18 +109,18 @@ export default function FavoritesPage() {
         <>
           <div className="mt-6 flex gap-2.5">
             <div className="flex-1 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card">
-              <p className="font-serif text-[26px] font-semibold leading-none text-atlas-ink">
+              <p className="font-serif text-section font-semibold leading-none text-atlas-ink">
                 {favCountries.length}
               </p>
-              <p className="mt-1.5 text-[11px] font-medium text-atlas-muted">
+              <p className="mt-1.5 text-micro font-medium text-atlas-muted">
                 {t('favoriteCount', lang)}
               </p>
             </div>
             <div className="flex-1 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card">
-              <p className="font-serif text-[26px] font-semibold leading-none text-atlas-ink">
+              <p className="font-serif text-section font-semibold leading-none text-atlas-ink">
                 {noteCount}
               </p>
-              <p className="mt-1.5 text-[11px] font-medium text-atlas-muted">
+              <p className="mt-1.5 text-micro font-medium text-atlas-muted">
                 {t('noteCount', lang)}
               </p>
             </div>
@@ -138,7 +138,7 @@ export default function FavoritesPage() {
             </div>
           </div>
 
-          <p className="mt-6 text-center text-[11px] text-atlas-muted">
+          <p className="mt-6 text-center text-micro text-atlas-muted">
             {t('favoritesHint', lang)}
           </p>
         </>

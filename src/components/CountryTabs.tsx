@@ -26,7 +26,7 @@ export default function CountryTabs({
       to={to}
       aria-current={active === key ? "page" : undefined}
       className={cn(
-        "tap flex-1 rounded-full px-4 py-2 text-center text-[13px] font-semibold transition-colors",
+        "tap flex-1 rounded-full px-4 py-2 text-center text-small font-semibold transition-colors",
         active === key
           ? "bg-atlas-clay text-white shadow-card"
           : "text-atlas-muted hover:text-atlas-body"

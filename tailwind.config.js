@@ -4,6 +4,35 @@ module.exports = {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      /**
+       * Yedi basamaklı punto ölçeği.
+       *
+       * Önce uygulamada 27 ayrı punto değeri vardı — 18, 19, 20, 21, 22 ve 23
+       * aynı anda kullanılıyordu. Birbirinden ayırt edilemeyen değerler
+       * ölçeği ölçek olmaktan çıkarıyor; bir ölçek değerleri az olduğu için
+       * işe yarıyor.
+       *
+       * Tailwind'in kendi adları da bu basamaklara bağlandı, yoksa
+       * `text-sm` ölçeğin dışında kalan sekizinci bir değer olurdu.
+       * `base` 16'nın altına inmiyor: iOS Safari, 16 punto altındaki bir
+       * girdiye odaklanınca sayfayı yakınlaştırıyor.
+       */
+      fontSize: {
+        micro: ["10px", "14px"],
+        small: ["13px", "18px"],
+        body: ["15px", "23px"],
+        lead: ["17px", "24px"],
+        title: ["21px", "27px"],
+        section: ["27px", "32px"],
+        display: ["34px", "38px"],
+        xs: ["13px", "16px"],
+        sm: ["15px", "20px"],
+        base: ["17px", "24px"],
+        lg: ["17px", "24px"],
+        xl: ["21px", "27px"],
+        "2xl": ["27px", "32px"],
+        "3xl": ["34px", "38px"],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

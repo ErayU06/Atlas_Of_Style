@@ -30,7 +30,7 @@ export default function SectionHeading({
       <div className="flex items-baseline justify-between gap-4">
         <div className="min-w-0">
           {kicker && <p className="kicker">{kicker}</p>}
-          <h2 className="mt-1.5 font-serif text-[26px] font-semibold leading-tight text-atlas-ink">
+          <h2 className="mt-1.5 font-serif text-section font-semibold leading-tight text-atlas-ink">
             {title}
           </h2>
         </div>
