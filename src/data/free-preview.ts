@@ -9,7 +9,16 @@
  */
 export const FREE_CITY_SLUG = "istanbul";
 export const FREE_GUIDE_SLUG = "istanbul";
+/**
+ * Bavul listesi ana sayfadaki asıl düğmenin gittiği yer. Oranın tamamı
+ * kapalı olursa uygulamayı ilk açan kişi daha hiçbir şey görmeden kayıt
+ * ekranına çarpıyor. Bir ülkenin listesi — şehirleriyle birlikte — açık
+ * kalıyor; ikinci ülkeye geçince duvar çıkıyor.
+ */
+export const FREE_PACKING_SLUG = "turkiye";
 
 export const isFreeCity = (slug: string | undefined) => slug === FREE_CITY_SLUG;
 export const isFreeGuide = (slug: string | undefined) =>
   slug === FREE_GUIDE_SLUG;
+export const isFreePacking = (slug: string | undefined) =>
+  slug === FREE_PACKING_SLUG;

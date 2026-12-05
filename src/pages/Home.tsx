@@ -208,19 +208,59 @@ export default function HomePage() {
           <p className="max-w-[34ch] text-[13px] leading-relaxed text-atlas-body">
             {t("heroSubtitle", lang)}
           </p>
-          <Button asChild variant="atlas" size="pill" className="mt-4">
-            <Link to="/time-travel">
+          {/* Kapaktaki asıl düğme uygulamanın tek kendine özgü işine
+              gidiyor: ülke ve ay seçip ne giyileceğini söyleyen sayfa.
+              Dönemler alt menüde zaten var, ikincil bağlantı yeter. */}
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <Button asChild variant="atlas" size="pill">
+              <Link to="/packing">
+                🧳 {t("whatToWear", lang)}
+                <ArrowRight size={16} className="rtl:rotate-180" />
+              </Link>
+            </Button>
+            <Link
+              to="/time-travel"
+              className="tap text-[13px] font-semibold text-atlas-clay"
+            >
               {t("startTravelling", lang)}
-              <ArrowRight size={16} className="rtl:rotate-180" />
             </Link>
-          </Button>
+          </div>
         </div>
       </header>
+
+      {/* ---- Today's fashion story -------------------------------------- */}
+      <section className="mt-9 px-5">
+        <SectionHeading
+          kicker={t("storyKicker", lang)}
+          title={t("todaysStory", lang)}
+        />
+        <FashionCard
+          to={`/country/${story.slug}`}
+          overhang
+          image={`/images/${story.slug}-1.jpg`}
+          imageAlt={`${story.name.en} everyday street style`}
+          ratio="story"
+          kicker={regionLabel(story.region, lang)}
+          emblem={story.flag}
+          title={pick(story.name, lang)}
+          description={pick(story.tagline, lang)}
+          cta={t("readStory", lang)}
+          badge={
+            <span className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-atlas-clay backdrop-blur">
+              <Sparkles size={11} />
+              {t("featured", lang)}
+            </span>
+          }
+          action={
+            <FavoriteButton slug={story.slug} variant="glass" size={17} />
+          }
+        />
+      </section>
 
       {/* ---- Bu ay gidilecek yerler --------------------------------------
           Ay şeridi 25 ülke için zaten yazılı; burası onu takvime bağlıyor.
           Yeni veri yok, yalnızca o verinin bugüne bakan yüzü. */}
-      <section className="mt-9">
+      <section className="mt-10">
         <div className="px-5">
           <SectionHeading
             kicker={t("thisMonthKicker", lang)}
@@ -259,35 +299,6 @@ export default function HomePage() {
             {monthNames[lang][THIS_MONTH]}
           </button>
         )}
-      </section>
-
-      {/* ---- Today's fashion story -------------------------------------- */}
-      <section className="mt-9 px-5">
-        <SectionHeading
-          kicker={t("storyKicker", lang)}
-          title={t("todaysStory", lang)}
-        />
-        <FashionCard
-          to={`/country/${story.slug}`}
-          overhang
-          image={`/images/${story.slug}-1.jpg`}
-          imageAlt={`${story.name.en} everyday street style`}
-          ratio="story"
-          kicker={regionLabel(story.region, lang)}
-          emblem={story.flag}
-          title={pick(story.name, lang)}
-          description={pick(story.tagline, lang)}
-          cta={t("readStory", lang)}
-          badge={
-            <span className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-atlas-clay backdrop-blur">
-              <Sparkles size={11} />
-              {t("featured", lang)}
-            </span>
-          }
-          action={
-            <FavoriteButton slug={story.slug} variant="glass" size={17} />
-          }
-        />
       </section>
 
       {/* ---- Featured era ----------------------------------------------- */}

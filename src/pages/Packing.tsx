@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { Fragment } from 'react'
 import { Link, useParams } from 'react-router'
 import { ChevronLeft, Check, Luggage, MapPin, ArrowRight, Sparkles } from 'lucide-react'
 import { countries } from '@/data/countries'
@@ -10,6 +11,7 @@ import { pick } from '@/types/country'
 import { useApp } from '@/context/AppContext'
 import { t } from '@/i18n'
 import PremiumGate from '@/components/PremiumGate'
+import { isFreePacking } from '@/data/free-preview'
 import { cn } from '@/lib/utils'
 
 /** One shared style for every horizontally-scrolling choice chip. */
@@ -61,6 +63,12 @@ export default function PackingPage() {
   // is what the destination asks of anyone, and stays intact for a traveller
   // who did not answer the question.
   const extras = genderedExtrasFor(styleGender, season, lang)
+
+  /**
+   * Örnek ülkede duvar yok: `Fragment` de `PremiumGate` gibi yalnızca
+   * children alıyor, o yüzden sarmalayıcıyı seçmek tek satır.
+   */
+  const Gate = isFreePacking(country.slug) ? Fragment : PremiumGate
 
   return (
     <div className="mx-auto max-w-md px-5 pb-[calc(7rem+var(--safe-bottom))] pt-[calc(1.5rem+var(--safe-top))]">
@@ -120,7 +128,7 @@ export default function PackingPage() {
       )}
 
       {/* ---- Month + result — Premium ----------------------------------- */}
-      <PremiumGate>
+      <Gate>
         {(!needsCity || city) && (
           <>
             <div className="mb-2.5 mt-5 flex items-center gap-2">
@@ -193,7 +201,7 @@ export default function PackingPage() {
             </div>
           </>
         )}
-      </PremiumGate>
+      </Gate>
 
       <Link
         to={city ? `/city/${city.slug}` : `/country/${country.slug}`}
