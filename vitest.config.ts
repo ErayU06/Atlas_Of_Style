@@ -9,6 +9,10 @@ export default defineConfig({
     alias: {
       "@": path.resolve(templateRoot, "src"),
       "@contracts": path.resolve(templateRoot, "contracts"),
+      // `api/` testleri sunucu kodunu içe aktarıyor, o da şemayı
+      // `@db/schema` diye çağırıyor. Alias burada yoktu, çünkü daha önce
+      // hiçbir test api/ tarafına dokunmamıştı.
+      "@db": path.resolve(templateRoot, "db"),
       "@assets": path.resolve(templateRoot, "attached_assets"),
     },
   },

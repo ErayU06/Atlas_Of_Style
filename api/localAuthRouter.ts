@@ -66,13 +66,20 @@ const emailSchema = z
 const genderSchema = z.enum(["male", "female"]);
 
 /**
- * Kayıt ve sıfırlamadaki şifre kuralı: en az sekiz karakter ve en az iki
- * tür (harf, rakam, simge).
+ * Şifre sıfırlamadaki kural: en az sekiz karakter ve en az iki tür
+ * (harf, rakam, simge).
  *
  * **Girişte uygulanmıyor** — orada alt sınır hâlâ 1. Kural girişe de
  * konsaydı altı haneli şifreyle kaydolmuş mevcut kullanıcılar kendi
  * hesaplarına giremez olurdu; kuralı sıkmak onları dışarıda bırakmak
  * anlamına gelemez.
+ *
+ * **Kayıtta da uygulanmıyor.** App Store'daki sürüm kullanıcıya "en az 6
+ * karakter" diyor ve girdiyi hiç kısıtlamadan yolluyor; sunucu sekiz
+ * isteseydi o sürümde kayıt olmak bugünden itibaren çalışmazdı. Sıkı
+ * kural yeni istemcinin kayıt ekranında duruyor (`Login.tsx`), sunucuda
+ * yalnızca eski sözleşme korunuyor. Eski sürüm App Store'dan kalktıktan
+ * sonra `signup` de buna çevrilebilir.
  */
 const newPasswordSchema = z
   .string()
@@ -127,12 +134,15 @@ async function issueSession(
   return token;
 }
 
-export const localAuthRouter = createRouter({
-  signup: publicQuery
-    .input(
-      z.object({
+/**
+ * Girdi şemaları dışa açık: `api/legacy-contract.test.ts` bunları
+ * App Store'daki sürümün gönderdiği gövdelerle doğruluyor.
+ */
+export const signupInput = z.object({
         username: usernameSchema,
-        password: newPasswordSchema,
+        // Yayındaki sürümün sözleşmesi. Değiştirme — gerekçe
+        // `newPasswordSchema`'nın başında.
+        password: z.string().min(6).max(72),
         name: z.string().min(1).max(60).optional(),
         /**
          * Şemada **isteğe bağlı kalıyor, yeni uygulamada zorunlu.**
@@ -149,8 +159,26 @@ export const localAuthRouter = createRouter({
         // column stays NULL — it is already nullable in db/schema.ts, so
         // making it optional needs no migration.
         gender: genderSchema.optional(),
-      }),
-    )
+});
+
+export const loginInput = z
+  .object({
+    /** Yeni istemci bunu gönderiyor: e-posta ya da kullanıcı adı. */
+    identifier: z.string().trim().min(1).max(320).optional(),
+    /**
+     * App Store'daki sürüm hâlâ bunu gönderiyor, o yüzden kabul
+     * edilmeye devam ediyor. İkisinden biri yeterli.
+     */
+    username: z.string().trim().min(1).max(320).optional(),
+    password: z.string().min(1).max(72),
+  })
+  .refine((v) => !!(v.identifier ?? v.username), {
+    message: "identifier_required",
+  });
+
+export const localAuthRouter = createRouter({
+  signup: publicQuery
+    .input(signupInput)
     .mutation(async ({ ctx, input }) => {
       const unionId = localId(input.username);
       const existing = await findUserByUnionId(unionId);
@@ -177,24 +205,7 @@ export const localAuthRouter = createRouter({
     }),
 
   login: publicQuery
-    .input(
-      z
-        .object({
-          /**
-           * Yeni istemci bunu gönderiyor: e-posta ya da kullanıcı adı.
-           */
-          identifier: z.string().trim().min(1).max(320).optional(),
-          /**
-           * App Store'daki sürüm hâlâ bunu gönderiyor, o yüzden kabul
-           * edilmeye devam ediyor. İkisinden biri yeterli.
-           */
-          username: z.string().trim().min(1).max(320).optional(),
-          password: z.string().min(1).max(72),
-        })
-        .refine((v) => !!(v.identifier ?? v.username), {
-          message: "identifier_required",
-        }),
-    )
+    .input(loginInput)
     .mutation(async ({ ctx, input }) => {
       const raw = (input.identifier ?? input.username ?? "").trim();
       const address = clientAddress(ctx.req.headers);

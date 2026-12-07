@@ -21,6 +21,11 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
   etmeli.
 - Mevcut kullanıcı verisini bozacak değişiklik yapılmaz.
 - Backend değişikliği gerektiren her şey ayrıca liste hâlinde bildirilir.
+- **Bir API girdi şeması gevşetilebilir, sıkılaştırılamaz.** Yayındaki sürüm
+  güncellenemiyor; sunucu ondan daha fazlasını isterse o sürüm bugünden
+  itibaren bozulur. Yeni kural istemciye konur, sunucuya değil.
+  `api/legacy-contract.test.ts` bu sözleşmeyi koruyor; şemaya dokunan
+  testi de çalıştırır.
 
 ## Para harcama
 

@@ -178,6 +178,15 @@ yerinde duruyor.
 - **`signup` şemasında e-posta hâlâ isteğe bağlı**, zorunluluk yeni
   istemcide. Zorunlu yapmak yayındaki sürümün kaydını kırardı. `login` eski
   `username` alanını da kabul etmeye devam ediyor.
+- ⚠️ **`signup` şifre alt sınırı 6 kalmalı.** Bir ara 8'e çıkarılmıştı ve bu
+  App Store'daki sürümü bozuyordu: o ekran kullanıcıya "en az 6 karakter"
+  diyor ve girdiyi hiç kısıtlamadan yolluyor. Sıkı kural (8 + harf/rakam)
+  yalnızca yeni istemcide ve `resetPassword`'da. Eski sürüm mağazadan
+  kalkınca sunucu da sıkılaştırılabilir.
+- **Uyumluluk testi:** `api/legacy-contract.test.ts` yayındaki sürümün
+  gönderdiği gövdeleri doğruluyor. Bir API şemasına dokunan herkes bu
+  dosyayı da çalıştırmalı; düşerse canlı uygulama bozulmuş demektir.
+  (`vitest.config.ts`'e `@db` alias'ı bunun için eklendi.)
 - E-postası olmayan hesaplar profilde atlanabilir bir kart görüyor
   (`aos-email-later`, 7 gün).
 - Şifremi unuttum: `/reset`, tarayıcıda. Jeton saklanmıyor, SHA-256 özeti
