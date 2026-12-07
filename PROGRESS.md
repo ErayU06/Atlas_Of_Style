@@ -1,6 +1,6 @@
 # Durum — Atlas of Style 1.2
 
-Son güncelleme: 2026-12-07 · Dal: `claude/redesign-dark-demo`
+Son güncelleme: 2026-12-07 (yedinci tur) · Dal: `claude/redesign-dark-demo`
 `origin/main` hâlâ `56a3085` — **hiç dokunulmadı.**
 
 > ## ⚠️ BU DAL ARTIK CANLIYI BESLİYOR (2026-12-07)
@@ -247,6 +247,73 @@ yerinde duruyor.
   fark edilmeden geçmiyor.
 - Günlük kombin planının ön şartı buydu; artık hazır.
 
+## 2e. Yedinci tur (2026-12-07)
+
+### Birleştirildi
+- `claude/daily-outfit` → `claude/redesign-dark-demo` (`a26cbd6`).
+  Günlük kombin planı artık ana dalda; deploy kullanıcıda.
+
+### Yayını engelleyen RevenueCat sorunu çözüldü (`06f9022`)
+- `npx cap sync ios` "`@revenuecat/purchases-capacitor` does not have a
+  Package.swift" diyordu. Sebep: **11.2.3 yalnızca `.podspec` taşıyor.**
+  Capacitor 8 artık SPM kullanıyor, eklenti CocoaPods'a göre paketlenmişse
+  Xcode onu bağlayamıyor.
+- `13.8.0`'dan itibaren `Package.swift` var. **15.1.0**'a çıkıldı:
+  `@capacitor/core >= 8.0.0` eşlik şartı ve `platforms: [.iOS(.v15)]`
+  Capacitor 8'in dayattığı 15.0 asgarisiyle birebir uyuyor.
+- Kullandığımız yedi metodun (configure, logIn, logOut, getOfferings,
+  purchasePackage, restorePurchases, getCustomerInfo) imzası değişmedi;
+  `premium` entitlement kimliği aynı. `tsc` temiz.
+- **Kullanıcının çalıştıracağı komutlar** (Mac'te, proje kökünde):
+  `git pull` → `npm install` → `npx cap sync ios` → Xcode'da
+  Package Dependencies altında RevenueCat görünmeli.
+
+### Bekleyen iki dal (birleştirme kararı kullanıcıda)
+- **`claude/packing-six`** — altı ülkenin bavul listesi: Yunanistan,
+  Portekiz, Vietnam, Arjantin, İskoçya, İrlanda. 4 mevsim × 6 dil, baştan
+  aşağı kombin kurulabilecek şekilde (her mevsimde üst + alt var).
+  - `/packing/greece` daha önce **boş** render ediyordu; ekran görüntüsüyle
+    doğrulandı, artık dolu.
+  - **Arjantin `southern` kümesine eklendi.** Güney yarımkürede mevsim ters
+    çevriliyor; Arjantin kümede yokken Ocak ayında kış bavulu öneriliyordu.
+  - `src/data/packing.test.ts` eklendi: 76 ülkenin hepsinde 4 mevsim,
+    altı dilde eşit uzunluk, her mevsimde üst+alt şartı.
+  - Etkisi: web ve uygulama, yalnızca veri — API ve şema değişmedi.
+- **`claude/password-fields`** — şifre alanları:
+  - `src/components/PasswordField.tsx`: göster/gizle göz ikonu, RTL için
+    mantıksal `start-*/end-*` boşluk, `aria-pressed` + `aria-label`.
+  - Kayıt ve şifre sıfırlama ekranlarına **"Şifreyi tekrar gir"** alanı;
+    eşleşmezse `errPasswordMismatch` hatası. 4 yeni anahtar × 6 dil.
+  - **iPhone otomatik doldurma korundu** — üç kural dosyanın başında
+    yazılı: `autoComplete` sabit kalır, yalnızca `type` değişir; `name`
+    her zaman verilir; göz düğmesi `tabIndex={-1}`.
+  - Playwright ile doğrulandı: `username|text|username ·
+    email|email|email · password|password|new-password ·
+    password-confirm|password|new-password`.
+  - Etkisi: web ve uygulama, yalnızca arayüz — sunucu şeması değişmedi.
+
+### Kullanıcıdan gelen doğrulama
+- Xcode'dan telefona kurulum, giriş, yeni hesap açma ve **Gmail ile şifre
+  sıfırlama uçtan uca çalıştı.** Resend + `password_resets` göçü canlıda
+  doğrulanmış sayılır.
+
+### `ios/` klasörü git'e alınsın mı? — Evet, alınmalı
+- Şu an `.gitignore`'da; `Info.plist`'teki konum izni metni ve Xcode
+  imzalama ayarları yalnızca kullanıcının Mac'inde duruyor. Mac değişirse
+  ya da klasör silinirse `npx cap add ios` sıfırdan üretir ve **o metinler
+  geri gelmez.**
+- Alınacaklar: `ios/App/App/Info.plist`, `ios/App/App.xcodeproj`,
+  `ios/App/App.xcworkspace`, `ios/App/App/Assets.xcassets`.
+- **Alınmayacaklar** (`ios/.gitignore`'a yazılacak): `ios/App/Pods/`,
+  `ios/App/Podfile.lock` (SPM'e geçildiği için zaten gereksiz),
+  `ios/App/App/public/` (her `cap sync`'te `dist`'ten yeniden üretiliyor,
+  yoksa her commit'te yüzlerce dosyalık gürültü), `ios/DerivedData/`,
+  `*.xcuserstate`, `xcuserdata/`.
+- Sertifika ve özel anahtar **girmez** — imzalama ayarı (`DEVELOPMENT_TEAM`,
+  bundle id) `project.pbxproj` içinde durur, anahtarın kendisi Keychain'de.
+- Yapılması gereken kullanıcı tarafında: klasör Mac'te olduğu için
+  `.gitignore` satırı kaldırılıp `git add ios/` yine orada çalıştırılmalı.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
 1. **Gemini anahtarı çalışmıyor — görsel üretimi durdu.** Ayrıntı
@@ -258,11 +325,14 @@ yerinde duruyor.
    kartlık ızgara duvarı var, sayfanın ~%60'ı.
 4. **"Seyahatim"** (kayıtlı seyahat: ülke + tarih). Geri dönüşü sağlayacak tek
    özellik. Backend'e **eklemeli** dokunuş gerekiyor, önce plan sunulacak.
-5. **Premium'u kur** — önce model kararı (aşağıda).
-6. **Bavul maddelerini normalleştir:** 229 serbest metin, 157'si tek
-   kullanımlık ("Sandals", "Sandals / sneakers" ayrı yazılmış). ~40 giysi
-   türüne indirgenirse hem ikon üretilebilir hem akıllı özellikler açılır.
-7. 4 yeni ülkeye (Yunanistan, Portekiz, Vietnam, Arjantin) şehir ekle.
+5. **Premium'u kur** — fiyat ve model karara bağlandı (aylık 6 $,
+   RevenueCat). Kalan iş App Store Connect tarafında, `docs/premium-setup.md`.
+6. ~~Bavul maddelerini normalleştir~~ — **bitti.** `src/data/garments.ts`
+   844 maddenin tamamını türe düşürüyor; günlük kombin planı bunun üstünde
+   duruyor.
+7. 6 yeni ülkeye (Yunanistan, Portekiz, Vietnam, Arjantin, İskoçya,
+   İrlanda) **şehir** ekle. Bavul listeleri `claude/packing-six` dalında
+   yazıldı, şehir kayıtları hâlâ yok.
 8. 18 lint hatası — hepsi `main`'den gelen shadcn/eski dosyalarda, bizim
    yazdığımız hiçbir dosyada hata yok.
 
