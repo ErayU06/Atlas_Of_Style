@@ -36,7 +36,11 @@ const sections: { title: UiKey; body: UiKey[] }[] = [
     body: ['ppDevice1', 'ppDevice2', 'ppDevice3', 'ppDevice4'],
   },
   { title: 'ppUseT', body: ['ppUse1', 'ppUse2', 'ppUse3'] },
-  { title: 'ppShareT', body: ['ppShare1', 'ppShare2', 'ppShare3'] },
+  { title: 'ppPayT', body: ['ppPay1', 'ppPay2', 'ppPay3', 'ppPay4'] },
+  {
+    title: 'ppShareT',
+    body: ['ppShare1', 'ppShare2', 'ppShare3', 'ppShare4'],
+  },
   { title: 'ppKeepT', body: ['ppKeep1', 'ppKeep2'] },
   { title: 'ppDeleteT', body: ['ppDelete1', 'ppDelete2', 'ppDelete3'] },
 ]

@@ -42,6 +42,26 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
   `Authorization` başlığı olmadan atılır, vekil kendisi ekler. Anahtarı
   dosyaya kopyalama ihtiyacı doğuyorsa yanlış yoldasın.
 
+## Gizlilik politikası
+
+- **Gizlilik politikası koddan geri kalamaz.** Aşağıdakilerden biri olursa
+  aynı turda `src/i18n.ts` içindeki `pp*` metinleri **altı dilde**
+  güncellenir ve kullanıcıya App Store Connect'teki **App Privacy**
+  cevaplarının da değişmesi gerektiği hatırlatılır:
+  - yeni bir üçüncü taraf servis, SDK ya da API eklenmesi
+  - kullanıcıdan yeni bir veri istenmesi (alan, izin, soru)
+  - veritabanında kişisel veri tutan yeni bir sütun ya da tablo
+  - verinin gittiği yerin değişmesi (yeni sunucu, yeni ülke, yeni işleyen)
+  - para, satın alma ya da abonelikle ilgili her değişiklik
+  - konum, kamera, bildirim gibi bir cihaz izninin kullanılmaya başlanması
+- Politika bir pazarlama metni değil: **ne topladığımızı, nereye gittiğini
+  ve kimin gördüğünü** somut yazar. "Gerekebilir", "zaman zaman" gibi
+  kaçamak ifade kullanılmaz.
+- Değişiklikte `ppUpdated` tarihi de güncellenir.
+- Politika metni ekranda `src/pages/PrivacyPolicy.tsx`'teki `sections`
+  dizisinden kuruluyor; yeni anahtar eklenince oraya da yazılmalı, yoksa
+  metin sözlükte durur ama kimse görmez.
+
 ## Commit ve atıf
 
 - **Commit mesajlarına AI atıfı ekleme.** `Co-Authored-By: Claude`,
