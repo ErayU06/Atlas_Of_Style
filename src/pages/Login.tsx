@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
-import { ChevronLeft, UserRound, Lock, Mail } from "lucide-react";
+import { ChevronLeft, UserRound, Mail } from "lucide-react";
 import { Capacitor } from "@capacitor/core";
 import { trpc, API_BASE_URL, TRPC_URL } from "@/providers/trpc";
 import { useApp } from "@/context/AppContext";
 import { setNativeToken } from "@/lib/nativeAuth";
 import { t } from "@/i18n";
+import PasswordField from "@/components/PasswordField";
 
 export default function Login() {
   const { lang, styleGender, setStyleGender } = useApp();
@@ -17,6 +18,8 @@ export default function Login() {
   /** Kayıtta zorunlu; girişte kullanılmıyor (orada tek alan var). */
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  /** Yalnızca kayıtta: giriş yaparken şifreyi iki kez yazdırmak anlamsız. */
+  const [password2, setPassword2] = useState("");
   const [error, setError] = useState<{ message: string; detail: string } | null>(null);
 
   const onSuccess = async (data: { success: boolean; token: string }) => {
@@ -108,6 +111,7 @@ export default function Login() {
       re.test(password),
     ).length;
     if (kinds < 2) return t("errPasswordSimple", lang);
+    if (password !== password2) return t("errPasswordMismatch", lang);
     return null;
   };
 
@@ -213,6 +217,8 @@ export default function Login() {
                     ? t("identifierLabel", lang)
                     : t("username", lang)
                 }
+                name="username"
+                autoComplete="username"
                 autoCapitalize="none"
                 autoCorrect="off"
                 required
@@ -235,6 +241,8 @@ export default function Login() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder={t("email", lang)}
+                  name="email"
+                  autoComplete="email"
                   autoCapitalize="none"
                   autoCorrect="off"
                   required
@@ -246,22 +254,25 @@ export default function Login() {
               </p>
             </div>
           )}
-          <div>
-            <div className="relative">
-              <Lock size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-atlas-muted/70" />
-              <input
-                type="password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder={t("password", lang)}
-                required
-                className="w-full rounded-full border border-atlas-line bg-atlas-surface py-3 pl-11 pr-4 text-base md:text-sm text-atlas-ink shadow-card outline-none placeholder:text-atlas-muted/70 focus:border-atlas-clay/50"
-              />
-            </div>
-            {tab === "signup" && (
-              <p className="mt-1 pl-4 text-micro text-atlas-muted/70">{t("passwordHint", lang)}</p>
-            )}
-          </div>
+          <PasswordField
+            value={password}
+            onChange={setPassword}
+            placeholder={t("password", lang)}
+            name="password"
+            // Kayıtta `new-password`: iOS'un güçlü şifre önerisini
+            // çıkaran ve iki alanı birden dolduran şey bu.
+            autoComplete={tab === "signup" ? "new-password" : "current-password"}
+            hint={tab === "signup" ? t("passwordHint", lang) : undefined}
+          />
+          {tab === "signup" && (
+            <PasswordField
+              value={password2}
+              onChange={setPassword2}
+              placeholder={t("passwordAgain", lang)}
+              name="password-confirm"
+              autoComplete="new-password"
+            />
+          )}
 
           {error && (
             <div
@@ -269,9 +280,11 @@ export default function Login() {
               className="rounded-xl bg-red-50 px-4 py-2.5 text-center text-red-600"
             >
               <p className="text-sm">{error.message}</p>
-              <p className="mt-1 break-all font-mono text-micro leading-snug text-red-500/80">
-                {error.detail}
-              </p>
+              {error.detail && (
+                <p className="mt-1 break-all font-mono text-micro leading-snug text-red-500/80">
+                  {error.detail}
+                </p>
+              )}
             </div>
           )}
 
