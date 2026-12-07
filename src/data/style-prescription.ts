@@ -331,3 +331,40 @@ export const countryPalette: Record<string, PaletteFamily> = {
   japan: "monochrome", china: "jewel", "south-korea": "monochrome",
   india: "jewel", vietnam: "pastel", australia: "earth",
 };
+
+/**
+ * Mevsimin apaçık yarısı.
+ *
+ * Bavul listeleri "unutma" notu olarak yazıldı: trençi, botu, atkıyı
+ * hatırlatıyorlar, ama altına giyilecek tişörtü yazmıyorlar — çünkü o
+ * zaten belli. 76 mevsim listesinin 46'sında üst ya da alt bu yüzden yok.
+ *
+ * Okunacak bir liste için doğru bir tercih; **bir kombin kurmak için**
+ * eksik. Burası o eksiği kapatıyor ve yalnızca ülkenin kendi listesinde o
+ * yuva boşken devreye giriyor.
+ *
+ * Ülkeye dair bir iddia değil — "Japonya'da uzun kollu giyilir" demiyor,
+ * "sonbaharda üste bir şey giyilir" diyor. Ülkeye özgü olan her şey
+ * `packingData` ve `country-signatures`'ta kalıyor.
+ */
+export const seasonBasics: Record<
+  "spring" | "summer" | "autumn" | "winter",
+  { top: L; bottom: L }
+> = {
+  spring: {
+    top: { tr: "Uzun kollu ince üst", en: "A light long-sleeve top", zh: "轻薄长袖上衣", hi: "हल्का फुल-स्लीव टॉप", es: "Una prenda ligera de manga larga", ar: "قطعة علوية خفيفة بأكمام طويلة" },
+    bottom: { tr: "Düz kesim pantolon", en: "Straight trousers", zh: "直筒长裤", hi: "सीधी पतलून", es: "Pantalón recto", ar: "بنطال مستقيم" },
+  },
+  summer: {
+    top: { tr: "Pamuklu tişört", en: "A cotton tee", zh: "纯棉 T 恤", hi: "सूती टी-शर्ट", es: "Una camiseta de algodón", ar: "تي شيرت قطني" },
+    bottom: { tr: "Hafif pantolon ya da şort", en: "Light trousers or shorts", zh: "轻薄长裤或短裤", hi: "हल्की पतलून या शॉर्ट्स", es: "Pantalón ligero o short", ar: "بنطال خفيف أو شورت" },
+  },
+  autumn: {
+    top: { tr: "İnce triko", en: "A fine knit", zh: "薄针织衫", hi: "पतला निटवियर", es: "Un punto fino", ar: "تريكو رفيع" },
+    bottom: { tr: "Koyu tonlu pantolon", en: "Dark-toned trousers", zh: "深色长裤", hi: "गहरे रंग की पतलून", es: "Pantalón de tono oscuro", ar: "بنطال بلون داكن" },
+  },
+  winter: {
+    top: { tr: "Yün kazak", en: "A wool sweater", zh: "羊毛衫", hi: "ऊनी स्वेटर", es: "Un jersey de lana", ar: "كنزة صوفية" },
+    bottom: { tr: "Kalın pantolon", en: "Heavy trousers", zh: "厚长裤", hi: "मोटी पतलून", es: "Pantalón grueso", ar: "بنطال سميك" },
+  },
+};
