@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router";
-import { ChevronLeft, Lock, Mail } from "lucide-react";
+import { ChevronLeft, Mail } from "lucide-react";
 import { trpc } from "@/providers/trpc";
 import { RESET_SENDER } from "@/config";
 import { useApp } from "@/context/AppContext";
 import { t } from "@/i18n";
 import { Button } from "@/components/ui/button";
+import PasswordField from "@/components/PasswordField";
 
 /**
  * Şifre sıfırlamanın iki yüzü, tek sayfada.
@@ -29,6 +30,7 @@ export default function ResetPasswordPage() {
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [password2, setPassword2] = useState("");
   const [problem, setProblem] = useState<string | null>(null);
 
   const request = trpc.localAuth.requestReset.useMutation();
@@ -58,6 +60,10 @@ export default function ResetPasswordPage() {
     ).length;
     if (kinds < 2) {
       setProblem(t("errPasswordSimple", lang));
+      return;
+    }
+    if (password !== password2) {
+      setProblem(t("errPasswordMismatch", lang));
       return;
     }
     reset.mutate({ token: token!, password });
@@ -102,6 +108,8 @@ export default function ResetPasswordPage() {
                 value={email}
                 onChange={e => setEmail(e.target.value)}
                 placeholder={t("email", lang)}
+                name="email"
+                autoComplete="email"
                 autoCapitalize="none"
                 autoCorrect="off"
                 required
@@ -134,23 +142,23 @@ export default function ResetPasswordPage() {
           </div>
         ) : (
           <form onSubmit={setNew} className="mx-auto mt-5 w-full max-w-xs">
-            <div className="relative">
-              <Lock
-                size={16}
-                className="absolute left-4 top-1/2 -translate-y-1/2 text-atlas-muted/70"
-              />
-              <input
-                type="password"
-                value={password}
-                onChange={e => setPassword(e.target.value)}
-                placeholder={t("password", lang)}
-                required
-                className={PASSWORD_INPUT}
+            <PasswordField
+              value={password}
+              onChange={setPassword}
+              placeholder={t("password", lang)}
+              name="password"
+              autoComplete="new-password"
+              hint={t("passwordHint", lang)}
+            />
+            <div className="mt-3">
+              <PasswordField
+                value={password2}
+                onChange={setPassword2}
+                placeholder={t("passwordAgain", lang)}
+                name="password-confirm"
+                autoComplete="new-password"
               />
             </div>
-            <p className="mt-1 pl-4 text-micro text-atlas-muted/70">
-              {t("passwordHint", lang)}
-            </p>
             {problem && (
               <p role="alert" className="mt-2 text-center text-sm text-destructive">
                 {problem}
