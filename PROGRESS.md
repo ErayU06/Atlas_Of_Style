@@ -390,7 +390,32 @@ yerinde duruyor.
 > Not: Google Cloud'daki ₺15.203 kredi **Gemini API'ye geçmiyor.** Bakiye ayrı
 > ön ödemeli. Bu daha önce yanlış hesaplandı, tekrarlanmasın.
 
-### ⛔ Anahtar üretim yapamıyor (2026-12-05)
+### ⛔ Anahtar üretim yapamıyor — 2026-12-07'de de aynı (güncel)
+
+Kullanıcı bakiyeyi ₺65'e, aylık limiti ₺1000'e çıkardıktan **sonra** atılan
+tek onaylı test isteği:
+
+```
+POST /v1beta/models/gemini-2.5-flash-image:generateContent
+→ HTTP 401  UNAUTHENTICATED
+   message: "Request had invalid authentication credentials.
+             Expected OAuth 2 access token, login cookie or other
+             valid authentication credential."
+   details[0].reason: API_KEY_SERVICE_BLOCKED
+   metadata.service: generativelanguage.googleapis.com
+   metadata.method:  ...GenerativeService.GenerateContent
+```
+
+**Sorun bakiye değil, anahtarın API kısıtı.** `API_KEY_SERVICE_BLOCKED`
+tam olarak "bu anahtar bu servise kapalı" demektir; para bitse
+`429 RESOURCE_EXHAUSTED`, kota bitse `RATE_LIMIT_EXCEEDED` gelirdi.
+Kullanıcının Google Cloud Console → **Credentials → anahtar → API
+restrictions** altında *Generative Language API*'yi izinli listeye
+eklemesi (ya da "Don't restrict key" seçmesi) ve **APIs & Services →
+Enabled APIs** altında API'nin açık olduğunu doğrulaması gerekiyor.
+Bu oturumda da harcama **₺0** (istek üretime geçmeden reddedildi).
+
+### ⛔ Önceki teşhis (2026-12-05)
 
 Onaylı tek test çağrısı atılamadı. Üç deneme, üç sonuç:
 
@@ -419,13 +444,19 @@ başlığı). Yani kurulum yerinde, sorun anahtarın yetkisinde.
   ~165 pt (@2x 330 px), tam oturuyor. **Denenmedi**, ilk iş bunu tek
   çağrıyla sınamak (prompt tutturma oranı 2×2'den düşük olabilir).
 
-### Görsel borcu (Aralık 2026 sayımı)
-| Nerede | Eksik | 3×3 ile |
-| --- | --- | --- |
-| Ülke yemekleri | 118 / 126 | ₺34 |
-| Ülke durakları | 140 / 147 | ₺39 |
-| Şehir programı (23 şehir × ne yapılır/yenir/gidilir) | **276 / 276** | ₺75 |
-| **Toplam** | **534** | **₺148** |
+### Görsel borcu (2026-12-07'de koddan yeniden sayıldı)
+| Nerede | Kayıt | Görseli var | Eksik | 3×3 çağrı | %30 payla |
+| --- | --- | --- | --- | --- | --- |
+| Ülke yemekleri | 150 | 8 | **142** | 16 | 21 → ₺51 |
+| Ülke durakları | 175 | 7 | **168** | 19 | 25 → ₺61 |
+| Şehir programı (23 şehir × 3 bölüm) | 276 | 0 | **276** | 31 | 41 → ₺100 |
+| **Toplam** | 601 | 15 | **586** | **66** | **87 → ₺211** |
+
+Eski 534 sayısı güncelliğini yitirmişti; gezi kayıtları arttı.
+**Eksiksiz olanlar:** 25 ülke kapağı + levha (73 kök görsel), 99 imza,
+10 dönem, 23 şehir kapağı. 6 yeni bavul ülkesinin (Yunanistan, Portekiz,
+Vietnam, Arjantin, İskoçya, İrlanda) **gezi/şehir kaydı yok**, dolayısıyla
+şimdilik görsel borcu da yok — önce metin yazılacak.
 
 Tamam olanlar: 25 ülke kapağı, 25 levha, 23 şehir, 99 imza, 10 dönem — 182
 görsel, eksiksiz.
