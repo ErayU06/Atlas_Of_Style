@@ -1,0 +1,39 @@
+# iOS projesi git'e alındı: Info.plist'teki izin metinleri ve Xcode
+# imzalama ayarları bir tek Mac'te kalmasın diye. Buradaki satırlar
+# üretilen / kişisel / gizli olanı dışarıda tutuyor.
+
+# --- Gizli: hiçbir koşulda girmez ---
+*.p12
+*.p8
+*.pem
+*.key
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+ExportOptions.plist
+
+# --- Her `npx cap sync` ile yeniden üretiliyor ---
+App/App/public/
+App/App/capacitor.config.json
+App/App/config.xml
+
+# --- CocoaPods (SPM'e geçildi, artık kullanılmıyor) ---
+App/Pods/
+App/Podfile.lock
+
+# --- Xcode derleme ve kişisel durum ---
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# --- Diğer ---
+.DS_Store
+*.ipa
+*.dSYM.zip
+*.dSYM

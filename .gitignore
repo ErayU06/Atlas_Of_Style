@@ -41,3 +41,7 @@ coverage/
 
 # Claude Code kisisel ayarlari (paylasilmaz)
 .claude/settings.local.json
+
+# iOS: ios/ klasoru git'e ALINIYOR (Info.plist izin metinleri ve Xcode
+# imzalama ayarlari icin). Neyin disarida kalacagi ios/.gitignore'da.
+# Bu dosyaya "ios" ya da "ios/" satiri EKLEME.
