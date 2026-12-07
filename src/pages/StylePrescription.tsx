@@ -5,6 +5,11 @@ import { countries } from "@/data/countries";
 import { monthNames } from "@/data/packing";
 import { cutAdvice, settingAdvice, type CutPreference, type Setting, type Undertone, type Contrast } from "@/data/style-prescription";
 import { buildPrescription, type Answers, type Prescription } from "@/lib/prescription";
+import {
+  buildOutfitPlan,
+  hasOutfitPlan,
+  type DayOutfit,
+} from "@/lib/outfit-plan";
 import { useApp } from "@/context/AppContext";
 import { usePremium } from "@/hooks/usePremium";
 import { pick } from "@/types/country";
@@ -60,7 +65,93 @@ function Chip({
   );
 }
 
-function Result({ rx, slug }: { rx: Prescription; slug: string }) {
+/** Seçilebilir gün sayıları. On dörtten sonrası liste olmaktan çıkıyor. */
+const DAY_CHOICES = [2, 3, 4, 5, 7, 10, 14];
+
+/**
+ * Günlük kombin planı.
+ *
+ * Reçetenin devamı, ayrı bir araç değil: kapsül zaten reçetenin
+ * kurduğu ülke + mevsim verisinden geliyor. Gün sayısı sorulmadan plan
+ * çıkmıyor — kimse sormadan on dört günlük liste görmek istemez.
+ */
+function DayPlan({ answers }: { answers: Answers }) {
+  const { lang } = useApp();
+  const [days, setDays] = useState<number | null>(null);
+
+  const plan = useMemo<DayOutfit[]>(
+    () => (days ? buildOutfitPlan(answers, days, lang) : []),
+    [answers, days, lang],
+  );
+
+  if (!hasOutfitPlan(answers.countrySlug)) {
+    return (
+      <section className="mt-9 rounded-2xl border border-atlas-line bg-atlas-soft p-5">
+        <p className="text-small leading-relaxed text-atlas-body">
+          {t("rxNoPlan", lang)}
+        </p>
+      </section>
+    );
+  }
+
+  return (
+    <section className="mt-9">
+      <h2 className="font-serif text-title font-semibold leading-tight text-atlas-ink">
+        {t("rxDaysTitle", lang)}
+      </h2>
+      <p className="mt-1.5 text-small leading-relaxed text-atlas-muted">
+        {t("rxDaysHint", lang)}
+      </p>
+      <div className="mt-3.5 flex flex-wrap gap-2">
+        {DAY_CHOICES.map(d => (
+          <Chip key={d} on={days === d} onClick={() => setDays(d)}>
+            {d}
+          </Chip>
+        ))}
+      </div>
+
+      {plan.length > 0 && (
+        <ol className="mt-5 space-y-2.5">
+          {plan.map(day => (
+            <li
+              key={day.day}
+              className="animate-fade-up rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
+              style={{ animationDelay: `${Math.min(day.day, 8) * 40}ms` }}
+            >
+              <div className="flex items-baseline gap-2.5">
+                <span className="font-serif text-small font-semibold tabular-nums text-atlas-clay/70">
+                  {t("rxDayLabel", lang)} {day.day}
+                </span>
+                <span className="text-micro font-semibold uppercase tracking-[0.14em] text-atlas-muted">
+                  {pick(settingAdvice[day.setting].name, lang)}
+                </span>
+              </div>
+              <p className="mt-1.5 text-body leading-snug text-atlas-ink">
+                {day.pieces.join(" · ")}
+              </p>
+              {day.note && (
+                <p className="mt-1.5 text-small leading-[1.55] text-atlas-muted">
+                  {day.note}
+                </p>
+              )}
+            </li>
+          ))}
+        </ol>
+      )}
+    </section>
+  );
+}
+
+function Result({
+  rx,
+  slug,
+  answers,
+}: {
+  rx: Prescription;
+  slug: string;
+  /** Örnek reçetede yok: orada gün planı sorulmuyor, kilitli ekran o. */
+  answers?: Answers;
+}) {
   const { lang } = useApp();
   const block = (
     icon: React.ReactNode,
@@ -104,6 +195,7 @@ function Result({ rx, slug }: { rx: Prescription; slug: string }) {
       {block(<Palette size={16} />, t("rxRColours", lang), rx.colours, "text-atlas-sage")}
       {block(<Ban size={16} />, t("rxRAvoid", lang), rx.avoid, "text-atlas-muted")}
       {block(<MapPin size={16} />, t("rxRLocal", lang), rx.localNotes, "text-atlas-sky")}
+      {answers && <DayPlan answers={answers} />}
       <Button asChild variant="atlasSoft" size="pill" className="mt-8 w-full">
         <Link to={`/packing/${slug}`}>🧳 {t("rxToPacking", lang)}</Link>
       </Button>
@@ -383,7 +475,19 @@ export default function StylePrescriptionPage() {
               {t("rxTitle", lang)}
             </h1>
             <div className="mt-4">
-              <Result rx={rx} slug={a.countrySlug} />
+              <Result
+                rx={rx}
+                slug={a.countrySlug}
+                answers={{
+                  countrySlug: a.countrySlug,
+                  month: a.month!,
+                  settings: a.settings ?? [],
+                  undertone: a.undertone,
+                  contrast: a.contrast,
+                  cut: a.cut,
+                  gender: styleGender,
+                }}
+              />
             </div>
             <button
               type="button"
