@@ -39,7 +39,7 @@ export default function BottomNav() {
       active:
         pathname.startsWith('/tools') ||
         pathname.startsWith('/packing') ||
-        pathname.startsWith('/quiz') ||
+        pathname.startsWith('/style') ||
         pathname.startsWith('/premium') ||
         pathname.startsWith('/guides'),
     },

@@ -28,17 +28,20 @@ export default function ToolsPage() {
       title: t('journalCard', lang),
       desc: t('journalStandfirst', lang),
     },
+    // "Stilini Bul" ile "Ne Giymeliyim" tek özellikte birleşti; iki
+    // kart yerine bir kart. Bavul listesi hâlâ var ama artık reçetenin
+    // çıktısı olarak, kendi başına bir araç olarak değil.
+    {
+      to: '/style',
+      icon: Sparkles,
+      title: t('rxTitle', lang),
+      desc: t('rxSub', lang),
+    },
     {
       to: '/packing',
       icon: Luggage,
       title: t('packingCard', lang),
       desc: t('packingCardDesc', lang),
-    },
-    {
-      to: '/quiz',
-      icon: Sparkles,
-      title: t('quizCard', lang),
-      desc: t('quizCardDesc', lang),
     },
     {
       to: '/premium',

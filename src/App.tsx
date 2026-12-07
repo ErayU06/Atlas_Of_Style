@@ -22,7 +22,7 @@ const TimeTravelPage = lazy(() => import("@/pages/TimeTravel"));
 const FavoritesPage = lazy(() => import("@/pages/Favorites"));
 const ToolsPage = lazy(() => import("@/pages/Tools"));
 const PackingPage = lazy(() => import("@/pages/Packing"));
-const QuizPage = lazy(() => import("@/pages/Quiz"));
+const StylePrescriptionPage = lazy(() => import("@/pages/StylePrescription"));
 const PremiumPage = lazy(() => import("@/pages/Premium"));
 const GuideDetailPage = lazy(() => import("@/pages/GuideDetail"));
 const ProfilePage = lazy(() => import("@/pages/Profile"));
@@ -73,7 +73,11 @@ export default function App() {
               <Route path="/journal" element={<JournalPage />} />
               <Route path="/packing" element={<PackingPage />} />
               <Route path="/packing/:slug" element={<PackingPage />} />
-              <Route path="/quiz" element={<QuizPage />} />
+              <Route path="/style" element={<StylePrescriptionPage />} />
+              {/* Stilini Bul ve Ne Giymeliyim tek özellikte birleşti.
+                  Eski adres yayındaki sürümde ve paylaşılmış bağlantılarda
+                  duruyor, o yüzden siliniyor değil yönleniyor. */}
+              <Route path="/quiz" element={<Navigate to="/style" replace />} />
               <Route path="/premium" element={<PremiumPage />} />
               <Route path="/guides/:slug" element={<GuideDetailPage />} />
               <Route path="/profile" element={<ProfilePage />} />

@@ -84,6 +84,10 @@ Son güncelleme: 2026-12-05 (ikinci oturum) · Dal: `claude/redesign-dark-demo`
 | `a7fc017` | Alt menü yüzen hap · görgü simgeleri · bölümlü ülke ve şehir sayfası · premium hesaptan ayrıldı |
 | `cd68284` | `/demo` rotaları silindi · alt menü ipucu · ters arama listesi |
 | `6f5ab36` | Gerçek abonelik: RevenueCat + StoreKit, webhook, göç `0006` |
+| `0590622` | Paywall yeniden: plan kartı + iki kısa liste |
+| `004eb16` | Kayıt e-posta ile; e-posta **veya** kullanıcı adıyla giriş, göç `0007` |
+| `103b1f9` | Şifremi unuttum: Resend, yeni tablo, göç `0008` |
+| (bu tur) | Style Prescription — Stilini Bul + Ne Giymeliyim birleşti |
 
 ### Sayılar
 - 25 ülke, 23 şehir, 99 imza (99 görselli)
@@ -162,6 +166,43 @@ düşürmek değil, sunucu kodunu geri almak.
 Anahtarlar tanımsızken uygulama normal çalışıyor: satın alma kapalı,
 paywall "yalnızca iPhone uygulamasından alınabiliyor" diyor, duvarlar
 yerinde duruyor.
+
+## 2d. Kayıt/giriş ve Style Prescription
+
+### Kayıt/giriş
+- Kayıt: kullanıcı adı + **e-posta** + şifre. Şifre kuralı 6 → **8 karakter,
+  harf ve rakam karışık** — **yalnızca kayıt ve sıfırlamada**, girişte asla
+  (eski kısa şifreler kilitlenmesin).
+- Giriş: tek alan, "e-posta veya kullanıcı adı". İçinde `@` varsa e-postadan.
+- **`unionId` dokunulmadı.** Oturum jetonunun içinde o var; değiştirmek
+  App Store'daki herkesin oturumunu kapatırdı.
+- **`signup` şemasında e-posta hâlâ isteğe bağlı**, zorunluluk yeni
+  istemcide. Zorunlu yapmak yayındaki sürümün kaydını kırardı. `login` eski
+  `username` alanını da kabul etmeye devam ediyor.
+- E-postası olmayan hesaplar profilde atlanabilir bir kart görüyor
+  (`aos-email-later`, 7 gün).
+- Şifremi unuttum: `/reset`, tarayıcıda. Jeton saklanmıyor, SHA-256 özeti
+  saklanıyor. Sıfırlama sonunda `tokenVersion` artıyor → tüm oturumlar kapanıyor.
+  Cevap her durumda aynı ("kayıtlıysa gönderdik") — hesap varlığı sızmasın.
+- Hesap silme zaten vardı; uyarısına **"abonelik iptal olmaz"** notu eklendi.
+
+### Style Prescription (`/style`)
+- "Stilini Bul" (`/quiz`) ve "Ne Giymeliyim" tek özellikte birleşti.
+  `/quiz` → `/style` yönleniyor, `Quiz.tsx` silindi. `/packing` duruyor ama
+  artık reçetenin çıktısı.
+- **Kural tabanlı, ücretli API yok, çevrimdışı çalışıyor.** Motor
+  `src/lib/prescription.ts`; bilgi tabanı `src/data/style-prescription.ts`
+  (8 renk sezonu paleti, 4 kesim, 3 ortam, 25 ülke palet ailesi).
+- Girdi kaynakları: `seasonForMonth` · `packingData` · `genderedSeasonalExtras`
+  · `country-signatures` · `countryTravel.etiquette[0]` (sabit giyim kuralı).
+- Renk sezonu **sorulmuyor, hesaplanıyor**: damar rengi (alt ton) + kontrast.
+- Hassas sorular atlanabilir; atlanan soru reçeteyi bozmuyor, daraltıyor.
+- **Sonuç cihazda, sunucuya gitmiyor.** Alt ton ve kesim kişisel veri;
+  "cihazdaki veri cihazdan çıkmaz" duruşu bir test için bozulmadı.
+- Kilit: Premium olmayan testi hiç başlatmıyor, sabit bir **örnek reçete**
+  görüyor (Japonya · Ekim · gündelik). Test çözdürüp sonunda duvar
+  göstermemek için.
+- 7 test `src/lib/prescription.test.ts`'te.
 
 ## 3. Kalan işler (öncelik sırasıyla)
 
