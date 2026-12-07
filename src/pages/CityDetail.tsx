@@ -217,12 +217,23 @@ function CityList({ entries, lang }: { entries: CityEntry[]; lang: Lang }) {
       {entries.map((e, i) => (
         <li
           key={i}
-          className="animate-fade-up flex gap-3.5 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
+          className="animate-fade-up flex gap-3.5 overflow-hidden rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
           style={{ animationDelay: `${Math.min(i, 6) * 60}ms` }}
         >
-          <span className="mt-0.5 shrink-0 font-serif text-sm font-semibold text-atlas-clay">
-            {String(i + 1).padStart(2, "0")}
-          </span>
+          {/* Görseli olan kayıtta fotoğraf, olmayanda sıra numarası.
+              Bugün hiçbirinde yok; alan üretim başlayınca dolacak. */}
+          {e.image ? (
+            <SmartImage
+              src={`/images/city/${e.image}.jpg`}
+              alt={pick(e.name, "en")}
+              ratio="square"
+              className="-my-1 w-[72px] shrink-0 rounded-xl"
+            />
+          ) : (
+            <span className="mt-0.5 shrink-0 font-serif text-sm font-semibold text-atlas-clay">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+          )}
           <div className="min-w-0">
             <h3 className="font-serif text-body font-semibold leading-snug text-atlas-ink">
               {pick(e.name, lang)}

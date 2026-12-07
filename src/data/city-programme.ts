@@ -23,6 +23,15 @@ import type { LocalizedText } from "@/types/country";
 export interface CityEntry {
   name: LocalizedText;
   desc: LocalizedText;
+  /**
+   * `public/images/city/<ad>.jpg` dosyasının adı, uzantısız ve klasörsüz.
+   *
+   * **Opsiyonel ve şu an hiçbir kayıtta yok**: 276 şehir kaydının tamamı
+   * metin olarak çıkıyor, boş kutu düşmüyor. Alan şimdiden duruyor ki
+   * görseller üretilmeye başlandığında veri yapısı değişmesin — ülke
+   * seviyesindeki `TravelEntry.image` ile aynı kalıp.
+   */
+  image?: string;
 }
 
 export interface CityProgramme {

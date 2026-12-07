@@ -1,20 +1,20 @@
 import { countries } from "./countries";
 import { cities } from "./cities";
+import { getCountryTravel } from "./country-travel";
 
 /**
  * Haftanın ülkesi ve haftanın şehri.
  *
- * Ana sayfa eskiden "bugünün hikâyesi" ve "öne çıkan dönem" gösteriyordu.
- * Dönem günlük dönüyordu ve sekiz dönem var: bir hafta içinde döngü
- * tamamlanıp tekrara düşüyordu. Ülke hikâyesi zaten haftalıktı ama
- * başlığı "bugünün" diyordu.
+ * Ana sayfa eskiden "bugünün hikâyesi" ve günlük dönen bir dönem kartı
+ * gösteriyordu. Dönem günlük dönüyordu ve sekiz dönem var: bir haftada
+ * döngü tamamlanıp tekrara düşüyordu.
  *
- * Şimdi ikisi de haftalık: 25 ülke ≈ altı ay, 23 şehir ≈ beş ay sürüyor.
- * Tekrar geldiğinde insan ilkini unutmuş oluyor — günlük rotasyonun
- * yapamadığı şey bu.
+ * İkisi de haftalık oldu, ve seçim rastgele değil **mevsime bağlı**:
+ * o ay gerçekten gidilecek yerler öne çıkıyor. Aralık'ta Norveç önermek,
+ * Temmuz'da Hindistan önermek tavsiye değil, doldurma olurdu.
  *
- * Seçim **hafta numarasından hesaplanıyor**: sunucu gerekmiyor, herkes
- * aynı şeyi görüyor ve pazartesi sabahı gerçekten değişiyor.
+ * Seçim hafta numarasından hesaplanıyor: sunucu gerekmiyor, herkes aynı
+ * şeyi görüyor ve pazartesi sabahı gerçekten değişiyor.
  */
 
 /**
@@ -32,18 +32,42 @@ export function weekIndex(now: Date = new Date()): number {
   return Math.floor(d.getTime() / 86_400_000 / 7);
 }
 
-export function countryOfTheWeek(now?: Date) {
-  return countries[weekIndex(now) % countries.length];
+/**
+ * Altıdan az "ideal" ülke varsa liste "uygun"larla genişliyor.
+ *
+ * Aralık'ta yalnızca iki ülke ideal; o ay boyunca aynı iki kapak arasında
+ * gidip gelmek, haftalık rotasyonun varlık sebebini ortadan kaldırırdı.
+ * Eşik, bir ayın dört-beş haftasını tekrarsız doldurmaya yetecek kadar.
+ */
+const MIN_POOL = 6;
+
+/** O ay gidilebilecek ülkeler; hiçbiri yoksa listenin tamamı. */
+function seasonalCountries(month: number) {
+  const rated = (want: "ideal" | "ok") =>
+    countries.filter(
+      (c) => getCountryTravel(c.slug)?.months[month] === want,
+    );
+  const ideal = rated("ideal");
+  if (ideal.length >= MIN_POOL) return ideal;
+  const widened = [...ideal, ...rated("ok")];
+  return widened.length > 0 ? widened : countries;
+}
+
+export function countryOfTheWeek(now: Date = new Date()) {
+  const pool = seasonalCountries(now.getMonth());
+  return pool[weekIndex(now) % pool.length];
 }
 
 /**
- * Şehir, ülkeyle aynı adımda ilerlemiyor.
+ * Şehir de aynı mevsim süzgecinden geçiyor: ülkesi o ay gidilecek
+ * durumdaysa şehir de listeye giriyor.
  *
- * İkisi de `hafta % uzunluk` olsaydı 25 ve 23 neredeyse aynı hızda
- * döner, aynı çiftler tekrar tekrar birlikte çıkardı. 11 ile 23 aralarında
- * asal: şehirler 23 haftada hepsini dolaşıyor ve ülkeyle eşleşmesi her
- * turda değişiyor.
+ * Adım ülkeyle aynı değil. İkisi de `hafta % uzunluk` olsaydı aynı
+ * çiftler tekrar tekrar birlikte çıkardı; 11'lik adım onları ayırıyor.
  */
-export function cityOfTheWeek(now?: Date) {
-  return cities[(weekIndex(now) * 11) % cities.length];
+export function cityOfTheWeek(now: Date = new Date()) {
+  const open = new Set(seasonalCountries(now.getMonth()).map((c) => c.slug));
+  const pool = cities.filter((c) => open.has(c.countrySlug));
+  const list = pool.length > 0 ? pool : cities;
+  return list[(weekIndex(now) * 11) % list.length];
 }

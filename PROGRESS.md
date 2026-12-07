@@ -203,6 +203,20 @@ yerinde duruyor.
   göstermemek için.
 - 7 test `src/lib/prescription.test.ts`'te.
 
+### Bavul maddeleri sınıflandırıldı
+- `src/data/garments.ts`: 844 bavul maddesinin tamamı giysi türüne düşüyor
+  (üst, alt, elbise, dış, içlik, ayakkabı, baş, aksesuar, mayo, bakım,
+  tavsiye). Metinler **değişmedi** — listeler, altı dil ve editoryal ses
+  olduğu gibi duruyor; yanlarına tür hesaplanıyor.
+- İngilizce etiket üzerinden çalışıyor: altı dilde ayrı kural, aynı kuralın
+  altı kopyasını bakımda tutmak olurdu.
+- Bileşik madde iki tür döndürüyor ("Tees and shorts" → üst + alt).
+- `advice` türü: "Light layers", "Smart basics" gibi girdiler giysi değil
+  tavsiye; kombin yuvasına konamaz.
+- Test, **yeni bir ifade sözlüğe girerse düşüyor** — kural eklenmeden
+  fark edilmeden geçmiyor.
+- Günlük kombin planının ön şartı buydu; artık hazır.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
 1. **Gemini anahtarı çalışmıyor — görsel üretimi durdu.** Ayrıntı
@@ -296,6 +310,21 @@ başlığı). Yani kurulum yerinde, sorun anahtarın yetkisinde.
   geçtiği için artık mümkün. Hücre 1024/3 ≈ 341 piksel; ekrandaki kare
   ~165 pt (@2x 330 px), tam oturuyor. **Denenmedi**, ilk iş bunu tek
   çağrıyla sınamak (prompt tutturma oranı 2×2'den düşük olabilir).
+
+### Görsel borcu (Aralık 2026 sayımı)
+| Nerede | Eksik | 3×3 ile |
+| --- | --- | --- |
+| Ülke yemekleri | 118 / 126 | ₺34 |
+| Ülke durakları | 140 / 147 | ₺39 |
+| Şehir programı (23 şehir × ne yapılır/yenir/gidilir) | **276 / 276** | ₺75 |
+| **Toplam** | **534** | **₺148** |
+
+Tamam olanlar: 25 ülke kapağı, 25 levha, 23 şehir, 99 imza, 10 dönem — 182
+görsel, eksiksiz.
+
+₺65 ile 26 çağrı (1 test + 25 üretim) = **225 görsel**, 534'ün **%42**'si.
+Öncelik: Türkiye (ücretsiz örnek) → şehri olmayan ülkeler → İstanbul (ücretsiz
+şehir) → kalanlar.
 
 ### Kalan işin maliyeti (₺65 ile)
 | | Adet | 3×3 ile |
