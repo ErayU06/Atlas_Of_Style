@@ -4,7 +4,7 @@ import { ArrowRight, Search, Sparkles, CalendarCheck } from "lucide-react";
 import { countries } from "@/data/countries";
 import { hasCountryPhotos } from "@/data/country-photos";
 import { cities, cityImage } from "@/data/cities";
-import { eraOfTheDay } from "@/data/eras";
+import { countryOfTheWeek, cityOfTheWeek } from "@/data/weekly";
 import { countryTravel } from "@/data/country-travel";
 import { monthNames } from "@/data/packing";
 import { pick, type Country } from "@/types/country";
@@ -26,10 +26,8 @@ import { Button } from "@/components/ui/button";
  * during render is impure — and a session lasts minutes, so there is nothing
  * to gain from re-deriving them on every re-render.
  */
-const WEEK_MS = 7 * 24 * 3600 * 1000;
-const STORY_OF_THE_WEEK =
-  countries[Math.floor(Date.now() / WEEK_MS) % countries.length];
-const ERA_OF_THE_DAY = eraOfTheDay();
+const STORY_OF_THE_WEEK = countryOfTheWeek();
+const CITY_OF_THE_WEEK = cityOfTheWeek();
 /** Saat de haftalık ve günlük dönüşümler gibi bir kez, modül yüklenirken. */
 const THIS_MONTH = new Date().getMonth();
 
@@ -141,7 +139,7 @@ export default function HomePage() {
 
   // Same weekly / daily rotation the app already used, resolved at module load.
   const story = STORY_OF_THE_WEEK;
-  const era = ERA_OF_THE_DAY;
+  const weekCity = CITY_OF_THE_WEEK;
 
   // Recently opened countries, newest first, minus the one already featured.
   const continueList = useMemo(
@@ -231,7 +229,7 @@ export default function HomePage() {
       {/* ---- Today's fashion story -------------------------------------- */}
       <section className="mt-9 px-5">
         <SectionHeading
-          kicker={t("storyKicker", lang)}
+          kicker={t("weekFashionKicker", lang)}
           title={t("todaysStory", lang)}
         />
         <FashionCard
@@ -248,7 +246,7 @@ export default function HomePage() {
           badge={
             <span className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-micro font-bold uppercase tracking-[0.16em] text-atlas-clay backdrop-blur">
               <Sparkles size={11} />
-              {t("featured", lang)}
+              {t("weekBadge", lang)}
             </span>
           }
           action={
@@ -301,22 +299,35 @@ export default function HomePage() {
         )}
       </section>
 
-      {/* ---- Featured era ----------------------------------------------- */}
+      {/* ---- Bu haftanın şehri -------------------------------------------
+          Eskiden burada günlük dönen bir dönem kartı vardı; sekiz dönem
+          bir haftada tükeniyor ve ikinci haftada tekrara düşüyordu.
+          Şehir haftalık dönüyor ve 23 şehir beş ay sürüyor. */}
       <section className="mt-10 px-5">
         <SectionHeading
-          kicker={t("timeTravel", lang)}
-          title={t("featuredEra", lang)}
-          action={{ to: "/time-travel", label: t("timeline", lang) }}
+          kicker={t("weekCityKicker", lang)}
+          title={t("weekCityTitle", lang)}
+          action={{ to: "/map", label: t("mapCard", lang) }}
         />
         <FashionCard
-          to={`/time-travel/${era.id}`}
-          image={era.image}
-          imageAlt={`${era.label} fashion silhouette`}
+          to={`/city/${weekCity.slug}`}
+          image={cityImage(weekCity)}
+          imageAlt={`${weekCity.name.en} everyday street style`}
           ratio="story"
-          kicker={era.span}
-          title={pick(era.title, lang)}
-          description={pick(era.tagline, lang)}
-          cta={t("exploreEra", lang)}
+          kicker={pick(
+            countries.find(c => c.slug === weekCity.countrySlug)?.name ??
+              weekCity.name,
+            lang,
+          )}
+          title={pick(weekCity.name, lang)}
+          description={pick(weekCity.tagline, lang)}
+          cta={t("seeCity", lang)}
+          badge={
+            <span className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-micro font-bold uppercase tracking-[0.16em] text-atlas-clay backdrop-blur">
+              <CalendarCheck size={11} />
+              {t("weekBadge", lang)}
+            </span>
+          }
         />
       </section>
 

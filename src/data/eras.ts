@@ -600,7 +600,3 @@ export const getEra = (id: string) => eras.find((e) => e.id === id)
  * Era of the day — deterministic, so the home screen stays stable across
  * re-renders while still rotating once a day.
  */
-export function eraOfTheDay(): Era {
-  const day = Math.floor(Date.now() / 86_400_000)
-  return eras[day % eras.length]
-}
