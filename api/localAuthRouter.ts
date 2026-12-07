@@ -15,6 +15,15 @@ import {
 } from "./queries/users";
 import { findPostgresError } from "./lib/pg-error";
 import { check, clientAddress, forget, record } from "./lib/rate-limit";
+import {
+  consumeReset,
+  createReset,
+  findLiveReset,
+  pruneResets,
+} from "./queries/password-reset";
+import { sendMail } from "./lib/mail";
+import { resetMail, type MailLang } from "./lib/reset-mail";
+import { bumpTokenVersion, setUserPassword } from "./queries/users";
 import type { TrpcContext } from "./context";
 
 const usernameSchema = z
@@ -32,6 +41,9 @@ const localId = (username: string) => `local:${username}`;
  * count failures only: a correct password clears the record, so nobody
  * signing in normally ever meets either number.
  */
+/** Bağlantının ömrü. Uzun olursa posta kutusu bir açık kapıya dönüşür. */
+const RESET_TTL_MS = 30 * 60_000;
+
 const ATTEMPT_WINDOW_MS = 60_000;
 const ATTEMPTS_PER_USER = 5;
 const ATTEMPTS_PER_ADDRESS = 20;
@@ -270,5 +282,101 @@ export const localAuthRouter = createRouter({
           cause,
         });
       }
+    }),
+
+  /**
+   * Sıfırlama bağlantısı ister.
+   *
+   * **Her durumda aynı cevabı veriyor.** Adres kayıtlı olsa da olmasa
+   * da, e-posta gidebilse de gidemese de `{ ok: true }`. Aksi hâlde bu
+   * uç nokta "bu adresin hesabı var mı" sorusunu cevaplayan bir araca
+   * dönerdi.
+   */
+  requestReset: publicQuery
+    .input(
+      z.object({
+        email: emailSchema,
+        lang: z
+          .enum(["tr", "en", "zh", "hi", "es", "ar"])
+          .optional()
+          .default("en"),
+      }),
+    )
+    .mutation(async ({ ctx, input }) => {
+      const address = clientAddress(ctx.req.headers);
+      const key = `reset:${address}`;
+      const verdict = check(key, 5);
+      if (!verdict.allowed) throw tooManyAttempts(verdict.retryAfterMs);
+      record(key, 15 * 60_000);
+
+      const user = await findUserByEmail(input.email);
+      // Hesap yoksa sessizce bitiyor; cevap yine aynı.
+      if (!user) return { ok: true };
+
+      void pruneResets().catch(() => {});
+
+      const token = crypto.randomBytes(32).toString("base64url");
+      const tokenHash = crypto
+        .createHash("sha256")
+        .update(token)
+        .digest("hex");
+      await createReset(
+        user.id,
+        tokenHash,
+        new Date(Date.now() + RESET_TTL_MS),
+      );
+
+      const base = env.publicAppUrl.replace(/\/$/, "");
+      if (base) {
+        const mail = resetMail(
+          input.lang as MailLang,
+          `${base}/reset?token=${token}`,
+        );
+        await sendMail({ to: input.email, ...mail });
+      }
+      return { ok: true };
+    }),
+
+  /**
+   * Bileti harcar ve şifreyi değiştirir.
+   *
+   * Sonunda `tokenVersion` artıyor: şifre değiştiyse o hesabın bütün
+   * açık oturumları kapanmalı. Şifreyi ele geçiren biri hâlâ girişli
+   * kalsaydı sıfırlama işe yaramazdı.
+   */
+  resetPassword: publicQuery
+    .input(
+      z.object({
+        token: z.string().min(16).max(256),
+        password: newPasswordSchema,
+      }),
+    )
+    .mutation(async ({ ctx, input }) => {
+      const address = clientAddress(ctx.req.headers);
+      const key = `reset-use:${address}`;
+      const verdict = check(key, 10);
+      if (!verdict.allowed) throw tooManyAttempts(verdict.retryAfterMs);
+
+      const tokenHash = crypto
+        .createHash("sha256")
+        .update(input.token)
+        .digest("hex");
+      const ticket = await findLiveReset(tokenHash);
+      if (!ticket) {
+        record(key, 15 * 60_000);
+        throw new TRPCError({
+          code: "BAD_REQUEST",
+          message: "reset_link_invalid",
+        });
+      }
+
+      const salt = crypto.randomBytes(16).toString("hex");
+      await setUserPassword(
+        ticket.userId,
+        `${salt}:${hashPassword(input.password, salt)}`,
+      );
+      await consumeReset(ticket.id);
+      await bumpTokenVersion(ticket.userId);
+      return { ok: true };
     }),
 });

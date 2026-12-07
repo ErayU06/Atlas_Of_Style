@@ -57,6 +57,13 @@
       "when": 1796657571602,
       "tag": "0007_unique_email",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796658061308,
+      "tag": "0008_add_password_resets",
+      "breakpoints": true
     }
   ]
 }

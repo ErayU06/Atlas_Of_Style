@@ -283,6 +283,16 @@ export default function Login() {
             {tab === "login" ? t("loginTab", lang) : t("signupButton", lang)}
           </button>
 
+          {/* Yalnızca girişte: kayıt olurken şifresini unutmuş olamaz. */}
+          {tab === "login" && (
+            <Link
+              to="/reset"
+              className="tap block text-center text-small font-semibold text-atlas-muted"
+            >
+              {t("forgotLink", lang)}
+            </Link>
+          )}
+
           {/* At the point of collection, not buried in a settings screen the
               visitor can only reach once they have already handed the data
               over — which is the only place it used to be linked from. */}

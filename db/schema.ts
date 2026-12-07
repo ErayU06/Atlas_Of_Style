@@ -165,3 +165,28 @@ export const journalEntries = pgTable("journal_entries", {
 });
 
 export type JournalEntry = typeof journalEntries.$inferSelect;
+
+/**
+ * Şifre sıfırlama biletleri.
+ *
+ * Ayrı tablo: `users` üzerinde bir sütun olsaydı her satır, hiç
+ * kullanılmayacak bir alanı ömür boyu taşırdı ve süresi geçmiş biletler
+ * temizlenemezdi.
+ *
+ * Jetonun kendisi **saklanmıyor**, yalnızca SHA-256 özeti. Veritabanını
+ * okuyabilen biri bile kimsenin şifresini sıfırlayamaz — elindeki özetten
+ * bağlantıdaki jetonu üretemez. Şifre hash'inde olduğu gibi: sakladığımız
+ * şey sırrın kendisi değil, doğrulamaya yeten kadarı.
+ */
+export const passwordResets = pgTable("password_resets", {
+  id: serial("id").primaryKey(),
+  userId: bigint("userId", { mode: "number" }).notNull(),
+  /** Bağlantıdaki jetonun SHA-256 özeti, onaltılık. */
+  tokenHash: varchar("tokenHash", { length: 64 }).notNull().unique(),
+  expiresAt: timestamp("expiresAt").notNull(),
+  /** Doldurulduğu an bilet ölür: her bilet bir kez kullanılır. */
+  usedAt: timestamp("usedAt"),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+});
+
+export type PasswordReset = typeof passwordResets.$inferSelect;

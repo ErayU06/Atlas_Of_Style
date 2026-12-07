@@ -80,6 +80,17 @@ export async function setUserEmail(
     .where(eq(schema.users.id, userId));
 }
 
+/** Şifre sıfırlamanın yazdığı yer: `salt:hash`, başka hiçbir sütuna dokunmaz. */
+export async function setUserPassword(
+  userId: number,
+  passwordHash: string,
+): Promise<void> {
+  await getDb()
+    .update(schema.users)
+    .set({ passwordHash })
+    .where(eq(schema.users.id, userId));
+}
+
 export async function bumpTokenVersion(userId: number): Promise<void> {
   await getDb()
     .update(schema.users)

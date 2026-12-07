@@ -179,3 +179,34 @@ gönderilmeli, yoksa "Missing Metadata"da bekler.
 tarihten **ileri** bir tarihi kabul ediyor. Yani uydurma bir istek erişimi
 uzatmaktan başka bir şey yapamaz, kısaltamaz ve yoktan var edemez.
 Erişimi geri alan tek yol doğrulanmış webhook.
+
+---
+
+# Ek: şifre sıfırlama için gereken ayarlar
+
+Üç ortam değişkeni, hepsi Render'da (sunucu tarafı):
+
+| Ad | Değer | Gizli mi |
+| --- | --- | --- |
+| `RESEND_API_KEY` | Resend panelinden API anahtarı | **evet** |
+| `RESET_FROM_EMAIL` | `Atlas of Style <hesap@alanadin.com>` | hayır |
+| `PUBLIC_APP_URL` | `https://alanadin.com` (sıfırlama bağlantısının tabanı) | hayır |
+
+Üçü de tanımlı değilse sıfırlama **kapalı**: uç nokta isteği alır, kullanıcıya
+her zamanki nötr cevabı verir ("bu adres kayıtlıysa gönderdik"), ama e-posta
+çıkmaz. Uygulamanın geri kalanı etkilenmez.
+
+### Alan adı neden gerekiyor
+Resend gönderen alan adının DNS'ine kayıt eklemeni istiyor. `onrender.com`
+senin DNS'in değil, oraya kayıt ekleyemezsin. Gmail adresinden göndermek de
+DMARC'a takılıp spam'e düşer — şifre sıfırlamada en kötü sonuç. Bir alan adı
+(~₺500/yıl) ayrıca gizlilik politikası, destek ve EULA adresleri için de lazım.
+
+### Göç
+`db/migrations/0008_add_password_resets.sql` — **yeni tablo**, mevcut hiçbir
+tabloya dokunmuyor. Jeton saklanmıyor, yalnızca SHA-256 özeti.
+Geri alma: `DROP TABLE "password_resets";` (hesap verisi içermiyor).
+
+### Gizlilik politikası
+Resend bir **veri işleyen**: sıfırlama isteyen kişinin e-posta adresi ona
+gidiyor. Politikaya bu satır eklenmeli — RevenueCat'le birlikte, yayından önce.

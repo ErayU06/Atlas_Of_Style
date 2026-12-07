@@ -27,6 +27,7 @@ const PremiumPage = lazy(() => import("@/pages/Premium"));
 const GuideDetailPage = lazy(() => import("@/pages/GuideDetail"));
 const ProfilePage = lazy(() => import("@/pages/Profile"));
 const Login = lazy(() => import("@/pages/Login"));
+const ResetPasswordPage = lazy(() => import("@/pages/ResetPassword"));
 const PrivacyPolicyPage = lazy(() => import("@/pages/PrivacyPolicy"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
 
@@ -78,6 +79,9 @@ export default function App() {
               <Route path="/profile" element={<ProfilePage />} />
               <Route path="/privacy" element={<PrivacyPolicyPage />} />
               <Route path="/login" element={<Login />} />
+              {/* E-postadaki bağlantının düştüğü yer; token'sız açılırsa
+                  bağlantı isteme ekranı oluyor. */}
+              <Route path="/reset" element={<ResetPasswordPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
