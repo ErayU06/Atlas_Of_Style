@@ -28,6 +28,20 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
   `dist/public`'i de sunuyor, yani `atlas-of-style.onrender.com` adresini
   açan herkes bu daldaki arayüzü görüyor. iOS uygulaması kendi paketini
   taşıdığı için ondan etkilenmiyor; web etkileniyor.
+
+## Dal düzeni
+
+- **`claude/redesign-dark-demo` canlının ve App Store gönderiminin dalı.**
+  Buraya **doğrudan yeni özellik push'lanmaz.**
+- Yeni her özellik, bu daldan açılan **ayrı bir dalda** geliştirilir
+  (`claude/daily-outfit` gibi). Geliştirme boyunca push oraya yapılır.
+- Özellik bitince: ne değiştiği, **web'i ve uygulamayı nasıl etkileyeceği**
+  anlatılır. **Birleştirme kararını kullanıcı verir**; birleştirmeyi sen
+  kendiliğinden yapmazsın.
+- Ana dala yalnızca şunlar doğrudan gidebilir: belge güncellemesi
+  (`PROGRESS.md`, `CLAUDE.md`, `docs/`), ve kullanıcının açıkça o dalda
+  istediği düzeltmeler. Bunlar da push'tan önce söylenir.
+- `main`'e hiçbir koşulda dokunulmaz.
 - Canlıya geçiş **yalnızca kullanıcının açık onayıyla** olur. "Bitti, yayına
   alabilir miyim?" diye sormak bile onay değildir; onayı kullanıcı verir.
 - Canlı veritabanına ve Render ayarlarına dokunma, orada komut çalıştırma.

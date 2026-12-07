@@ -18,6 +18,9 @@ Son güncelleme: 2026-12-07 · Dal: `claude/redesign-dark-demo`
 > - **App Store'daki iOS sürümü kendi paketini taşıyor**, arayüzü
 >   değişmedi; ama artık **yeni sunucuyla** konuşuyor. Sözleşme
 >   `api/legacy-contract.test.ts` ile korunuyor.
+> - **Yeni özellikler ayrı dalda geliştiriliyor** (`CLAUDE.md` → Dal
+>   düzeni). Bu dala doğrudan özellik push'lanmaz; birleştirme kararı
+>   kullanıcınındır.
 > - Göçler `0005`–`0008` canlıda uygulandı. `0005` (journal_entries) o
 >   zamana kadar uygulanmamıştı; günlük özelliği artık canlıda çalışıyor.
 
@@ -262,6 +265,14 @@ yerinde duruyor.
 7. 4 yeni ülkeye (Yunanistan, Portekiz, Vietnam, Arjantin) şehir ekle.
 8. 18 lint hatası — hepsi `main`'den gelen shadcn/eski dosyalarda, bizim
    yazdığımız hiçbir dosyada hata yok.
+
+### Web arayüzü
+- **Web'deki kilit ekranına App Store bağlantısı ekle.** Render aynı
+  serviste web arayüzünü de sunuyor, yani `atlas-of-style.onrender.com`'da
+  premium duvarı aktif ama satın alma mümkün değil — paywall yalnızca
+  "iPhone uygulamasından alınabiliyor" diyor ve kullanıcıyı bir yere
+  göndermiyor. Uygulama yayına girince oraya App Store bağlantısı konacak.
+  (Web trafiği olmadığı için bekletiliyor; karar kullanıcıya ait.)
 
 ### Kullanıcının kendi yapması gerekenler
 - **Ters görsel arama:** insan içeren **82 görsel**. Liste işaretleme
