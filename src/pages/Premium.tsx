@@ -1,48 +1,48 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router";
-import {
-  Crown,
-  Check,
-  Luggage,
-  Sparkles,
-  Building2,
-  Route,
-  NotebookPen,
-  ChevronLeft,
-  Loader2,
-} from "lucide-react";
+import { Link, useNavigate } from "react-router";
+import { Check, X, Loader2, Crown } from "lucide-react";
 import { useApp } from "@/context/AppContext";
 import { useAuth } from "@/hooks/useAuth";
 import { usePremium } from "@/hooks/usePremium";
 import { buy, loadOffer, type PremiumOffer } from "@/lib/billing";
 import { t } from "@/i18n";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 /**
  * Abonelik sayfası.
  *
- * Apple 3.1.1 ve 3.1.2'nin satın alma düğmesiyle **aynı ekranda** şart
- * koştuğu her şey burada: aboneliğin adı, süresi (aylık), dönem başına
- * fiyat, neyin açıldığı, kendiliğinden yenileme açıklaması, Kullanım
- * Koşulları ve Gizlilik Politikası bağlantıları, ve zorunlu olan
- * **"Satın alımları geri yükle"** düğmesi. Bunlardan biri eksikse
- * uygulama doğrudan reddediliyor.
+ * Biçim kullanıcının gösterdiği örneklerden: üstte kapatma, altında
+ * seçilebilir plan kartları, sonra neyin açıldığı ve neyin ücretsiz
+ * kaldığı **kısa madde listeleri** hâlinde, en altta tek büyük düğme.
+ * Uzun açıklama paragrafları gitti — kimse satın alma kararını paragraf
+ * okuyarak vermiyor.
  *
- * Fiyat koda yazılmıyor, mağazadan okunuyor: kullanıcının ülkesine, para
- * birimine ve vergisine göre tek doğru kaynak o. Fiyat gelmeden satın
- * alma düğmesi etkin olmuyor — yanlış rakam göstermektense beklemek
- * doğru.
+ * Apple 3.1.1 ve 3.1.2'nin satın alma düğmesiyle aynı ekranda şart
+ * koştuğu her şey duruyor: aboneliğin adı, süresi, dönem başına fiyat,
+ * neyin açıldığı, kendiliğinden yenileme açıklaması, Kullanım Koşulları,
+ * Gizlilik Politikası ve zorunlu **"Satın alımları geri yükle"**.
+ *
+ * Plan listesi mağazadan geliyor, koda yazılmıyor. Bugün tek plan var
+ * (aylık); RevenueCat'e yıllık ya da ömür boyu eklenirse bu sayfa onları
+ * kod değişmeden gösterir — kartlar `availablePackages` üzerinden
+ * kuruluyor.
  */
-const ITEMS = [
-  { icon: Luggage, title: "premiumItemPacking", desc: "premiumItemPackingDesc" },
-  { icon: Sparkles, title: "premiumItemQuiz", desc: "premiumItemQuizDesc" },
-  { icon: Building2, title: "premiumItemCities", desc: "premiumItemCitiesDesc" },
-  { icon: Route, title: "premiumItemGuides", desc: "premiumItemGuidesDesc" },
-  {
-    icon: NotebookPen,
-    title: "premiumItemJournal",
-    desc: "premiumItemJournalDesc",
-  },
+const PAID = [
+  "premiumItemPacking",
+  "premiumItemQuiz",
+  "premiumItemCities",
+  "premiumItemGuides",
+  "premiumItemJournal",
+] as const;
+
+const FREE = [
+  "premiumFree1",
+  "premiumFree2",
+  "premiumFree3",
+  "premiumFree4",
+  "premiumFree5",
+  "premiumFree6",
 ] as const;
 
 /** Apple'ın standart lisans sözleşmesi; özel EULA kullanılmıyor. */
@@ -53,6 +53,7 @@ const MANAGE_URL = "https://apps.apple.com/account/subscriptions";
 
 export default function PremiumPage() {
   const { lang } = useApp();
+  const navigate = useNavigate();
   const { isAuthenticated } = useAuth();
   const { isPremium, until, canBuy, restore, refresh } = usePremium();
 
@@ -76,7 +77,7 @@ export default function PremiumPage() {
     setBusy("buy");
     const res = await buy(offer);
     setBusy(null);
-    // Vazgeçmek bir hata değil: kullanıcıya hata metni gösterilmiyor.
+    // Vazgeçmek hata değil; kullanıcıya hata metni gösterilmiyor.
     if (res.status === "cancelled") return;
     if (res.status === "bought") {
       await refresh();
@@ -101,26 +102,30 @@ export default function PremiumPage() {
 
   return (
     <div className="mx-auto max-w-md px-5 pb-[calc(7rem+var(--safe-bottom))] pt-[calc(1.25rem+var(--safe-top))]">
-      <Link
-        to="/tools"
-        className="tap inline-flex items-center gap-1 text-small font-semibold text-atlas-muted"
-      >
-        <ChevronLeft size={15} className="rtl:rotate-180" />
-        {t("back", lang)}
-      </Link>
-
-      <header className="mt-5">
-        <div className="flex items-center gap-2">
-          <Crown size={16} className="text-atlas-gold" />
-          <p className="kicker">{t("premiumHeroTitle", lang)}</p>
+      {/* ---- Başlık + kapatma ------------------------------------------ */}
+      <div className="flex items-start justify-between gap-4">
+        <div className="min-w-0">
+          <div className="flex items-center gap-2">
+            <Crown size={15} className="text-atlas-gold" />
+            <p className="kicker">{t("premiumHeroTitle", lang)}</p>
+          </div>
+          <h1 className="mt-2 font-serif text-section font-semibold leading-[1.12] text-atlas-ink">
+            {t("premiumHeroSub", lang)}
+          </h1>
         </div>
-        <h1 className="mt-2.5 font-serif text-display font-semibold leading-[1.08] text-atlas-ink">
-          {t("premiumHeroSub", lang)}
-        </h1>
-      </header>
+        <button
+          type="button"
+          onClick={() => navigate(-1)}
+          aria-label={t("close", lang)}
+          className="tap -me-1 -mt-1 shrink-0 rounded-full p-2 text-atlas-muted"
+        >
+          <X size={20} />
+        </button>
+      </div>
 
-      {isPremium && (
-        <div className="mt-6 rounded-2xl border border-atlas-gold/30 bg-atlas-gold/[0.08] p-5">
+      {/* ---- Üyelik açıksa: satın alma bloğu yerine durum --------------- */}
+      {isPremium ? (
+        <div className="mt-7 rounded-2xl border border-atlas-gold/30 bg-atlas-gold/[0.08] p-5">
           <div className="flex items-start gap-3.5">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-atlas-gold text-white">
               <Check size={18} />
@@ -142,111 +147,115 @@ export default function PremiumPage() {
             </a>
           </Button>
         </div>
-      )}
-
-      <section className="mt-9">
-        <p className="kicker">{t("premiumOpensTitle", lang)}</p>
-        <ul className="mt-3.5 space-y-2.5">
-          {ITEMS.map(({ icon: Icon, title, desc }, i) => (
-            <li
-              key={title}
-              className="animate-fade-up flex gap-3.5 rounded-2xl border border-atlas-line bg-atlas-surface p-4 shadow-card"
-              style={{ animationDelay: `${Math.min(i, 6) * 55}ms` }}
-            >
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-atlas-gold/10 text-atlas-gold">
-                <Icon size={18} />
-              </span>
-              <div className="min-w-0">
-                <h2 className="font-serif text-lead font-semibold leading-snug text-atlas-ink">
-                  {t(title, lang)}
-                </h2>
-                <p className="mt-1 text-small leading-[1.6] text-atlas-body">
-                  {t(desc, lang)}
-                </p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="mt-9 rounded-2xl border border-atlas-line bg-atlas-soft p-5">
-        <p className="kicker">{t("premiumFreeTitle", lang)}</p>
-        <p className="mt-2 text-small leading-[1.65] text-atlas-body">
-          {t("premiumFreeBody", lang)}
-        </p>
-      </section>
-
-      {/* ---- Satın alma bloğu ------------------------------------------
-          Fiyat, süre, yenileme açıklaması ve iki yasal bağlantı düğmeyle
-          aynı ekranda, aynı blokta. Apple bunu ayrı bir sayfaya taşımayı
-          kabul etmiyor. */}
-      {!isPremium && (
-        <section className="mt-9">
-          {/* Aboneliğin adı ve dönem başına fiyatı, mağazadan okunmuş. */}
-          <div className="flex items-baseline justify-between gap-3 rounded-2xl border border-atlas-gold/30 bg-atlas-gold/[0.06] px-5 py-4">
-            <span className="font-serif text-lead font-semibold text-atlas-ink">
-              {t("premiumHeroTitle", lang)}
+      ) : (
+        /* ---- Plan kartı ---------------------------------------------
+           Tek plan varken de kart biçimi korunuyor: seçili olduğu
+           görünüyor ve ikinci bir plan eklendiğinde düzen değişmiyor. */
+        <div className="mt-7">
+          <div
+            className="flex items-center gap-3.5 rounded-2xl border-2 border-atlas-gold bg-atlas-gold/[0.08] p-4"
+            aria-current="true"
+          >
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-atlas-gold text-white">
+              <Check size={14} strokeWidth={3} />
             </span>
-            <span className="shrink-0 font-serif text-title font-semibold text-atlas-ink">
+            <span className="min-w-0 flex-1 font-serif text-title font-semibold text-atlas-ink">
+              {t("premiumPlanMonthly", lang)}
+            </span>
+            <span className="shrink-0 text-end">
               {offer ? (
-                <>
+                <span className="font-serif text-title font-semibold text-atlas-ink">
                   {offer.priceString}
                   <span className="text-small font-semibold text-atlas-muted">
                     {t("premiumPerMonth", lang)}
                   </span>
-                </>
+                </span>
               ) : (
-                // Fiyat yoksa satıra yalnızca kısa bir bekleme metni
-                // giriyor; "yalnızca iPhone'da" açıklaması düğmelerin
-                // altına, kendi satırına düşüyor — başlığın yanında
-                // kutuyu taşırıyordu.
                 <span className="text-small font-medium text-atlas-muted">
                   {t("premiumPriceLoading", lang)}
                 </span>
               )}
             </span>
           </div>
+        </div>
+      )}
 
+      {/* ---- Ne açılıyor / ne ücretsiz: kısa maddeler ------------------- */}
+      <section className="mt-8">
+        <p className="kicker">{t("premiumOpensTitle", lang)}</p>
+        <ul className="mt-3 space-y-2">
+          {PAID.map(key => (
+            <li key={key} className="flex items-start gap-2.5">
+              <Check
+                size={16}
+                strokeWidth={2.6}
+                className="mt-0.5 shrink-0 text-atlas-gold"
+              />
+              <span className="min-w-0 text-body leading-snug text-atlas-ink">
+                {t(key, lang)}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mt-7 rounded-2xl border border-atlas-line bg-atlas-soft p-5">
+        <p className="kicker">{t("premiumFreeTitle", lang)}</p>
+        <ul className="mt-3 space-y-1.5">
+          {FREE.map(key => (
+            <li key={key} className="flex items-start gap-2.5">
+              <span
+                className="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rounded-full bg-atlas-muted/60"
+                aria-hidden
+              />
+              <span className="min-w-0 text-small leading-snug text-atlas-body">
+                {t(key, lang)}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {!isPremium && (
+        <section className="mt-8">
           <Button
             variant="atlasGold"
             size="pill"
-            className="mt-4 w-full"
+            className={cn("w-full", !offer && "opacity-70")}
             disabled={!offer || busy !== null}
             onClick={onBuy}
           >
-            {busy === "buy" ? (
-              <Loader2 size={16} className="animate-spin" />
-            ) : (
-              <Crown size={16} />
-            )}
+            {busy === "buy" && <Loader2 size={16} className="animate-spin" />}
             {t("premiumBuy", lang)}
           </Button>
+          <p className="mt-2 text-center text-small text-atlas-muted">
+            {t("premiumCancelAnytime", lang)}
+          </p>
 
           {/* Zorunlu. Yeni telefon ya da yeniden kurulum sonrası tek yol. */}
-          <Button
-            variant="atlasOutline"
-            size="pill"
-            className="mt-3 w-full"
-            disabled={busy !== null}
+          <button
+            type="button"
             onClick={onRestore}
+            disabled={busy !== null}
+            className="tap mt-5 flex w-full items-center justify-center gap-2 text-small font-semibold text-atlas-muted"
           >
             {busy === "restore" && (
-              <Loader2 size={16} className="animate-spin" />
+              <Loader2 size={14} className="animate-spin" />
             )}
             {t("premiumRestore", lang)}
-          </Button>
+          </button>
 
           {(notice || !canBuy) && (
-            <p className="mt-3 text-small leading-relaxed text-atlas-body">
+            <p className="mt-4 text-center text-small leading-relaxed text-atlas-body">
               {notice ?? t("premiumOnlyOnPhone", lang)}
             </p>
           )}
 
-          <p className="mt-5 text-micro leading-relaxed text-atlas-muted">
+          <p className="mt-6 text-micro leading-relaxed text-atlas-muted">
             {t("premiumRenewalNote", lang)}
           </p>
 
-          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5">
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5">
             <a
               href={APPLE_EULA}
               target="_blank"
@@ -266,9 +275,8 @@ export default function PremiumPage() {
       )}
 
       {/* Hesap ayrı bir şey: üyeliği değil, üyeliğin cihazlar arasında
-          taşınmasını sağlıyor. Girişi olmayana hatırlatılıyor ama satın
-          almanın önüne konmuyor — Apple satın almayı hesap açmaya
-          bağlamayı da kabul etmiyor. */}
+          taşınmasını sağlıyor. Satın almanın önüne konmuyor — Apple
+          satın almayı hesap açmaya bağlamayı kabul etmiyor. */}
       {!isAuthenticated && (
         <section className="mt-8 rounded-2xl border border-atlas-line bg-atlas-surface p-5 shadow-card">
           <p className="text-small leading-relaxed text-atlas-body">
