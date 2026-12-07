@@ -238,4 +238,160 @@ export const packingExtras2: Record<string, Record<Season, ExtraList>> = {
       ar: ['معطف صوفي', 'كنزة محبوكة', 'بنطال ضيق', 'حذاء جلدي', 'قبعة صوف'],
     },
   },
+  greece: {
+    spring: {
+      zh: ['轻薄防风外套', '长袖亚麻衬衫', '直筒长裤', '防滑平底鞋', '可遮肩的薄披肩'],
+      hi: ['हल्का विंडब्रेकर', 'फुल-स्लीव लिनन शर्ट', 'सीधी पतलून', 'फिसलन-रोधी फ्लैट जूते', 'कंधे ढकने वाला पतला शॉल'],
+      es: ['Un cortavientos ligero', 'Camisa de lino de manga larga', 'Pantalón recto', 'Zapatos planos antideslizantes', 'Un chal fino para cubrir los hombros'],
+      ar: ['سترة خفيفة واقية من الريح', 'قميص كتان بأكمام طويلة', 'بنطال مستقيم', 'حذاء مسطح غير قابل للانزلاق', 'شال رفيع لتغطية الكتفين'],
+    },
+    summer: {
+      zh: ['亚麻衬衫', '轻薄棉质长裤', '皮革凉鞋', '宽檐帽', '应对傍晚海风的薄开衫'],
+      hi: ['लिनन शर्ट', 'हल्की सूती पतलून', 'चमड़े के सैंडल', 'चौड़े किनारे वाली टोपी', 'शाम की हवा के लिए पतला कार्डिगन'],
+      es: ['Camisa de lino', 'Pantalón ligero de algodón', 'Sandalias de cuero', 'Un sombrero de ala ancha', 'Un cárdigan fino para la brisa del atardecer'],
+      ar: ['قميص كتان', 'بنطال قطني خفيف', 'صندل جلدي', 'قبعة عريضة الحواف', 'كارديغان رفيع لنسيم المساء'],
+    },
+    autumn: {
+      zh: ['薄针织衫', '深色长裤', '防水运动鞋', '轻便雨衣', '薄围巾'],
+      hi: ['पतला निट स्वेटर', 'गहरे रंग की पतलून', 'पानी-रोधी स्नीकर', 'हल्की रेन जैकेट', 'पतला स्कार्फ'],
+      es: ['Jersey de punto fino', 'Pantalón de tono oscuro', 'Zapatillas resistentes al agua', 'Una chaqueta ligera de lluvia', 'Una bufanda fina'],
+      ar: ['كنزة تريكو رفيعة', 'بنطال بلون داكن', 'حذاء رياضي مقاوم للماء', 'سترة مطر خفيفة', 'وشاح رفيع'],
+    },
+    winter: {
+      zh: ['羊毛衫', '厚长裤', '中厚大衣', '防水靴', '雨伞'],
+      hi: ['ऊनी स्वेटर', 'मोटी पतलून', 'मध्यम मोटाई का कोट', 'वाटरप्रूफ बूट', 'बारिश के लिए छाता'],
+      es: ['Jersey de lana', 'Pantalón grueso', 'Un abrigo de peso medio', 'Botas impermeables', 'Un paraguas para la lluvia'],
+      ar: ['كنزة صوفية', 'بنطال سميك', 'معطف متوسط السماكة', 'حذاء مقاوم للماء', 'مظلة للمطر'],
+    },
+  },
+  portugal: {
+    spring: {
+      zh: ['轻薄夹克', '长袖棉质上衣', '直筒长裤', '适合爬坡的防滑鞋', '薄围巾'],
+      hi: ['हल्की जैकेट', 'सूती फुल-स्लीव टॉप', 'सीधी पतलून', 'ढलानों के लिए पकड़ वाले जूते', 'हल्का स्कार्फ'],
+      es: ['Una chaqueta ligera', 'Prenda de algodón de manga larga', 'Pantalón recto', 'Zapatos con agarre para las cuestas', 'Una bufanda ligera'],
+      ar: ['سترة خفيفة', 'قطعة علوية قطنية بأكمام طويلة', 'بنطال مستقيم', 'حذاء بقبضة جيدة للمرتفعات', 'وشاح خفيف'],
+    },
+    summer: {
+      zh: ['亚麻衬衫', '轻薄长裤', '舒适凉鞋', '抵挡大西洋阳光的帽子', '应对海风的开衫'],
+      hi: ['लिनन शर्ट', 'हल्की पतलून', 'आरामदायक सैंडल', 'अटलांटिक धूप के लिए टोपी', 'समुद्री हवा के लिए कार्डिगन'],
+      es: ['Camisa de lino', 'Pantalón ligero', 'Sandalias cómodas', 'Un sombrero contra el sol atlántico', 'Un cárdigan para el viento del océano'],
+      ar: ['قميص كتان', 'بنطال خفيف', 'صندل مريح', 'قبعة تقي شمس الأطلسي', 'كارديغان لرياح المحيط'],
+    },
+    autumn: {
+      zh: ['薄针织衫', '深色牛仔裤', '防水鞋', '防雨外套', '折叠伞'],
+      hi: ['पतला निटवियर', 'गहरी जीन्स', 'पानी-रोधी जूते', 'रेन शेल', 'छोटा छाता'],
+      es: ['Un punto fino', 'Vaqueros oscuros', 'Zapatos resistentes al agua', 'Un cortavientos impermeable', 'Un paraguas plegable'],
+      ar: ['تريكو رفيع', 'جينز داكن', 'حذاء مقاوم للماء', 'سترة مطر خفيفة', 'مظلة قابلة للطي'],
+    },
+    winter: {
+      zh: ['羊毛衫', '厚长裤', '防水大衣', '适合湿滑石板路的防滑靴', '羊毛围巾'],
+      hi: ['ऊनी स्वेटर', 'मोटी पतलून', 'वाटरप्रूफ कोट', 'गीले पत्थरों के लिए पकड़ वाले बूट', 'ऊनी स्कार्फ'],
+      es: ['Jersey de lana', 'Pantalón grueso', 'Un abrigo impermeable', 'Botas con agarre para los adoquines mojados', 'Una bufanda de lana'],
+      ar: ['كنزة صوفية', 'بنطال سميك', 'معطف مقاوم للماء', 'حذاء بقبضة للحصى المبلل', 'وشاح صوفي'],
+    },
+  },
+  vietnam: {
+    spring: {
+      zh: ['透气棉衬衫', '轻薄长裤', '舒适步行鞋', '轻便雨衣', '进寺庙遮肩的围巾'],
+      hi: ['साँस लेने वाली सूती शर्ट', 'हल्की पतलून', 'आरामदायक पैदल जूते', 'हल्की रेन जैकेट', 'मंदिर में कंधे ढकने का स्कार्फ'],
+      es: ['Camisa de algodón transpirable', 'Pantalón ligero', 'Zapatos cómodos para caminar', 'Una chaqueta ligera de lluvia', 'Un pañuelo para cubrir los hombros en un templo'],
+      ar: ['قميص قطني يسمح بالتهوية', 'بنطال خفيف', 'حذاء مشي مريح', 'سترة مطر خفيفة', 'وشاح لتغطية الكتفين في المعبد'],
+    },
+    summer: {
+      zh: ['速干T恤', '轻薄棉质长裤', '速干凉鞋', '可收纳雨披', '宽檐帽'],
+      hi: ['जल्दी सूखने वाली टी', 'हल्की सूती पतलून', 'जल्दी सूखने वाले सैंडल', 'मोड़ी जा सकने वाली रेन पोंचो', 'चौड़े किनारे वाली टोपी'],
+      es: ['Camiseta de secado rápido', 'Pantalón ligero de algodón', 'Sandalias que secan rápido', 'Un poncho de lluvia plegable', 'Un sombrero de ala ancha'],
+      ar: ['تي شيرت سريع الجفاف', 'بنطال قطني خفيف', 'صندل سريع الجفاف', 'معطف مطر قابل للطي', 'قبعة عريضة الحواف'],
+    },
+    autumn: {
+      zh: ['长袖棉衬衫', '轻薄长裤', '防水鞋', '防雨外套', '薄围巾'],
+      hi: ['फुल-स्लीव सूती शर्ट', 'हल्की पतलून', 'पानी-रोधी जूते', 'रेन शेल', 'पतला स्कार्फ'],
+      es: ['Camisa de algodón de manga larga', 'Pantalón ligero', 'Zapatos resistentes al agua', 'Un cortavientos impermeable', 'Una bufanda fina'],
+      ar: ['قميص قطني بأكمام طويلة', 'بنطال خفيف', 'حذاء مقاوم للماء', 'سترة مطر خفيفة', 'وشاح رفيع'],
+    },
+    winter: {
+      zh: ['北部需要的薄针织衫', '直筒长裤', '包头鞋', '轻薄夹克', '薄围巾'],
+      hi: ['उत्तर के लिए पतला निटवियर', 'सीधी पतलून', 'बंद जूते', 'हल्की जैकेट', 'पतला स्कार्फ'],
+      es: ['Un punto fino para el norte', 'Pantalón recto', 'Zapatos cerrados', 'Una chaqueta ligera', 'Una bufanda fina'],
+      ar: ['تريكو رفيع للشمال', 'بنطال مستقيم', 'حذاء مغلق', 'سترة خفيفة', 'وشاح رفيع'],
+    },
+  },
+  argentina: {
+    spring: {
+      zh: ['轻薄夹克', '长袖棉质上衣', '直筒长裤', '舒适步行鞋', '晚间用的围巾'],
+      hi: ['हल्की जैकेट', 'सूती फुल-स्लीव टॉप', 'सीधी पतलून', 'आरामदायक पैदल जूते', 'शाम के लिए स्कार्फ'],
+      es: ['Una chaqueta ligera', 'Prenda de algodón de manga larga', 'Pantalón recto', 'Zapatos cómodos para caminar', 'Una bufanda para la noche'],
+      ar: ['سترة خفيفة', 'قطعة علوية قطنية بأكمام طويلة', 'بنطال مستقيم', 'حذاء مشي مريح', 'وشاح للمساء'],
+    },
+    summer: {
+      zh: ['亚麻衬衫', '轻薄长裤', '皮革凉鞋', '遮阳帽', '用于深夜晚餐的薄开衫'],
+      hi: ['लिनन शर्ट', 'हल्की पतलून', 'चमड़े के सैंडल', 'धूप के लिए टोपी', 'देर रात के खाने के लिए पतला कार्डिगन'],
+      es: ['Camisa de lino', 'Pantalón ligero', 'Sandalias de cuero', 'Un sombrero para el sol', 'Un cárdigan fino para una cena tardía'],
+      ar: ['قميص كتان', 'بنطال خفيف', 'صندل جلدي', 'قبعة للشمس', 'كارديغان رفيع لعشاء متأخر'],
+    },
+    autumn: {
+      zh: ['薄针织衫', '深色牛仔裤', '皮鞋', '中厚夹克', '羊毛围巾'],
+      hi: ['पतला निटवियर', 'गहरी जीन्स', 'चमड़े के जूते', 'मध्यम मोटाई की जैकेट', 'ऊनी स्कार्फ'],
+      es: ['Un punto fino', 'Vaqueros oscuros', 'Zapatos de cuero', 'Una chaqueta de peso medio', 'Una bufanda de lana'],
+      ar: ['تريكو رفيع', 'جينز داكن', 'حذاء جلدي', 'سترة متوسطة السماكة', 'وشاح صوفي'],
+    },
+    winter: {
+      zh: ['羊毛衫', '厚长裤', '防风大衣', '保暖靴', '南部需要的手套'],
+      hi: ['ऊनी स्वेटर', 'मोटी पतलून', 'हवा-रोधी कोट', 'गर्म बूट', 'दक्षिण के लिए दस्ताने'],
+      es: ['Jersey de lana', 'Pantalón grueso', 'Un abrigo cortaviento', 'Botas abrigadas', 'Guantes para el sur'],
+      ar: ['كنزة صوفية', 'بنطال سميك', 'معطف واقٍ من الريح', 'حذاء دافئ', 'قفازات للجنوب'],
+    },
+  },
+  scotland: {
+    spring: {
+      zh: ['防水夹克', '长袖上衣', '直筒长裤', '防水靴', '羊毛围巾'],
+      hi: ['वाटरप्रूफ जैकेट', 'फुल-स्लीव टॉप', 'सीधी पतलून', 'वाटरप्रूफ बूट', 'ऊनी स्कार्फ'],
+      es: ['Una chaqueta impermeable', 'Prenda de manga larga', 'Pantalón recto', 'Botas impermeables', 'Una bufanda de lana'],
+      ar: ['سترة مقاومة للماء', 'قطعة علوية بأكمام طويلة', 'بنطال مستقيم', 'حذاء مقاوم للماء', 'وشاح صوفي'],
+    },
+    summer: {
+      zh: ['薄毛衣', '直筒长裤', '防水鞋', '可收纳防雨外套', '薄围巾'],
+      hi: ['हल्का स्वेटर', 'सीधी पतलून', 'पानी-रोधी जूते', 'मोड़ी जा सकने वाली रेन शेल', 'पतला स्कार्फ'],
+      es: ['Un jersey ligero', 'Pantalón recto', 'Zapatos resistentes al agua', 'Un cortavientos impermeable plegable', 'Una bufanda fina'],
+      ar: ['كنزة خفيفة', 'بنطال مستقيم', 'حذاء مقاوم للماء', 'سترة مطر قابلة للطي', 'وشاح رفيع'],
+    },
+    autumn: {
+      zh: ['羊毛衫', '深色牛仔裤', '防水靴', '防风大衣', '羊毛帽'],
+      hi: ['ऊनी स्वेटर', 'गहरी जीन्स', 'वाटरप्रूफ बूट', 'हवा-रोधी कोट', 'ऊनी टोपी'],
+      es: ['Jersey de lana', 'Vaqueros oscuros', 'Botas impermeables', 'Un abrigo cortaviento', 'Un gorro de lana'],
+      ar: ['كنزة صوفية', 'جينز داكن', 'حذاء مقاوم للماء', 'معطف واقٍ من الريح', 'قبعة صوفية'],
+    },
+    winter: {
+      zh: ['厚羊毛衫', '保暖内衣', '厚长裤', '加绒防水大衣', '防水靴'],
+      hi: ['मोटा ऊनी स्वेटर', 'थर्मल बेस लेयर', 'मोटी पतलून', 'अस्तर वाला वाटरप्रूफ कोट', 'वाटरप्रूफ बूट'],
+      es: ['Jersey grueso de lana', 'Capa térmica interior', 'Pantalón grueso', 'Un abrigo impermeable con aislamiento', 'Botas impermeables'],
+      ar: ['كنزة صوفية سميكة', 'طبقة داخلية حرارية', 'بنطال سميك', 'معطف مقاوم للماء ومبطّن', 'حذاء مقاوم للماء'],
+    },
+  },
+  ireland: {
+    spring: {
+      zh: ['防水夹克', '长袖棉质上衣', '直筒长裤', '防水鞋', '薄围巾'],
+      hi: ['वाटरप्रूफ जैकेट', 'सूती फुल-स्लीव टॉप', 'सीधी पतलून', 'पानी-रोधी जूते', 'हल्का स्कार्फ'],
+      es: ['Una chaqueta impermeable', 'Prenda de algodón de manga larga', 'Pantalón recto', 'Zapatos resistentes al agua', 'Una bufanda ligera'],
+      ar: ['سترة مقاومة للماء', 'قطعة علوية قطنية بأكمام طويلة', 'بنطال مستقيم', 'حذاء مقاوم للماء', 'وشاح خفيف'],
+    },
+    summer: {
+      zh: ['薄针织衫', '直筒长裤', '舒适步行鞋', '可收纳雨衣', '放晴时用的墨镜'],
+      hi: ['हल्का निटवियर', 'सीधी पतलून', 'आरामदायक पैदल जूते', 'मोड़ी जा सकने वाली रेन जैकेट', 'धूप खिलने पर चश्मा'],
+      es: ['Un punto ligero', 'Pantalón recto', 'Zapatos cómodos para caminar', 'Una chaqueta de lluvia plegable', 'Gafas de sol para los claros'],
+      ar: ['تريكو خفيف', 'بنطال مستقيم', 'حذاء مشي مريح', 'سترة مطر قابلة للطي', 'نظارة شمس لفترات الصفاء'],
+    },
+    autumn: {
+      zh: ['羊毛衫', '深色牛仔裤', '防水靴', '雨衣大衣', '羊毛围巾'],
+      hi: ['ऊनी स्वेटर', 'गहरी जीन्स', 'वाटरप्रूफ बूट', 'रेन कोट', 'ऊनी स्कार्फ'],
+      es: ['Jersey de lana', 'Vaqueros oscuros', 'Botas impermeables', 'Un abrigo de lluvia', 'Una bufanda de lana'],
+      ar: ['كنزة صوفية', 'جينز داكن', 'حذاء مقاوم للماء', 'معطف مطر', 'وشاح صوفي'],
+    },
+    winter: {
+      zh: ['厚羊毛衫', '保暖内衣', '厚长裤', '防水冬季大衣', '防水靴'],
+      hi: ['मोटा ऊनी स्वेटर', 'थर्मल बेस लेयर', 'मोटी पतलून', 'वाटरप्रूफ विंटर कोट', 'वाटरप्रूफ बूट'],
+      es: ['Jersey grueso de lana', 'Capa térmica interior', 'Pantalón grueso', 'Un abrigo de invierno impermeable', 'Botas impermeables'],
+      ar: ['كنزة صوفية سميكة', 'طبقة داخلية حرارية', 'بنطال سميك', 'معطف شتوي مقاوم للماء', 'حذاء مقاوم للماء'],
+    },
+  },
 }
