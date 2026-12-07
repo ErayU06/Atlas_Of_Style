@@ -15,7 +15,9 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
-    "db:seed:review": "node db/seed-review-user.mjs"
+    "db:seed:review": "node db/seed-review-user.mjs",
+    "db:migrate:verbose": "node scripts/migrate.mjs",
+    "db:check": "node scripts/migrate.mjs --dry"
   },
   "dependencies": {
     "@capacitor/android": "^8.5.0",

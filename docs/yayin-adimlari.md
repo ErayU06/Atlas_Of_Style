@@ -33,19 +33,40 @@ WHERE email IS NOT NULL GROUP BY 1 HAVING count(*) > 1;
 Çıkmak için `\q`.
 
 ### 1.3 Göçleri çalıştır
+
 Kendi bilgisayarında, proje klasöründe:
 
 ```bash
 git pull
 npm install
-DATABASE_URL="<Render'daki External Database URL>" npm run db:migrate
+DATABASE_URL="<External Database URL>" npm run db:check
 ```
 
+Bu **hiçbir şey yazmaz**, yalnızca söyler: hangi sunucuya bağlandığını,
+hangi göçlerin uygulandığını, hangilerinin uygulanacağını. Çıktının ilk
+satırlarında sunucu adını gör — Render'daki veritabanıyla aynı mı?
+
+Beklenen: `0000`–`0004` yanında ✓, `0005`–`0008` yanında → (uygulanacak).
+
+Doğruysa uygula:
+
+```bash
+DATABASE_URL="<External Database URL>" npm run db:migrate:verbose
+```
+
+Sonunda dört satırın da ✓ olması ve **"Veritabanı hazır."** yazması gerekiyor.
+
 `External Database URL`'i Render → veritabanı → **Connections** altından
-kopyalarsın.
+kopyalarsın. **İç (Internal) adresi kullanma** — o yalnızca Render'ın
+içinden çözülür, dışarıdan bağlantı sessizce asılı kalır.
 
 ⚠️ **`npm run db:push` ÇALIŞTIRMA.** O komut şemayı karşılaştırıp sütun
-düşürebiliyor. Yalnızca `db:migrate`.
+düşürebiliyor.
+
+> `npm run db:migrate` (drizzle-kit) de aynı işi yapıyor ama hangi
+> veritabanına bağlandığını yazmıyor ve bir şey uygulamadığında sessizce
+> çıkıyor. `db:migrate:verbose` onun yerine kullanılıyor; kayıt tutma
+> biçimi birebir aynı (`drizzle.__drizzle_migrations`), yalnızca konuşuyor.
 
 ### 1.4 Doğrula
 Yine `psql` ile:

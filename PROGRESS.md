@@ -393,6 +393,25 @@ sonra şehri olmayan ülkeler, sonra kalanlar.
 | Dönem | `eras/era-<yıl>.jpg` | 896×1200 | 200 KB |
 | Yemek / durak | `food|place/<ad>.jpg` | 560×560 (3×3'ten gelirse 320×320) | 70 KB |
 
+### Göçler
+- **`npm run db:migrate` sessiz.** Hangi veritabanına bağlandığını yazmıyor,
+  bağlantı asılı kalırsa süresiz bekliyor, uygulanacak bir şey yoksa hiçbir
+  şey demeden çıkıyor. Yerine **`npm run db:migrate:verbose`**
+  (`scripts/migrate.mjs`) kullanılıyor: sunucu adını, uygulanmışları,
+  uygulanacakları ve sonucu yazıyor. Kayıt tutma biçimi aynı — drizzle-orm'un
+  kendi `migrate()` fonksiyonunu çağırıyor, `drizzle.__drizzle_migrations`
+  bozulmuyor. Yalnızca teşhis için: `npm run db:check`.
+- **Render `main`'den yayında.** `main`'de yalnızca `0000`–`0004` var; bu
+  yüzden sunucu açılışta doğru olarak "[migrate] up to date" diyor. `0005`
+  (journal_entries) **canlıda uygulanmamış** — yani günlük özelliği canlıda
+  çalışmıyor olabilir. Yeni dal yayına alınınca sunucu kendi kendine
+  uygular; elle göç yapılacaksa 0005 de listede.
+- **İç (Internal) Render adresi dışarıdan çözülmez** ve bağlantı sessizce
+  asılı kalır. Dışarıdan her zaman External Database URL.
+- Yerel Postgres ile canlının durumu taklit edilip göçler denendi: mevcut
+  kullanıcı satırları, favoriler ve e-postası olmayan hesaplar bozulmadan
+  geçti; ikinci kez çalıştırmak güvenli.
+
 ### Kod tuzakları (hepsi bu oturumda yaşandı)
 - `npm run check` (`tsc -b`) **eski `baseUrl` uyarısı yüzünden hata veriyor.**
   Kullan: `npx tsc --noEmit -p tsconfig.app.json`.
