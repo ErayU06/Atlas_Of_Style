@@ -12,7 +12,9 @@ export const seasonNames: Record<Season, Record<Lang, string>> = {
   winter: { tr: 'Kış', en: 'Winter', zh: '冬天', hi: 'सर्दी', es: 'invierno', ar: 'الشتاء' },
 }
 
-const southern = new Set(['australia', 'brazil', 'south-africa'])
+// Güney yarımküre: mevsim ters çevriliyor. Arjantin buraya sonradan
+// eklendi — yokken Ocak için kış bavulu öneriliyordu, oysa orada yaz.
+const southern = new Set(['australia', 'brazil', 'south-africa', 'argentina'])
 
 export function seasonForMonth(month: number, slug: string): Season {
   let s: Season
@@ -392,6 +394,130 @@ packingData.australia = {
   winter: {
     tr: ['Orta kalınlıkta ceket', 'Triko', 'Bot / kapalı ayakkabı', 'Katmanlı parçalar', 'Eşarp (güney için)'],
     en: ['Mid-weight jacket', 'Knitwear', 'Boots / closed shoes', 'Layers', 'Scarf for the south'],
+  },
+}
+
+
+/**
+ * Son altı ülke. Dosyanın başındaki nesne kapandıktan sonra, diğer geç
+ * eklenenlerle aynı biçimde atanıyorlar.
+ *
+ * Bu altısında daha önce **hiç** bavul listesi yoktu: "Ne giymeliyim?"
+ * onları seçtiriyor ama altını boş bırakıyordu. Her mevsimde üst ve alt
+ * birlikte yazıldı, böylece Stil Reçetesi ve günlük kombin planı baştan
+ * aşağı bir kıyafet kurabiliyor.
+ */
+packingData.greece = {
+  spring: {
+    tr: ['Hafif rüzgârlık', 'Uzun kollu keten gömlek', 'Düz kesim pantolon', 'Kaymayan düz ayakkabı', 'Omuz örten ince şal'],
+    en: ['A light windbreaker', 'Long-sleeve linen shirt', 'Straight trousers', 'Flat non-slip shoes', 'A thin shawl for covered shoulders'],
+  },
+  summer: {
+    tr: ['Keten gömlek', 'Hafif pamuklu pantolon', 'Deri sandalet', 'Geniş kenarlı şapka', 'Akşam esintisi için ince hırka'],
+    en: ['Linen shirt', 'Light cotton trousers', 'Leather sandals', 'A wide-brimmed hat', 'A thin cardigan for the evening breeze'],
+  },
+  autumn: {
+    tr: ['İnce triko', 'Koyu tonlu pantolon', 'Su tutmayan spor ayakkabı', 'Hafif yağmurluk', 'İnce atkı'],
+    en: ['Fine knit sweater', 'Dark-toned trousers', 'Water-resistant sneakers', 'A light rain jacket', 'A thin scarf'],
+  },
+  winter: {
+    tr: ['Yün kazak', 'Kalın pantolon', 'Orta kalınlıkta palto', 'Su geçirmez bot', 'Yağmur için şemsiye'],
+    en: ['Wool sweater', 'Heavy trousers', 'A mid-weight coat', 'Waterproof boots', 'An umbrella for the rain'],
+  },
+}
+
+packingData.portugal = {
+  spring: {
+    tr: ['Hafif ceket', 'Uzun kollu pamuklu üst', 'Düz kesim pantolon', 'Yokuşlar için tutuşu iyi ayakkabı', 'İnce eşarp'],
+    en: ['A light jacket', 'Cotton long-sleeve top', 'Straight trousers', 'Shoes with grip for the hills', 'A light scarf'],
+  },
+  summer: {
+    tr: ['Keten gömlek', 'Hafif pantolon', 'Rahat sandalet', 'Atlantik güneşine karşı şapka', 'Okyanus rüzgârı için hırka'],
+    en: ['Linen shirt', 'Light trousers', 'Comfortable sandals', 'A hat against the Atlantic sun', 'A cardigan for the ocean wind'],
+  },
+  autumn: {
+    tr: ['İnce triko', 'Koyu jean', 'Su tutmayan ayakkabı', 'Yağmurluk', 'Katlanır şemsiye'],
+    en: ['A fine knit', 'Dark jeans', 'Water-resistant shoes', 'A rain shell', 'A compact umbrella'],
+  },
+  winter: {
+    tr: ['Yün kazak', 'Kalın pantolon', 'Su geçirmez palto', 'Islak arnavut kaldırımı için tutuşlu bot', 'Yün atkı'],
+    en: ['Wool sweater', 'Heavy trousers', 'A waterproof coat', 'Boots with grip for wet cobbles', 'A wool scarf'],
+  },
+}
+
+packingData.vietnam = {
+  spring: {
+    tr: ['Nefes alan pamuklu gömlek', 'Hafif pantolon', 'Rahat yürüyüş ayakkabısı', 'Hafif yağmurluk', 'Tapınakta omuz örtmek için eşarp'],
+    en: ['Breathable cotton shirt', 'Light trousers', 'Comfortable walking shoes', 'A light rain jacket', 'A scarf to cover shoulders at a temple'],
+  },
+  summer: {
+    tr: ['Çabuk kuruyan tişört', 'Hafif pamuklu pantolon', 'Çabuk kuruyan sandalet', 'Katlanır yağmurluk', 'Geniş kenarlı şapka'],
+    en: ['Quick-dry tee', 'Light cotton trousers', 'Sandals that dry fast', 'A packable rain poncho', 'A wide-brimmed hat'],
+  },
+  autumn: {
+    tr: ['Uzun kollu pamuklu gömlek', 'Hafif pantolon', 'Su tutmayan ayakkabı', 'Yağmurluk', 'İnce atkı'],
+    en: ['Long-sleeve cotton shirt', 'Light trousers', 'Water-resistant shoes', 'A rain shell', 'A thin scarf'],
+  },
+  winter: {
+    tr: ['Kuzey için ince triko', 'Düz kesim pantolon', 'Kapalı ayakkabı', 'Hafif ceket', 'İnce atkı'],
+    en: ['A fine knit for the north', 'Straight trousers', 'Closed shoes', 'A light jacket', 'A thin scarf'],
+  },
+}
+
+packingData.argentina = {
+  spring: {
+    tr: ['Hafif ceket', 'Uzun kollu pamuklu üst', 'Düz kesim pantolon', 'Rahat yürüyüş ayakkabısı', 'Akşam için atkı'],
+    en: ['A light jacket', 'Cotton long-sleeve top', 'Straight trousers', 'Comfortable walking shoes', 'A scarf for the evening'],
+  },
+  summer: {
+    tr: ['Keten gömlek', 'Hafif pantolon', 'Deri sandalet', 'Güneş için şapka', 'Geç akşam yemeği için ince hırka'],
+    en: ['Linen shirt', 'Light trousers', 'Leather sandals', 'A hat for the sun', 'A light cardigan for a late dinner'],
+  },
+  autumn: {
+    tr: ['İnce triko', 'Koyu jean', 'Deri ayakkabı', 'Orta kalınlıkta ceket', 'Yün atkı'],
+    en: ['A fine knit', 'Dark jeans', 'Leather shoes', 'A mid-weight jacket', 'A wool scarf'],
+  },
+  winter: {
+    tr: ['Yün kazak', 'Kalın pantolon', 'Rüzgâr geçirmez palto', 'Sıcak tutan bot', 'Güney için eldiven'],
+    en: ['Wool sweater', 'Heavy trousers', 'A windproof coat', 'Warm boots', 'Gloves for the south'],
+  },
+}
+
+packingData.scotland = {
+  spring: {
+    tr: ['Su geçirmez ceket', 'Uzun kollu üst', 'Düz kesim pantolon', 'Su geçirmez bot', 'Yün atkı'],
+    en: ['A waterproof jacket', 'Long-sleeve top', 'Straight trousers', 'Waterproof boots', 'A wool scarf'],
+  },
+  summer: {
+    tr: ['İnce kazak', 'Düz kesim pantolon', 'Su tutmayan ayakkabı', 'Katlanır yağmurluk', 'İnce atkı'],
+    en: ['A light sweater', 'Straight trousers', 'Water-resistant shoes', 'A packable rain shell', 'A thin scarf'],
+  },
+  autumn: {
+    tr: ['Yün kazak', 'Koyu jean', 'Su geçirmez bot', 'Rüzgâr geçirmez palto', 'Yün bere'],
+    en: ['Wool sweater', 'Dark jeans', 'Waterproof boots', 'A windproof coat', 'A wool hat'],
+  },
+  winter: {
+    tr: ['Kalın yün kazak', 'Termal içlik', 'Kalın pantolon', 'İçi astarlı su geçirmez palto', 'Su geçirmez bot'],
+    en: ['Heavy wool sweater', 'Thermal base layer', 'Heavy trousers', 'An insulated waterproof coat', 'Waterproof boots'],
+  },
+}
+
+packingData.ireland = {
+  spring: {
+    tr: ['Su geçirmez ceket', 'Uzun kollu pamuklu üst', 'Düz kesim pantolon', 'Su tutmayan ayakkabı', 'Hafif eşarp'],
+    en: ['A waterproof jacket', 'Cotton long-sleeve top', 'Straight trousers', 'Water-resistant shoes', 'A light scarf'],
+  },
+  summer: {
+    tr: ['İnce triko', 'Düz kesim pantolon', 'Rahat yürüyüş ayakkabısı', 'Katlanır yağmurluk', 'Açılan hava için güneş gözlüğü'],
+    en: ['A light knit', 'Straight trousers', 'Comfortable walking shoes', 'A packable rain jacket', 'Sunglasses for the bright gaps'],
+  },
+  autumn: {
+    tr: ['Yün kazak', 'Koyu jean', 'Su geçirmez bot', 'Yağmur paltosu', 'Yün atkı'],
+    en: ['Wool sweater', 'Dark jeans', 'Waterproof boots', 'A rain coat', 'A wool scarf'],
+  },
+  winter: {
+    tr: ['Kalın yün kazak', 'Termal içlik', 'Kalın pantolon', 'Su geçirmez kışlık palto', 'Su geçirmez bot'],
+    en: ['Heavy wool sweater', 'Thermal base layer', 'Heavy trousers', 'A waterproof winter coat', 'Waterproof boots'],
   },
 }
 

@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 import { countries } from "@/data/countries";
-import { packingData } from "@/data/packing";
 import { buildOutfitPlan, hasOutfitPlan, MAX_DAYS } from "./outfit-plan";
 import type { Answers } from "./prescription";
 
@@ -39,15 +38,11 @@ describe("günlük kombin planı", () => {
   });
 
   it("bavul listesi olmayan ülkede plan uydurmuyor", () => {
-    // Yunanistan, Portekiz, Vietnam, Arjantin, İskoçya, İrlanda —
-    // `packingData` onları henüz içermiyor. Arayüz bunu `hasOutfitPlan`
-    // ile sorup kullanıcıya söylüyor; boş bir plan göstermiyor.
-    const without = countries.filter((c) => !packingData[c.slug]).map((c) => c.slug);
-    expect(without.length, "bu liste dolu olmamalı — bavul içeriği eksik").toBeGreaterThan(0);
-    for (const slug of without) {
-      expect(hasOutfitPlan(slug)).toBe(false);
-      expect(buildOutfitPlan({ ...base, countrySlug: slug }, 5, "tr")).toEqual([]);
-    }
+    // Artık 25 ülkenin hepsinde liste var (bkz. `packing.test.ts`), ama
+    // mekanizma yerinde durmalı: listesi olmayan bir slug plan üretmemeli,
+    // yarım bir şey göstermektense hiçbir şey göstermemeli.
+    expect(hasOutfitPlan("atlantis")).toBe(false);
+    expect(buildOutfitPlan({ ...base, countrySlug: "atlantis" }, 5, "tr")).toEqual([]);
   });
 
   it("hiçbir gün yarım kalmıyor", () => {
