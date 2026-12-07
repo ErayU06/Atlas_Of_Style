@@ -15,6 +15,7 @@ import {
 } from 'lucide-react'
 import { useApp } from '@/context/AppContext'
 import { useAuth } from '@/hooks/useAuth'
+import { trpc } from '@/providers/trpc'
 import { usePremium } from '@/hooks/usePremium'
 import { useTheme } from '@/hooks/useThemeMode'
 import { t } from '@/i18n'
@@ -65,6 +66,116 @@ function Stat({
     </Link>
   ) : (
     <div className={className}>{body}</div>
+  )
+}
+
+/**
+ * E-postası olmayan hesaba e-posta ekleten kart.
+ *
+ * Kayıt ekranı e-postayı sormadan açılmış hesaplar var; zorunlu tutup
+ * onları dışarıda bırakmak yerine burada isteniyor. "Sonra" denince bir
+ * hafta görünmüyor — her açılışta çıkan bir kart ricadan çok dayatmadır.
+ */
+const LATER_KEY = 'aos-email-later'
+const LATER_MS = 7 * 24 * 60 * 60 * 1000
+
+function AddEmailCard() {
+  const { lang } = useApp()
+  const [value, setValue] = useState('')
+  const [done, setDone] = useState(false)
+  const [problem, setProblem] = useState<string | null>(null)
+  const [hidden, setHidden] = useState(() => {
+    try {
+      const until = Number(localStorage.getItem(LATER_KEY) ?? 0)
+      return Number.isFinite(until) && until > Date.now()
+    } catch {
+      return false
+    }
+  })
+
+  const utils = trpc.useUtils()
+  const save = trpc.auth.setEmail.useMutation({
+    onSuccess: () => {
+      setDone(true)
+      void utils.auth.me.invalidate()
+    },
+    onError: (err) =>
+      setProblem(
+        err.message === 'email_taken'
+          ? t('errEmailTaken', lang)
+          : t('errEmailFormat', lang),
+      ),
+  })
+
+  if (hidden) return null
+
+  if (done) {
+    return (
+      <div className="mt-4 rounded-3xl border border-atlas-sage/30 bg-atlas-sage/[0.08] p-5">
+        <p className="text-small font-semibold text-atlas-ink">
+          {t('addEmailDone', lang)}
+        </p>
+      </div>
+    )
+  }
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault()
+    setProblem(null)
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value.trim())) {
+      setProblem(t('errEmailFormat', lang))
+      return
+    }
+    save.mutate({ email: value.trim().toLowerCase() })
+  }
+
+  return (
+    <form
+      onSubmit={submit}
+      className="mt-4 rounded-3xl border border-atlas-line bg-atlas-surface p-5 shadow-card"
+    >
+      <p className="font-serif text-lead font-semibold text-atlas-ink">
+        {t('addEmailTitle', lang)}
+      </p>
+      <p className="mt-1.5 text-small leading-relaxed text-atlas-muted">
+        {t('addEmailDesc', lang)}
+      </p>
+      <input
+        type="email"
+        inputMode="email"
+        value={value}
+        onChange={(e) => setValue(e.target.value)}
+        placeholder={t('email', lang)}
+        autoCapitalize="none"
+        autoCorrect="off"
+        className="mt-3.5 w-full rounded-full border border-atlas-line bg-atlas-paper py-3 px-4 text-base md:text-sm text-atlas-ink outline-none placeholder:text-atlas-muted/70 focus:border-atlas-clay/50"
+      />
+      {problem && (
+        <p role="alert" className="mt-2 text-small text-destructive">
+          {problem}
+        </p>
+      )}
+      <div className="mt-3.5 flex gap-2.5">
+        <Button type="submit" variant="atlas" size="pill-sm" disabled={save.isPending}>
+          {t('addEmailSave', lang)}
+        </Button>
+        <Button
+          type="button"
+          variant="atlasOutline"
+          size="pill-sm"
+          onClick={() => {
+            try {
+              localStorage.setItem(LATER_KEY, String(Date.now() + LATER_MS))
+            } catch {
+              /* depolama kapalıysa yalnızca bu oturumda gizlenir */
+            }
+            setHidden(true)
+          }}
+        >
+          {t('addEmailLater', lang)}
+        </Button>
+      </div>
+    </form>
   )
 }
 
@@ -210,6 +321,9 @@ export default function ProfilePage() {
         )
       )}
 
+      {/* E-postası olmayan hesaplar için; varsa hiç çıkmıyor. */}
+      {isAuthenticated && user && !user.email && <AddEmailCard />}
+
       {/* ---- Üyelik ------------------------------------------------------
           Hesap ile üyelik ayrı şeyler oldu; profilin kullanıcıya hangisinin
           açık olduğunu söylemesi gerekiyor. */}
@@ -293,6 +407,12 @@ export default function ProfilePage() {
                   <AlertDialogTitle>{t('deleteAccountTitle', lang)}</AlertDialogTitle>
                   <AlertDialogDescription>
                     {t('deleteAccountDesc', lang)}
+                  </AlertDialogDescription>
+                  {/* Abonelik Apple'da; hesabı silmek onu durdurmuyor.
+                      Söylenmezse kullanıcı hesabını siler ve ödeme
+                      çekilmeye devam eder. */}
+                  <AlertDialogDescription className="mt-2">
+                    {t('deleteAccountSubNote', lang)}
                   </AlertDialogDescription>
                 </AlertDialogHeader>
                 {deleteError && <p className="text-sm text-destructive">{deleteError}</p>}

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
-import { ChevronLeft, UserRound, Lock } from "lucide-react";
+import { ChevronLeft, UserRound, Lock, Mail } from "lucide-react";
 import { Capacitor } from "@capacitor/core";
 import { trpc, API_BASE_URL, TRPC_URL } from "@/providers/trpc";
 import { useApp } from "@/context/AppContext";
@@ -14,6 +14,8 @@ export default function Login() {
 
   const [tab, setTab] = useState<"login" | "signup">("signup");
   const [username, setUsername] = useState("");
+  /** Kayıtta zorunlu; girişte kullanılmıyor (orada tek alan var). */
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<{ message: string; detail: string } | null>(null);
 
@@ -64,7 +66,11 @@ export default function Login() {
 
     const message =
       code === "CONFLICT"
-        ? t("errTaken", lang)
+        ? rawMessage === "email_taken"
+          ? t("errEmailTaken", lang)
+          : rawMessage === "username_taken"
+            ? t("errUsernameTaken", lang)
+            : t("errTaken", lang)
         : code === "UNAUTHORIZED"
           ? t("errWrong", lang)
           : code === "BAD_REQUEST"
@@ -85,15 +91,42 @@ export default function Login() {
   const signupMutation = trpc.localAuth.signup.useMutation({ onSuccess, onError });
   const pending = loginMutation.isPending || signupMutation.isPending;
 
+  /**
+   * Sunucu aynı kuralları yeniden uyguluyor; buradaki kontrol yalnızca
+   * kullanıcıyı bir gidiş-dönüş beklemekten kurtarmak için. Girişte
+   * uygulanmıyor: eski ve kısa şifreyle kaydolmuş biri kendi hesabına
+   * girebilmeli.
+   */
+  const localProblem = (): string | null => {
+    if (tab === "login") return null;
+    if (!/^[a-z0-9_]{3,24}$/.test(username.trim().toLowerCase()))
+      return t("errUsernameRules", lang);
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.trim()))
+      return t("errEmailFormat", lang);
+    if (password.length < 8) return t("errPasswordShort", lang);
+    const kinds = [/[a-zA-Z]/, /[0-9]/, /[^a-zA-Z0-9]/].filter((re) =>
+      re.test(password),
+    ).length;
+    if (kinds < 2) return t("errPasswordSimple", lang);
+    return null;
+  };
+
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
-    const un = username.trim().toLowerCase();
+    const problem = localProblem();
+    if (problem) {
+      setError({ message: problem, detail: "" });
+      return;
+    }
     if (tab === "login") {
-      loginMutation.mutate({ username: un, password });
+      // Tek alan: e-posta da olabilir kullanıcı adı da. Hangisi olduğunu
+      // sunucu ayırıyor.
+      loginMutation.mutate({ identifier: username.trim(), password });
     } else {
       signupMutation.mutate({
-        username: un,
+        username: username.trim().toLowerCase(),
+        email: email.trim().toLowerCase(),
         password,
         gender: styleGender ?? undefined,
       });
@@ -175,7 +208,11 @@ export default function Login() {
               <input
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
-                placeholder={t("username", lang)}
+                placeholder={
+                  tab === "login"
+                    ? t("identifierLabel", lang)
+                    : t("username", lang)
+                }
                 autoCapitalize="none"
                 autoCorrect="off"
                 required
@@ -186,6 +223,29 @@ export default function Login() {
               <p className="mt-1 pl-4 text-micro text-atlas-muted/70">{t("usernameHint", lang)}</p>
             )}
           </div>
+          {/* Kayıtta zorunlu, girişte yok: girişte zaten tek alan var ve
+              e-posta da oraya yazılabiliyor. */}
+          {tab === "signup" && (
+            <div>
+              <div className="relative">
+                <Mail size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-atlas-muted/70" />
+                <input
+                  type="email"
+                  inputMode="email"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder={t("email", lang)}
+                  autoCapitalize="none"
+                  autoCorrect="off"
+                  required
+                  className="w-full rounded-full border border-atlas-line bg-atlas-surface py-3 pl-11 pr-4 text-base md:text-sm text-atlas-ink shadow-card outline-none placeholder:text-atlas-muted/70 focus:border-atlas-clay/50"
+                />
+              </div>
+              <p className="mt-1 pl-4 text-micro leading-relaxed text-atlas-muted/70">
+                {t("emailHint", lang)}
+              </p>
+            </div>
+          )}
           <div>
             <div className="relative">
               <Lock size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-atlas-muted/70" />

@@ -7,7 +7,12 @@ import { getSessionCookieOptions } from "./lib/cookies";
 import { createRouter, publicQuery } from "./middleware";
 import { signSessionToken } from "./kimi/session";
 import { env } from "./lib/env";
-import { findUserByUnionId, touchLastSignIn, upsertUser } from "./queries/users";
+import {
+  findUserByEmail,
+  findUserByUnionId,
+  touchLastSignIn,
+  upsertUser,
+} from "./queries/users";
 import { findPostgresError } from "./lib/pg-error";
 import { check, clientAddress, forget, record } from "./lib/rate-limit";
 import type { TrpcContext } from "./context";
@@ -39,8 +44,45 @@ function tooManyAttempts(retryAfterMs: number) {
   });
 }
 
-const emailSchema = z.string().trim().min(3).max(320).email();
+const emailSchema = z
+  .string()
+  .trim()
+  .toLowerCase()
+  .min(3)
+  .max(320)
+  .email();
 const genderSchema = z.enum(["male", "female"]);
+
+/**
+ * Kayıt ve sıfırlamadaki şifre kuralı: en az sekiz karakter ve en az iki
+ * tür (harf, rakam, simge).
+ *
+ * **Girişte uygulanmıyor** — orada alt sınır hâlâ 1. Kural girişe de
+ * konsaydı altı haneli şifreyle kaydolmuş mevcut kullanıcılar kendi
+ * hesaplarına giremez olurdu; kuralı sıkmak onları dışarıda bırakmak
+ * anlamına gelemez.
+ */
+const newPasswordSchema = z
+  .string()
+  .min(8)
+  .max(72)
+  .refine(
+    (p) =>
+      [/[a-zA-Z]/, /[0-9]/, /[^a-zA-Z0-9]/].filter((re) => re.test(p))
+        .length >= 2,
+    { message: "password_too_simple" },
+  );
+
+/**
+ * Girişte tek alan var: e-posta ya da kullanıcı adı.
+ *
+ * Kullanıcı hangisiyle kaydolduğunu hatırlamak zorunda kalmasın diye iki
+ * ayrı sekme yok. İçinde "@" geçen her şey e-posta denemesi sayılıyor —
+ * kullanıcı adı alfabesinde "@" yok, o yüzden ayrım kesin.
+ */
+function looksLikeEmail(value: string) {
+  return value.includes("@");
+}
 
 function hashPassword(password: string, salt: string) {
   return crypto.scryptSync(password, salt, 64).toString("hex");
@@ -78,10 +120,16 @@ export const localAuthRouter = createRouter({
     .input(
       z.object({
         username: usernameSchema,
-        password: z.string().min(6).max(72),
+        password: newPasswordSchema,
         name: z.string().min(1).max(60).optional(),
-        // Optional: see db/schema.ts. Offered for account recovery later,
-        // never required for anything the app does today.
+        /**
+         * Şemada **isteğe bağlı kalıyor, yeni uygulamada zorunlu.**
+         *
+         * App Store'daki sürüm bu uca e-posta göndermiyor; zorunlu
+         * yapmak o sürümde kaydı tamamen bozardı. Zorunluluk yeni
+         * istemcinin kayıt ekranında; sunucu yalnızca gelen adresin
+         * benzersiz olmasını güvence altına alıyor.
+         */
         email: emailSchema.optional(),
         // Optional: App Store Review Guideline 5.1.1(ii) bars requiring
         // personal data the core experience doesn't need, and a style atlas
@@ -96,6 +144,11 @@ export const localAuthRouter = createRouter({
       const existing = await findUserByUnionId(unionId);
       if (existing) {
         throw new TRPCError({ code: "CONFLICT", message: "username_taken" });
+      }
+      // Benzersizliği asıl koruyan veritabanı indeksi; bu kontrol yalnızca
+      // kullanıcıya sürücü hatası yerine anlaşılır bir cevap vermek için.
+      if (input.email && (await findUserByEmail(input.email))) {
+        throw new TRPCError({ code: "CONFLICT", message: "email_taken" });
       }
       const salt = crypto.randomBytes(16).toString("hex");
       await upsertUser({
@@ -113,14 +166,39 @@ export const localAuthRouter = createRouter({
 
   login: publicQuery
     .input(
-      z.object({
-        username: usernameSchema,
-        password: z.string().min(1).max(72),
-      }),
+      z
+        .object({
+          /**
+           * Yeni istemci bunu gönderiyor: e-posta ya da kullanıcı adı.
+           */
+          identifier: z.string().trim().min(1).max(320).optional(),
+          /**
+           * App Store'daki sürüm hâlâ bunu gönderiyor, o yüzden kabul
+           * edilmeye devam ediyor. İkisinden biri yeterli.
+           */
+          username: z.string().trim().min(1).max(320).optional(),
+          password: z.string().min(1).max(72),
+        })
+        .refine((v) => !!(v.identifier ?? v.username), {
+          message: "identifier_required",
+        }),
     )
     .mutation(async ({ ctx, input }) => {
-      const unionId = localId(input.username);
+      const raw = (input.identifier ?? input.username ?? "").trim();
       const address = clientAddress(ctx.req.headers);
+
+      /**
+       * E-postayla girişte hesabı önce bulmak gerekiyor, çünkü kaba
+       * kuvvet sayacı `unionId` üzerinden işliyor. Aynı hesap iki ayrı
+       * adla sayılmasın diye sayaç her iki yolda da aynı anahtara
+       * düşüyor. Hesap yoksa yazılan metin anahtar oluyor: var olmayan
+       * bir adrese sınırsız deneme yapılmasın.
+       */
+      const byEmail = looksLikeEmail(raw)
+        ? await findUserByEmail(raw)
+        : undefined;
+      const unionId =
+        byEmail?.unionId ?? (looksLikeEmail(raw) ? `email:${raw}` : localId(raw.toLowerCase()));
       const perUser = `login:${address}:${unionId}`;
       const perAddress = `login:${address}`;
 
@@ -134,7 +212,7 @@ export const localAuthRouter = createRouter({
         if (!verdict.allowed) throw tooManyAttempts(verdict.retryAfterMs);
       }
 
-      const user = await findUserByUnionId(unionId);
+      const user = byEmail ?? (await findUserByUnionId(unionId));
       const invalid = () => {
         record(perUser, ATTEMPT_WINDOW_MS);
         record(perAddress, ATTEMPT_WINDOW_MS);
@@ -172,8 +250,8 @@ export const localAuthRouter = createRouter({
         // upsertUser here used to send an INSERT ... ON CONFLICT carrying no
         // email, which Postgres rejects on the NOT NULL check before it ever
         // looks at the conflict — a 500 on every successful password check.
-        await touchLastSignIn(unionId);
-        const token = await issueSession(ctx, unionId, user.tokenVersion);
+        await touchLastSignIn(user.unionId);
+        const token = await issueSession(ctx, user.unionId, user.tokenVersion);
         return { success: true, token };
       } catch (cause) {
         console.error("[auth] login failed after the password verified", {

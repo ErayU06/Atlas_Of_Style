@@ -42,6 +42,44 @@ export async function findUserByUnionId(unionId: string) {
  * it necessarily ends the account's other sessions too — a single token
  * cannot be singled out without keeping a list of them.
  */
+/**
+ * E-postadan hesap bulur, büyük/küçük harf ayırmadan.
+ *
+ * Karşılaştırma `lower()` ile yapılıyor çünkü benzersizlik indeksi de
+ * öyle kurulu (`0007_unique_email`): "Eray@..." ile "eray@..." aynı
+ * hesap sayılıyor. İkisi farklı sayılsaydı kullanıcı hangi büyük harfle
+ * kaydolduğunu hatırlamak zorunda kalırdı.
+ */
+export async function findUserByEmail(email: string) {
+  const rows = await getDb()
+    .select()
+    .from(schema.users)
+    .where(sql`lower(${schema.users.email}) = lower(${email})`)
+    .limit(1);
+  return rows.at(0);
+}
+
+/**
+ * Hesaba sonradan e-posta ekler.
+ *
+ * Mevcut kullanıcıların çoğunda e-posta yok: kayıt ekranı bunu hiç
+ * sormuyordu. Hesaplarını kaybetmesinler diye e-posta zorunlu
+ * yapılmadı; bunun yerine profilden ekleyebiliyorlar. Şifre sıfırlama
+ * ancak ekledikten sonra çalışıyor ve ekran bunu söylüyor.
+ *
+ * Benzersizliği veritabanı indeksi koruyor; çakışmada sürücü hatası
+ * yukarıya çıkıyor ve çağıran taraf onu "email_taken"a çeviriyor.
+ */
+export async function setUserEmail(
+  userId: number,
+  email: string,
+): Promise<void> {
+  await getDb()
+    .update(schema.users)
+    .set({ email })
+    .where(eq(schema.users.id, userId));
+}
+
 export async function bumpTokenVersion(userId: number): Promise<void> {
   await getDb()
     .update(schema.users)

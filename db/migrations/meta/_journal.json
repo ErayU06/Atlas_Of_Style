@@ -50,6 +50,13 @@
       "when": 1796496711586,
       "tag": "0006_add_premium_to_users",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796657571602,
+      "tag": "0007_unique_email",
+      "breakpoints": true
     }
   ]
 }
