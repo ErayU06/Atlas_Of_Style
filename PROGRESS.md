@@ -228,6 +228,8 @@ yerinde duruyor.
   hangi ekranlarda göründüğü. Yayın öncesi şart.
 - **Premium kurulumu:** `docs/premium-setup.md` — üç adım, hiçbiri
   yapılmadı.
+- **Adım adım kılavuz:** `docs/yayin-adimlari.md` — teslimat testi,
+  göçler, RevenueCat ve Xcode, ne tıklanacağı yazılı.
 - **Xcode:** `NSLocationWhenInUseUsageDescription`. Altı dilde hazır metin
   `docs/ios-location-permission.md`'de. App Store Connect gizlilik
   cevaplarını da kendisi doğrulamalı.
