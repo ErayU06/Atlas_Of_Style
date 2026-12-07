@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { ChevronLeft } from 'lucide-react'
 import { useApp } from '@/context/AppContext'
 import { t, type UiKey } from '@/i18n'
+import { RESET_SENDER } from '@/config'
 
 /**
  * The address published in the policy and the one data-deletion requests are
@@ -39,7 +40,7 @@ const sections: { title: UiKey; body: UiKey[] }[] = [
   { title: 'ppPayT', body: ['ppPay1', 'ppPay2', 'ppPay3', 'ppPay4'] },
   {
     title: 'ppShareT',
-    body: ['ppShare1', 'ppShare2', 'ppShare3', 'ppShare4'],
+    body: ['ppShare1', 'ppShare2', 'ppShare3', 'ppShare4', 'ppShare5'],
   },
   { title: 'ppKeepT', body: ['ppKeep1', 'ppKeep2'] },
   { title: 'ppDeleteT', body: ['ppDelete1', 'ppDelete2', 'ppDelete3'] },
@@ -74,7 +75,9 @@ export default function PrivacyPolicyPage() {
             <div className="mt-2 space-y-2">
               {s.body.map((key) => (
                 <p key={key} className="text-sm leading-relaxed text-atlas-body">
-                  {t(key, lang)}
+                  {/* Gönderen adresi tek yerden geliyor; alan adı
+                      değişince `src/config.ts` güncellenir, metinler değil. */}
+                  {t(key, lang).replace('{from}', RESET_SENDER)}
                 </p>
               ))}
             </div>

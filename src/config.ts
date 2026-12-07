@@ -52,3 +52,17 @@ export function resolveApiBaseUrl(
       : { rejectedEnvValue: String(raw) }),
   };
 }
+
+/**
+ * Şifre sıfırlama e-postasının geldiği adres.
+ *
+ * Kullanıcıya gösteriliyor: uygulamanın adı Atlas of Style ama posta
+ * başka bir alan adından geliyor, ve haber verilmezse bu kolayca
+ * kimlik avı sanılır. Sunucudaki `RESET_FROM_EMAIL` ile **aynı** kalmalı.
+ *
+ * Gizli değil — zaten her e-postanın başlığında görünüyor.
+ *
+ * İleride `atlasofstyle.com`'a geçilirse değişecek **tek** istemci
+ * satırı burası; sunucu tarafında `RESET_FROM_EMAIL` güncellenir.
+ */
+export const RESET_SENDER = "hesap@erayulusoy.com";

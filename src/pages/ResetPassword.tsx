@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { ChevronLeft, Lock, Mail } from "lucide-react";
 import { trpc } from "@/providers/trpc";
+import { RESET_SENDER } from "@/config";
 import { useApp } from "@/context/AppContext";
 import { t } from "@/i18n";
 import { Button } from "@/components/ui/button";
@@ -83,7 +84,7 @@ export default function ResetPasswordPage() {
         {/* ---- Bağlantı istendi: cevap her durumda aynı --------------- */}
         {!token && request.isSuccess ? (
           <p className="mx-auto mt-4 max-w-xs text-center text-sm leading-relaxed text-atlas-body">
-            {t("forgotSent", lang)}
+            {t("forgotSent", lang).replace("{from}", RESET_SENDER)}
           </p>
         ) : !token ? (
           <form onSubmit={askLink} className="mx-auto mt-5 w-full max-w-xs">

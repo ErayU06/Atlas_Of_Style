@@ -182,25 +182,48 @@ Erişimi geri alan tek yol doğrulanmış webhook.
 
 ---
 
-# Ek: şifre sıfırlama için gereken ayarlar
+# Ek: şifre sıfırlama — kurulu ve çalışır durumda
 
-Üç ortam değişkeni, hepsi Render'da (sunucu tarafı):
+**Durum: tamam.** Aralık 2026'da kuruldu.
 
-| Ad | Değer | Gizli mi |
-| --- | --- | --- |
-| `RESEND_API_KEY` | Resend panelinden API anahtarı | **evet** |
-| `RESET_FROM_EMAIL` | `Atlas of Style <hesap@alanadin.com>` | hayır |
-| `PUBLIC_APP_URL` | `https://alanadin.com` (sıfırlama bağlantısının tabanı) | hayır |
+### Kullanılan alan adı: `erayulusoy.com`
+`atlasofstyle.com` henüz alınmadı; şimdilik sahibin kendi alan adı
+kullanılıyor. Resend'de doğrulandı, Cloudflare'de `send`, `rsend` ve
+`resend._domainkey` kayıtları eklendi.
 
-Üçü de tanımlı değilse sıfırlama **kapalı**: uç nokta isteği alır, kullanıcıya
-her zamanki nötr cevabı verir ("bu adres kayıtlıysa gönderdik"), ama e-posta
-çıkmaz. Uygulamanın geri kalanı etkilenmez.
+⚠️ **Gönderen adres tam olarak `@erayulusoy.com` olmalı, alt alan adı
+değil.** Alan adında zaten bir DMARC kaydı var ve `adkim=s` (katı DKIM
+hizalaması) ile yayında. Katı hizalama, DKIM imzasının `d=` alanının
+gönderen alan adıyla **birebir** aynı olmasını istiyor. `resend._domainkey`
+kökte durduğu için imza `d=erayulusoy.com` çıkıyor ve hizalama geçiyor.
+Gönderen `hesap@send.erayulusoy.com` yapılırsa hizalama bozulur ve
+`p=reject` yüzünden posta **teslim edilmez, spam'e bile düşmez.**
 
-### Alan adı neden gerekiyor
-Resend gönderen alan adının DNS'ine kayıt eklemeni istiyor. `onrender.com`
-senin DNS'in değil, oraya kayıt ekleyemezsin. Gmail adresinden göndermek de
-DMARC'a takılıp spam'e düşer — şifre sıfırlamada en kötü sonuç. Bir alan adı
-(~₺500/yıl) ayrıca gizlilik politikası, destek ve EULA adresleri için de lazım.
+### Render'daki ayarlar
+
+| Ad | Değer |
+| --- | --- |
+| `RESEND_API_KEY` | (gizli, Resend panelinden) |
+| `RESET_FROM_EMAIL` | `Atlas of Style <hesap@erayulusoy.com>` |
+| `PUBLIC_APP_URL` | `https://atlas-of-style.onrender.com` |
+
+`PUBLIC_APP_URL` sıfırlama bağlantısının tabanı; şimdilik Render adresi,
+çünkü uygulama orada yayında.
+
+### İstemci tarafı
+Gönderen adres `src/config.ts` → `RESET_SENDER` sabitinde. Hem sıfırlama
+ekranında hem gizlilik politikasında gösteriliyor: uygulamanın adı "Atlas
+of Style" ama posta başka bir alan adından geliyor, haber verilmezse bu
+kimlik avı sanılır.
+
+### İleride `atlasofstyle.com`'a geçiş
+Üç satır değişiyor, kod değişmiyor:
+1. Resend'de yeni alan adını doğrula (aynı üç kayıt, yeni alan adında).
+   Yeni alan adında DMARC yoksa `v=DMARC1; p=none; rua=mailto:...` ile başla.
+2. Render'da `RESET_FROM_EMAIL` ve `PUBLIC_APP_URL` güncelle.
+3. `src/config.ts` → `RESET_SENDER` güncelle.
+Eski alan adını bir süre açık bırak: gönderilmiş sıfırlama bağlantıları
+30 dakika daha geçerli olacak.
 
 ### Göç
 `db/migrations/0008_add_password_resets.sql` — **yeni tablo**, mevcut hiçbir
@@ -208,5 +231,7 @@ tabloya dokunmuyor. Jeton saklanmıyor, yalnızca SHA-256 özeti.
 Geri alma: `DROP TABLE "password_resets";` (hesap verisi içermiyor).
 
 ### Gizlilik politikası
-Resend bir **veri işleyen**: sıfırlama isteyen kişinin e-posta adresi ona
-gidiyor. Politikaya bu satır eklenmeli — RevenueCat'le birlikte, yayından önce.
+**Yazıldı.** Resend ve RevenueCat veri işleyen olarak adıyla geçiyor,
+sunucularının ABD'de olduğu yazılı; bizim sunucumuz ve veritabanımız
+Frankfurt. Gönderen adres de politikada duruyor.
+Kural: `CLAUDE.md` → Gizlilik politikası.

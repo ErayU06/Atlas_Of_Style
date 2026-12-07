@@ -150,8 +150,7 @@ kabul ediyor. Uydurma bir istek erişimi uzatmaktan başka bir şey yapamaz;
 kısaltamaz, yoktan var edemez. Erişimi geri alabilen tek yer doğrulanmış
 webhook (iade, iptal).
 
-**Çalışması için gereken üç şey — hiçbiri yapılmadı, adımlar
-`docs/premium-setup.md`'de:**
+**Çalışması için gereken üç şey — adımlar `docs/premium-setup.md`'de:**
 1. App Store Connect: sözleşme/banka/vergi, abonelik grubu, ürün
    `com.atlasofstyle.app.premium.monthly`
 2. RevenueCat: proje, ürün, **`premium` adlı yetki** (kod bu adı arıyor),
@@ -368,6 +367,14 @@ sonra şehri olmayan ülkeler, sonra kalanlar.
   `pathname`'den kuruyor, o yüzden bölüm değişince sayfa yeniden kurulmuyor
   ve kapak fotoğrafı yerinde kalıyor. Bu kasıtlı; `screenKey`'i arama
   parametresini de kapsayacak şekilde değiştiren biri bunu bozar.
+- **Gönderen alan adında `adkim=s` var.** `erayulusoy.com`'un DMARC kaydı
+  katı DKIM hizalaması istiyor ve `p=reject`. Gönderen adres **tam olarak**
+  `@erayulusoy.com` olmalı; alt alan adına (`send.erayulusoy.com`) geçilirse
+  posta teslim edilmez, spam'e bile düşmez.
+- **Gönderen adres iki yerde:** sunucuda `RESET_FROM_EMAIL`, istemcide
+  `src/config.ts` → `RESET_SENDER`. İkisi aynı kalmalı; istemcideki
+  kullanıcıya gösteriliyor (posta uygulamanın adından değil, başka bir
+  alan adından geliyor — kimlik avı sanılmasın).
 - **Çeviri eklerken alfabe taraması şart.** Bu oturumda Devanagari bir
   satırın içine "ye" diye iki Latin harf kaçtı, taramada yakalandı.
 - **tailwind-merge özel punto adlarını bilmiyor.** `text-micro` gibi adlar
