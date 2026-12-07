@@ -1,7 +1,25 @@
 # Durum — Atlas of Style 1.2
 
-Son güncelleme: 2026-12-05 (ikinci oturum) · Dal: `claude/redesign-dark-demo`
+Son güncelleme: 2026-12-07 · Dal: `claude/redesign-dark-demo`
 `origin/main` hâlâ `56a3085` — **hiç dokunulmadı.**
+
+> ## ⚠️ BU DAL ARTIK CANLIYI BESLİYOR (2026-12-07)
+>
+> Render servisi `main`'den `claude/redesign-dark-demo`'ya alındı,
+> `6d49738` deploy edildi. **Auto-Deploy kapalı**, deploy'u kullanıcı
+> elle yapıyor.
+>
+> Sonuçları:
+> - Bu dala atılan her commit canlıya **aday** hâle geliyor. Haber
+>   vermeden canlıyı etkileyecek değişiklik push'lanmaz.
+> - Render aynı serviste **web arayüzünü de** sunuyor (`dist/public`).
+>   Yani `atlas-of-style.onrender.com` artık bu daldaki arayüzü
+>   gösteriyor — premium duvarı dahil.
+> - **App Store'daki iOS sürümü kendi paketini taşıyor**, arayüzü
+>   değişmedi; ama artık **yeni sunucuyla** konuşuyor. Sözleşme
+>   `api/legacy-contract.test.ts` ile korunuyor.
+> - Göçler `0005`–`0008` canlıda uygulandı. `0005` (journal_entries) o
+>   zamana kadar uygulanmamıştı; günlük özelliği artık canlıda çalışıyor.
 
 > **Dal karışıklığı — bir daha yaşanmasın.** `claude/zealous-gauss-48qkvu`
 > eski ve ayrışmış bir dal: `main`'den 45 commit geride ve bu oturumların
@@ -394,6 +412,9 @@ sonra şehri olmayan ülkeler, sonra kalanlar.
 | Yemek / durak | `food|place/<ad>.jpg` | 560×560 (3×3'ten gelirse 320×320) | 70 KB |
 
 ### Göçler
+- ✅ **`0005`–`0008` canlıda uygulandı (2026-12-07).** Doğrulama geçti:
+  dört `premium*` sütunu, `password_resets`, `users_email_lower_uniq`,
+  `journal_entries`.
 - **`npm run db:migrate` sessiz.** Hangi veritabanına bağlandığını yazmıyor,
   bağlantı asılı kalırsa süresiz bekliyor, uygulanacak bir şey yoksa hiçbir
   şey demeden çıkıyor. Yerine **`npm run db:migrate:verbose`**
@@ -401,11 +422,10 @@ sonra şehri olmayan ülkeler, sonra kalanlar.
   uygulanacakları ve sonucu yazıyor. Kayıt tutma biçimi aynı — drizzle-orm'un
   kendi `migrate()` fonksiyonunu çağırıyor, `drizzle.__drizzle_migrations`
   bozulmuyor. Yalnızca teşhis için: `npm run db:check`.
-- **Render `main`'den yayında.** `main`'de yalnızca `0000`–`0004` var; bu
-  yüzden sunucu açılışta doğru olarak "[migrate] up to date" diyor. `0005`
-  (journal_entries) **canlıda uygulanmamış** — yani günlük özelliği canlıda
-  çalışmıyor olabilir. Yeni dal yayına alınınca sunucu kendi kendine
-  uygular; elle göç yapılacaksa 0005 de listede.
+- **Render eskiden `main`'den yayındaydı** ve `main`'de yalnızca
+  `0000`–`0004` vardı; sunucunun "[migrate] up to date" demesi bu yüzdendi,
+  doğru söylüyordu. 2026-12-07'de servis bu dala alındı ve göçler uygulandı.
+  Ders: *sunucunun göç klasörü, deploy edilen dalın klasörüdür.*
 - **İç (Internal) Render adresi dışarıdan çözülmez** ve bağlantı sessizce
   asılı kalır. Dışarıdan her zaman External Database URL.
 - Yerel Postgres ile canlının durumu taklit edilip göçler denendi: mevcut

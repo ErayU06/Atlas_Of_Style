@@ -11,8 +11,23 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
 
 ## Canlıya dokunma
 
+> **DEĞİŞTİ (Aralık 2026): çalıştığımız dal artık canlıyı besliyor.**
+> Render servisi `claude/redesign-dark-demo` dalına bağlandı. Buraya
+> atılan her commit, kullanıcının tek tıkıyla canlıya çıkabilecek
+> durumda bekliyor. "Dal güvenli alan" varsayımı artık geçerli değil.
+
 - **`main`'e push etme, `main`'e birleştirme yapma, deploy etme.** Uygulama
   App Store'da canlı. Yalnızca üzerinde çalıştığımız dalda çalış.
+- **Auto-Deploy kapalı; deploy'u kullanıcı elle yapıyor.** Sen hiçbir
+  koşulda deploy etmezsin.
+- **Canlıyı etkileyecek bir değişikliği haber vermeden push'lama.** Ne
+  olduğunu, neyi etkilediğini ve deploy edilince ne değişeceğini önce
+  söyle. Bu dala push etmek artık "canlıya aday hâle getirmek" demek.
+- Canlıyı etkileyen değişiklik şunlardır: API davranışı, veritabanı şeması,
+  sunucu yapılandırması, **ve web arayüzü** — Render aynı serviste
+  `dist/public`'i de sunuyor, yani `atlas-of-style.onrender.com` adresini
+  açan herkes bu daldaki arayüzü görüyor. iOS uygulaması kendi paketini
+  taşıdığı için ondan etkilenmiyor; web etkileniyor.
 - Canlıya geçiş **yalnızca kullanıcının açık onayıyla** olur. "Bitti, yayına
   alabilir miyim?" diye sormak bile onay değildir; onayı kullanıcı verir.
 - Canlı veritabanına ve Render ayarlarına dokunma, orada komut çalıştırma.
