@@ -161,6 +161,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Güneşte kurutulduktan sonra kömürde pişirilen ahtapot; üstüne zeytinyağı ve kekik. Limanlarda mutat bir meze.",
           en: "Octopus dried in the sun then cooked over charcoal, finished with olive oil and oregano. A standing order in harbour towns.",
         },
+        image: "greece-octopus",
       },
       {
         name: { tr: "Loukoumades", en: "Loukoumades" },
@@ -588,6 +589,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bir yemekten çok bir gün: ateş yavaş kurulur, etler sırayla girer, sofra saatlerce dağılmaz.",
           en: "A day more than a dish: the fire is built slowly, cuts go on in order and the table does not break up for hours.",
         },
+        image: "argentina-asado",
       },
       {
         name: { tr: "Empanada", en: "Empanada" },
@@ -595,6 +597,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bölgeye göre değişen küçük börek; kenarının nasıl kıvrıldığı içinde ne olduğunu söyler. Salta'nınki küçük ve baharatlı.",
           en: "A small pasty that changes by region; the way the edge is folded tells you what is inside. Salta's are small and spiced.",
         },
+        image: "argentina-empanada",
       },
       {
         name: { tr: "Milanesa", en: "Milanesa" },
@@ -602,6 +605,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Galeta ununa bulanıp kızartılan ince et. Üstüne domates sosu ve peynir gelirse adı napolitana oluyor.",
           en: "Thin beef crumbed and fried. With tomato sauce and cheese on top it takes the name napolitana.",
         },
+        image: "argentina-milanesa",
       },
       {
         name: { tr: "Choripán", en: "Choripan" },
@@ -609,6 +613,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kömürde pişmiş chorizo, ortadan yarılmış ekmek ve üstüne chimichurri. Sokağın ve stadın yemeği.",
           en: "Charcoal-grilled chorizo in a split roll with chimichurri over it. The food of the street and the stadium.",
         },
+        image: "argentina-choripan",
       },
       {
         name: { tr: "Provoleta", en: "Provoleta" },
@@ -616,6 +621,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kalın dilim provolone peynirinin ızgarada kabuk bağlayıncaya kadar eritilmesi. Asado'nun açılışı.",
           en: "A thick slice of provolone melted on the grill until it forms a crust. The opening of an asado.",
         },
+        image: "argentina-provoleta",
       },
       {
         name: { tr: "Mate", en: "Mate" },
@@ -623,6 +629,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İçecekten çok bir ritüel: aynı kabak ve aynı pipet sırayla dolaşır. Uzatıldığında teşekkür etmek sırayı bitirmek demektir.",
           en: "A ritual more than a drink: one gourd and one straw go round in turn. Saying thank you when it is handed to you means you are done.",
         },
+        image: "argentina-mate",
       },
     ],
     doThere: [
@@ -1656,6 +1663,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kalın köfteler, kahverengi sos ve bezelye. Ev yemeğinin karşılığı; kantinlerde de aynı.",
           en: "Thick meat patties with brown gravy and peas. The byword for home cooking, and the same in canteens.",
         },
+        image: "norway-kjottkaker",
       },
       {
         name: { tr: "Kalp şeklinde waffle", en: "Heart-shaped waffle" },
@@ -1663,6 +1671,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İnce, yumuşak ve kalp dilimli; kaymak ve reçelle. Kahve molasının ayrılmaz parçası.",
           en: "Thin, soft and in joined hearts, served with sour cream and jam. Inseparable from the coffee break.",
         },
+        image: "norway-vaffel",
       },
       {
         name: { tr: "Karides", en: "Prawns" },
@@ -1670,6 +1679,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Teknede haşlanıp rıhtımda kovayla satılan küçük karides. Ekmek, mayonez ve limonla açık havada soyularak yeniyor.",
           en: "Small prawns boiled on the boat and sold by the bucket on the quay. Peeled outdoors and eaten with bread, mayonnaise and lemon.",
         },
+        image: "norway-reker",
       },
     ],
     doThere: [
@@ -1933,6 +1943,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Domates, biber ve soğan harcında pişen pilav. Hangi ülkenin daha iyi yaptığı Batı Afrika'nın en eski tartışması.",
           en: "Rice cooked in a base of tomato, pepper and onion. Which country makes it best is West Africa's oldest argument.",
         },
+        image: "nigeria-jollof",
       },
       {
         name: { tr: "Egusi çorbası", en: "Egusi soup" },
@@ -1940,6 +1951,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Öğütülmüş kabak çekirdeğiyle koyulaştırılan, yeşillikli güveç. Dövülmüş yam ile elle yeniyor.",
           en: "A stew thickened with ground melon seed and full of greens. Eaten by hand with pounded yam.",
         },
+        image: "nigeria-egusi",
       },
       {
         name: { tr: "Suya", en: "Suya" },
@@ -1947,6 +1959,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yer fıstığı ve baharat karışımına bulanıp şişte kızartılan ince et. Akşam sokak tezgâhlarının yemeği.",
           en: "Thin meat rubbed in a peanut and spice mix and grilled on skewers. The food of the evening street stall.",
         },
+        image: "nigeria-suya",
       },
       {
         name: { tr: "Moin moin", en: "Moin moin" },
@@ -1954,6 +1967,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Börülcenin ezilip yaprağa sarılarak buharda pişirilmesi. Kahvaltıda da yan yemek olarak da çıkıyor.",
           en: "Beans blended, wrapped in leaves and steamed. It appears at breakfast and as a side alike.",
         },
+        image: "nigeria-moin-moin",
       },
       {
         name: { tr: "Puff-puff", en: "Puff-puff" },
@@ -1961,6 +1975,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Mayalı hamurun kızartılmış yuvarlakları; dışı kıtır, içi hafif tatlı. Her kutlamada tepsiyle duruyor.",
           en: "Fried rounds of yeasted dough, crisp outside and lightly sweet within. A tray of them sits at every celebration.",
         },
+        image: "nigeria-puff-puff",
       },
       {
         name: { tr: "Pepper soup", en: "Pepper soup" },
@@ -1968,6 +1983,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Berrak ama çok acı et ya da balık çorbası. Hasta olana da verilir, geceye de eşlik eder.",
           en: "A clear but fiercely hot broth of meat or fish. Given to the unwell and drunk late at night alike.",
         },
+        image: "nigeria-pepper-soup",
       },
     ],
     doThere: [
@@ -2073,6 +2089,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Odun ateşinde et pişirme; mangaldan farkı yakıtı ve süresi. Bir yemek değil, davetin kendisi.",
           en: "Meat cooked over wood, differing from a barbecue in fuel and in time. Not a dish but the invitation itself.",
         },
+        image: "safrica-braai",
       },
       {
         name: { tr: "Bobotie", en: "Bobotie" },
@@ -2080,6 +2097,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Baharatlı kıymanın üstüne yumurtalı karışım dökülüp fırınlanması; içinde kuru meyve var. Tatlı ile baharatlı bir arada.",
           en: "Spiced mince under a baked egg topping, with dried fruit inside. Sweet and spiced together.",
         },
+        image: "safrica-bobotie",
       },
       {
         name: { tr: "Boerewors", en: "Boerewors" },
@@ -2087,6 +2105,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kişniş ve baharatla yapılan, spiral sarılan uzun sosis. Braai ateşinin değişmez parçası.",
           en: "A long sausage spiced with coriander and coiled in a spiral. A fixture of the braai fire.",
         },
+        image: "safrica-boerewors",
       },
       {
         name: { tr: "Bunny chow", en: "Bunny chow" },
@@ -2094,6 +2113,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ekmeğin içi oyulup köriyle doldurulması. Durban'da Hint işçi topluluğundan çıkmış bir sokak yemeği.",
           en: "A loaf hollowed out and filled with curry. A street dish that came out of the Indian community in Durban.",
         },
+        image: "safrica-bunny-chow",
       },
       {
         name: { tr: "Biltong", en: "Biltong" },
@@ -2101,6 +2121,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sirke ve kişnişle kürlenip havada kurutulan et. Jerky değil: pişirilmiyor, tütsülenmiyor.",
           en: "Meat cured with vinegar and coriander then air-dried. Not jerky: it is neither cooked nor smoked.",
         },
+        image: "safrica-biltong",
       },
       {
         name: { tr: "Malva pudingi", en: "Malva pudding" },
@@ -2108,6 +2129,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kayısı reçelli sıcak kek, üstüne krema sosu dökülüyor. Braai sonrası tatlısı.",
           en: "A warm apricot-jam sponge with cream sauce poured over. The pudding after a braai.",
         },
+        image: "safrica-malva",
       },
     ],
     doThere: [
@@ -3259,6 +3281,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Güneyin çoban geleneği: kalın et parçaları kaba tuzla şişe geçirilip köz üstünde yavaş çevrilir. Masaya şişle gelir, istediğin kadar kesilir.",
           en: "The south's herding tradition: thick cuts salted coarsely, run onto a skewer and turned slowly over embers. It comes to the table on the skewer and is carved as much as you want.",
         },
+        image: "brazil-churrasco",
       },
       {
         name: { tr: "Açaí kâsesi", en: "Açaí bowl" },
@@ -3266,6 +3289,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Amazon palmiyesinin donmuş meyvesi ezilip kâsede yenir. Kuzeyde tuzlu, balık ve manyokla; güney sahilinde tatlı, muz ve granolayla gelir.",
           en: "The frozen fruit of an Amazon palm, pulped and eaten from a bowl. In the north it is savoury, with fish and cassava; on the southern coast it is sweet, with banana and granola.",
         },
+        image: "brazil-acai",
       },
       {
         name: { tr: "Brigadeiro", en: "Brigadeiro" },
@@ -3273,6 +3297,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yoğunlaştırılmış süt, kakao ve tereyağı koyulaşana kadar pişirilip yuvarlanır, çikolata tanesine bulanır. Doğum günü sofrasının değişmez parçasıdır.",
           en: "Condensed milk, cocoa and butter cooked down until thick, rolled into balls and coated in chocolate sprinkles. No birthday table is laid without it.",
         },
+        image: "brazil-brigadeiro",
       },
     ],
     doThere: [
@@ -3380,6 +3405,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Et saatlerce düşük ısıda odun dumanında pişirilir. Teksas'ta sığır döşü sade tuz ve karabiberle, Carolina'da domuz sirkeli sosla; hangisinin asıl olduğu bitmeyen bir kavga.",
           en: "Meat cooked for hours at low heat in wood smoke. In Texas it is beef brisket with nothing but salt and pepper, in Carolina pork with a vinegar sauce; which one counts as the real thing is a fight with no end.",
         },
+        image: "usa-barbecue",
       },
       {
         name: { tr: "Clam chowder", en: "Clam chowder" },
@@ -3387,6 +3413,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "New England'ın deniz tarağı çorbası: süt, patates ve tuzlu domuzla koyulaştırılır, kraker ufalanıp üstüne dökülür. Manhattan usulü domatesli olanı kuzeyde hakaret sayılır.",
           en: "New England's clam soup, thickened with milk, potato and salt pork, with crackers crumbled over it. The Manhattan version, made with tomato, is taken as an insult further north.",
         },
+        image: "usa-clam-chowder",
       },
       {
         name: { tr: "Gumbo", en: "Gumbo" },
@@ -3394,6 +3421,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Louisiana'nın güveci: un ve yağ koyu kahve rengi olana kadar kavrulur, üstüne bamya, biber ve deniz ürünü ya da sucuk eklenir. Batı Afrika, Fransız ve yerli mutfağın kesiştiği yer.",
           en: "Louisiana's stew: flour and fat stirred until the roux goes dark brown, then okra, peppers and either seafood or sausage. It is where West African, French and Indigenous cooking meet.",
         },
+        image: "usa-gumbo",
       },
       {
         name: { tr: "Burger ve lokanta tabağı", en: "The burger and the diner plate" },
@@ -3401,6 +3429,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yol kenarı lokantası bir mutfak türü: ızgarada ezilen köfte, çırpılmış yumurta, krep ve dipsiz kahve. Sabah menüsü çoğu yerde gün boyu açıktır.",
           en: "The roadside diner is a cuisine of its own: a patty pressed onto the griddle, scrambled eggs, pancakes and bottomless coffee. In most of them the breakfast menu runs all day.",
         },
+        image: "usa-burger",
       },
       {
         name: { tr: "Mısır ekmeği ve güney sofrası", en: "Cornbread and the Southern table" },
@@ -3408,6 +3437,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dökme demir tavada pişen mısır ekmeğinin yanında uzun pişmiş yeşil yapraklar, kırmızı bezelye ve kızarmış tavuk gelir. Kökeni köleleştirilmiş Afrikalıların mutfağına dayanır.",
           en: "Cornbread baked in a cast-iron pan, beside long-cooked greens, field peas and fried chicken. Its roots are in the cooking of enslaved Africans.",
         },
+        image: "usa-cornbread",
       },
       {
         name: { tr: "Turtalar", en: "The pies" },
@@ -3415,6 +3445,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Elmalı, balkabaklı, vişneli ya da pekanlı; her bölgenin ve her ailenin kendi hamur tarifi var. Şükran Günü sofrasında tatlı yerine tartışma konusu olur.",
           en: "Apple, pumpkin, cherry or pecan; every region and every family has its own crust. At the Thanksgiving table it functions less as dessert than as a subject of argument.",
         },
+        image: "usa-pies",
       },
     ],
     doThere: [
@@ -3520,6 +3551,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Patates kızartmasının üstüne taze peynir topakları ve sıcak et sosu dökülür. Peynirin ısırınca çıtırdaması tazeliğin ölçüsü sayılır; Québec'in kır lokantalarında doğdu.",
           en: "Chips covered with fresh cheese curds and hot gravy. Curds that squeak when you bite them are the measure of freshness; it was born in the country diners of Québec.",
         },
+        image: "canada-poutine",
       },
       {
         name: { tr: "Tourtière", en: "Tourtière" },
@@ -3527,6 +3559,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Québec'in baharatlı kıymalı turtası: domuz ya da karışık et, tarçın ve karanfille hamur içinde fırınlanır. Noel gecesi sofrasının değişmez yemeğidir.",
           en: "Québec's spiced meat pie: pork or mixed meat baked in pastry with cinnamon and clove. It is the fixed dish of the Christmas Eve table.",
         },
+        image: "canada-tourtiere",
       },
       {
         name: { tr: "Akçaağaç şurubu", en: "Maple syrup" },
@@ -3534,6 +3567,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İlkbaharda ağaçtan akan öz kaynatılarak koyulaştırılır; kırk litre öz bir litre şurup eder. Mart ve Nisan'da kaynatma kulübeleri halka açılır, kar üstünde dondurularak yenir.",
           en: "Sap that runs from the tree in spring is boiled down; forty litres of sap make one of syrup. In March and April the sugar shacks open to visitors, and it is poured on snow to set and eaten.",
         },
+        image: "canada-maple",
       },
       {
         name: { tr: "Butter tart", en: "Butter tart" },
@@ -3541,6 +3575,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Küçük hamur kabuğun içinde tereyağı, şeker ve yumurta karışımı pişirilir. İçinin akışkan mı sıkı mı olacağı, kuru üzüm konup konmayacağı ülke çapında bir tartışmadır.",
           en: "Butter, sugar and egg baked inside a small pastry shell. Whether the filling should be runny or firm, and whether raisins belong in it, is a country-wide argument.",
         },
+        image: "canada-butter-tart",
       },
       {
         name: { tr: "Montréal usulü simit", en: "The Montréal-style bagel" },
@@ -3548,6 +3583,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "New York'takinden küçük, daha tatlı ve ortası geniş: ballı suda haşlanıp odun fırınında pişirilir. Susam ya da haşhaşla kaplanır ve sıcak alınır.",
           en: "Smaller and sweeter than the New York kind, with a wide hole: boiled in honeyed water and baked in a wood-fired oven. It is coated in sesame or poppy seed and taken warm.",
         },
+        image: "canada-bagel",
       },
       {
         name: { tr: "Nanaimo bar", en: "Nanaimo bar" },
@@ -3555,6 +3591,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Üç katlı, fırınsız tatlı: altta kakaolu bisküvi tabanı, ortada vanilyalı krema, üstte çikolata. Adını British Columbia'daki bir kıyı kasabasından alır.",
           en: "A three-layer no-bake square: a cocoa biscuit base, a vanilla custard middle and chocolate on top. It takes its name from a coastal town in British Columbia.",
         },
+        image: "canada-nanaimo",
       },
     ],
     doThere: [
@@ -3662,6 +3699,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Avuç içine sığan, koyu soslu kıymayla doldurulmuş hamur. Ayakta, elde ve çoğu zaman üstüne domates sosu sıkılarak yenir; maç günü klasiğidir.",
           en: "A palm-sized pastry filled with minced meat in a dark gravy. It is eaten standing, in one hand, usually with tomato sauce squeezed over it; it is the classic of a match day.",
         },
+        image: "australia-meat-pie",
       },
       {
         name: { tr: "Barramundi", en: "Barramundi" },
@@ -3669,6 +3707,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kuzeyin nehir ve haliçlerinde yaşayan beyaz etli balık; derisi çıtır olacak şekilde ızgarada pişirilir. Adı yerli bir dilde \"büyük pullu balık\" anlamına gelir.",
           en: "A white-fleshed fish from the rivers and estuaries of the north, grilled so the skin goes crisp. Its name comes from an Aboriginal language and means large-scaled fish.",
         },
+        image: "australia-barramundi",
       },
       {
         name: { tr: "Lamington", en: "Lamington" },
@@ -3676,6 +3715,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kare kesilmiş sünger kek çikolataya batırılıp hindistancevizine bulanır, bazen ortasına reçel konur. Okul ve dernek pazarlarının para toplama tatlısıdır.",
           en: "Squares of sponge cake dipped in chocolate and rolled in desiccated coconut, sometimes with jam through the middle. It is the fundraising cake of school and community stalls.",
         },
+        image: "australia-lamington",
       },
       {
         name: { tr: "Pavlova", en: "Pavlova" },
@@ -3683,6 +3723,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dışı gevrek, içi lokum gibi yumuşak beze; üstüne krema ve meyve konur. Yeni Zelanda ile kimin icadı olduğu üzerine yüz yıllık bir anlaşmazlık var.",
           en: "A meringue crisp outside and marshmallow-soft within, topped with cream and fruit. Who invented it is a hundred-year disagreement with New Zealand.",
         },
+        image: "australia-pavlova",
       },
       {
         name: { tr: "Flat white", en: "Flat white" },
@@ -3690,6 +3731,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Espressonun üstüne ince köpüklü buharlanmış süt: cappuccinodan az köpüklü, latteden küçük. Melbourne ve Sydney kahve kültürünün ihraç ettiği içecek budur.",
           en: "Espresso under steamed milk with a thin layer of microfoam: less foam than a cappuccino, smaller than a latte. This is the drink the coffee culture of Melbourne and Sydney sent out into the world.",
         },
+        image: "australia-flat-white",
       },
       {
         name: { tr: "Yerli malzemeler", en: "Native ingredients" },
@@ -3697,6 +3739,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Macadamia, parmak limon, akasya tohumu, kakadu eriği ve limon mersin kırk bin yıllık bir mutfaktan geliyor ve son yıllarda tabaklara geri döndü. Birçoğu yerli topluluklarca yetiştirilip toplanıyor.",
           en: "Macadamia, finger lime, wattleseed, kakadu plum and lemon myrtle come from a forty-thousand-year-old cuisine and have returned to restaurant plates in recent years. Much of it is grown and harvested by Aboriginal communities.",
         },
+        image: "australia-native",
       },
     ],
     doThere: [
