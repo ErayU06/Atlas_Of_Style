@@ -1,3 +1,9 @@
 {
-  "includeCoAuthoredBy": false
+  "includeCoAuthoredBy": false,
+  "permissions": {
+    "allow": [
+      "Bash(git push origin claude/redesign-dark-demo)",
+      "Bash(git push -u origin claude/redesign-dark-demo)"
+    ]
+  }
 }

@@ -11,23 +11,23 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
 
 ## Canlıya dokunma
 
-> **DEĞİŞTİ (Aralık 2026): çalıştığımız dal artık canlıyı besliyor.**
-> Render servisi `claude/redesign-dark-demo` dalına bağlandı. Buraya
-> atılan her commit, kullanıcının tek tıkıyla canlıya çıkabilecek
-> durumda bekliyor. "Dal güvenli alan" varsayımı artık geçerli değil.
+> **NETLEŞTİ (Aralık 2026): push ≠ deploy.**
+> Render servisi `claude/redesign-dark-demo` dalına bağlı ama
+> **Auto-Deploy kapalı.** Yani bu dala atılan commit canlıyı
+> **değiştirmiyor**; canlıya ancak Eray Render'dan elle deploy edince
+> çıkıyor.
 
-- **`main`'e push etme, `main`'e birleştirme yapma, deploy etme.** Uygulama
-  App Store'da canlı. Yalnızca üzerinde çalıştığımız dalda çalış.
-- **Auto-Deploy kapalı; deploy'u kullanıcı elle yapıyor.** Sen hiçbir
-  koşulda deploy etmezsin.
-- **Canlıyı etkileyecek bir değişikliği haber vermeden push'lama.** Ne
-  olduğunu, neyi etkilediğini ve deploy edilince ne değişeceğini önce
-  söyle. Bu dala push etmek artık "canlıya aday hâle getirmek" demek.
-- Canlıyı etkileyen değişiklik şunlardır: API davranışı, veritabanı şeması,
-  sunucu yapılandırması, **ve web arayüzü** — Render aynı serviste
-  `dist/public`'i de sunuyor, yani `atlas-of-style.onrender.com` adresini
-  açan herkes bu daldaki arayüzü görüyor. iOS uygulaması kendi paketini
-  taşıdığı için ondan etkilenmiyor; web etkileniyor.
+- **`claude/redesign-dark-demo`'ya push serbest.** İzin istemeye gerek yok,
+  haber vermeye de: push canlıyı değiştirmiyor.
+- **Deploy'u yalnızca Eray yapar.** Sen hiçbir koşulda deploy etmezsin.
+- **`main`'e push etme, `main`'e birleştirme yapma.** Uygulama App Store'da
+  canlı; `main`'e hiçbir koşulda dokunulmaz.
+- Push serbest olması *ne yaptığını anlatmaktan* muaf tutmaz: deploy
+  edildiğinde ne değişeceğini her zaman söyle. Özellikle API davranışı,
+  veritabanı şeması, sunucu yapılandırması ve web arayüzü — Render aynı
+  serviste `dist/public`'i de sunuyor, yani deploy sonrası
+  `atlas-of-style.onrender.com` bu daldaki arayüzü gösteriyor. iOS
+  uygulaması kendi paketini taşıdığı için ondan etkilenmiyor.
 
 ## Dal düzeni
 
@@ -39,8 +39,9 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
   anlatılır. **Birleştirme kararını kullanıcı verir**; birleştirmeyi sen
   kendiliğinden yapmazsın.
 - Ana dala yalnızca şunlar doğrudan gidebilir: belge güncellemesi
-  (`PROGRESS.md`, `CLAUDE.md`, `docs/`), ve kullanıcının açıkça o dalda
-  istediği düzeltmeler. Bunlar da push'tan önce söylenir.
+  (`PROGRESS.md`, `CLAUDE.md`, `docs/`), görsel/veri tamamlama, ve
+  kullanıcının açıkça o dalda istediği düzeltmeler. Bunlar için izin
+  beklenmez; ne yapıldığı anlatılır.
 - `main`'e hiçbir koşulda dokunulmaz.
 - Canlıya geçiş **yalnızca kullanıcının açık onayıyla** olur. "Bitti, yayına
   alabilir miyim?" diye sormak bile onay değildir; onayı kullanıcı verir.
