@@ -548,17 +548,61 @@ sıfırlama uçtan uca çalıştı.
   göndermiyor. Uygulama yayına girince oraya App Store bağlantısı konacak.
   (Web trafiği olmadığı için bekletiliyor; karar kullanıcıya ait.)
 
-### Kullanıcının kendi yapması gerekenler
-- **Ters görsel arama:** insan içeren **82 görsel**. Liste işaretleme
-  kutularıyla `docs/reverse-image-check.md`'de: dosya adı, Türkçe karşılık,
-  hangi ekranlarda göründüğü. Yayın öncesi şart.
-- **Premium kurulumu:** `docs/premium-setup.md` — üç adım, hiçbiri
-  yapılmadı.
-- **Adım adım kılavuz:** `docs/yayin-adimlari.md` — teslimat testi,
-  göçler, RevenueCat ve Xcode, ne tıklanacağı yazılı.
-- **Xcode:** `NSLocationWhenInUseUsageDescription`. Altı dilde hazır metin
-  `docs/ios-location-permission.md`'de. App Store Connect gizlilik
-  cevaplarını da kendisi doğrulamalı.
+### Kullanıcının kendi yapması gerekenler — yayına kadar, sırayla
+
+**1 · `ios/` klasörünü git'e al** (10 dk, Mac'te)
+`.gitignore` hazırlandı (`ios/.gitignore` commit'li). Komutlar aşağıda
+"iOS klasörü" başlığında. Bunu önce yap: Mac değişirse `Info.plist`'teki
+konum izni metni ve imzalama ayarları kaybolur.
+
+**2 · Ters görsel arama** (2-3 saat)
+`docs/reverse-image-check.md` → **A grubu (82 görsel)** şart. B grubu (7)
+iyi olur. C grubu (16) isteğe bağlı.
+
+**3 · App Store Connect** (`docs/premium-setup.md` → bölüm 1)
+Abonelik grubu + aylık 6 $ ürün, yetki kimliği **tam olarak `premium`**,
+yerelleştirme, gizlilik politikası bağlantısı, test hesabı.
+**App Privacy cevapları** da burada güncellenecek.
+
+**4 · RevenueCat** (`docs/yayin-adimlari.md` → bölüm 4)
+Proje + uygulama + ürün eşleme, `premium` yetkisi, offering'in **ilk
+paketi** aylık abonelik olacak (kod ilk paketi okuyor), API anahtarı
+uygulamaya, webhook.
+
+**5 · Telefonda uçtan uca dene**
+`git pull` → `npm install` → `npx cap sync ios` → Xcode. Sandbox hesabıyla
+satın alma, geri yükleme, kilidin açılması.
+
+**6 · Deploy** — Render'da elle. (Sen yapıyorsun, ben hiçbir koşulda
+yapmıyorum.) Göçler zaten canlıda uygulandı.
+
+**7 · App Store'a gönder** — ekran görüntüleri, açıklama, abonelik
+açıklaması, inceleme notu (test hesabı bilgisi).
+
+### iOS klasörü — çalıştırılacak komutlar
+```bash
+cd ~/<proje-klasörü>
+git checkout claude/redesign-dark-demo && git pull
+
+# ÖNCE kuru çalıştırma — hiçbir şey eklemez:
+git add -A -n ios/ | sort | head -100
+git add -A -n ios/ | wc -l
+
+# Gizli dosya taraması — BOŞ çıkmalı:
+git add -A -n ios/ | grep -Ei '\.(p12|p8|pem|key|cer|certSigningRequest|mobileprovision|provisionprofile)$|secret|credential'
+
+# Üretilen klasörler dışarıda mı — BOŞ çıkmalı:
+git add -A -n ios/ | grep -E 'App/App/public/|App/Pods/'
+
+# Üçü de temizse:
+git add ios/
+git status --short ios/ | head -60
+git commit -m "Track the iOS project folder"
+git push origin claude/redesign-dark-demo
+```
+Beklenen: **~30-60 dosya.** Birkaç yüz görünürse `public/` sızmıştır, dur.
+`project.pbxproj` içindeki `DEVELOPMENT_TEAM` ve bundle id gizli değil;
+sertifika ve özel anahtar Keychain'de kalır, klasöre girmez.
 
 ---
 
