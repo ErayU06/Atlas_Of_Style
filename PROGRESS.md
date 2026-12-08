@@ -390,6 +390,56 @@ Kullanıcı gevşetti; tam metin `CLAUDE.md` → Görseller.
 Ölçü basit: **okunabiliyorsa yasak, tanınabiliyorsa yasak.** Moda
 görsellerinde (imza, dönem, kapak) kural değişmedi — orada yüz net.
 
+### Şehir programı da bitti: 276/276 (2026-12-08)
+
+31 ızgara + 2 düzeltme ızgarası. Görseller `public/images/city/`, ad kalıbı
+`<şehir>-<do|fo|pl>-<ingilizce-adın-ilk-dört-kelimesi>`.
+
+**Izgara başına 9 kare, hepsi aynı ızgarada yemek + yer karışık.** Ülke
+duraklarındaki otomatik prompt aynen kullanıldı; tek fark, satırların bir
+kısmının yemek olması.
+
+**31 ızgaranın 17 karesi düzeltildi (%6).** Baskın kusur **el**: ilk sekiz
+ızgarada balık ekmek, menemen, çömlekçi, gözleme, pizza, Kore mangalı hep
+elle geldi. Promptun en başına şu konunca bitti:
+
+> NO HANDS. There is no hand, no finger, no arm and no person holding,
+> touching, lifting, carrying, pointing at, cooking, serving or eating
+> anything in any panel. Food sits on its plate by itself. A craft or a
+> workshop is photographed empty, with the tools and the work laid out and
+> nobody there.
+
+Diğer düzeltilenler ve sebepleri:
+
+| Kare | Sebep |
+| --- | --- |
+| New York metrosu, São Paulo lokantaları | panel içinde kolaj |
+| Miami domino parkı, Calle Ocho, São Paulo hali, Toronto metrosu | ön planda seçilen yüz |
+| Pekin operası | yakın plan portre — boş sahne + askıdaki kostümle değiştirildi |
+| Mumbai bhel puri | **gazete külahı**: üzerindeki yazı okunuyordu |
+| Rio merdivenleri | Selarón'un eseri — üçüncü taraf sanat eseri. Yerine düz renk bloklu, tanınmayan bir merdiven |
+| Tokyo Senso-ji | ön plandaki yüzler; neredeyse boş kadrajla değiştirildi |
+| Paris kruvasanı | fincandaki **logo** — kırpılarak çözüldü, yeniden üretilmedi |
+
+**Şüpheli çıkıp temiz bulunanlar:** Liwan'ın dükkân tabelaları ve Melbourne
+tramvayının hat göstergesi %400'de okunaksız leke; bırakıldı.
+
+**Doğrulandı:** Sydney kadrajında Opera Binası yok, Rio kadrajında Kurtarıcı
+İsa yok — ikisi de prompt yasağıyla engellendi, çıktılarda kontrol edildi.
+Playwright ile `/city/istanbul?b=food` açılıp görsellerin gerçekten
+yüklendiği görüldü (72 piksel küçük resim, kayıt başına bir tane).
+
+### Kesme kodunda tuzak
+`batchG` çiftleri dört alanlı (`[şehir, bölüm, ad, kimlik]`), `fixG`
+çiftleri üç alanlı. İlk kesmede üç alanlı okuyunca 276 dosya **adıyla**
+yazıldı (boşluklu, büyük harfli). Çiftin uzunluğuna bakan koda çevrildi.
+Kimliği dizinin **sonundan** al.
+
+### Uygulama paketi büyüdü
+`public/images` artık **48 MB** (601 gezi görseli + kapaklar + imzalar).
+Gerekirse 560 yerine 420 piksele düşürmek paketi ~yarıya indirir; şimdilik
+dokunulmadı.
+
 ### Ülke gezi görselleri BİTTİ: yemek 150/150, durak 175/175
 
 | Parti | Izgara | Kare |
@@ -512,8 +562,8 @@ sıfırlama uçtan uca çalıştı.
 | Kullanıcının bildirdiği başlangıç | **≈ ₺65** |
 | Sekizinci turda harcanan | **₺65,61** (27 çağrı) |
 | Kullanıcı yükledi (2026-12-08) | **₺250** |
-| Dokuzuncu turda harcanan | **₺46,17** (19 çağrı) |
-| **Kalan** | **≈ ₺204** |
+| Dokuzuncu turda harcanan | **₺126,36** (52 çağrı: 19 ülke + 33 şehir) |
+| **Kalan** | **≈ ₺124** |
 
 > Not: Google Cloud'daki ₺15.203 kredi **Gemini API'ye geçmiyor.** Bakiye ayrı
 > ön ödemeli. Bu daha önce yanlış hesaplandı, tekrarlanmasın.
@@ -577,8 +627,8 @@ başlığı). Yani kurulum yerinde, sorun anahtarın yetkisinde.
 | --- | --- | --- | --- | --- | --- |
 | Ülke yemekleri | 150 | **150** | **0 — bitti** | — | — |
 | Ülke durakları | 175 | **175** | **0 — bitti** | — | — |
-| Şehir programı (23 şehir × 3 bölüm) | 276 | 0 | **276** | 31 | 41 → ₺100 |
-| **Toplam** | 601 | 325 | **276** | **31** | **41 → ₺100** |
+| Şehir programı (23 şehir × 3 bölüm) | 276 | **276** | **0 — bitti** | — | — |
+| **Toplam** | 601 | **601** | **0 — GÖRSEL BORCU KAPANDI** | — | — |
 
 Eski 534 sayısı güncelliğini yitirmişti; gezi kayıtları arttı.
 **Eksiksiz olanlar:** 25 ülke kapağı + levha (73 kök görsel), 99 imza,
