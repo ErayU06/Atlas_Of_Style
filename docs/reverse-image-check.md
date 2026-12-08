@@ -1,15 +1,24 @@
 # Ters görsel arama listesi
 
-İnsan figürü içeren **82 görsel.** Hepsi yapay üretim ve kurgusal olmak
-zorunda; yayından önce her biri ters görsel aramadan geçmeli. Bu oturumun
-ağı bunu yapamıyor, liste elle taranmak üzere çıkarıldı.
-
-**Nasıl yapılır:** görseli Google Images / TinEye / Yandex Görsel'e yükle.
-Aranan şey birebir aynı fotoğraf değil — **gerçek bir kişiye benzeyen yüz.**
+**Google Lens ile kontrol edilecek görseller, en riskliden en az riskliye.**
+Aranan şey birebir aynı fotoğraf değil: **gerçek bir kişiye benzeyen yüz.**
 Bir ünlüye, bir modele ya da tanınır birine benzeyen çıkarsa o kare yeniden
-üretilmeli.
+üretilir.
 
 Dosyalar `public/images/` altında. Kontrol ettiğin satırın kutusunu işaretle.
+
+> **Bu liste 2026-12-08'de daraltıldı.** Eskiden 82 satırdı ve o zaman
+> üretilmemiş 601 gezi görselini kapsamıyordu. Yeni görsellerin tamamı
+> kontak sayfası hâlinde tarandı; **insan figürü seçilebilen** olanlar
+> aşağıya eklendi, geri kalanı "listeye girmeyenler" bölümünde sebebiyle
+> yazılı.
+
+---
+
+## A grubu — yüksek risk: yüz net, figür öne çıkıyor (82 görsel)
+
+Moda görselleri. Figür kadrajın merkezinde, yüz keskin. **Lens'in anlamlı
+sonuç verebileceği tek grup bu; önce bunları bitir.**
 
 | ✓ | Dosya | Ne | Nerede görünüyor |
 | --- | --- | --- | --- |
@@ -96,17 +105,69 @@ Dosyalar `public/images/` altında. Kontrol ettiğin satırın kutusunu işaretl
 | ☐ | `eras/era-2020.jpg` | 2020 dönemi | Dönemler sayfası, Ülke sayfası → Hikâye bölümü dönem şeridi |
 | ☐ | `eras/atlas-hero.jpg` | Ana sayfa kapağı | Ana sayfa, ilk ekran |
 
+---
+
+## B grubu — orta risk: figür seçiliyor, yüz net değil (7 görsel)
+
+Gezi sahneleri. İnsan kadrajda belirgin ama yüz ya çevrilmiş ya da
+çözünmüyor. Lens'te sonuç çıkma ihtimali düşük; yine de bakılmalı.
+
+| ✓ | Dosya | Ne | Nerede görünüyor |
+| --- | --- | --- | --- |
+| ☐ | `place/argentina-going-to-a-milonga.jpg` | Milonga — dans eden çiftler, en yakın figürler | Ülke sayfası → Duraklar (Arjantin) |
+| ☐ | `place/germany-the-english-garden-in.jpg` | Bira bahçesi — masalardaki yüzler | Ülke sayfası → Duraklar (Almanya) |
+| ☐ | `place/spain-a-pintxo-walk-in.jpg` | Pintxo barı — tezgâh başındaki insanlar | Ülke sayfası → Duraklar (İspanya) |
+| ☐ | `place/vietnam-a-rowed-boat-at.jpg` | Kayıkçı — tek figür, şapka altında yüz | Ülke sayfası → Duraklar (Vietnam) |
+| ☐ | `place/korea-bukchon-and-the-palaces.jpg` | Hanbuklu iki figür, orta mesafe | Ülke sayfası → Duraklar (Güney Kore) |
+| ☐ | `place/brazil-salvador-and-the-pelourinho.jpg` | Capoeira figürleri, orta mesafe | Ülke sayfası → Duraklar (Brezilya) |
+| ☐ | `place/morocco-chefchaouen.jpg` | Merdivende yürüyen tek figür, arkadan | Ülke sayfası → Duraklar (Fas) |
+
+---
+
+## C grubu — düşük risk: uzak kalabalık (16 görsel)
+
+Figürler var ama hepsi küçük, arkadan ya da tepeden. **Lens bunlarda bir
+kişiyi eşleştiremez**; zaman kalırsa bakılır, yayını engellemez.
+
+| ✓ | Dosya | Ne |
+| --- | --- | --- |
+| ☐ | `place/argentina-san-telmo-on-a.jpg` | Pazar kalabalığı |
+| ☐ | `place/argentina-the-iguazu-falls.jpg` | Yürüyüş yolundaki minik figürler |
+| ☐ | `place/argentina-walking-from-el-chalten.jpg` | Arkadan tek yürüyüşçü |
+| ☐ | `place/brazil-carnival-and-the-street.jpg` | Tepeden karnaval kalabalığı |
+| ☐ | `place/china-the-forbidden-city-and.jpg` | Hutongda bisikletli |
+| ☐ | `place/germany-walking-in-the-black.jpg` | Ormanda arkadan iki yürüyüşçü |
+| ☐ | `place/greece-the-varvakios-market.jpg` | Hal koridorunda satıcılar |
+| ☐ | `place/india-the-kerala-backwaters.jpg` | Teknedeki figürler |
+| ☐ | `place/india-the-mountain-railways.jpg` | Tren penceresindeki yolcular |
+| ☐ | `place/korea-a-tour-of-the.jpg` | Sınırdaki dizili askerler, uzak |
+| ☐ | `place/mexico-the-anthropology-museum-in.jpg` | Müzede arkadan iki ziyaretçi |
+| ☐ | `place/morocco-the-medina-of-marrakesh.jpg` | Meydan kalabalığı |
+| ☐ | `place/morocco-the-tanneries-of-fez.jpg` | Tabakhane havuzlarındaki işçiler |
+| ☐ | `place/nigeria-the-calabar-carnival-in.jpg` | Tepeden karnaval korteji |
+| ☐ | `place/norway-northern-lights-at-troms.jpg` | Üç siluet |
+| ☐ | `place/safrica-kruger-national-park.jpg` | Safari aracındaki figürler |
+
+---
+
 ## Listeye girmeyenler ve sebebi
 
-- `sig/*.jpg` (99 adet) — stil imzaları; giysi ve dokuma, insan yok.
-- `food/*.jpg`, `place/*.jpg` (16 adet) — yemek ve manzara; insan yok.
-- `eras/passport-paper.jpg` — kâğıt dokusu.
+| Grup | Adet | Neden girmiyor |
+| --- | --- | --- |
+| `food/*.jpg` | 150 | Yemek karelerinde insan ve el yasaklı; üretim sonrası hepsi ızgara düzeyinde kontrol edildi, el çıkan 10 kare yeniden üretildi. |
+| `city/*-fo-*.jpg` | 92 | Aynı kural; şehir yemek kareleri de insansız. |
+| `city/*-do-*.jpg`, `city/*-pl-*.jpg` | 184 | 184'ünün tamamı kontak sayfası hâlinde tarandı: **yüzü çözünen tek kare yok.** En kalabalıkları bile tepeden ya da otuz metre öteden; Lens bunlarda kişi eşleştiremez. Yakın yüz çıkan 6 kare zaten üretim sırasında değiştirildi. |
+| `place/*.jpg` (kalan 153) | 153 | Manzara, anıt, iç mekân; insan yok ya da tek tük nokta büyüklüğünde. |
+| `sig/*.jpg` | 99 | Stil imzaları — giysi ve dokuma, insan yok. |
+| `eras/passport-paper.jpg` | 1 | Kâğıt dokusu. |
 
-İnsan giren yeni bir görsel üretilirse bu listeye eklenmeli.
+İnsan giren yeni bir görsel üretilirse A ya da B grubuna eklenmeli.
+
+---
 
 ## Bununla birlikte bakılacaklar
 
-Ters aramayla aynı turda, her görsel **%400 yakınlaştırılıp** taranmalı:
-yaka etiketi, cep etiketi, bulanık mağaza yazısı ve marka monogramı en sık
-kaçan dört şey. Ayrıntı `CLAUDE.md` → Görseller ve `docs/image-prompts.md`.
-
+Ters aramayla aynı turda, **A grubundaki** her görsel %400 yakınlaştırılıp
+taranmalı: yaka etiketi, cep etiketi, bulanık mağaza yazısı ve marka
+monogramı en sık kaçan dört şey. Gezi görselleri bu taramadan üretim
+sırasında geçti. Ayrıntı `CLAUDE.md` → Görseller ve `docs/image-prompts.md`.

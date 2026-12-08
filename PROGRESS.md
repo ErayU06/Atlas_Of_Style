@@ -390,6 +390,35 @@ Kullanıcı gevşetti; tam metin `CLAUDE.md` → Görseller.
 Ölçü basit: **okunabiliyorsa yasak, tanınabiliyorsa yasak.** Moda
 görsellerinde (imza, dönem, kapak) kural değişmedi — orada yüz net.
 
+### Görseller 420 piksele indirildi (2026-12-08)
+602 gezi görseli (yemek + durak + şehir) 560'tan **420 piksele** düştü:
+30,5 MB → 19,8 MB, klasörün tamamı 48 MB → **37 MB**.
+
+**Dokunulmayanlar ve sebebi:** kök kapak/levha görselleri (896×1200) tam
+genişlikte hero olarak çıkıyor, küçültülürse görünür bozulur. `sig/` zaten
+420. `eras/` 1,4 MB, kazanç yok.
+
+**Kalite kontrolü:** en zorlu kullanım, yemek kartının dokununca
+**tam genişliğe** açılması (716×448 @2x). 560 ve 420 kaynaklar o boyutta
+yan yana karşılaştırıldı — fark telefon ölçeğinde ayırt edilmiyor.
+Playwright ile `/country/italy?b=food` açılıp kart genişletildi, keskin.
+
+Daha da küçültmek isteyen olursa: şehir kareleri ekranda 72 pt (144 px @2x),
+300 piksel bile fazla. Ama 420'de tutmak tek tip olması açısından iyi.
+
+### Ters görsel arama listesi daraltıldı
+`docs/reverse-image-check.md` artık **risk sırasına göre üç grup**:
+
+| Grup | Adet | Ne |
+| --- | --- | --- |
+| **A — yüksek** | 82 | Moda görselleri: ülke kapağı/levha, şehir kapağı, dönem. Figür merkezde, **yüz net.** Lens'in anlamlı sonuç verebileceği tek grup. |
+| **B — orta** | 7 | Gezi sahneleri; figür belirgin ama yüz çevrik ya da çözünmüyor (milonga, bira bahçesi, pintxo barı, kayıkçı, Bukchon, Pelourinho, Chefchaouen). |
+| **C — düşük** | 16 | Uzak kalabalık; Lens kişi eşleştiremez, yayını engellemez. |
+
+Liste **601 yeni görselin tamamı kontak sayfası hâlinde taranarak** çıkarıldı.
+Girmeyenler sebebiyle yazılı: yemek karelerinde insan/el yasak, şehir
+programının 184 gezi karesinde **yüzü çözünen tek kare yok**, `sig/` giysi.
+
 ### Şehir programı da bitti: 276/276 (2026-12-08)
 
 31 ızgara + 2 düzeltme ızgarası. Görseller `public/images/city/`, ad kalıbı
