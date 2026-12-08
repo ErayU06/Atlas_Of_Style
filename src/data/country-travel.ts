@@ -145,6 +145,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şişte ya da döner şişte pişen et, pide ekmeğine sarılır: domates, soğan, yoğurt sosu ve içine konan patates kızartması.",
           en: "Meat from a skewer or a vertical spit, wrapped in flatbread with tomato, onion, yoghurt sauce and chips tucked inside.",
         },
+        image: "greece-souvlaki",
       },
       {
         name: { tr: "Spanakopita", en: "Spanakopita" },
@@ -152,6 +153,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ispanak ve beyaz peynirin ince yufka arasına serildiği börek. Sabah da yenir, yolda da.",
           en: "Spinach and white cheese between thin sheets of pastry. Eaten at breakfast and on the move alike.",
         },
+        image: "greece-spanakopita",
       },
       {
         name: { tr: "Izgara ahtapot", en: "Grilled octopus" },
@@ -438,6 +440,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Saatlerce kaynatılmış kemik suyu ve pirinç eriştesi. Kuzeyde sade ve berrak, güneyde daha tatlı, yanında bir tabak taze ot.",
           en: "Bone broth simmered for hours over rice noodles. Plain and clear in the north, sweeter in the south, with a plate of fresh herbs alongside.",
         },
+        image: "vietnam-pho",
       },
       {
         name: { tr: "Bánh mì", en: "Banh mi" },
@@ -445,6 +448,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Fransız bagetinin ince kabuklu yerel hâli; içine ciğer ezmesi, et, turşu sebze ve kişniş giriyor.",
           en: "The local, thin-crusted version of the French baguette, filled with pâté, meat, pickled vegetables and coriander.",
         },
+        image: "vietnam-banh-mi",
       },
       {
         name: { tr: "Bún chả", en: "Bun cha" },
@@ -452,6 +456,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kömürde pişmiş domuz, soğuk erişte ve ayrı kâsede sulandırılmış sos. Hanoi'nin öğle yemeği.",
           en: "Charcoal-grilled pork, cold noodles and a thinned dipping sauce in a separate bowl. Hanoi's lunch.",
         },
+        image: "vietnam-bun-cha",
       },
       {
         name: { tr: "Cao lầu", en: "Cao lau" },
@@ -459,6 +464,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yalnızca Hội An'da yapılan kalın erişte; suyunun belirli bir kuyudan geldiği söylenir.",
           en: "A thick noodle made only in Hoi An; its water is said to come from one particular well.",
         },
+        image: "vietnam-cao-lau",
       },
       {
         name: { tr: "Gỏi cuốn", en: "Goi cuon" },
@@ -466,6 +472,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Pirinç kâğıdına sarılmış, kızartılmamış taze rulo: erişte, ot, karides. Fıstık soslu yenir.",
           en: "Fresh, unfried rolls in rice paper: noodles, herbs, prawn. Eaten with a peanut sauce.",
         },
+        image: "vietnam-goi-cuon",
       },
       {
         name: { tr: "Cà phê trứng", en: "Ca phe trung" },
@@ -473,6 +480,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yumurta sarısı ve yoğunlaştırılmış sütün çırpılıp koyu kahvenin üstüne konduğu Hanoi içeceği. Kahveden çok tatlı.",
           en: "A Hanoi drink of egg yolk whipped with condensed milk and set over strong coffee. Closer to a dessert than to coffee.",
         },
+        image: "vietnam-ca-phe-trung",
       },
     ],
     doThere: [
@@ -1777,6 +1785,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Konik kapaklı toprak kapta buharını kaybetmeden pişen yemek. Et, kuru meyve ve baharat saatlerce birlikte duruyor.",
           en: "A dish cooked in a conical earthenware lid that keeps the steam in. Meat, dried fruit and spice sit together for hours.",
         },
+        image: "morocco-tagine",
       },
       {
         name: { tr: "Kuskus", en: "Couscous" },
@@ -1784,6 +1793,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Buharda üç kez pişirilen irmik; üstüne sebze ve et. Geleneksel olarak Cuma günü yeniyor.",
           en: "Semolina steamed three times with vegetables and meat on top. Traditionally eaten on a Friday.",
         },
+        image: "morocco-couscous",
       },
       {
         name: { tr: "Harira", en: "Harira" },
@@ -1791,6 +1801,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Domates, mercimek ve nohutla yapılan koyu çorba. Oruç ayında iftarın ilk kaşığı.",
           en: "A thick soup of tomato, lentil and chickpea. In the fasting month it is the first spoonful of the evening.",
         },
+        image: "morocco-harira",
       },
       {
         name: { tr: "Pastilla", en: "Pastilla" },
@@ -1798,6 +1809,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İnce yufka içinde etli dolgu, üstünde pudra şekeri ve tarçın. Tatlı ile tuzlunun aynı tabakta durması şaşırtıyor.",
           en: "A meat filling in thin pastry, dusted with icing sugar and cinnamon. Sweet and savoury on one plate surprises people.",
         },
+        image: "morocco-pastilla",
       },
       {
         name: { tr: "Nane çayı", en: "Mint tea" },
@@ -1805,6 +1817,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yeşil çay, taze nane ve bol şeker; yüksekten dökülerek köpürtülüyor. İkram reddedilmiyor.",
           en: "Green tea, fresh mint and plenty of sugar, poured from a height to foam. The offer is not refused.",
         },
+        image: "morocco-mint-tea",
       },
       {
         name: { tr: "Msemen ve baghrir", en: "Msemen and baghrir" },
@@ -1812,6 +1825,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Katmerli tava ekmeği ve gözenekli krep. İkisi de tereyağı ve balla, kahvaltıda.",
           en: "A layered pan bread and a crêpe full of holes. Both with butter and honey, at breakfast.",
         },
+        image: "morocco-msemen",
       },
     ],
     doThere: [
@@ -2201,6 +2215,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dikey şişte pişen baharatlı domuz, ananasla birlikte iniyor; küçük mısır tortillaya konuyor. Lübnan göçmenlerinin getirdiği döner tekniğinin yerelleşmiş hâli.",
           en: "Spiced pork from a vertical spit, shaved down with pineapple onto small corn tortillas. A local turn on the spit technique Lebanese migrants brought.",
         },
+        image: "mexico-al-pastor",
       },
       {
         name: { tr: "Mole poblano", en: "Mole poblano" },
@@ -2208,6 +2223,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yirmiyi aşkın malzemeyle yapılan koyu sos; içinde biber, baharat ve çikolata var. Hazırlığı bir güne yayılıyor.",
           en: "A dark sauce of more than twenty ingredients, chilli and spice and chocolate among them. Making it takes the better part of a day.",
         },
+        image: "mexico-mole",
       },
       {
         name: { tr: "Tamal", en: "Tamales" },
@@ -2215,6 +2231,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Mısır hamurunun yaprağa sarılıp buharda pişirilmesi. Sabah erken tezgâhlarda; yaprak yenmiyor.",
           en: "Corn dough wrapped in a leaf and steamed. Sold from early morning stalls; the leaf is not eaten.",
         },
+        image: "mexico-tamales",
       },
       {
         name: { tr: "Pozole", en: "Pozole" },
@@ -2222,6 +2239,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İri mısır taneleriyle yapılan çorba; masada turp, marul ve limonla kişiselleştiriliyor. Kutlama yemeği.",
           en: "A soup of large hominy kernels, finished at the table with radish, lettuce and lime. A celebration dish.",
         },
+        image: "mexico-pozole",
       },
       {
         name: { tr: "Chiles en nogada", en: "Chiles en nogada" },
@@ -2229,6 +2247,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Doldurulmuş biberin üstüne ceviz sosu ve nar. Yalnızca Ağustos-Eylül'de, malzemesi aynı anda bulunduğunda yapılıyor.",
           en: "A stuffed chilli under walnut sauce and pomegranate. Made only in August and September, when the ingredients overlap.",
         },
+        image: "mexico-chiles-nogada",
       },
       {
         name: { tr: "Cochinita pibil", en: "Cochinita pibil" },
@@ -2236,6 +2255,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Annatto ve acı portakalla marine edilip muz yaprağında toprak altında pişen domuz. Yucatán'ın yemeği.",
           en: "Pork marinated in annatto and sour orange, cooked underground in banana leaf. The dish of Yucatán.",
         },
+        image: "mexico-cochinita",
       },
     ],
     doThere: [
@@ -2341,6 +2361,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tuzlanıp baharatlanarak fermente edilen sebze; yüzlerce çeşidi var. Her öğünde masada, yemek sayılmıyor.",
           en: "Vegetables salted, spiced and fermented, in hundreds of versions. On the table at every meal, and not counted as a dish.",
         },
+        image: "korea-kimchi",
       },
       {
         name: { tr: "Bibimbap", en: "Bibimbap" },
@@ -2348,6 +2369,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Pilavın üstüne ayrı ayrı dizilen sebzeler, et ve yumurta; acı biber ezmesiyle karıştırılıyor. Taş kapta dibi tutuyor.",
           en: "Vegetables, meat and egg arranged separately over rice and mixed in with chilli paste. In a stone bowl the base crisps.",
         },
+        image: "korea-bibimbap",
       },
       {
         name: { tr: "Bulgogi ve galbi", en: "Bulgogi and galbi" },
@@ -2355,6 +2377,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Masadaki ızgarada pişirilen marine et. Marul yaprağına sarıp sarımsak ve ezmeyle yemek âdet.",
           en: "Marinated meat cooked on a grill set into the table. The custom is to wrap it in lettuce with garlic and paste.",
         },
+        image: "korea-bulgogi",
       },
       {
         name: { tr: "Tteokbokki", en: "Tteokbokki" },
@@ -2362,6 +2385,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Silindir pirinç keklerinin acı-tatlı sosta pişmesi. Sokak tezgâhının en yaygın tabağı.",
           en: "Cylinders of rice cake simmered in a sweet-hot sauce. The commonest plate at a street stall.",
         },
+        image: "korea-tteokbokki",
       },
       {
         name: { tr: "Samgyetang", en: "Samgyetang" },
@@ -2369,6 +2393,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ginseng ve pirinçle doldurulmuş bütün piliç çorbası. Yazın en sıcak günlerinde içiliyor; mantık sıcağı sıcakla karşılamak.",
           en: "A whole young chicken stuffed with ginseng and rice in broth. Eaten on the hottest days of summer, on the logic of meeting heat with heat.",
         },
+        image: "korea-samgyetang",
       },
       {
         name: { tr: "Banchan", en: "Banchan" },
@@ -2376,6 +2401,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ana yemekle birlikte gelen küçük yan tabaklar; ücretsiz ve çoğu zaman tazeleniyor. Sayısı sofranın ciddiyetini gösteriyor.",
           en: "The small side dishes that come with the main, free and often refilled. How many there are shows how serious the table is.",
         },
+        image: "korea-banchan",
       },
     ],
     doThere: [
@@ -2454,6 +2480,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kâğıt inceliğinde hamura kıyma, biber ve maydanoz sürülüp taş fırında dakikalar içinde pişirilir. Limon sıkılıp roka konur ve dürülerek yenir.",
           en: "Minced meat, pepper and parsley spread over paper-thin dough and baked in a stone oven in minutes. Lemon is squeezed over it, rocket is laid on, and it is rolled up to eat.",
         },
+        image: "turkiye-lahmacun",
       },
       {
         name: { tr: "Menemen", en: "Menemen" },
@@ -2461,6 +2488,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sivri biber ve domates yağda ezilene kadar pişirilir, üstüne yumurta kırılır. Katı mı akışkan mı olacağı sofranın en eski tartışmasıdır.",
           en: "Long green peppers and tomatoes cooked down in oil until they collapse, with eggs broken in on top. Whether it should be set or runny is the oldest argument at the table.",
         },
+        image: "turkiye-menemen",
       },
       {
         name: { tr: "Zeytinyağlılar", en: "The olive-oil dishes" },
@@ -2468,6 +2496,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Enginar, taze fasulye, yaprak sarma ve imam bayıldı gibi sebze yemekleri zeytinyağıyla pişirilip soğuk yenir. Ege mutfağının omurgası budur ve çoğu etsizdir.",
           en: "Artichoke, green beans, stuffed vine leaves and stuffed aubergine, cooked in olive oil and eaten cold. This is the backbone of Aegean cooking and most of it has no meat in it.",
         },
+        image: "turkiye-zeytinyagli",
       },
       {
         name: { tr: "Pide", en: "Pide" },
@@ -2475,6 +2504,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kayık biçiminde açılan hamurun içine kıyma, kaşar ya da pastırma konup fırınlanır. Dilimlenip elle alınır, çatal beklenmez.",
           en: "Dough opened into a boat shape and baked with minced meat, cheese or cured beef inside. It is cut into strips and picked up by hand; no one waits for a fork.",
         },
+        image: "turkiye-pide",
       },
       {
         name: { tr: "Künefe", en: "Künefe" },
@@ -2901,6 +2931,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Derisi havayla şişirilip kurutulan ördek fırında asılı pişirilir; masada ince dilimlenir. Deri, ince krep, pırasa ve koyu sosla sarılarak yenir.",
           en: "Duck inflated with air, dried and roasted hanging in the oven, then sliced thin at the table. The skin is wrapped in a thin pancake with spring onion and a dark sauce.",
         },
+        image: "china-peking-duck",
       },
       {
         name: { tr: "Dim sum", en: "Dim sum" },
@@ -2908,6 +2939,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bambu sepetlerde buharda pişen küçük tabaklar sabah ve öğlen çayla gelir. Kantonca \"yam cha\" yani çay içmek denir; asıl olan sofrada geçirilen süredir.",
           en: "Small plates steamed in bamboo baskets, brought with tea through the morning and midday. In Cantonese it is called yam cha, drinking tea: the point is the time spent at the table.",
         },
+        image: "china-dim-sum",
       },
       {
         name: { tr: "Mapo tofu", en: "Mapo tofu" },
@@ -2915,6 +2947,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Siçuan'ın imzası: tofu, fermente bakla ezmesi ve Siçuan biberiyle pişer. Biber acıyı, Siçuan tanesi dilde uyuşmayı verir; ikisi birlikte \"málà\" diye anılır.",
           en: "Sichuan's signature: tofu cooked with fermented broad bean paste and Sichuan pepper. The chilli gives heat, the peppercorn gives a numbing tingle; together they are called málà.",
         },
+        image: "china-mapo-tofu",
       },
       {
         name: { tr: "Xiaolongbao", en: "Xiaolongbao" },
@@ -2922,6 +2955,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Buharda pişen küçük börekler içinde et suyu taşır: jöleleşmiş suyu hamura koyup pişirince sıvıya döner. Kaşıkta açıp suyunu içmeden ısırmamak gerekir.",
           en: "Small steamed parcels that carry broth inside: the stock is set to jelly, folded into the dough and turns liquid as it cooks. Open it on a spoon and drink the broth before biting.",
         },
+        image: "china-xiaolongbao",
       },
       {
         name: { tr: "Hot pot", en: "Hot pot" },
@@ -2929,6 +2963,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Masanın ortasındaki kaynar tencereye herkes kendi etini ve sebzesini daldırır. Tencere çoğu yerde ikiye bölünür: bir yanı acı, bir yanı sade.",
           en: "Everyone dips their own meat and vegetables into a pot boiling in the middle of the table. In most places the pot is split in two: one side fiery, one side plain.",
         },
+        image: "china-hotpot",
       },
       {
         name: { tr: "El çekme erişte", en: "Hand-pulled noodles" },
@@ -2936,6 +2971,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tek parça hamur defalarca ikiye katlanıp çekilerek yüzlerce tele ayrılır. Kuzeybatıda sığır suyu, kişniş ve acı yağla gelir; sipariş verirken erişte kalınlığı seçilir.",
           en: "One piece of dough folded and pulled again and again until it becomes hundreds of strands. In the north-west it comes in beef broth with coriander and chilli oil, and you choose the thickness when you order.",
         },
+        image: "china-lamian",
       },
     ],
     doThere: [
@@ -3051,6 +3087,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yuvarlak bir tepside küçük kâselerle gelen tam öğün: pirinç, ekmek, baklagil, sebze, turşu ve tatlı bir arada. Eyaletten eyalete içeriği baştan aşağı değişir.",
           en: "A whole meal on a round tray in small bowls: rice, bread, pulses, vegetables, pickle and something sweet at once. What is on it changes completely from state to state.",
         },
+        image: "india-thali",
       },
       {
         name: { tr: "Masala dosa", en: "Masala dosa" },
@@ -3058,6 +3095,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Pirinç ve mercimek hamuru bir gece mayalanıp sacda kâğıt inceliğinde pişirilir, içine baharatlı patates konur. Güneyin kahvaltısıdır, yanında hindistancevizi ezmesi gelir.",
           en: "Rice and lentil batter left overnight to ferment, then spread paper-thin on a griddle and folded over spiced potato. It is the breakfast of the south, served with coconut chutney.",
         },
+        image: "india-dosa",
       },
       {
         name: { tr: "Biryani", en: "Biryani" },
@@ -3065,6 +3103,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Baharatlı et ya da sebze basmati pirinciyle kat kat dizilip ağzı hamurla kapatılan tencerede buharında pişirilir. Her şehrin kendi tarifi ve o tarifi savunan bir tarafı var.",
           en: "Spiced meat or vegetables layered with basmati rice and steamed in a pot sealed shut with dough. Every city has its own version, and a side that will defend it.",
         },
+        image: "india-biryani",
       },
       {
         name: { tr: "Chaat", en: "Chaat" },
@@ -3072,6 +3111,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sokak atıştırmalığı ailesi: çıtır hamur, patates, nohut, yoğurt, demirhindi ve nane sosu bir arada. Ekşi, tatlı, acı ve tuzlu aynı lokmada bulunur.",
           en: "A family of street snacks: crisp pastry, potato, chickpea, yoghurt, tamarind and mint sauce together. Sour, sweet, hot and salty all land in the same mouthful.",
         },
+        image: "india-chaat",
       },
       {
         name: { tr: "Tandır ekmekleri", en: "The tandoor breads" },
@@ -3079,6 +3119,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Naan, roti, paratha ve kulça: kimi kil fırının duvarına yapıştırılır, kimi sacda katlanarak pişer. Yemek çatalla değil, ekmeğin parçasıyla alınır.",
           en: "Naan, roti, paratha and kulcha: some slapped onto the wall of a clay oven, some folded and cooked on a griddle. Food is lifted with a piece of bread, not a fork.",
         },
+        image: "india-tandoor",
       },
       {
         name: { tr: "Masala chai", en: "Masala chai" },
@@ -3086,6 +3127,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Çay, süt, şeker, zencefil ve kakule birlikte kaynatılır, yükseklerden bardağa aktarılarak köpürtülür. Günün her saatinde ve küçük bardaklarda içilir.",
           en: "Tea, milk, sugar, ginger and cardamom boiled together, then poured from a height to froth it. It is drunk at any hour of the day and in small glasses.",
         },
+        image: "india-chai",
       },
     ],
     doThere: [
@@ -3193,6 +3235,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Siyah fasulye ve çeşitli domuz parçaları saatlerce birlikte pişer; yanında pirinç, portakal dilimi ve kavrulmuş manyok unu gelir. Geleneksel olarak öğlen ve haftanın ortasında yenir.",
           en: "Black beans and several cuts of pork cooked together for hours, served with rice, orange slices and toasted cassava flour. It is traditionally a midday meal, eaten mid-week.",
         },
+        image: "brazil-feijoada",
       },
       {
         name: { tr: "Pão de queijo", en: "Pão de queijo" },
@@ -3200,6 +3243,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Manyok nişastası ve peynirle yapılan küçük yuvarlak ekmekler; içi lastik gibi esner, dışı ince kabuk tutar. Un içermez, kahvaltıda sıcak yenir.",
           en: "Small round breads of cassava starch and cheese; the inside is springy and chewy, the outside takes a thin crust. There is no wheat in them, and they are eaten warm at breakfast.",
         },
+        image: "brazil-pao-de-queijo",
       },
       {
         name: { tr: "Moqueca", en: "Moqueca" },
@@ -3207,6 +3251,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Balık ya da karides hindistancevizi sütü, dendê yağı, domates ve kişnişle kil güveçte pişirilir. Bahia ile Espírito Santo bu yemeğin asıl hâli üzerine hâlâ tartışır.",
           en: "Fish or prawns cooked in a clay pot with coconut milk, dendê palm oil, tomato and coriander. Bahia and Espírito Santo still argue over which version is the real one.",
         },
+        image: "brazil-moqueca",
       },
       {
         name: { tr: "Churrasco", en: "Churrasco" },
