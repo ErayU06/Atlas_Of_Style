@@ -116,15 +116,27 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
 
 ## Görseller
 
-- Gerçek kişi fotoğrafı, marka logosu, tasarımcı monogramı/imza deseni yok.
-- Okunabilir yazı yok: tabela, afiş, plaka, filigran, sokak levhası, araç yazısı.
-- Üçüncü tarafın duvar resmi/sokak sanatı yok.
-- Görsel hakkı iddia edilen yapılar kadraja girmez: Sydney Opera Binası,
-  Rio'daki Kurtarıcı İsa heykeli (telif 2031'e kadar), yerli oyma ve totemler.
-- Üretilen her insan figürü kurgusaldır ve gerçek bir kişiye benzememelidir;
-  yayından önce ters görsel aramadan geçirilir.
-- Manken, cansız vitrin figürü yok; her figür kurgusal bir insan. **Yüzler
-  net**, bulanıklaştırma yok.
+> **GÜNCELLENDİ (2026-12-08): gezi görsellerinde uzak insan serbest.**
+> Eski kural "hiç insan yok" idi ve sahneler cansız çıkıyordu.
+
+**Yasak (değişmedi):**
+- Marka logosu, marka adı, tasarımcı monogramı/imza deseni.
+- **Okunabilir** yazı: tabela, afiş, plaka, filigran, menü, fiyat etiketi.
+- Yakın plan ya da tanınabilir yüz; gerçek bir kişiye benzeyen figür.
+- Üçüncü tarafın duvar resmi / sokak sanatı.
+- Görsel hakkı iddia edilen yapılar: Sydney Opera Binası, Rio'daki Kurtarıcı
+  İsa heykeli (telif 2031'e kadar), yerli oyma ve totemler.
+
+**Serbest (yeni):**
+- Uzakta, küçük, yüzü seçilemeyen insanlar ve kalabalıklar — sokakta,
+  pazarda, sahilde, meydanda. Sahne bununla canlanıyor.
+- Okunamayacak kadar uzak ya da bulanık tabelalar. Ölçü: **okunabiliyorsa
+  yasak.** Harf şekli seçiliyorsa yeterince uzak değildir.
+
+**Ayrım:** *moda* görsellerinde (imza, dönem, kapak) figür hâlâ öne çıkıyor;
+orada kural değişmedi — figür kurgusal, **yüz net**, bulanıklaştırma yok,
+yayından önce ters görsel aramadan geçer. Yeni gevşeme yalnızca **gezi**
+görselleri için: yemek, durak, şehir.
 - **Teslim etmeden önce her görseli %400 yakınlaştırıp tara:** yaka etiketi,
   cep etiketi, bulanık mağaza yazısı sık kaçıyor. Partiye girmeden önce tek
   test görseli üret.

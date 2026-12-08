@@ -378,7 +378,49 @@ sayfasında altı kart yan yana geldiği için klonlanmış görünüyordu. Prom
 İlk 9 görsel (İtalya+Yunanistan) **beyaz fonlu** kaldı, diğerlerinden farklı
 duruyor. Bütçe açılırsa tek çağrıyla yeni stilde yeniden üretilebilir.
 
-### Durak görselleri başladı: 27 / 195
+### Görsel kuralı değişti (2026-12-08)
+Eski "hiç insan yok, hiç tabela yok" kuralı gezi sahnelerini cansızlaştırdı.
+Kullanıcı gevşetti; tam metin `CLAUDE.md` → Görseller.
+
+| | |
+| --- | --- |
+| **Serbest** | uzakta, küçük, **yüzü seçilemeyen** insanlar ve kalabalıklar; okunamayacak kadar uzak/bulanık tabelalar |
+| **Yasak** | logo ve marka adı, yakın plan veya tanınabilir yüz, **okunabilir** yazı, telif korumalı yapı (Sydney Opera Binası, Kurtarıcı İsa) |
+
+Ölçü basit: **okunabiliyorsa yasak, tanınabiliyorsa yasak.** Moda
+görsellerinde (imza, dönem, kapak) kural değişmedi — orada yüz net.
+
+### Ülke gezi görselleri BİTTİ: yemek 150/150, durak 175/175
+
+| Parti | Izgara | Kare |
+| --- | --- | --- |
+| D (ilk durak denemesi, insansız) | 3 | 27 |
+| E (otomatik prompt, uzak insanlı) | 16 | 141 |
+| f1 + f2 (düzeltme) | 2 | 13 |
+| f3 (ilk 9 yemek yeni stilde yeniden) | 1 | 9 |
+
+**Durak promptu otomatik kuruluyor.** Her hücre satırı = `yer adı — veri
+dosyasındaki İngilizce desc`. Prompta "bu kelimeleri resme yazma, tarif
+ettiği yeri fotoğrafla" maddesi konuyor. 141 sahneyi elle yazmaya gerek
+kalmadı; kod `scratchpad/batchE` altında.
+
+**16 ızgaranın 13 karesi düzeltme gerektirdi (%9).** Üç yeni tuzak:
+
+| Belirti | Çözüm |
+| --- | --- |
+| **Panel içinde kolaj** — bir hücreye 4'lü ızgara çiziyor (Lagos, Oaxaca, Racastan, ABD parkları, road trip) | "EACH PANEL IS ONE SINGLE PHOTOGRAPH. A panel is never a collage, never a grid of smaller pictures, never split into parts." |
+| **Kalabalık sahnede yüzler öne geliyor** (Calabar, Rio karnavalı, Chengdu çayhanesi, Harris dokumacısı) | Kalabalığı **tepeden ve uzaktan** iste: "seen from directly overhead and far away so no face is visible"; ya da sahneyi **boş** iste (çayhane kimsesiz). |
+| **Grafiti ve tabela** (Berlin rıhtımı, Melbourne ara sokağı) | Grafiti kadrajdan kırpılabiliyor; tabela kırpılamıyorsa yeniden üret. |
+
+Ayrıca `nigeria` Osun-Osogbo korusu **oyma figürlerle** geldi — `CLAUDE.md`
+"yerli oyma ve totem" yasağı. Prompta "no carved wooden figures, totems or
+indigenous sculpture" eklendi, ikinci denemede temiz orman geldi.
+
+**Kalan şüphe (kullanıcıya bildirildi):** Meksika Antropoloji Müzesi
+karesinde Kolomb öncesi taş figürler var. Müze objesi, ama "yerli oyma"
+maddesine temas ediyor; silinmedi, karar kullanıcıda.
+
+### Önceki durum: durak görselleri başladı: 27 / 195
 D partisi (3 ızgara): Türkiye 7, Yunanistan 2, İtalya 7, Fransa 7, İspanya 4.
 Durak promptu yemekten farklı: ortak "ortam" yok, ortak **fotoğraf dili** var
 (doğal gün ışığı, sakin, **tamamen insansız**). Ek yasaklar: tabela, plaka,
@@ -469,7 +511,9 @@ sıfırlama uçtan uca çalıştı.
 | --- | --- |
 | Kullanıcının bildirdiği başlangıç | **≈ ₺65** |
 | Sekizinci turda harcanan | **₺65,61** (27 çağrı) |
-| Kalan | **≈ ₺0 — bitti, kredi bekleniyor** |
+| Kullanıcı yükledi (2026-12-08) | **₺250** |
+| Dokuzuncu turda harcanan | **₺46,17** (19 çağrı) |
+| **Kalan** | **≈ ₺204** |
 
 > Not: Google Cloud'daki ₺15.203 kredi **Gemini API'ye geçmiyor.** Bakiye ayrı
 > ön ödemeli. Bu daha önce yanlış hesaplandı, tekrarlanmasın.
@@ -531,10 +575,10 @@ başlığı). Yani kurulum yerinde, sorun anahtarın yetkisinde.
 ### Görsel borcu (2026-12-07'de koddan yeniden sayıldı)
 | Nerede | Kayıt | Görseli var | Eksik | 3×3 çağrı | %30 payla |
 | --- | --- | --- | --- | --- | --- |
-| Ülke yemekleri | 150 | 8 | **142** | 16 | 21 → ₺51 |
-| Ülke durakları | 175 | 7 | **168** | 19 | 25 → ₺61 |
+| Ülke yemekleri | 150 | **150** | **0 — bitti** | — | — |
+| Ülke durakları | 175 | **175** | **0 — bitti** | — | — |
 | Şehir programı (23 şehir × 3 bölüm) | 276 | 0 | **276** | 31 | 41 → ₺100 |
-| **Toplam** | 601 | 15 | **586** | **66** | **87 → ₺211** |
+| **Toplam** | 601 | 325 | **276** | **31** | **41 → ₺100** |
 
 Eski 534 sayısı güncelliğini yitirmişti; gezi kayıtları arttı.
 **Eksiksiz olanlar:** 25 ülke kapağı + levha (73 kök görsel), 99 imza,

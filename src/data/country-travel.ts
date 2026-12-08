@@ -187,6 +187,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Atina'nın merkez hali: balık, et, baharat ve kuruyemiş. Şehrin mutfağının nereden beslendiği burada görünüyor.",
           en: "Athens' central market: fish, meat, spice and dried fruit. It shows where the city's cooking actually comes from.",
         },
+        image: "greece-the-varvakios-market",
       },
       {
         name: { tr: "Delfi antik alanı", en: "The sanctuary at Delphi" },
@@ -194,6 +195,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Parnassos'un eteğinde, vadiye bakan taraçalara kurulmuş alan. Atina'dan günübirlik gidilebiliyor.",
           en: "A site built on terraces over the valley on the slope of Parnassos. It can be done as a day trip from Athens.",
         },
+        image: "greece-the-sanctuary-at-delphi",
       },
       {
         name: { tr: "Meteora'da kaya üstü manastırlar", en: "The clifftop monasteries of Meteora" },
@@ -209,6 +211,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yangından kurtulmuş yukarı mahalle: ahşap cumbalar, Bizans surları ve körfeze bakan bir sırt.",
           en: "The upper quarter that survived the fire: timber bay windows, Byzantine walls and a ridge looking over the gulf.",
         },
+        image: "greece-ano-poli-in-thessaloniki",
       },
       {
         name: { tr: "Samarya Boğazı yürüyüşü", en: "Walking the Samaria Gorge" },
@@ -216,6 +219,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Girit'te bütün gün süren, denize inen boğaz yürüyüşü. Mayıs ile Ekim arasında açık oluyor.",
           en: "A full-day walk down a gorge to the sea in Crete. It is open roughly between May and October.",
         },
+        image: "greece-walking-the-samaria-gorge",
       },
       {
         name: { tr: "Feribotla ada atlamak", en: "Island hopping by ferry" },
@@ -223,6 +227,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Adalar arası hatlar tek bir adada kalmak yerine birkaçını birleştirmeyi mümkün kılıyor. Rüzgârlı günlerde program esnek tutulmalı.",
           en: "Inter-island lines let you string several islands together instead of staying on one. On windy days keep the plan loose.",
         },
+        image: "greece-island-hopping-by-ferry",
       },
     ],
   },
@@ -337,6 +342,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Lizbon'un en eski mahallesinde raylar dar sokaklardan geçiyor. Yol boyunca miradouro denen seyir terasları var.",
           en: "In Lisbon's oldest quarter the rails run through narrow lanes. Along the way are the viewing terraces called miradouros.",
         },
+        image: "portugal-walking-the-tram-line",
       },
       {
         name: { tr: "Sintra'da saraylar ve orman", en: "Palaces and forest at Sintra" },
@@ -344,6 +350,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Lizbon'un hemen kuzeyinde, nemli bir mikro iklimde kurulmuş tepe yerleşimi. Yürüyerek dolaşmak araçla dolaşmaktan kolay.",
           en: "A hill settlement just north of Lisbon, set in a damp microclimate. Getting around on foot is easier than by car.",
         },
+        image: "portugal-palaces-and-forest-at",
       },
       {
         name: { tr: "Porto'da Ribeira ve Douro", en: "Ribeira and the Douro in Porto" },
@@ -351,6 +358,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Nehir kıyısındaki eski mahalle ve iki katlı demir köprü. Nehrin yukarısında bağların teraslandığı vadi başlıyor.",
           en: "The old riverside quarter and the two-level iron bridge. Upriver the valley of terraced vineyards begins.",
         },
+        image: "portugal-ribeira-and-the-douro",
       },
       {
         name: { tr: "Ulusal Çini Müzesi", en: "The National Tile Museum" },
@@ -358,6 +366,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Lizbon'da azulejonun beş yüz yıllık seyrini gösteren koleksiyon. Bu uygulamadaki Portekiz imzasının karşılığı.",
           en: "A Lisbon collection tracing five centuries of azulejo. The counterpart to Portugal's signature in this app.",
         },
+        image: "portugal-the-national-tile-museum",
       },
       {
         name: { tr: "Óbidos'un surları", en: "The walls of Óbidos" },
@@ -365,6 +374,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tamamı surla çevrili küçük kasaba; duvarın üstünden tur atılabiliyor. Korkuluk yok, kenardan yürünmez.",
           en: "A small town entirely within its walls, which can be walked around on top. There is no railing, so keep off the edge.",
         },
+        image: "portugal-the-walls-of-bidos",
       },
       {
         name: { tr: "Algarve'de kayalık koylar", en: "The cliff coves of the Algarve" },
@@ -372,6 +382,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Güney kıyısında kumtaşı falezler ve denizden girilen mağaralar. Koylara çoğu zaman tekneyle ulaşılıyor.",
           en: "Sandstone cliffs and sea caves along the south coast. Most of the coves are reached by boat.",
         },
+        image: "portugal-the-cliff-coves-of",
       },
       {
         name: { tr: "Nazaré'de dev dalga sezonu", en: "Big-wave season at Nazaré" },
@@ -379,6 +390,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Deniz altındaki kanyon dalgaları olağanüstü yükseltiyor. Falezin üstündeki burçtan izlenir; Ekim-Mart arası.",
           en: "An undersea canyon drives the waves to extraordinary heights. They are watched from the headland fort, October to March.",
         },
+        image: "portugal-big-wave-season-at",
       },
     ],
   },
@@ -493,6 +505,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Her sokağın bir zanaata ayrıldığı eski ızgara. Göl çevresi sabah erken yürüyüş ve jimnastik saatidir.",
           en: "An old grid where each street was given over to one trade. The lakeside is for early-morning walking and exercise.",
         },
+        image: "vietnam-hanoi-s-old-quarter",
       },
       {
         name: { tr: "Lan Hạ koyunda tekne", en: "A boat in Lan Ha Bay" },
@@ -500,6 +513,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hạ Long'un hemen güneyindeki, aynı kireçtaşı adacıklarına sahip ama belirgin biçimde sakin koy.",
           en: "The bay just south of Ha Long, with the same limestone islets but noticeably quieter.",
         },
+        image: "vietnam-a-boat-in-lan",
       },
       {
         name: { tr: "Hội An eski kenti", en: "The old town of Hoi An" },
@@ -507,6 +521,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Araç girmeyen sokaklar, fenerler ve köprü. Ölçüye dikiş geleneği hâlâ sürüyor; birkaç gün kalmak gerekiyor.",
           en: "Car-free streets, lanterns and the bridge. The tradition of sewing to measure continues, and it takes a few days.",
         },
+        image: "vietnam-the-old-town-of",
       },
       {
         name: { tr: "Huế'de sitadel", en: "The citadel at Hue" },
@@ -514,6 +529,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hendekle çevrili imparatorluk şehri ve içindeki yasak bölge. Nehir boyunca anıt mezarlar var.",
           en: "A moated imperial city with a forbidden enclosure inside it. Tombs line the river beyond.",
         },
+        image: "vietnam-the-citadel-at-hue",
       },
       {
         name: { tr: "Ninh Bình'de kürekli sandal", en: "A rowed boat at Ninh Binh" },
@@ -521,6 +537,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Pirinç tarlalarının arasından yükselen kireçtaşı kayalıklar ve mağaralardan geçen sandal yolu. Kürek çoğu zaman ayakla çekiliyor.",
           en: "Limestone peaks rising out of rice fields and a boat route through caves. The rowing is often done with the feet.",
         },
+        image: "vietnam-a-rowed-boat-at",
       },
       {
         name: { tr: "Kuzeyde pirinç terasları", en: "Rice terraces in the north" },
@@ -528,6 +545,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sa Pa ve Hà Giang çevresinde dağ yamacına oyulmuş basamaklar. Eylül'de hasat öncesi sarıya dönüyor.",
           en: "Steps cut into mountain slopes around Sa Pa and Ha Giang. They turn gold before the September harvest.",
         },
+        image: "vietnam-rice-terraces-in-the",
       },
       {
         name: { tr: "Vạn Phúc ipek köyü", en: "The silk village of Van Phuc" },
@@ -535,6 +553,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hanoi'nin kenarında, tezgâhların hâlâ çalıştığı köy. Bu uygulamadaki Vietnam imzasının yerinde karşılığı.",
           en: "A village on the edge of Hanoi where the looms still run. The place behind Vietnam's signature in this app.",
         },
+        image: "vietnam-the-silk-village-of",
       },
     ],
   },
@@ -641,6 +660,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Buenos Aires'te sokağa taşan antikacı ve zanaat pazarı; arnavut kaldırımı boyunca kilometrelerce sürüyor.",
           en: "An antique and craft market that spills into the street in Buenos Aires, running for blocks along the cobbles.",
         },
+        image: "argentina-san-telmo-on-a",
       },
       {
         name: { tr: "Bir milongaya gitmek", en: "Going to a milonga" },
@@ -648,6 +668,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tango gösterisi değil, halka açık dans gecesi. Bakışla davet edilir; izlemek de kabul gören bir katılım biçimi.",
           en: "Not a tango show but a public dance night. Invitations are made by eye, and watching counts as taking part.",
         },
+        image: "argentina-going-to-a-milonga",
       },
       {
         name: { tr: "Iguazú şelaleleri", en: "The Iguazu falls" },
@@ -655,6 +676,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Orman içinde iki yüzü aşkın düşüşten oluşan sistem. Yürüyüş yolları hem üstten hem alttan geçiyor.",
           en: "A system of more than two hundred drops inside the forest. Walkways run both above and below them.",
         },
+        image: "argentina-the-iguazu-falls",
       },
       {
         name: { tr: "Perito Moreno buzulu", en: "The Perito Moreno glacier" },
@@ -662,6 +684,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Göle inen ve önü düzenli olarak çöken buzul. Terasların üstünden saatlerce beklenip kopuş izleniyor.",
           en: "A glacier that runs into the lake and calves at its face. People wait on the walkways for hours to watch it break.",
         },
+        image: "argentina-the-perito-moreno-glacier",
       },
       {
         name: { tr: "El Chaltén'den yürüyüş", en: "Walking from El Chalten" },
@@ -669,6 +692,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kasabadan doğrudan başlayan patikalar; araç gerekmiyor. Rüzgâr günü belirler, sabah erken çıkmak şart.",
           en: "Trails that start straight from the village, with no car needed. The wind decides the day, so leave early.",
         },
+        image: "argentina-walking-from-el-chalten",
       },
       {
         name: { tr: "Mendoza'da bağ bölgesi", en: "The vineyard country at Mendoza" },
@@ -676,6 +700,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "And Dağları'nın eteğinde, kar suyuyla sulanan yüksek rakımlı bağlar. Arkada Aconcagua duruyor.",
           en: "High-altitude vineyards at the foot of the Andes, irrigated with snowmelt. Aconcagua stands behind them.",
         },
+        image: "argentina-the-vineyard-country-at",
       },
       {
         name: { tr: "Quebrada de Humahuaca", en: "Quebrada de Humahuaca" },
@@ -683,6 +708,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kuzeyde, katmanları farklı renklerde görünen bir vadi ve boyunca dizilmiş yüksek köyler.",
           en: "A northern valley whose strata read in different colours, with high villages strung along it.",
         },
+        image: "argentina-quebrada-de-humahuaca",
       },
     ],
   },
@@ -952,6 +978,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Spree'nin ortasındaki adada beş müze yan yana. Çevresinde duvarın ayakta bırakılmış parçaları yürüyerek gezilebiliyor.",
           en: "Five museums side by side on an island in the Spree. The stretches of the Wall left standing nearby can be walked.",
         },
+        image: "germany-museum-island-in-berlin",
       },
       {
         name: { tr: "Dessau'da Bauhaus yapıları", en: "The Bauhaus buildings at Dessau" },
@@ -959,6 +986,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Okulun kendi binası ve usta evleri; bu uygulamadaki Alman imzasının ortaya çıktığı yer. İçeri girilebiliyor.",
           en: "The school's own building and the masters' houses, where this app's German signature came from. You can go inside.",
         },
+        image: "germany-the-bauhaus-buildings-at",
       },
       {
         name: { tr: "Ren vadisi", en: "The Rhine valley" },
@@ -966,6 +994,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Nehre bakan bağ terasları ve sırtlardaki kaleler. Tekneyle ya da nehir boyu trenle geçilebiliyor.",
           en: "Terraced vineyards over the river and castles along the ridges. It can be done by boat or by the train that follows the bank.",
         },
+        image: "germany-the-rhine-valley",
       },
       {
         name: { tr: "Münih'te İngiliz Bahçesi", en: "The English Garden in Munich" },
@@ -973,6 +1002,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şehir merkezindeki geniş park; içinden geçen yapay dalgada sörf yapılıyor. Yaz akşamları bahçe sofralarıyla doluyor.",
           en: "A large park in the city centre with a standing wave people surf. On summer evenings it fills with garden tables.",
         },
+        image: "germany-the-english-garden-in",
       },
       {
         name: { tr: "Kara Orman'da yürüyüş", en: "Walking in the Black Forest" },
@@ -980,6 +1010,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İşaretli patika ağı yüzlerce kilometre; köyden köye yürünebiliyor. Sis ve iğne yapraklı örtü adını açıklıyor.",
           en: "Hundreds of kilometres of waymarked path, village to village. The mist and the conifer cover explain the name.",
         },
+        image: "germany-walking-in-the-black",
       },
       {
         name: { tr: "Hamburg'da depo mahallesi", en: "The warehouse district in Hamburg" },
@@ -987,6 +1018,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kanal üstüne kurulmuş tuğla depolar ve köprüler. Liman hâlâ çalışıyor; sabah feribotuyla içinden geçilebiliyor.",
           en: "Brick warehouses and bridges built over canals. The port still works, and the morning ferry runs right through it.",
         },
+        image: "germany-the-warehouse-district-in",
       },
       {
         name: { tr: "Saksonya İsviçresi", en: "Saxon Switzerland" },
@@ -994,6 +1026,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dresden'in yakınında kumtaşı kuleleri ve aralarına asılmış köprü. Tırmanış ve yürüyüş rotaları iç içe.",
           en: "Sandstone towers near Dresden with a bridge slung between them. Climbing and walking routes run into each other.",
         },
+        image: "germany-saxon-switzerland",
       },
     ],
   },
@@ -1124,6 +1157,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Koleksiyondan çıkıp parka geçmek on dakika. Retiro'da kayık gölü ve cam köşk var.",
           en: "Ten minutes from the collection into the park. The Retiro has a boating lake and a glass pavilion.",
         },
+        image: "spain-the-prado-and-the",
       },
       {
         name: { tr: "Camino'nun bir etabı", en: "One stage of the Camino" },
@@ -1131,6 +1165,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bütün yolu yürümek gerekmiyor; işaretli etaplardan biri bir günde tamamlanabiliyor. Sarı oklar rotayı gösteriyor.",
           en: "You do not have to walk the whole way; one waymarked stage fits into a day. Yellow arrows mark the route.",
         },
+        image: "spain-one-stage-of-the",
       },
       {
         name: { tr: "Sevilla'da Alcázar", en: "The Alcázar in Seville" },
@@ -1146,6 +1181,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Eski şehirde tezgâh tezgâh dolaşıp ayakta tek lokma yemek. Bir yerde oturulmuyor, sırada bekleniyor.",
           en: "Working counter to counter in the old town, eating one bite standing. You do not settle anywhere; you move along.",
         },
+        image: "spain-a-pintxo-walk-in",
       },
     ],
   },
@@ -1250,6 +1286,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Büyük koleksiyonların çoğunda giriş ücretsiz. Bir günde bitirmeye çalışmak yerine iki salon seçmek daha iyi sonuç veriyor.",
           en: "Most of the big collections are free to enter. Choosing two rooms works better than trying to finish one in a day.",
         },
+        image: "uk-the-free-museums-of",
       },
       {
         name: { tr: "Göller Bölgesi'nde yürüyüş", en: "Walking in the Lake District" },
@@ -1257,6 +1294,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Göl kıyısı ve sırt rotaları iç içe; patikalar taş duvarlarla ayrılmış. Hava saat başı değişiyor.",
           en: "Lakeside and ridge routes run into each other, the paths divided by stone walls. The weather changes by the hour.",
         },
+        image: "uk-walking-in-the-lake",
       },
       {
         name: { tr: "Cotswolds köyleri", en: "The Cotswolds villages" },
@@ -1264,6 +1302,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sarı kireçtaşından evler ve kırlardan geçen işaretli patikalar. Köyler arası yürüyerek gidilebilecek mesafede.",
           en: "Houses of yellow limestone and waymarked paths across the fields. The villages are close enough to walk between.",
         },
+        image: "uk-the-cotswolds-villages",
       },
       {
         name: { tr: "Snowdonia", en: "Snowdonia" },
@@ -1271,6 +1310,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Galler'in kuzeyinde buzul vadileri ve taş ocağı kasabaları. Zirveye dişli trenle de çıkılabiliyor.",
           en: "Glacial valleys and quarry towns in north Wales. A rack railway also runs to the summit.",
         },
+        image: "uk-snowdonia",
       },
       {
         name: { tr: "Bath'ta Roma hamamları", en: "The Roman baths at Bath" },
@@ -1278,6 +1318,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hâlâ sıcak su veren doğal kaynağın üstüne kurulmuş yapı. Çevresindeki şehir baştan sona aynı taştan.",
           en: "A complex built over a spring that still runs hot. The city around it is made of one stone throughout.",
         },
+        image: "uk-the-roman-baths-at",
       },
       {
         name: { tr: "Cornwall kıyı patikası", en: "The Cornwall coast path" },
@@ -1285,6 +1326,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Falez boyunca kesintisiz yürüyüş hattı; koylara inip çıkıyor. Rüzgâr yönü günün zorluğunu belirliyor.",
           en: "An unbroken walking line along the cliffs, dropping into coves and climbing out. The wind direction decides how hard the day is.",
         },
+        image: "uk-the-cornwall-coast-path",
       },
       {
         name: { tr: "York surları", en: "The walls of York" },
@@ -1292,6 +1334,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şehri çevreleyen duvarın üstünde yürünebiliyor; iki saatte tur tamamlanıyor. İçeride ortaçağdan kalma dar sokaklar var.",
           en: "The wall around the city can be walked on top, a circuit of about two hours. Inside are narrow medieval lanes.",
         },
+        image: "uk-the-walls-of-york",
       },
     ],
   },
@@ -1406,6 +1449,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kaleden aşağı inen sırt ve iki yanına açılan dar geçitler. Şehrin içindeki sönmüş yanardağa bir saatte çıkılıyor.",
           en: "A ridge running down from the castle with narrow closes opening off it. The extinct volcano inside the city takes about an hour to climb.",
         },
+        image: "scotland-edinburgh-s-old-town",
       },
       {
         name: { tr: "Skye Adası", en: "The Isle of Skye" },
@@ -1413,6 +1457,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dişli kaya sırtları, deniz kayalıkları ve ani sis. Yollar tek şeritli; geçiş ceplerinde sıra beklemek gerekiyor.",
           en: "Serrated ridges, sea cliffs and sudden mist. The roads are single-track, so you wait your turn in the passing places.",
         },
+        image: "scotland-the-isle-of-skye",
       },
       {
         name: { tr: "Glencoe", en: "Glencoe" },
@@ -1420,6 +1465,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Buzulun oyduğu geniş vadi; yol boyunca dağlar iki yandan kapanıyor. Yürüyüş rotaları yolun kenarından başlıyor.",
           en: "A broad glacial valley where the mountains close in on both sides. The walking routes start at the roadside.",
         },
+        image: "scotland-glencoe",
       },
       {
         name: { tr: "West Highland Way", en: "The West Highland Way" },
@@ -1427,6 +1473,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bir haftalık işaretli yürüyüş hattı. Tamamı yapılmadan bir ya da iki günlük etapları da yürünebiliyor.",
           en: "A waymarked route of about a week. Single days or two-day stages can be walked without doing the whole thing.",
         },
+        image: "scotland-the-west-highland-way",
       },
       {
         name: { tr: "Orkney'de neolitik alanlar", en: "The neolithic sites on Orkney" },
@@ -1434,6 +1481,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Piramitlerden eski taş yerleşimler ve çemberler. Ada rüzgârlı ve ağaçsız; mesafeler kısa.",
           en: "Stone settlements and circles older than the pyramids. The islands are windy and treeless, and the distances short.",
         },
+        image: "scotland-the-neolithic-sites-on",
       },
       {
         name: { tr: "Loch Lomond", en: "Loch Lomond" },
@@ -1441,6 +1489,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Glasgow'a en yakın büyük göl; kıyı yolu ve adalar. Tren bırakıp yürümek için elverişli.",
           en: "The large loch nearest Glasgow, with a shore road and islands. Easy to reach by train and continue on foot.",
         },
+        image: "scotland-loch-lomond",
       },
       {
         name: { tr: "Harris ve Lewis", en: "Harris and Lewis" },
@@ -1448,6 +1497,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dokumacıların evlerinde tezgâh başında çalıştığı adalar; bu uygulamadaki tweed imzasının geldiği yer. Plajları beklenmedik biçimde açık renk.",
           en: "Islands where weavers still work at looms in their own homes, the source of this app's tweed signature. The beaches are unexpectedly pale.",
         },
+        image: "scotland-harris-and-lewis",
       },
     ],
   },
@@ -1554,6 +1604,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Üniversitenin uzun salonu ve el yazması koleksiyonu; sonrasında kanal boyunca yürüyüş. Şehir yürüyerek geçilecek büyüklükte.",
           en: "The university's long room and its manuscript collection, then a walk along the canal. The city is small enough to cross on foot.",
         },
+        image: "ireland-the-library-and-the",
       },
       {
         name: { tr: "Wild Atlantic Way", en: "The Wild Atlantic Way" },
@@ -1561,6 +1612,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Batı kıyısı boyunca uzanan işaretli rota; tamamı iki bin beş yüz kilometre. Bir bölümünü seçmek daha anlamlı.",
           en: "A waymarked route along the entire west coast, some two and a half thousand kilometres. Choosing one section makes more sense.",
         },
+        image: "ireland-the-wild-atlantic-way",
       },
       {
         name: { tr: "Moher Falezleri", en: "The Cliffs of Moher" },
@@ -1568,6 +1620,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Okyanusa iki yüz metre dik inen kıyı. Rüzgâr kuvvetli; işaretli hattın dışına çıkılmıyor.",
           en: "A coast that drops two hundred metres straight to the ocean. The wind is strong and you stay inside the marked line.",
         },
+        image: "ireland-the-cliffs-of-moher",
       },
       {
         name: { tr: "Connemara", en: "Connemara" },
@@ -1575,6 +1628,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Turbalık, göl ve taş duvarla bölünmüş arazi. Burada hâlâ günlük hayatta İrlandaca konuşuluyor.",
           en: "Bog, lake and land divided by stone wall. Irish is still spoken here in daily life.",
         },
+        image: "ireland-connemara",
       },
       {
         name: { tr: "Aran Adaları", en: "The Aran Islands" },
@@ -1582,6 +1636,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Feribotla ulaşılan üç ada; bisikletle dolaşılıyor. Bu uygulamadaki Aran kazağı imzasının geldiği yer.",
           en: "Three islands reached by ferry and covered by bicycle. The source of this app's Aran sweater signature.",
         },
+        image: "ireland-the-aran-islands",
       },
       {
         name: { tr: "Ring of Kerry", en: "The Ring of Kerry" },
@@ -1589,6 +1644,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yarımadayı dolaşan halka yol; dağ geçidi ve kıyı art arda geliyor. Otobüsler saat yönünde gidiyor, tersine sürmek rahat.",
           en: "A loop road around the peninsula, mountain pass and coast in turn. The coaches go clockwise, so driving the other way is easier.",
         },
+        image: "ireland-the-ring-of-kerry",
       },
       {
         name: { tr: "Donegal", en: "Donegal" },
@@ -1596,6 +1652,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kuzeybatıda falezler, kumullar ve dokuma atölyeleri. Bu uygulamadaki Donegal tweed imzasının yeri.",
           en: "Cliffs, dunes and weaving workshops in the north-west. The place behind this app's Donegal tweed signature.",
         },
+        image: "ireland-donegal",
       },
     ],
   },
@@ -1702,6 +1759,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dar, dik ve derin iki fiyort; duvarlarından şelaleler iniyor. Araba yerine feribottan bakmak daha iyi.",
           en: "Two narrow, sheer, deep fjords with waterfalls coming down the walls. Better seen from the ferry than from a car.",
         },
+        image: "norway-the-geiranger-and-n",
       },
       {
         name: { tr: "Bergen'de Bryggen", en: "Bryggen in Bergen" },
@@ -1709,6 +1767,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Rıhtımdaki ahşap ticaret evleri sırası ve arkalarındaki dar geçitler. Şehir yılın üçte ikisinde yağmurlu.",
           en: "A row of wooden trading houses on the wharf with narrow passages behind them. The city is wet two thirds of the year.",
         },
+        image: "norway-bryggen-in-bergen",
       },
       {
         name: { tr: "Lofoten Adaları", en: "The Lofoten Islands" },
@@ -1716,6 +1775,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Denizden dik çıkan granit duvarlar, balıkçı kulübeleri ve kurutma sehpaları. Yazın gece olmuyor.",
           en: "Granite walls rising straight from the sea, fishing cabins and drying racks. In summer the night never comes.",
         },
+        image: "norway-the-lofoten-islands",
       },
       {
         name: { tr: "Preikestolen yürüyüşü", en: "The walk to Preikestolen" },
@@ -1723,6 +1783,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Fiyorda altı yüz metre yükseklikten bakan düz kaya platformu. Gidiş dönüş dört saat; korkuluk yok.",
           en: "A flat rock platform six hundred metres above the fjord. Four hours there and back, with no railing.",
         },
+        image: "norway-the-walk-to-preikestolen",
       },
       {
         name: { tr: "Tromsø'da kuzey ışığı", en: "Northern lights at Tromsø" },
@@ -1730,6 +1791,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kutup dairesinin üstünde, şehirden çıkıp karanlığa gitmek gerekiyor. Bulut ihtimali görüntüden daha belirleyici.",
           en: "Above the Arctic Circle, which means leaving the city for the dark. Cloud cover decides more than the aurora does.",
         },
+        image: "norway-northern-lights-at-troms",
       },
       {
         name: { tr: "Oslo'da heykel parkı ve adalar", en: "The sculpture park and islands in Oslo" },
@@ -1737,6 +1799,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ücretsiz açık hava parkı ve fiyorttaki adalara giden şehir feribotu. İkisi aynı güne sığıyor.",
           en: "A free open-air park and the city ferry out to the islands in the fjord. Both fit into one day.",
         },
+        image: "norway-the-sculpture-park-and",
       },
       {
         name: { tr: "Atlantik Yolu", en: "The Atlantic Road" },
@@ -1744,6 +1807,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Adacıkları birbirine bağlayan köprülerden oluşan kıyı yolu. Fırtınalı günlerde dalga yolun üstünden aşıyor.",
           en: "A coastal road of bridges linking small islands. On stormy days the waves come over it.",
         },
+        image: "norway-the-atlantic-road",
       },
     ],
   },
@@ -1858,6 +1922,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Surlarla çevrili eski şehir ve akşamüstü canlanan büyük meydan. Sokaklar haritaya uymuyor; kaybolmak rotanın parçası.",
           en: "A walled old city and the great square that comes alive in the late afternoon. The lanes do not match the map; getting lost is part of it.",
         },
+        image: "morocco-the-medina-of-marrakesh",
       },
       {
         name: { tr: "Fes'te tabakhaneler", en: "The tanneries of Fez" },
@@ -1865,6 +1930,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Taş havuzlarda yüzyıllardır aynı yöntemle deri işleniyor. Bu uygulamadaki babuş imzasının çıktığı yer; koku keskin.",
           en: "Leather worked in stone vats by the same method for centuries. The source of this app's babouche signature, and the smell is sharp.",
         },
+        image: "morocco-the-tanneries-of-fez",
       },
       {
         name: { tr: "Chefchaouen", en: "Chefchaouen" },
@@ -1872,6 +1938,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Rif Dağları'nda, duvarları maviye boyanmış kasaba. Yokuş çok; sabah ışığı dar sokaklarda en iyisi.",
           en: "A town in the Rif mountains with its walls painted blue. It is steep, and the morning light in the lanes is the best of it.",
         },
+        image: "morocco-chefchaouen",
       },
       {
         name: { tr: "Erg Chebbi kumulları", en: "The Erg Chebbi dunes" },
@@ -1879,6 +1946,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sahra'nın kenarında yüz elli metreye çıkan kum tepeleri. Gündüz sıcak, gece soğuk; katman şart.",
           en: "Sand hills reaching a hundred and fifty metres at the edge of the Sahara. Hot by day and cold at night, so layer up.",
         },
+        image: "morocco-the-erg-chebbi-dunes",
       },
       {
         name: { tr: "Ait Ben Haddou", en: "Ait Ben Haddou" },
@@ -1886,6 +1954,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kerpiçten yapılmış, tepeye doğru tırmanan surlu yerleşim. Her yağmurdan sonra elden geçiriliyor.",
           en: "A fortified settlement of rammed earth climbing a hillside. It is repaired after every rain.",
         },
+        image: "morocco-ait-ben-haddou",
       },
       {
         name: { tr: "Essaouira", en: "Essaouira" },
@@ -1893,6 +1962,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sürekli rüzgâr alan Atlantik limanı; surlar, balıkçı tekneleri ve sörf. Yazın iç kesimden kaçanların yeri.",
           en: "An Atlantic port in constant wind: ramparts, fishing boats and surf. Where people escape the interior in summer.",
         },
+        image: "morocco-essaouira",
       },
       {
         name: { tr: "Todra Boğazı", en: "The Todra Gorge" },
@@ -1900,6 +1970,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İki yüz metre yükselen kaya duvarlarının arasından geçen dar vadi. Dibinde su ve palmiye var.",
           en: "A narrow valley between rock walls two hundred metres high, with water and palms at the bottom.",
         },
+        image: "morocco-the-todra-gorge",
       },
     ],
   },
@@ -2006,6 +2077,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Galeriler, kayıt stüdyoları ve tasarım atölyeleri adanın iki yakasına yayılmış. Trafik mesafeden önemli; saat seçimi şart.",
           en: "Galleries, recording rooms and design studios spread across both sides of the lagoon. Traffic matters more than distance, so pick your hour.",
         },
+        image: "nigeria-the-art-and-music",
       },
       {
         name: { tr: "Osun-Osogbo kutsal korusu", en: "The Osun-Osogbo sacred grove" },
@@ -2013,6 +2085,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Nehir boyunca uzanan orman ve içindeki heykeller; dünya mirası listesinde. İbadet alanı olduğu için sessizlik ve izin esas.",
           en: "Forest along the river with sculptures inside it, on the world heritage list. It is a place of worship, so quiet and permission come first.",
         },
+        image: "nigeria-the-osun-osogbo-sacred",
       },
       {
         name: { tr: "Yankari milli parkı", en: "Yankari national park" },
@@ -2020,6 +2093,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ülkenin en büyük yaban hayatı rezervi; fil sürüleri ve sıcak su kaynağı. Kuru sezonda hayvanlar su başına iniyor.",
           en: "The country's largest wildlife reserve, with elephant herds and a warm spring. In the dry season the animals come down to the water.",
         },
+        image: "nigeria-yankari-national-park",
       },
       {
         name: { tr: "Zuma Kayası", en: "Zuma Rock" },
@@ -2027,6 +2101,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Abuja yakınında ovadan tek parça yükselen üç yüz metrelik monolit. Yol kenarından bakılıyor; tırmanış serbest değil.",
           en: "A three-hundred-metre monolith rising alone from the plain near Abuja. Seen from the roadside; climbing is not open.",
         },
+        image: "nigeria-zuma-rock",
       },
       {
         name: { tr: "Abeokuta'da Olumo Kayası", en: "Olumo Rock in Abeokuta" },
@@ -2034,6 +2109,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Savaş zamanı sığınak olarak kullanılmış kaya oluşumu. Basamaklarla tepesine çıkılıyor, şehir bütün olarak görünüyor.",
           en: "A rock formation once used as shelter in wartime. Steps lead to the top, where the whole town is visible.",
         },
+        image: "nigeria-olumo-rock-in-abeokuta",
       },
       {
         name: { tr: "Idanre tepeleri", en: "The Idanre hills" },
@@ -2041,6 +2117,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Altı yüzü aşkın basamakla çıkılan tepelerde terk edilmiş eski yerleşim. Sabah serininde çıkmak gerekiyor.",
           en: "An abandoned old settlement on hills reached by more than six hundred steps. Climb it in the cool of the morning.",
         },
+        image: "nigeria-the-idanre-hills",
       },
       {
         name: { tr: "Aralık'ta Calabar karnavalı", en: "The Calabar carnival in December" },
@@ -2048,6 +2125,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bir ay süren sokak geçit töreni; kostüm atölyeleri yıl boyu çalışıyor. Bu uygulamadaki tekstil imzalarının sokaktaki hâli.",
           en: "A month-long street parade whose costume workshops run all year. The textile signatures of this app, out on the street.",
         },
+        image: "nigeria-the-calabar-carnival-in",
       },
     ],
   },
@@ -2152,6 +2230,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şehrin arkasında düz tepeli dağ; yürüyerek ya da teleferikle çıkılıyor. Rüzgâr teleferiği sık kapatıyor, planı esnek tut.",
           en: "A flat-topped mountain behind the city, reached on foot or by cable car. Wind closes the cable car often, so keep the plan loose.",
         },
+        image: "safrica-table-mountain-in-cape",
       },
       {
         name: { tr: "Ümit Burnu ve kıyı yolu", en: "The Cape of Good Hope and the coast road" },
@@ -2159,6 +2238,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yarımada boyunca kayalığa oyulmuş yol, penguen kolonisi ve burnun ucu. Bir günde tamamlanıyor.",
           en: "A road cut into the cliff along the peninsula, a penguin colony and the point itself. It fits into one day.",
         },
+        image: "safrica-the-cape-of-good",
       },
       {
         name: { tr: "Kruger milli parkı", en: "Kruger national park" },
@@ -2166,6 +2246,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kendi aracınla girilebilen büyük park; yollar işaretli ve kamp alanları kapalı. Sabah ve akşamüstü hayvan en hareketli.",
           en: "A large park you can drive yourself, with marked roads and fenced camps. Animals are most active early and late.",
         },
+        image: "safrica-kruger-national-park",
       },
       {
         name: { tr: "Garden Route", en: "The Garden Route" },
@@ -2173,6 +2254,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kıyı boyunca ormanlar, lagünler ve kumullar. Araba kiralamadan yapılması zor bir rota.",
           en: "Forest, lagoon and dune along the coast. A route that is hard to do without a car.",
         },
+        image: "safrica-the-garden-route",
       },
       {
         name: { tr: "Drakensberg'de yürüyüş", en: "Walking in the Drakensberg" },
@@ -2180,6 +2262,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bazalt duvarlar, şelaleler ve kaya resimleri. Yaz öğleden sonraları ani fırtına geliyor; erken yürümek şart.",
           en: "Basalt walls, waterfalls and rock paintings. Summer afternoons bring sudden storms, so walk early.",
         },
+        image: "safrica-walking-in-the-drakensberg",
       },
       {
         name: { tr: "Robben Adası", en: "Robben Island" },
@@ -2187,6 +2270,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Cape Town açığında, hapishaneye dönüştürülmüş ada. Ulaşım feribotla ve hava şartına bağlı.",
           en: "An island off Cape Town turned into a prison. Reached by ferry and dependent on the weather.",
         },
+        image: "safrica-robben-island",
       },
       {
         name: { tr: "Namaqualand'da kır çiçekleri", en: "The wildflowers of Namaqualand" },
@@ -2194,6 +2278,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ağustos-Eylül'de yarı çöl birkaç hafta boyunca baştan başa çiçek açıyor. Çiçekler güneş görünce açılıyor; öğleye doğru gitmeli.",
           en: "In August and September the semi-desert flowers end to end for a few weeks. The blooms open with the sun, so go towards midday.",
         },
+        image: "safrica-the-wildflowers-of-namaqualand",
       },
     ],
   },
@@ -2300,6 +2385,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kolomb öncesi kültürlerin ana koleksiyonu; Chapultepec parkının içinde. Yarım gün ayırmak gerekiyor.",
           en: "The main collection of pre-Columbian cultures, inside Chapultepec park. Allow half a day.",
         },
+        image: "mexico-the-anthropology-museum-in",
       },
       {
         name: { tr: "Teotihuacán", en: "Teotihuacan" },
@@ -2307,6 +2393,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şehrin kuzeyinde, iki büyük piramit ve aralarındaki geniş yol. Gölge yok; sabah erken ve şapkayla.",
           en: "Two great pyramids and the broad avenue between them, north of the city. There is no shade, so go early and wear a hat.",
         },
+        image: "mexico-teotihuacan",
       },
       {
         name: { tr: "Oaxaca'da zanaat köyleri", en: "The craft villages around Oaxaca" },
@@ -2314,6 +2401,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dokuma, çömlek ve ahşap oyma köy köy ayrılmış; her biri tek işi yapıyor. Bu uygulamadaki rebozo ve huipil imzalarının yeri.",
           en: "Weaving, pottery and woodcarving divided village by village, each doing one thing. The home of this app's rebozo and huipil signatures.",
         },
+        image: "mexico-the-craft-villages-around",
       },
       {
         name: { tr: "Chichén Itzá ve cenoteler", en: "Chichen Itza and the cenotes" },
@@ -2321,6 +2409,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Piramit ve çevresindeki doğal yer altı su kuyuları. Öğleden önce gidip sıcakta suya girmek mantıklı sıra.",
           en: "The pyramid and the natural sinkholes around it. Going before midday and swimming in the heat is the sensible order.",
         },
+        image: "mexico-chichen-itza-and-the",
       },
       {
         name: { tr: "Guanajuato sokakları", en: "The streets of Guanajuato" },
@@ -2328,6 +2417,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Vadiye kurulmuş, renkli ve dik bir şehir; trafiğin bir kısmı yeraltı tünellerinden geçiyor. Yürümek merdiven demek.",
           en: "A steep, coloured city in a ravine, with part of the traffic running through tunnels underneath. Walking means stairs.",
         },
+        image: "mexico-the-streets-of-guanajuato",
       },
       {
         name: { tr: "Bakır Kanyon treni", en: "The Copper Canyon train" },
@@ -2335,6 +2425,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sierra Madre'yi aşan hat; köprüler ve tüneller boyunca bir gün sürüyor. Kanyon sistemi Büyük Kanyon'dan geniş.",
           en: "A line crossing the Sierra Madre, a full day of bridges and tunnels. The canyon system is wider than the Grand Canyon.",
         },
+        image: "mexico-the-copper-canyon-train",
       },
       {
         name: { tr: "Kral kelebek ormanları", en: "The monarch butterfly forests" },
@@ -2342,6 +2433,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kasım-Mart arasında milyonlarca kelebek köknar ormanına yerleşiyor; dallar ağırlıktan eğiliyor. Sessiz durmak gerekiyor.",
           en: "From November to March millions of butterflies settle in the fir forest, bending the branches with their weight. You keep quiet there.",
         },
+        image: "mexico-the-monarch-butterfly-forests",
       },
     ],
   },
@@ -2446,6 +2538,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Geleneksel hanok evlerinin sıralandığı yokuş mahalle ve yanındaki saray alanı. Hanbok giyenler saraya ücretsiz giriyor.",
           en: "A sloping quarter of traditional hanok houses beside the palace grounds. Anyone in hanbok enters the palace free.",
         },
+        image: "korea-bukchon-and-the-palaces",
       },
       {
         name: { tr: "Gyeongju", en: "Gyeongju" },
@@ -2453,6 +2546,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Eski başkent; höyük mezarlar, göl ve tapınaklar şehrin içine dağılmış. Duvarsız bir açık hava müzesi gibi.",
           en: "The old capital, with burial mounds, a lake and temples scattered through the town. Like an open-air museum without walls.",
         },
+        image: "korea-gyeongju",
       },
       {
         name: { tr: "Jeju Adası ve Hallasan", en: "Jeju Island and Hallasan" },
@@ -2460,6 +2554,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Volkanik ada; kıyı yürüyüş hatları ve ortadaki sönmüş krater. Deniz kadınlarının dalış geleneği hâlâ sürüyor.",
           en: "A volcanic island with coastal walking routes and an extinct crater at its centre. The tradition of the diving women continues.",
         },
+        image: "korea-jeju-island-and-hallasan",
       },
       {
         name: { tr: "Busan'da Gamcheon ve sahil", en: "Gamcheon and the shore in Busan" },
@@ -2467,6 +2562,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yamaca basamak basamak kurulmuş renkli mahalle ve aşağıda balık hali. Şehir dağla deniz arasına sıkışmış.",
           en: "A coloured quarter stepped up the hillside with the fish market below. The city is wedged between mountain and sea.",
         },
+        image: "korea-gamcheon-and-the-shore",
       },
       {
         name: { tr: "Seoraksan milli parkı", en: "Seoraksan national park" },
@@ -2474,6 +2570,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Granit zirveler ve tapınaklar; Ekim'de yapraklar kuzeyden güneye renk değiştiriyor. Hafta sonu patikalar kalabalık.",
           en: "Granite peaks and temples, with the leaves turning from north to south in October. The paths are crowded at weekends.",
         },
+        image: "korea-seoraksan-national-park",
       },
       {
         name: { tr: "Andong'da geleneksel köy", en: "The traditional village at Andong" },
@@ -2481,6 +2578,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hâlâ içinde yaşanan tarihî köy; ahşap evler ve nehir kıyısındaki yamaç. Maske dansı geleneği buradan.",
           en: "A historic village still lived in, of wooden houses on a bend of the river. The mask dance tradition comes from here.",
         },
+        image: "korea-the-traditional-village-at",
       },
       {
         name: { tr: "Sınır bölgesi turu", en: "A tour of the border zone" },
@@ -2488,6 +2586,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Seul'den yarım günde gidilen askersizleştirilmiş şerit. Kimlik zorunlu, rota ve fotoğraf kuralları katı.",
           en: "The demilitarised strip, half a day from Seoul. Identification is required and the rules on route and photography are strict.",
         },
+        image: "korea-a-tour-of-the",
       },
     ],
   },
@@ -3030,6 +3129,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Badaling kalabalık; Mutianyu ve Jinshanling çok daha boş ve manzara aynı. Jinshanling restore edilmemiş bölümleriyle yürüyüş parkuru gibi, birkaç saat sürüyor.",
           en: "Badaling is crowded; Mutianyu and Jinshanling are far emptier and the view is the same. Jinshanling, with its unrestored sections, is more like a hike and takes a few hours.",
         },
+        image: "china-the-quiet-stretches-of",
       },
       {
         name: { tr: "Yasak Şehir ve hutonglar", en: "The Forbidden City and the hutongs" },
@@ -3037,6 +3137,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Saray güneyden kuzeye tek yönlü geziliyor, bilet önceden ve pasaportla alınıyor. Kuzey kapısından çıkınca hutongların dar gri sokakları ve avlulu evler başlıyor.",
           en: "The palace is walked one way, south to north, and the ticket is bought in advance against a passport. Out of the north gate begin the narrow grey lanes of the hutongs and the courtyard houses.",
         },
+        image: "china-the-forbidden-city-and",
       },
       {
         name: { tr: "Xi'an ve Terrakota Ordusu", en: "Xi'an and the Terracotta Army" },
@@ -3044,6 +3145,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sekiz bin asker hâlâ kazıldıkları çukurun içinde duruyor; üç hangardan birincisi en etkileyicisi. Şehrin Ming dönemi surları tam bir çember ve üstünde bisiklete binilebiliyor.",
           en: "Eight thousand soldiers still stand in the pits they were dug from, and the first of the three hangars is the one that lands. The city's Ming walls form a complete ring you can cycle along the top of.",
         },
+        image: "china-xi-an-and-the",
       },
       {
         name: { tr: "Li nehri ve Yangshuo", en: "The Li River and Yangshuo" },
@@ -3051,6 +3153,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Guilin'den Yangshuo'ya nehir boyunca kireçtaşı tepeler sıralanıyor; tekne dört beş saat sürüyor. Yangshuo'dan sonrası bisiklet ve tarla yolları, dağcılık için de biliniyor.",
           en: "Limestone hills line the river from Guilin down to Yangshuo, and the boat takes four or five hours. Past Yangshuo it is bicycles and field tracks, and the area is known for climbing too.",
         },
+        image: "china-the-li-river-and",
       },
       {
         name: { tr: "Suzhou bahçeleri", en: "The gardens of Suzhou" },
@@ -3058,6 +3161,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dokuz klasik bahçe korunuyor; her biri kapalı bir avluda su, taş ve pencere çerçevesiyle manzara kuruyor. Küçük olanlar genellikle daha sakin ve tasarımı daha net okunuyor.",
           en: "Nine classical gardens survive, each composing a view out of water, rock and a window frame inside a closed courtyard. The smaller ones are usually quieter and their design reads more clearly.",
         },
+        image: "china-the-gardens-of-suzhou",
       },
       {
         name: { tr: "Shanghai'ın iki yakası", en: "Shanghai's two banks" },
@@ -3065,6 +3169,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bir yakada yirminci yüzyıl başının taş cepheleri, karşıda son otuz yılın kuleleri. Eski Fransız mahallesinde çınar gölgeli sokaklar ve avlulu konutlar yürümeye uygun.",
           en: "On one bank the stone façades of the early twentieth century, on the other the towers of the last thirty years. In the old French quarter the plane-shaded streets and courtyard housing are made for walking.",
         },
+        image: "china-shanghai-s-two-banks",
       },
       {
         name: { tr: "Chengdu ve çay evi âdeti", en: "Chengdu and the teahouse habit" },
@@ -3072,6 +3177,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Parklardaki bambu sandalyeli çay evlerinde saatlerce oturmak şehrin kendi ritmi; bardak sürekli tazeleniyor. Panda üreme merkezi sabah erken en hareketli saatini yaşıyor.",
           en: "Sitting for hours in a park teahouse on a bamboo chair is the city's own rhythm, and the cup keeps being topped up. The panda breeding centre is at its liveliest early in the morning.",
         },
+        image: "china-chengdu-and-the-teahouse",
       },
     ],
     etiquette: [
@@ -3186,6 +3292,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Gün doğumunda mermer pembeden beyaza dönüyor ve kalabalık en az o saatte. Cuma günü ibadete kapalı; az ötedeki Agra Kalesi'nden türbenin nehir üstündeki hâli görülüyor.",
           en: "At sunrise the marble turns from pink to white and the crowd is at its thinnest. It closes to visitors on Fridays; from Agra Fort nearby you see the tomb set above the river.",
         },
+        image: "india-agra-and-the-taj",
       },
       {
         name: { tr: "Racastan şehirleri", en: "The cities of Rajasthan" },
@@ -3193,6 +3300,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Jaipur pembe, Jodhpur mavi, Udaipur göl kenarında; aralarında tren ve otobüs işliyor. Saray ve kaleler çoğunlukla müzeye çevrilmiş, basamaklı kuyular da ücretsiz ya da çok ucuz.",
           en: "Jaipur is pink, Jodhpur blue, Udaipur on its lakes, with trains and buses between them. Most palaces and forts are now museums, and the stepwells are free or close to it.",
         },
+        image: "india-the-cities-of-rajasthan",
       },
       {
         name: { tr: "Varanasi ghat'ları", en: "The ghats of Varanasi" },
@@ -3200,6 +3308,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ganj kıyısındaki basamaklarda yıkanma, çamaşır ve cenaze töreni aynı saatlerde sürüyor. Sabah kayıkla kıyıyı geçmek en sakin saat; yakma alanlarında fotoğraf çekilmiyor.",
           en: "On the steps along the Ganges, bathing, laundry and funeral rites all go on at the same hours. A boat along the bank at dawn is the calmest time, and photographs are not taken at the cremation grounds.",
         },
+        image: "india-the-ghats-of-varanasi",
       },
       {
         name: { tr: "Kerala kanalları", en: "The Kerala backwaters" },
@@ -3207,6 +3316,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Göl ve kanal ağında bambu çatılı teknelerle geziliyor; bir gece tekne üstünde kalınabiliyor. Daha ucuz ve sakin seçenek, yerlilerin kullandığı toplu taşıma feribotları.",
           en: "A network of lakes and canals travelled by bamboo-roofed boats, with the option of a night aboard. The cheaper and quieter choice is the public ferries the people who live there use.",
         },
+        image: "india-the-kerala-backwaters",
       },
       {
         name: { tr: "Ajanta ve Ellora mağaraları", en: "The Ajanta and Ellora caves" },
@@ -3214,6 +3324,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kayaya oyulmuş onlarca tapınak; Ellora'daki Kailasa tek bir kayadan yukarıdan aşağı yontulmuş. Ajanta'nın duvar resimleri iki bin yıllık ve ışık içeride kasıtlı olarak çok az.",
           en: "Dozens of temples cut into rock, with the Kailasa at Ellora carved downward out of a single stone. The wall paintings at Ajanta are two thousand years old and the light inside is kept deliberately low.",
         },
+        image: "india-the-ajanta-and-ellora",
       },
       {
         name: { tr: "Dağ trenleri", en: "The mountain railways" },
@@ -3221,6 +3332,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Darjeeling, Nilgiri ve Kalka-Shimla hatları dar raylı ve yavaş; manzara için yapılmamış olsalar da en iyi manzara bunlarda. Biletler haftalar öncesinden tükenebiliyor.",
           en: "The Darjeeling, Nilgiri and Kalka-Shimla lines are narrow-gauge and slow; they were not built for the view but they have the best of it. Tickets can sell out weeks ahead.",
         },
+        image: "india-the-mountain-railways",
       },
       {
         name: { tr: "Hampi", en: "Hampi" },
@@ -3228,6 +3340,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Devrilmiş granit bloklar arasında yayılmış bir imparatorluk başkentinin kalıntıları; alan çok geniş, bisikletle gezilir. Gün batımında tepeden bakmak yaygın bir âdet.",
           en: "The remains of an imperial capital spread among tumbled granite boulders; the site is wide and best covered by bicycle. Watching the sunset from one of the hills is the common habit.",
         },
+        image: "india-hampi",
       },
     ],
     etiquette: [
@@ -3334,6 +3447,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Copacabana ve Ipanema kumsalları şehrin ortak bahçesi; sabah yürüyüş, akşam voleybol. Tijuca şehrin içindeki yağmur ormanı, patikaları yarım günde yürünüyor.",
           en: "The beaches of Copacabana and Ipanema are the city's shared garden: walking in the morning, volleyball in the evening. Tijuca is rainforest inside the city, and its paths take half a day.",
         },
+        image: "brazil-rio-s-shoreline-and",
       },
       {
         name: { tr: "Iguaçu Şelaleleri", en: "The Iguaçu Falls" },
@@ -3341,6 +3455,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İki yüzü aşkın şelale Brezilya ve Arjantin arasında bölünmüş; Brezilya tarafı panoramayı, Arjantin tarafı içine girmeyi veriyor. İkisini görmek iki gün ve sınır geçişi demek.",
           en: "More than two hundred falls split between Brazil and Argentina; the Brazilian side gives the panorama, the Argentine side lets you walk into it. Seeing both means two days and a border crossing.",
         },
+        image: "brazil-the-igua-u-falls",
       },
       {
         name: { tr: "Amazon nehri", en: "The Amazon river" },
@@ -3348,6 +3463,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Manaus'tan hamakta yatılan nehir vapurlarıyla günlerce gidiliyor; rehberli kısa turlar da var. İki nehrin yan yana aktığı buluşma noktası şehrin hemen dışında.",
           en: "From Manaus the river boats run for days with a hammock for a bed, and there are shorter guided trips too. The meeting of two rivers that run side by side without mixing is just outside the city.",
         },
+        image: "brazil-the-amazon-river",
       },
       {
         name: { tr: "Salvador ve Pelourinho", en: "Salvador and the Pelourinho" },
@@ -3355,6 +3471,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Renkli sömürge evlerinin arasında perküsyon grupları sokakta prova yapıyor. Capoeira, candomblé ve Afro-Brezilya mutfağının merkezi burası; ülkenin kölelik tarihi de en açık burada anlatılıyor.",
           en: "Percussion groups rehearse in the street among the coloured colonial houses. This is the centre of capoeira, candomblé and Afro-Brazilian cooking, and the place where the country's history of slavery is told most plainly.",
         },
+        image: "brazil-salvador-and-the-pelourinho",
       },
       {
         name: { tr: "Pantanal", en: "The Pantanal" },
@@ -3362,6 +3479,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dünyanın en büyük tatlı su sulak alanı ve vahşi yaşam görmek için Amazon'dan daha elverişli: ağaç seyrek, hayvan açıkta. Kurak mevsimde, Temmuz-Ekim arası, hayvanlar su kenarında toplanıyor.",
           en: "The largest freshwater wetland in the world, and better than the Amazon for actually seeing animals: the trees are sparse and the wildlife is in the open. In the dry season, July to October, the animals gather at the water.",
         },
+        image: "brazil-the-pantanal",
       },
       {
         name: { tr: "Lençóis Maranhenses", en: "Lençóis Maranhenses" },
@@ -3369,6 +3487,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Beyaz kum tepelerinin arasında yağmur sularıyla dolan binlerce göl oluşuyor. Göller ancak Temmuz-Eylül arasında dolu oluyor; dışında aynı yer kuru bir çöl.",
           en: "Thousands of lagoons form between white sand dunes, filled by the rain. They only hold water from July to September; outside that the same place is a dry desert.",
         },
+        image: "brazil-len-is-maranhenses",
       },
       {
         name: { tr: "Karnaval ve sokak blokları", en: "Carnival and the street blocos" },
@@ -3376,6 +3495,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Biletli geçit töreninin yanında sokakta ücretsiz çalan yüzlerce grup var; bunlara blocos deniyor ve herkese açık. Tarih her yıl değişiyor, Şubat ya da Mart'a denk geliyor.",
           en: "Alongside the ticketed parade there are hundreds of groups playing free in the street, called blocos, and open to anyone. The date moves each year and falls in February or March.",
         },
+        image: "brazil-carnival-and-the-street",
       },
     ],
     etiquette: [
@@ -3482,6 +3602,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Grand Canyon, Zion, Yosemite ve Yellowstone birbirine araba mesafesinde değil ama aynı yol gezisine sığıyor. Yıllık park kartı birkaç parka girilecekse tek tek biletten ucuz; yaz aylarında giriş kotası uygulanabiliyor.",
           en: "The Grand Canyon, Zion, Yosemite and Yellowstone are not next door to each other, but they fit into one road trip. The annual parks pass costs less than single entries if you visit a few, and in summer some parks limit how many cars come in.",
         },
+        image: "usa-the-national-parks-of",
       },
       {
         name: { tr: "New York'un parkları ve müzeleri", en: "New York's parks and museums" },
@@ -3489,6 +3610,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Central Park boydan boya yürünebiliyor, High Line eski bir demiryolu hattı üstünde. Birkaç büyük müzede giriş ücreti şehir sakinleri için \"ne verirsen\"; ziyaretçiler için sabit.",
           en: "Central Park can be walked end to end and the High Line runs along a disused railway. At a few of the big museums admission is pay-what-you-wish for residents, though a fixed price for visitors.",
         },
+        image: "usa-new-york-s-parks",
       },
       {
         name: { tr: "Yol gezisi", en: "The road trip" },
@@ -3496,6 +3618,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ülke ölçeğinde tren ağı zayıf; mesafeler araba ya da iç hatlarla kapanıyor. Pasifik kıyısındaki 1 numaralı yol ve eski 66 numaralı rota kendi başlarına birer gezi sayılıyor.",
           en: "The rail network is thin at national scale, so distances are covered by car or by domestic flights. Highway 1 along the Pacific and the old Route 66 are each treated as a trip in themselves.",
         },
+        image: "usa-the-road-trip",
       },
       {
         name: { tr: "New Orleans", en: "New Orleans" },
@@ -3503,6 +3626,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Fransız, İspanyol ve Afrika mirasının üst üste bindiği tek Amerikan şehri; caz burada doğdu ve sokakta hâlâ çalınıyor. Tramvay hatları şehrin eski mahallelerini birbirine bağlıyor.",
           en: "The one American city where French, Spanish and African inheritances sit on top of one another; jazz was born here and is still played in the street. The streetcar lines tie the old neighbourhoods together.",
         },
+        image: "usa-new-orleans",
       },
       {
         name: { tr: "Washington'ın ücretsiz müzeleri", en: "Washington's free museums" },
@@ -3510,6 +3634,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "National Mall boyunca sıralanan ulusal müzelerin hemen hepsi ücretsiz; doğa tarihi, havacılık, Amerikan tarihi aynı çim alanın kenarında. Afro-Amerikan tarihi müzesi için zaman damgalı bilet gerekebiliyor.",
           en: "Nearly all the national museums along the National Mall are free: natural history, air and space, American history, all on the edge of the same lawn. The museum of African American history may need a timed ticket.",
         },
+        image: "usa-washington-s-free-museums",
       },
       {
         name: { tr: "Chicago mimarisi", en: "Chicago architecture" },
@@ -3517,6 +3642,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Gökdelen burada icat edildi ve yüz otuz yıllık örnekleri aynı sokakta duruyor. Nehir üstünden kalkan mimari tekne turları şehri aşağıdan anlatıyor; göl kıyısı boyunca bisiklet yolu var.",
           en: "The skyscraper was invented here and a hundred and thirty years of them stand on the same streets. The architecture boat tours on the river explain the city from below, and a cycle path runs the whole lakefront.",
         },
+        image: "usa-chicago-architecture",
       },
       {
         name: { tr: "Güneyin müzik yolu", en: "The music road of the South" },
@@ -3524,6 +3650,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Memphis, Nashville ve Mississippi deltası arasındaki hat blues, country ve soul'un doğduğu yerleri birbirine bağlıyor. Küçük kasaba müzeleri ve plak dükkânları büyük salonlardan daha çok şey anlatıyor.",
           en: "The line between Memphis, Nashville and the Mississippi delta ties together where blues, country and soul were born. The small-town museums and record shops say more than the big halls do.",
         },
+        image: "usa-the-music-road-of",
       },
     ],
     etiquette: [
@@ -3628,6 +3755,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Banff'tan Jasper'a uzanan iki yüz otuz kilometrelik yol buzul, göl ve şelale arasından geçiyor. Yol boyunca yakıt istasyonu çok seyrek; depoyu baştan doldurmak gerekiyor.",
           en: "The two hundred and thirty kilometres from Banff to Jasper run between glaciers, lakes and waterfalls. Fuel stops along it are very few, so fill the tank before you start.",
         },
+        image: "canada-banff-and-the-icefields",
       },
       {
         name: { tr: "Québec'in eski şehri", en: "Old Québec" },
@@ -3635,6 +3763,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kuzey Amerika'nın surlarla çevrili tek şehri; dar taş sokaklar ve on yedinci yüzyıl yapıları ayakta. Kışın kar ve ışıkla, yazın sokak müziğiyle aynı ölçüde canlı.",
           en: "The only walled city in North America, with narrow stone streets and seventeenth-century buildings still standing. It is as alive under snow and lights in winter as it is with street music in summer.",
         },
+        image: "canada-old-qu-bec",
       },
       {
         name: { tr: "Kuzey ışıkları", en: "The northern lights" },
@@ -3642,6 +3771,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yellowknife ve Whitehorse çevresi yılın büyük bölümünde açık gökyüzü veriyor. Eylül-Nisan arası ve ay ışığının zayıf olduğu geceler en iyisi; şehir ışığından uzaklaşmak şart.",
           en: "The skies around Yellowknife and Whitehorse stay clear for much of the year. September to April, on nights when the moon is weak, is the best of it, and you have to get away from town lights.",
         },
+        image: "canada-the-northern-lights",
       },
       {
         name: { tr: "Vancouver Adası", en: "Vancouver Island" },
@@ -3649,6 +3779,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Feribotla geçiliyor; batı kıyısında yağmur ormanı ve uzun kumsallar, doğuda sakin kasabalar var. Balina gözlemi Mart'tan Ekim'e; kışın fırtına izlemek kendi başına bir sebep sayılıyor.",
           en: "Reached by ferry: rainforest and long beaches on the west coast, quiet towns on the east. Whale watching runs March to October, and in winter storm watching counts as a reason to go on its own.",
         },
+        image: "canada-vancouver-island",
       },
       {
         name: { tr: "Sonbahar yaprakları", en: "The autumn leaves" },
@@ -3656,6 +3787,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Akçaağaç Eylül sonundan Ekim ortasına kadar kırmızıya dönüyor; Québec'teki Laurentides ve Nova Scotia'daki Cabot Trail en bilinen rotalar. Renk haftası bölgeye göre on beş gün kayabiliyor.",
           en: "The maples turn red from late September to mid-October; the Laurentians in Québec and the Cabot Trail in Nova Scotia are the best-known routes. The week of colour can shift by a fortnight from region to region.",
         },
+        image: "canada-the-autumn-leaves",
       },
       {
         name: { tr: "Göl ve kano", en: "Lakes and the canoe" },
@@ -3663,6 +3795,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ontario ve Manitoba'da binlerce gölü birbirine bağlayan kano rotaları var; tekne iki göl arasında sırtta taşınıyor. Algonquin gibi parklarda kamp yeri önceden rezerve ediliyor.",
           en: "In Ontario and Manitoba canoe routes link thousands of lakes, with the boat carried on your back between them. In parks like Algonquin the campsites are booked in advance.",
         },
+        image: "canada-lakes-and-the-canoe",
       },
       {
         name: { tr: "Kışı dışarıda geçirmek", en: "Taking winter outdoors" },
@@ -3670,6 +3803,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Donmuş kanalda paten, şehir parkında kar ayakkabısı ve buz balıkçılığı günlük etkinlik. Giyim katmanlı olmalı; eksi yirmide pamuk işe yaramıyor, yün ve sentetik gerekiyor.",
           en: "Skating on a frozen canal, snowshoeing in a city park and ice fishing are ordinary day-to-day outings. Dress in layers: at minus twenty cotton is no use and it has to be wool or synthetics.",
         },
+        image: "canada-taking-winter-outdoors",
       },
     ],
     etiquette: [
@@ -3776,6 +3910,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Cairns ve Port Douglas'tan günübirlik tekneler kalkıyor; şnorkelle de dalışla da görülüyor. Kasımdan Mayısa denizanası mevsimi, o aylarda koruyucu tulum veriliyor.",
           en: "Day boats leave from Cairns and Port Douglas, and the reef can be seen with a snorkel as well as with tanks. November to May is stinger season, and a protective suit is handed out in those months.",
         },
+        image: "australia-the-great-barrier-reef",
       },
       {
         name: { tr: "Uluru ve Kata Tjuta", en: "Uluru and Kata Tjuta" },
@@ -3783,6 +3918,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kayanın çevresini dolaşan on kilometrelik patika gün doğumunda yürünüyor. Anangu halkı için kutsal bir yer: tırmanmak 2019'dan beri kapalı ve bazı bölümlerin fotoğrafı çekilmiyor.",
           en: "A ten-kilometre path runs around the base and is walked at sunrise. It is a sacred place for the Anangu: climbing has been closed since 2019 and certain sections are not to be photographed.",
         },
+        image: "australia-uluru-and-kata-tjuta",
       },
       {
         name: { tr: "Great Ocean Road", en: "The Great Ocean Road" },
@@ -3790,6 +3926,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Melbourne'den batıya uzanan kıyı yolu kireçtaşı kuleleri, yağmur ormanı ve sörf kasabalarından geçiyor. İki gün ayırmak gerekiyor; tek güne sıkıştırılınca yolun kendisi dışında bir şey kalmıyor.",
           en: "The coast road west of Melbourne passes limestone stacks, rainforest and surf towns. Give it two days; squeezed into one, nothing is left of it but the driving.",
         },
+        image: "australia-the-great-ocean-road",
       },
       {
         name: { tr: "Sydney'in kıyı yürüyüşleri", en: "Sydney's coastal walks" },
@@ -3797,6 +3934,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bondi'den Coogee'ye uzanan altı kilometrelik patika koyları ve deniz havuzlarını birbirine bağlıyor; iki saat sürüyor. Limanın iki yakası arasında feribot da toplu taşıma sayılıyor.",
           en: "The six-kilometre path from Bondi to Coogee strings together coves and ocean pools and takes about two hours. The harbour ferries between the two shores count as public transport.",
         },
+        image: "australia-sydney-s-coastal-walks",
       },
       {
         name: { tr: "Tasmanya", en: "Tasmania" },
@@ -3804,6 +3942,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Adanın beşte biri milli park; Cradle Mountain ve Freycinet en çok yürünenleri. Hava anakaradan çok daha serin ve bir günde dört mevsim değiştirebiliyor.",
           en: "A fifth of the island is national park, with Cradle Mountain and Freycinet the most walked. The weather is far cooler than on the mainland and can run through four seasons in a day.",
         },
+        image: "australia-tasmania",
       },
       {
         name: { tr: "Daintree yağmur ormanı", en: "The Daintree rainforest" },
@@ -3811,6 +3950,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yüz sekiz milyon yıllık orman resife kadar iniyor; ikisinin yan yana durduğu tek yer burası. Nehirlerde timsah var, levhalar ciddiye alınmalı ve suya girilmiyor.",
           en: "A forest a hundred and eighty million years old runs right down to the reef; this is the one place the two meet. There are crocodiles in the rivers, the signs are to be taken seriously and you do not go into the water.",
         },
+        image: "australia-the-daintree-rainforest",
       },
       {
         name: { tr: "Melbourne'ün ara sokakları", en: "Melbourne's laneways" },
@@ -3818,6 +3958,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şehir merkezinin içinde iki kişinin yan yana sığdığı bir ara sokak ağı var; kahve kültürü, küçük galeriler ve bağımsız dükkânlar buraya sığınmış. Tramvay şehir merkezinde ücretsiz.",
           en: "Inside the city centre runs a network of lanes wide enough for two people abreast, where the coffee culture, small galleries and independent shops have taken shelter. The tram is free within the central zone.",
         },
+        image: "australia-melbourne-s-laneways",
       },
     ],
     etiquette: [
