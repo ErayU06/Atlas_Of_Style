@@ -282,6 +282,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tuzlanmış morina. Yılın her günü için ayrı bir tarifi olduğu söylenir; en yaygını patates ve yumurtayla karıştırılan à brás.",
           en: "Salt cod. It is said to have a recipe for every day of the year; the most common is à brás, shredded with potato and egg.",
         },
+        image: "portugal-bacalhau",
       },
       {
         name: { tr: "Pastel de nata", en: "Pastel de nata" },
@@ -289,6 +290,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Çıtır yufka kabuk içinde yumurtalı krema, üstü ateşte kararmış. Üzerine tarçın ekmek isteğe bağlı.",
           en: "Egg custard in a crisp pastry shell, the top scorched in the oven. Cinnamon on top is optional.",
         },
+        image: "portugal-nata",
       },
       {
         name: { tr: "Francesinha", en: "Francesinha" },
@@ -296,6 +298,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Porto'nun katmanlı sıcak sandviçi: et, peynir, üstüne dökülen bira bazlı sos. Tek başına bir öğün.",
           en: "Porto's layered hot sandwich: meat, cheese and a beer-based sauce poured over it. A meal on its own.",
         },
+        image: "portugal-francesinha",
       },
       {
         name: { tr: "Caldo verde", en: "Caldo verde" },
@@ -303,6 +306,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İnce kıyılmış lahana ve patates çorbası, içinde bir dilim baharatlı sucuk. Kuzeyin kış yemeği.",
           en: "A soup of finely shredded cabbage and potato with a slice of spiced sausage. The north's winter dish.",
         },
+        image: "portugal-caldo-verde",
       },
       {
         name: { tr: "Izgara sardalya", en: "Grilled sardines" },
@@ -310,6 +314,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kömürde pişirilip ekmek üstünde yenen sardalya. Haziran'da sokak kutlamalarının kokusu budur.",
           en: "Sardines cooked over charcoal and eaten on bread. In June this is what the street celebrations smell of.",
         },
+        image: "portugal-sardinhas",
       },
       {
         name: { tr: "Arroz de marisco", en: "Arroz de marisco" },
@@ -317,6 +322,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sulu bırakılan deniz mahsulü pilavı; tencereyle gelir, ortadan paylaşılır.",
           en: "Seafood rice kept deliberately soupy; it arrives in the pot and is shared from the middle.",
         },
+        image: "portugal-arroz-marisco",
       },
     ],
     doThere: [
@@ -872,6 +878,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Üç yüzden fazla kayıtlı ekmek türü var; çoğu çavdarlı ve ekşi mayalı. Akşam yemeği çoğu evde soğuk ekmek sofrası.",
           en: "More than three hundred registered kinds, most of them rye and sourdough. In many homes the evening meal is a cold table of bread.",
         },
+        image: "germany-brot",
       },
       {
         name: { tr: "Bratwurst", en: "Bratwurst" },
@@ -879,6 +886,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bölgeye göre boyu ve baharatı değişen ızgara sosis. Nürnberg'inki parmak kadar, Türingiya'nınki uzun.",
           en: "A grilled sausage whose size and spicing change by region. Nuremberg's is finger-sized, Thuringia's long.",
         },
+        image: "germany-bratwurst",
       },
       {
         name: { tr: "Schnitzel", en: "Schnitzel" },
@@ -886,6 +894,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İnce dövülüp galeta ununa bulanmış et; kabuğun etten ayrı durması makbul sayılıyor.",
           en: "Meat beaten thin and crumbed; the crust standing slightly away from the meat is considered the mark of a good one.",
         },
+        image: "germany-schnitzel",
       },
       {
         name: { tr: "Spätzle", en: "Spätzle" },
@@ -893,6 +902,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Güneybatının yumurtalı hamur eriştesi; tahtadan kaynar suya kazınarak yapılıyor. Peynirlisi başlı başına bir yemek.",
           en: "The egg noodle of the south-west, scraped from a board into boiling water. The cheese version is a meal on its own.",
         },
+        image: "germany-spaetzle",
       },
       {
         name: { tr: "Patates salatası", en: "Potato salad" },
@@ -900,6 +910,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kuzeyde mayonezli, güneyde et suyu ve sirkeyle. İki tarif arasındaki sınır ülkenin kendi şakası.",
           en: "Mayonnaise in the north, stock and vinegar in the south. The border between the two recipes is one of the country's own jokes.",
         },
+        image: "germany-kartoffelsalat",
       },
       {
         name: { tr: "Currywurst", en: "Currywurst" },
@@ -907,6 +918,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dilimlenmiş sosisin üstüne domates sosu ve köri tozu. Savaş sonrası Berlin'de doğmuş bir sokak yemeği.",
           en: "Sliced sausage under tomato sauce and curry powder. A street dish born in post-war Berlin.",
         },
+        image: "germany-currywurst",
       },
     ],
     doThere: [
@@ -1014,6 +1026,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yıllarca kurutulan jambon, kâğıt inceliğinde kesiliyor. Meşe palamuduyla beslenen domuzun yağı oda sıcaklığında erir.",
           en: "Ham cured for years and sliced paper-thin. From acorn-fed pigs, its fat melts at room temperature.",
         },
+        image: "spain-jamon",
       },
       {
         name: { tr: "Tortilla española", en: "Tortilla española" },
@@ -1021,6 +1034,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Patates ve yumurtadan yapılan kalın omlet. Ortasının akışkan mı pişmiş mi olacağı ülkeyi ikiye bölen bir tartışma.",
           en: "A thick omelette of potato and egg. Whether the middle should run or be set is an argument that divides the country.",
         },
+        image: "spain-tortilla",
       },
       {
         name: { tr: "Paella", en: "Paella" },
@@ -1028,6 +1042,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Valensiya kökenli, geniş ve sığ tavada pişen pirinç. Dibinde tutan kıtır tabaka aranan kısmı; öğlen yenir, akşam değil.",
           en: "Rice from Valencia cooked in a wide, shallow pan. The crust that catches at the bottom is the part people want, and it is eaten at lunch, not dinner.",
         },
+        image: "spain-paella",
       },
       {
         name: { tr: "Gazpacho", en: "Gazpacho" },
@@ -1035,6 +1050,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Çiğ domates, salatalık, biber ve ekmekten yapılan soğuk çorba. Endülüs'ün sıcağına verilmiş pratik bir cevap.",
           en: "A cold soup of raw tomato, cucumber, pepper and bread. A practical answer to the heat of Andalusia.",
         },
+        image: "spain-gazpacho",
       },
       {
         name: { tr: "Pulpo a la gallega", en: "Pulpo a la gallega" },
@@ -1042,6 +1058,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Haşlanıp dilimlenen ahtapot, tahta tabakta kaya tuzu ve kırmızı biberle. Galiçya'nın pazar yemeği.",
           en: "Octopus boiled and sliced, served on a wooden plate with coarse salt and paprika. Galicia's market dish.",
         },
+        image: "spain-pulpo",
       },
       {
         name: { tr: "Churros ve sıcak çikolata", en: "Churros with hot chocolate" },
@@ -1049,6 +1066,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kızarmış hamur çubukları ve bardakta koyu çikolata. Kahvaltıda da yenir, gece yarısından sonra da.",
           en: "Fried dough sticks and thick chocolate in a cup. Eaten at breakfast and also well after midnight.",
         },
+        image: "spain-churros",
       },
     ],
     doThere: [
@@ -1154,6 +1172,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Pazar öğlen fırında et, kavrulmuş patates ve Yorkshire pudingi. Bir yemekten çok haftalık bir buluşma.",
           en: "Roast meat, roast potatoes and Yorkshire pudding on a Sunday afternoon. A weekly gathering more than a dish.",
         },
+        image: "uk-sunday-roast",
       },
       {
         name: { tr: "Fish and chips", en: "Fish and chips" },
@@ -1161,6 +1180,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hamura batırılıp kızartılan beyaz balık ve kalın patates. Kâğıttan, sirke dökerek yemek âdet.",
           en: "White fish in batter with thick-cut chips. The custom is to eat it from the paper with vinegar poured over.",
         },
+        image: "uk-fish-chips",
       },
       {
         name: { tr: "Full breakfast", en: "The full breakfast" },
@@ -1168,6 +1188,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yumurta, sosis, domuz pastırması, fasulye, domates ve mantar aynı tabakta. Günün tek öğünü olarak tasarlanmış.",
           en: "Egg, sausage, bacon, beans, tomato and mushroom on one plate. Designed as the only meal of the day.",
         },
+        image: "uk-full-breakfast",
       },
       {
         name: { tr: "Afternoon tea", en: "Afternoon tea" },
@@ -1175,6 +1196,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Çayın yanında scone, kaymak ve reçel. Kaymağın mı reçelin mi önce süreceği bölgesel bir anlaşmazlık.",
           en: "Tea with scones, clotted cream and jam. Whether the cream or the jam goes on first is a regional disagreement.",
         },
+        image: "uk-afternoon-tea",
       },
       {
         name: { tr: "Etli turta", en: "Savoury pie" },
@@ -1182,6 +1204,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hamur içinde uzun pişmiş et ve sos; genelde bira ile yoğrulmuş dolgu. Kışın pub yemeği.",
           en: "Slow-cooked meat and gravy in pastry, the filling often built with ale. The winter pub dish.",
         },
+        image: "uk-pie",
       },
       {
         name: { tr: "Köri", en: "Curry" },
@@ -1189,6 +1212,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Güney Asya mutfağının yerelleşmiş hâli; bazı tarifler doğrudan bu adalarda ortaya çıkmış. Cuma akşamının alışkanlığı.",
           en: "South Asian cooking localised, with some recipes invented on these islands outright. A Friday-night habit.",
         },
+        image: "uk-curry",
       },
     ],
     doThere: [
@@ -1304,6 +1328,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yulaf, iç organ ve baharatla doldurulmuş sakatat yemeği; yanında şalgam ve patates püresi. Tadı tahmin edilenden daha yumuşak.",
           en: "Offal bound with oats and spice, served with mashed turnip and potato. Milder than people expect.",
         },
+        image: "scotland-haggis",
       },
       {
         name: { tr: "Cullen skink", en: "Cullen skink" },
@@ -1311,6 +1336,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tütsülenmiş mezgit, patates ve sütle yapılan koyu çorba. Kuzeydoğu kıyısının balıkçı yemeği.",
           en: "A thick soup of smoked haddock, potato and milk. The fishing dish of the north-east coast.",
         },
+        image: "scotland-cullen-skink",
       },
       {
         name: { tr: "Tütsülenmiş somon", en: "Smoked salmon" },
@@ -1318,6 +1344,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Soğuk tütsüleme geleneği yüzyıllar öncesine dayanıyor. İnce dilimlenip ekşi mayalı ekmekle yeniyor.",
           en: "A cold-smoking tradition that goes back centuries. Sliced thin and eaten with sourdough.",
         },
+        image: "scotland-smoked-salmon",
       },
       {
         name: { tr: "Scotch broth", en: "Scotch broth" },
@@ -1325,6 +1352,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Arpa, kök sebze ve kuzu etiyle uzun kaynatılan çorba. Kış boyunca ocakta duran türden.",
           en: "Barley, root vegetables and lamb simmered long. The kind of pot that stays on the stove through winter.",
         },
+        image: "scotland-scotch-broth",
       },
       {
         name: { tr: "Shortbread", en: "Shortbread" },
@@ -1332,6 +1360,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Un, tereyağı ve şekerden ibaret kalın kurabiye. Oranı üçe ikiye bir; başka malzeme girmiyor.",
           en: "A thick biscuit of nothing but flour, butter and sugar, in a ratio of three to two to one.",
         },
+        image: "scotland-shortbread",
       },
       {
         name: { tr: "Yulaf lapası", en: "Porridge" },
@@ -1339,6 +1368,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tuzla pişirilen yulaf; şekerle yenmesi görece yeni bir alışkanlık. Soğuk sabahın yakıtı.",
           en: "Oats cooked with salt; eating it sweet is a relatively recent habit. Fuel for a cold morning.",
         },
+        image: "scotland-porridge",
       },
     ],
     doThere: [
@@ -1446,6 +1476,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kuzu, patates, soğan ve havuçla uzun pişirilen güveç. Baharatı az, süresi uzun.",
           en: "Lamb, potato, onion and carrot cooked long. Little seasoning, plenty of time.",
         },
+        image: "ireland-stew",
       },
       {
         name: { tr: "Soda bread", en: "Soda bread" },
@@ -1453,6 +1484,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Mayasız, karbonat ve ekşi sütle kabaran ekmek. Yoğurma istemiyor; aynı gün yenmek üzere yapılıyor.",
           en: "Bread raised with bicarbonate and sour milk rather than yeast. It needs no kneading and is made to be eaten the same day.",
         },
+        image: "ireland-soda-bread",
       },
       {
         name: { tr: "Deniz mahsulü çorbası", en: "Seafood chowder" },
@@ -1460,6 +1492,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sütle yapılan koyu çorba; içinde midye, balık ve patates. Batı kıyısında her limanın kendi oranı var.",
           en: "A thick milk-based soup with mussels, fish and potato. Every harbour on the west coast has its own proportions.",
         },
+        image: "ireland-chowder",
       },
       {
         name: { tr: "Boxty", en: "Boxty" },
@@ -1467,6 +1500,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hem rendelenmiş hem haşlanmış patatesten yapılan tavada pişen ekmek. Kuzeyin kahvaltı parçası.",
           en: "A pan bread made from both grated and boiled potato. A breakfast item in the north.",
         },
+        image: "ireland-boxty",
       },
       {
         name: { tr: "İstiridye", en: "Oysters" },
@@ -1474,6 +1508,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Batı kıyısının soğuk sularından; Eylül'de hasat mevsimi açılıyor. Siyah ekmek ve limonla yeniyor.",
           en: "From the cold water of the west coast, with the season opening in September. Eaten with brown bread and lemon.",
         },
+        image: "ireland-oysters",
       },
       {
         name: { tr: "Full Irish", en: "The full Irish" },
@@ -1481,6 +1516,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yumurta, sosis, pastırma ve iki tür kanlı sucuğun aynı tabakta buluştuğu kahvaltı. Öğlene kadar yetiyor.",
           en: "Egg, sausage, bacon and two kinds of pudding on one plate. It lasts until the afternoon.",
         },
+        image: "ireland-full-irish",
       },
     ],
     doThere: [
@@ -1588,6 +1624,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tuz, şeker ve dereotuyla kürlenmiş somon; pişirilmiyor. Hardallı sosla ince dilim yeniyor.",
           en: "Salmon cured with salt, sugar and dill, never cooked. Eaten in thin slices with a mustard sauce.",
         },
+        image: "norway-gravlaks",
       },
       {
         name: { tr: "Brunost", en: "Brunost" },
@@ -1595,6 +1632,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Peynir altı suyunun karamelize olana kadar kaynatılmasıyla yapılan kahverengi peynir. Tuzlu ve tatlı aynı anda; rendeyle ince kesiliyor.",
           en: "A brown cheese made by boiling whey until it caramelises. Salty and sweet at once, shaved thin with a slicer.",
         },
+        image: "norway-brunost",
       },
       {
         name: { tr: "Fårikål", en: "Fårikål" },
@@ -1602,6 +1640,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Koyun eti ve lahananın bütün karabiberle üst üste dizilip uzun pişirilmesi. Sonbaharın resmî yemeği sayılıyor.",
           en: "Mutton and cabbage layered with whole peppercorns and cooked long. Treated as the official dish of autumn.",
         },
+        image: "norway-farikal",
       },
       {
         name: { tr: "Kjøttkaker", en: "Kjøttkaker" },
@@ -2551,6 +2590,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hamurun arasına kat kat tereyağı katlanıp dinlendirilir; iyi yapılanı dışı çıtır, içi bal peteği gibi delikli olur. Sabah ayakta, kahveyle alınır.",
           en: "Butter folded into dough layer by layer and left to rest; a good one is crisp outside and honeycombed inside. It is taken standing up in the morning, with coffee.",
         },
+        image: "france-croissant",
       },
       {
         name: { tr: "Galette", en: "Galette" },
@@ -2558,6 +2598,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Bretanya'nın karabuğday krebi: tuzlu, gri renkli ve ince. İçine yumurta, jambon ve peynir konup dört kenarı katlanır, tatlı krepin aksine öğün yerine geçer.",
           en: "Brittany's buckwheat crêpe: savoury, grey and thin. Egg, ham and cheese go in and the four edges are folded over; unlike the sweet crêpe it stands in for a meal.",
         },
+        image: "france-galette",
       },
       {
         name: { tr: "Bœuf bourguignon", en: "Bœuf bourguignon" },
@@ -2565,6 +2606,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Sığır eti kırmızı şarapta, soğan ve mantarla saatlerce ağır ateşte pişirilir. Burgonya'nın köy yemeğiyken restoran menülerine taşındı.",
           en: "Beef braised for hours in red wine with onions and mushrooms over a low flame. It began as Burgundy village cooking and moved onto restaurant menus.",
         },
+        image: "france-boeuf",
       },
       {
         name: { tr: "Bouillabaisse", en: "Bouillabaisse" },
@@ -2572,6 +2614,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Marsilya'nın balıkçı çorbası: satılmayan kaya balıkları, safran ve rezeneyle kaynatılır. Suyu önce ekmekle, balığı sonra ayrı tabakta gelir.",
           en: "Marseille's fishermen's soup: the rock fish that did not sell, simmered with saffron and fennel. The broth comes first with bread, the fish after it on its own plate.",
         },
+        image: "france-bouillabaisse",
       },
       {
         name: { tr: "Eritilmiş peynir sofraları", en: "The melted-cheese table" },
@@ -2579,6 +2622,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Alplerde kış yemeği: tekerlek peynir ateşte eritilip patates ve turşunun üstüne kazınır ya da tencerede eritilip ekmek batırılır. Masada birlikte pişirilir, servis beklenmez.",
           en: "Winter food in the Alps: a wheel of cheese melted at the fire and scraped over potatoes and pickles, or melted in a pot for bread to be dipped in. It is cooked at the table together; nobody waits to be served.",
         },
+        image: "france-fromage-fondu",
       },
       {
         name: { tr: "Tarte Tatin", en: "Tarte Tatin" },
@@ -2586,6 +2630,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Elmalar tereyağı ve şekerde karamelize edilip üstüne hamur örtülür, fırından çıkınca tepsi ters çevrilir. Adı, kazayla ters pişirdiği söylenen iki kız kardeşten gelir.",
           en: "Apples caramelised in butter and sugar, covered with pastry and turned out upside down after baking. It is named after two sisters said to have baked it the wrong way round by accident.",
         },
+        image: "france-tarte-tatin",
       },
     ],
     doThere: [
