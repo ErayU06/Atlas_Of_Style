@@ -129,6 +129,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Köy salatası: domates, salatalık, soğan, kapari, zeytin ve üstünde dilimlenmemiş bütün bir feta. İçinde marul yoktur.",
           en: "The village salad: tomato, cucumber, onion, capers, olives and a whole slab of feta on top, left unsliced. There is no lettuce in it.",
         },
+        image: "greece-horiatiki",
       },
       {
         name: { tr: "Mousakas", en: "Moussaka" },
@@ -136,6 +137,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Patlıcan, kıyma ve beşamelin kat kat dizilip fırınlandığı tepsi yemeği. Dinlendirilip ılık yenir.",
           en: "Aubergine, minced meat and béchamel layered in a tray and baked. It is rested and eaten warm rather than hot.",
         },
+        image: "greece-moussaka",
       },
       {
         name: { tr: "Souvlaki ve gyros", en: "Souvlaki and gyros" },
@@ -164,6 +166,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kızartılıp bal ve tarçınla servis edilen küçük hamur topları. Sıcak çıkar, hemen yenir.",
           en: "Small balls of dough fried and served with honey and cinnamon. They come out hot and are eaten straight away.",
         },
+        image: "greece-loukoumades",
       },
     ],
     doThere: [
@@ -713,6 +716,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İnce ortası, şişmiş kenarı ve odun ateşinde doksan saniyede pişmesiyle tanımlı. Çatalla yenmesi ayıp değil; kenarından katlanması da.",
           en: "Defined by a thin middle, a puffed rim and ninety seconds in a wood oven. Eating it with a fork is no sin, and nor is folding it.",
         },
+        image: "italy-pizza",
       },
       {
         name: { tr: "Taze makarna ve ragù", en: "Fresh pasta and ragù" },
@@ -720,6 +724,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Yumurtalı hamurun elde açıldığı kuzey geleneği. Ragù saatlerce kısık ateşte durur ve geniş şeritli makarnaya tutunur.",
           en: "The northern tradition of egg dough rolled by hand. The ragù sits on a low flame for hours and clings to broad ribbons of pasta.",
         },
+        image: "italy-ragu",
       },
       {
         name: { tr: "Risotto", en: "Risotto" },
@@ -727,6 +732,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Nişastası yavaş yavaş çıkarılan kısa taneli pirinç. Akışkan kalması gerekir; tabakta durduğunda hafifçe yayılır.",
           en: "Short-grain rice whose starch is drawn out slowly. It should stay fluid and spread a little when it settles on the plate.",
         },
+        image: "italy-risotto",
       },
       {
         name: { tr: "Cacio e pepe", en: "Cacio e pepe" },
@@ -734,6 +740,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Üç malzeme: makarna, koyun peyniri, karabiber. Sos, haşlama suyunun nişastasıyla kuruluyor; zorluğu da burada.",
           en: "Three ingredients: pasta, sheep's cheese, black pepper. The sauce is built from the starch in the cooking water, which is where the difficulty lies.",
         },
+        image: "italy-cacio",
       },
       {
         name: { tr: "Gelato", en: "Gelato" },
@@ -741,6 +748,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dondurmadan daha az hava, daha az yağ ve daha yüksek sıcaklıkta servis. Bu yüzden tadı daha yoğun gelir.",
           en: "Less air than ice cream, less fat, and served warmer. That is why the flavour reads stronger.",
         },
+        image: "italy-gelato",
       },
       {
         name: { tr: "Aperitivo", en: "Aperitivo" },
@@ -748,6 +756,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Akşamüstü içilen acımsı içecek ve yanında gelen küçük tabaklar. Yemek değil, yemeğe geçiş ritüeli.",
           en: "A bitter drink in the early evening and the small plates that come with it. Not a meal but the ritual of moving towards one.",
         },
+        image: "italy-aperitivo",
       },
     ],
     doThere: [
