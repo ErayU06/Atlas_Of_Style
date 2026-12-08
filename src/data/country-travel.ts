@@ -179,6 +179,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kapı açılır açılmaz çıkmak hem sıcaktan hem kalabalıktan kurtarır. İniş yolunda Plaka ve Anafiotika'nın dar sokakları var.",
           en: "Going up as the gate opens spares you both the heat and the crowd. The way down runs through the narrow lanes of Plaka and Anafiotika.",
         },
+        image: "greece-akropolis",
       },
       {
         name: { tr: "Varvakios halk pazarı", en: "The Varvakios market" },
@@ -200,6 +201,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dik kaya sütunlarının tepesine kurulmuş yapılar. Aralarında yürüyüş patikaları var; araçla dolaşmak zorunlu değil.",
           en: "Buildings set on top of sheer rock pillars. Footpaths connect them, so you do not have to drive between them.",
         },
+        image: "greece-meteora",
       },
       {
         name: { tr: "Selanik'te Ano Poli", en: "Ano Poli in Thessaloniki" },
@@ -787,6 +789,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Forum, Kolezyum ve Pantheon yürüme mesafesinde. Pantheon'un kubbesindeki açıklık hâlâ tek ışık kaynağı.",
           en: "The Forum, the Colosseum and the Pantheon are within walking distance. The opening in the Pantheon's dome is still its only light source.",
         },
+        image: "italy-roma",
       },
       {
         name: { tr: "Floransa'da Uffizi ve Duomo", en: "The Uffizi and the Duomo in Florence" },
@@ -794,6 +797,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Rönesans resminin ana koleksiyonu ve kalıpsız dökülmüş kubbe. Kubbeye çıkış dar ve basamaklı.",
           en: "The core collection of Renaissance painting and a dome raised without formwork. The climb inside it is narrow and stepped.",
         },
+        image: "italy-firenze",
       },
       {
         name: { tr: "Venedik'te erken sabah", en: "Early morning in Venice" },
@@ -801,6 +805,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Günübirlikçiler gelmeden önceki iki saat şehri bambaşka gösteriyor. Vaporetto hattı sabah seyrek ve sessiz.",
           en: "The two hours before the day visitors arrive show a different city. The vaporetto runs sparse and quiet in the morning.",
         },
+        image: "italy-venezia",
       },
       {
         name: { tr: "Pompeii", en: "Pompeii" },
@@ -808,6 +813,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Külün altında kalmış sokaklar, dükkân tezgâhları ve duvar yazıları. Gölge az, erken saat ve su şart.",
           en: "Streets, shop counters and wall writing preserved under ash. There is little shade, so go early and carry water.",
         },
+        image: "italy-pompei",
       },
       {
         name: { tr: "Amalfi kıyı yolu", en: "The Amalfi coast road" },
@@ -815,6 +821,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kayalığa oyulmuş virajlı yol ve basamaklarla inilen kasabalar. Otobüs sürmekten rahat; park yeri yok denecek kadar az.",
           en: "A winding road cut into the cliff and towns reached by steps. The bus is easier than driving; parking is all but nonexistent.",
         },
+        image: "italy-amalfi",
       },
       {
         name: { tr: "Toskana'da tepe kasabaları", en: "Hill towns in Tuscany" },
@@ -822,6 +829,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Siena, San Gimignano ve çevresi; surlu meydanlar ve kule siluetleri. Aralarındaki yol manzaranın kendisi.",
           en: "Siena, San Gimignano and their surroundings: walled squares and skylines of towers. The road between them is the view itself.",
         },
+        image: "italy-toscana",
       },
       {
         name: { tr: "Milano'da Brera", en: "Brera in Milan" },
@@ -829,6 +837,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Tasarım ve yayıncılığın toplandığı mahalle; dar sokaklar, avlular ve resim galerisi. Nisan'da tasarım haftası şehri doldurur.",
           en: "The quarter where design and publishing gather: narrow streets, courtyards and the picture gallery. In April design week fills the city.",
         },
+        image: "italy-brera",
       },
     ],
   },
@@ -1091,6 +1100,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Avlular, su kanalları ve oyma alçı. Bu uygulamadaki geometri imzalarının aynı ailesi; bilet önceden gerekiyor.",
           en: "Courtyards, water channels and carved plaster. The same family as the geometry signatures in this app; the ticket must be bought ahead.",
         },
+        image: "spain-alhambra",
       },
       {
         name: { tr: "Córdoba'da Mezquita", en: "The Mezquita in Córdoba" },
@@ -1098,6 +1108,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Çift katlı kemerlerin orman gibi sıralandığı yapı. Yanındaki avluda portakal ağaçları sıra sıra duruyor.",
           en: "A building where double-tier arches stand like a forest. The courtyard beside it is planted in rows of orange trees.",
         },
+        image: "spain-mezquita",
       },
       {
         name: { tr: "Barselona'da Gotik Mahalle", en: "The Gothic Quarter in Barcelona" },
@@ -1105,6 +1116,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Dar sokaklar, küçük meydanlar ve Roma surunun kalıntıları. Yukarıda Park Güell'den şehir ve deniz birlikte görünüyor.",
           en: "Narrow lanes, small squares and the remains of the Roman wall. Higher up, Park Güell shows the city and the sea together.",
         },
+        image: "spain-gotic",
       },
       {
         name: { tr: "Madrid'de Prado ve Retiro", en: "The Prado and the Retiro in Madrid" },
@@ -1126,6 +1138,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Hâlâ kullanılan saray ve arkasındaki bahçeler. Çini yüzeyler Fas'takilerle aynı geometrik dili konuşuyor.",
           en: "A palace still in use and the gardens behind it. Its tiled surfaces speak the same geometric language as Morocco's.",
         },
+        image: "spain-alcazar",
       },
       {
         name: { tr: "San Sebastián'da pintxo gezisi", en: "A pintxo walk in San Sebastián" },
@@ -2544,6 +2557,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Ayasofya, Topkapı ve Yerebatan birkaç yüz metreye sığıyor. Kapılar açılırken gitmek hem sırayı hem öğle kalabalığını atlatır; Topkapı'nın harem bölümü ayrı bilet ister.",
           en: "Hagia Sophia, Topkapı and the Basilica Cistern sit within a few hundred metres of one another. Arriving as the doors open skips both the queue and the midday crowd; the harem at Topkapı needs its own ticket.",
         },
+        image: "turkiye-sultanahmet",
       },
       {
         name: { tr: "Kapalıçarşı ve Mısır Çarşısı", en: "The Grand Bazaar and the Spice Bazaar" },
@@ -2551,6 +2565,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Altı yüz yıllık kapalı sokak ağı; halı, bakır ve kumaş hâlâ kendi hanlarında toplanıyor. Pazarlık âdetten sayılıyor, ilk fiyat nadiren son fiyat oluyor.",
           en: "A six-hundred-year-old network of covered streets, where carpet, copper and cloth still gather in their own courtyards. Haggling is expected, and the first price is rarely the last.",
         },
+        image: "turkiye-kapalicarsi",
       },
       {
         name: { tr: "Boğaz'da vapur", en: "A ferry on the Bosphorus" },
@@ -2558,6 +2573,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Şehir hattı vapurları turistik tekne değil, toplu taşıma: aynı kart geçiyor ve fiyatı birkaç katı ucuz. Üst güvertede oturmak yalıları ve iki kıtayı tek seferde gösteriyor.",
           en: "The city-line ferries are public transport rather than tour boats: the same travel card works and the fare is a fraction. Sitting on the top deck shows you the waterfront mansions and both continents in one crossing.",
         },
+        image: "turkiye-bogaz",
       },
       {
         name: { tr: "Kapadokya vadileri", en: "The valleys of Cappadocia" },
@@ -2565,6 +2581,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Güvercinlik, Kızılçukur ve Ihlara yürüyerek geçilebiliyor; kayaya oyulmuş kiliseler ve yeraltı şehirleri yol üstünde. Balon uçuşları rüzgâra bağlı, iptal ihtimali her zaman var.",
           en: "Pigeon, Red and Ihlara valleys can all be walked, with rock-cut churches and underground cities along the way. Balloon flights depend on the wind, and a cancellation is always possible.",
         },
+        image: "turkiye-kapadokya",
       },
       {
         name: { tr: "Efes ve Bergama", en: "Ephesus and Pergamon" },
@@ -2572,6 +2589,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Mermer caddesi, kütüphane cephesi ve yirmi beş bin kişilik tiyatro ayakta. Gölge yok denecek kadar az; şapka ve su yanında olmalı, sabah ya da ikindi daha kolay.",
           en: "The marble street, the library façade and a theatre for twenty-five thousand are still standing. There is almost no shade; take a hat and water, and go early or late in the day.",
         },
+        image: "turkiye-efes",
       },
       {
         name: { tr: "Pamukkale ve Hierapolis", en: "Pamukkale and Hierapolis" },
@@ -2579,6 +2597,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Kalker teraslar yukarı doğru çıplak ayakla yürünerek geçiliyor, ayakkabı yasak. Tepede antik kent ve kaynak havuzu var; öğleden sonra ışık travertenleri turuncuya çeviriyor.",
           en: "The limestone terraces are walked barefoot on the way up; shoes are not allowed. At the top are the ancient city and a spring-fed pool, and the afternoon light turns the terraces orange.",
         },
+        image: "turkiye-pamukkale",
       },
       {
         name: { tr: "Likya kıyısı", en: "The Lycian coast" },
@@ -2586,6 +2605,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Fethiye'den Antalya'ya uzanan kıyıda antik liman kentleri, kaya mezarları ve koylar sıralanıyor. Likya Yolu işaretli bir patika; tamamı haftalar sürse de günlük parçaları yürünebiliyor.",
           en: "Between Fethiye and Antalya the coast lines up ancient harbour towns, rock tombs and coves. The Lycian Way is a waymarked path; the whole thing takes weeks, but single days of it can be walked.",
         },
+        image: "turkiye-likya",
       },
     ],
     etiquette: [
@@ -2692,6 +2712,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "İkisini aynı güne sıkıştırmak yorucu olur; Louvre bir kanadı, Orsay bir katı seçerek gezilir. Eski bir tren garı olan Orsay'de ondokuzuncu yüzyıl resmi tek çatı altında.",
           en: "Cramming both into one day is punishing; the Louvre is best done one wing at a time and the Orsay one floor at a time. The Orsay, a former railway station, holds the nineteenth century under one roof.",
         },
+        image: "france-louvre",
       },
       {
         name: { tr: "Marais ve Seine kıyısı", en: "The Marais and the riverbank" },
@@ -2699,6 +2720,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Marais'nin dar sokakları savaş öncesi dokuyu koruyor; Place des Vosges ve avlulu konaklar buradan geçiyor. Nehir kıyısının bir bölümü araca kapalı, yürüyerek Île de la Cité'ye bağlanıyor.",
           en: "The narrow streets of the Marais keep their pre-war grain, and Place des Vosges and the courtyard mansions sit along them. Part of the riverbank is closed to traffic and walks straight across to the Île de la Cité.",
         },
+        image: "france-marais",
       },
       {
         name: { tr: "Versailles", en: "Versailles" },
@@ -2706,6 +2728,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Saraydan çok bahçesi büyük: kanal, Trianon'lar ve kraliçenin köyü yürümekle bitmiyor, bisiklet kiralanabiliyor. Sarayın kendisi öğleye doğru çok kalabalıklaşıyor.",
           en: "The garden is the larger half: the canal, the Trianons and the queen's hamlet are too far to cover on foot, and bicycles can be hired. The palace itself grows very crowded towards midday.",
         },
+        image: "france-versailles",
       },
       {
         name: { tr: "Loire şatoları", en: "The châteaux of the Loire" },
@@ -2713,6 +2736,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Nehir boyunca onlarca Rönesans şatosu var; Chambord, Chenonceau ve Villandry en bilinenleri. Aralarında bisiklet yolu döşenmiş, iki şato bir güne rahat sığıyor.",
           en: "Dozens of Renaissance châteaux line the river, Chambord, Chenonceau and Villandry among the best known. A cycle route runs between them, and two castles fit comfortably into a day.",
         },
+        image: "france-loire",
       },
       {
         name: { tr: "Provence köyleri", en: "The villages of Provence" },
@@ -2720,6 +2744,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Luberon'daki taş köyler tepelere kurulu; aralarında araba gerekiyor, otobüs seyrek. Lavanta Haziran sonundan Temmuz ortasına kadar açıyor, Ağustos'ta çoğu biçilmiş oluyor.",
           en: "The stone villages of the Luberon sit on hilltops; a car is needed between them and buses are rare. Lavender flowers from late June to mid-July, and by August most of it has been cut.",
         },
+        image: "france-provence",
       },
       {
         name: { tr: "Mont-Saint-Michel", en: "Mont-Saint-Michel" },
@@ -2727,6 +2752,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Gelgit adasındaki manastır Avrupa'nın en büyük gelgit farklarından birine bakıyor. Su çekilince kum düzlüğü yürünebiliyor ama yalnız girmek tehlikeli; akşam kalabalık dağılınca ada boşalıyor.",
           en: "The abbey on its tidal island looks out over one of the largest tidal ranges in Europe. When the water pulls back the sand flats can be walked, though not alone — it is dangerous; in the evening the crowd thins and the island empties.",
         },
+        image: "france-mont-saint-michel",
       },
       {
         name: { tr: "Pazar yerleri", en: "The market days" },
@@ -2734,6 +2760,7 @@ export const countryTravel: Record<string, CountryTravel> = {
           tr: "Her kasabanın haftada bir ya da iki pazar günü var ve sabah erken kuruluyor, öğleye doğru toplanıyor. Peynir, zeytin ve mevsim sebzesi burada; kasabanın ritmini görmenin en kolay yolu bu.",
           en: "Every town has a market day once or twice a week, set up early and packed away by midday. Cheese, olives and whatever is in season are here, and it is the easiest way to see a town's rhythm.",
         },
+        image: "france-marches",
       },
     ],
     etiquette: [
