@@ -1,17 +1,21 @@
 # Durum — Atlas of Style 1.2
 
-Son güncelleme: 2026-12-07 (yedinci tur) · Dal: `claude/redesign-dark-demo`
+Son güncelleme: 2026-12-08 (sekizinci tur) · Dal: `claude/redesign-dark-demo`
 `origin/main` hâlâ `56a3085` — **hiç dokunulmadı.**
 
-> ## ⚠️ BU DAL ARTIK CANLIYI BESLİYOR (2026-12-07)
+> ## ⚠️ BU DAL CANLININ KAYNAĞI — AMA PUSH ≠ DEPLOY (2026-12-08'de netleşti)
 >
 > Render servisi `main`'den `claude/redesign-dark-demo`'ya alındı,
 > `6d49738` deploy edildi. **Auto-Deploy kapalı**, deploy'u kullanıcı
 > elle yapıyor.
 >
 > Sonuçları:
-> - Bu dala atılan her commit canlıya **aday** hâle geliyor. Haber
->   vermeden canlıyı etkileyecek değişiklik push'lanmaz.
+> - **Bu dala push canlıyı değiştirmiyor.** Canlıya ancak Eray Render'dan
+>   elle deploy edince çıkıyor. Push serbest, izin istenmez; ne yapıldığı
+>   ve deploy edilince ne değişeceği anlatılır.
+> - `.claude/settings.json` bu dala push'u önizin olarak tanımlıyor
+>   (`Bash(git push origin claude/redesign-dark-demo)`). `main` ve genel
+>   `git push:*` izni **yok**, eklenmeyecek.
 > - Render aynı serviste **web arayüzünü de** sunuyor (`dist/public`).
 >   Yani `atlas-of-style.onrender.com` artık bu daldaki arayüzü
 >   gösteriyor — premium duvarı dahil.
@@ -314,6 +318,85 @@ yerinde duruyor.
 - Yapılması gereken kullanıcı tarafında: klasör Mac'te olduğu için
   `.gitignore` satırı kaldırılıp `git add ios/` yine orada çalıştırılmalı.
 
+## 2f. Sekizinci tur (2026-12-08) — görsel üretimi yeniden açıldı
+
+### Anahtar sorunu çözüldü: uç nokta meselesiymiş
+İki gündür 401/403 alınıyordu. Sebep bakiye ya da anahtar değil, **başlık
+biçimi**:
+
+| Uç nokta | `Authorization: Bearer <anahtar>` ile |
+| --- | --- |
+| `/v1beta/openai/models` | 200 ✅ |
+| `/v1beta/openai/chat/completions` | 400 — kimlik geçti, "görsel üretmez" dedi ✅ |
+| `/v1beta/openai/images/generations` | **200 — üretim burada çalışıyor** ✅ |
+| `/v1beta/models/...:generateContent` | 401 `API_KEY_SERVICE_BLOCKED` ❌ |
+
+**Yerel Gemini uç noktası Bearer kabul etmiyor** (`x-goog-api-key` ya da
+`?key=` istiyor); OpenAI uyumlu katman kabul ediyor. Ortamın gizli bilgisi
+`Authorization` başlığıyla enjekte ettiği için yalnızca OpenAI uyumlu uç
+nokta kullanılabilir. **Bundan sonra hep `/v1beta/openai/images/generations`.**
+`models.list` 200 verirken üretim 401 veriyorsa teşhis budur, anahtarı
+yenilemeye kalkma.
+
+### Görsel stili değişti: beyaz stüdyo → lokanta masası
+Kullanıcının isteği: "arkada beyazlık olmasındansa o ülkeyi çağrıştıran
+küçük renkler ya da bir restorandaymış gibi bir hava." Her ızgaraya **tek
+bir bölgesel ortam** veriliyor (Britanya: ceviz masa + yeşil runner;
+İber: mavi-beyaz çini; İskandinav: kül ahşap + lacivert keten; Latin
+Amerika: turkuaz-oker boyalı ahşap...), yemek sığ alan derinliğiyle öne
+çıkıyor, arkası okunmaz renk bulanıklığına düşüyor.
+
+**Zorunlu VARIATION maddesi.** İlk denemede model aynı sahneyi dokuz kez
+tekrarladı — aynı sürahi hep sağ üstte, aynı çatal her karede. Ülke
+sayfasında altı kart yan yana geldiği için klonlanmış görünüyordu. Prompta
+şu eklendi ve sorun bitti:
+
+> VARIATION: although all nine panels share the same setting, lighting and
+> colour world, they are nine separate photographs, not one scene repeated
+> nine times. The camera angle changes from panel to panel... no prop
+> appears in the same position in two panels, most panels show nothing but
+> the dish and the surface, cutlery appears in at most two of the nine
+> panels, and any jug, glass, cloth or board appears in at most one panel.
+
+### Yeni yinelenen hatalar (docs/image-prompts.md tablosuna ek)
+| Belirti | Çözüm |
+| --- | --- |
+| **Dökme/kaldırma hareketinde el giriyor** | 4 karede çıktı (raclette ×2, chai, choripán, akçaağaç şurubu). CRITICAL maddesi yetmiyor; **kadrajı kırp**: hareket hep köşeden geliyor, üstten 50-65 piksel kesmek eli alıyor, dökülen sıvıyı bırakıyor. |
+| **Seramik deseni harfe benziyor** | Fas tacını arabesk kapakla geldi. Madde eklendi: "no painted, glazed, incised or embossed ornament... never a pattern of curving strokes that could be mistaken for script or for written characters of any writing system." Sonraki partilerde tekrarlamadı. |
+| **Yanlış kültürün sofra takımı** | Meksika mole'sinin yanına Çin yemek çubuğu koydu. Kırpıldı. Izgarada farklı kıtalar karışmasın. |
+
+### Yemek görselleri: 150 / 150 — **bitti**
+| Parti | Izgara | Görsel | Maliyet |
+| --- | --- | --- | --- |
+| Beyaz fon (ilk) | 1 | 9 | ₺2,43 |
+| A (yeniden üretildi) | 5+5 | 45 | ₺24,30 |
+| B | 5 | 45 | ₺12,15 |
+| C | 5 | 43 | ₺12,15 |
+| teşhis + Akdeniz testi | 3 | — | ₺7,29 |
+| **Toplam** | **24 çağrı** | **142 yeni** | **₺58,32** |
+
+İlk 9 görsel (İtalya+Yunanistan) **beyaz fonlu** kaldı, diğerlerinden farklı
+duruyor. Bütçe açılırsa tek çağrıyla yeni stilde yeniden üretilebilir.
+
+### Durak görselleri başladı: 27 / 195
+D partisi (3 ızgara): Türkiye 7, Yunanistan 2, İtalya 7, Fransa 7, İspanya 4.
+Durak promptu yemekten farklı: ortak "ortam" yok, ortak **fotoğraf dili** var
+(doğal gün ışığı, sakin, **tamamen insansız**). Ek yasaklar: tabela, plaka,
+tekne adı, duvar yazısı, duvar resmi, modern reklam.
+
+**Kalan 141 durak ≈ 16 ızgara ≈ ₺39 + deneme payı.**
+
+### ios/ hazırlığı
+`ios/` aslında `.gitignore`'da değildi, sadece hiç commit'lenmemişti.
+`ios/.gitignore` yazıldı (gizli dosyalar, `cap sync` ürünleri, Pods,
+DerivedData, kişisel Xcode durumu dışarıda). Kullanıcı kendi Mac'inde
+`git add ios/` yapacak.
+
+### Birleştirilenler
+`claude/packing-six` ve `claude/password-fields` ana dala birleşti.
+Kullanıcı Xcode'dan telefona kurdu; giriş, kayıt ve Gmail ile şifre
+sıfırlama uçtan uca çalıştı.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
 1. **Gemini anahtarı çalışmıyor — görsel üretimi durdu.** Ayrıntı
@@ -384,8 +467,9 @@ yerinde duruyor.
 ### Bakiye
 | | |
 | --- | --- |
-| Kullanıcının bildirdiği kalan | **≈ ₺65** |
-| Bu oturumda harcanan | **₺0** (tek görsel üretilemedi) |
+| Kullanıcının bildirdiği başlangıç | **≈ ₺65** |
+| Sekizinci turda harcanan | **₺65,61** (27 çağrı) |
+| Kalan | **≈ ₺0 — bitti, kredi bekleniyor** |
 
 > Not: Google Cloud'daki ₺15.203 kredi **Gemini API'ye geçmiyor.** Bakiye ayrı
 > ön ödemeli. Bu daha önce yanlış hesaplandı, tekrarlanmasın.
