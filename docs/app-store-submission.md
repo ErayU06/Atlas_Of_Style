@@ -1,0 +1,280 @@
+# App Store gönderim paketi
+
+Hazırlandı: 2026-12-09 · Sürüm `1.1` (build 4) · `com.atlasofstyle.app`
+iPhone-only (`TARGETED_DEVICE_FAMILY = 1`) · Asgari iOS **15.0**
+Diller: Türkçe, İngilizce, Çince (Basitleştirilmiş), Hintçe, İspanyolca, Arapça
+
+---
+
+## 1 · İnceleme hesabı (App Review'a verilecek)
+
+Apple incelemecisi **kayıtlı ama premium olmayan** bir hesapla girmeli:
+abonelik ekranını ve satın almayı kendi sandbox hesabıyla görmesi gerekiyor.
+
+| Alan | Değer |
+| --- | --- |
+| Kullanıcı adı | `appreview` |
+| E-posta | `appreview@atlasofstyle.app` (ya da ulaşabildiğin gerçek bir adres) |
+| Şifre | güçlü bir şifre üret, App Store Connect'e **tam olarak** yaz |
+
+**Nasıl açılır:** uygulamada Profil → Kayıt ol. Premium satın alma.
+Hesabı açtıktan sonra şifre sıfırlama e-postası gelebilsin diye gerçek bir
+posta kutusuna sahip bir adres kullanmak daha güvenli — incelemeci "şifremi
+unuttum" akışını denerse çalıştığını görür.
+
+> Hesap açmak satın almanın önüne konmuyor: uygulama hesapsız da satın
+> almaya izin veriyor, hesap yalnızca aboneliği cihazlar arasında taşıyor.
+> Bunu inceleme notunda ayrıca belirtiyoruz.
+
+---
+
+## 2 · App Review notu (İngilizce, olduğu gibi yapıştır)
+
+```
+Atlas of Style is a travel-and-style reference app. Most of the app is free;
+a single auto-renewing monthly subscription unlocks the rest.
+
+DEMO ACCOUNT (registered, NOT subscribed — so you can see the paywall):
+  username: appreview
+  password: <buraya yaz>
+Sign in from Profile → Sign in. An account is optional: a purchase works
+without one. The account only carries the subscription across devices.
+
+WHAT IS FREE (no account, no purchase):
+  • The style story, signatures, etiquette notes, dishes and places of all
+    25 countries
+  • The era timeline, the world map, the fashion passport
+  • One full city page (Istanbul) and one full packing list (Türkiye)
+
+WHAT THE SUBSCRIPTION UNLOCKS:
+  • Packing lists for every country, by month and season
+  • Style Prescription: a personal style profile and a day-by-day outfit
+    plan for a trip
+  • The style pages of all 23 cities and the day-by-day city routes
+  • Unlimited journal entries and favourites
+
+SUBSCRIPTION:
+  • Atlas of Style Premium — USD 6.00 / month, auto-renewing
+  • No free trial
+  • Price, duration, renewal terms, Terms of Use (Apple standard EULA) and
+    the Privacy Policy are all shown on the purchase screen before buying
+  • "Restore purchases" is on the same screen
+
+LOCATION: used only when the user taps "I am here" on the map, to stamp a
+country into the Fashion Passport. The coordinates are resolved on the
+device against bundled boundary data and are never sent to our servers.
+
+ACCOUNT DELETION: Profile → Delete account. It removes the account and its
+contents from our database. The screen also explains that deleting the
+account does not cancel the Apple subscription, and points to
+Settings → Apple ID → Subscriptions.
+
+The app is a Capacitor (WKWebView) app; the interface is bundled, not
+remote. No user-generated content is shared between users.
+```
+
+---
+
+## 3 · Mağaza metinleri
+
+### İngilizce (birincil)
+
+**App Name (30)** · `Atlas of Style`
+**Subtitle (30)** · `What the world wears`
+
+**Keywords (100, virgülle, boşluksuz)**
+```
+travel,style,fashion,packing,list,city,guide,outfit,capsule,wardrobe,etiquette,culture,trip,country
+```
+
+**Promotional Text (170)**
+```
+Every country's packing list, a day-by-day outfit plan for your trip, and
+the style pages of 23 cities. Now with photographs for every dish and every
+stop.
+```
+
+**Description**
+```
+Atlas of Style is a field guide to what the world wears.
+
+Twenty-five countries, each with its own style story: the cuts and fabrics
+that belong to the place, the ninety-nine signature pieces that came from
+them, what is eaten, where people go, and how to behave when you get there.
+Twenty-three cities with a style page of their own. A timeline that runs
+from 1900 to today.
+
+PACK FOR THE PLACE AND THE MONTH
+Pick a country and a month and get a packing list built for that climate and
+that season, not a generic one. Southern-hemisphere seasons are reversed
+properly.
+
+STYLE PRESCRIPTION
+Answer a few questions — the cuts you like, the colours that suit you, how
+you want to come across — and get a style profile you keep on the phone.
+Add a trip and it lays out an outfit for each day, built from the packing
+list of the country you are going to.
+
+ETIQUETTE THAT IS ACTUALLY USEFUL
+Every country opens with the same three: what to wear, how people greet one
+another, and how the bill and the tip work. Local custom follows.
+
+THE FASHION PASSPORT
+Stamp the countries you have been to. The stamp is worked out on your phone
+from where you are; the coordinates never leave the device.
+
+IN SIX LANGUAGES
+Turkish, English, Chinese, Hindi, Spanish and Arabic — including a
+right-to-left layout for Arabic.
+
+FREE, WITHOUT AN ACCOUNT
+The style story, signatures, etiquette, dishes and places of all twenty-five
+countries. The era timeline, the map and the passport. One full city page
+and one full packing list.
+
+PREMIUM — USD 6.00 / MONTH
+Packing lists for every country. The Style Prescription and the day-by-day
+outfit plan. All twenty-three city pages and the city routes. Unlimited
+journal entries and favourites.
+
+Payment is charged to your Apple ID at confirmation. The subscription
+renews automatically unless it is turned off at least 24 hours before the
+end of the period. Manage or cancel it in Settings → Apple ID →
+Subscriptions.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: in the app, Profile → Privacy Policy.
+```
+
+### Türkçe
+
+**Uygulama adı (30)** · `Atlas of Style`
+**Alt başlık (30)** · `Dünya ne giyiyor`
+
+**Anahtar kelimeler (100)**
+```
+seyahat,stil,moda,bavul,liste,şehir,rehber,kombin,kapsül,gardırop,görgü,kültür,gezi,ülke
+```
+
+**Tanıtım metni (170)**
+```
+Her ülkenin bavul listesi, geziniz için gün gün kombin planı ve 23 şehrin
+stil sayfası. Artık her yemeğin ve her durağın fotoğrafıyla.
+```
+
+**Açıklama**
+```
+Atlas of Style, dünyanın ne giydiğini anlatan bir saha rehberi.
+
+Yirmi beş ülke, her birinin kendi stil hikâyesiyle: oraya ait kesimler ve
+kumaşlar, oradan çıkmış doksan dokuz imza parça, ne yenir, nereye gidilir
+ve varınca nasıl davranılır. Kendi stil sayfası olan yirmi üç şehir.
+1900'den bugüne uzanan bir dönem çizelgesi.
+
+YERE VE AYA GÖRE HAZIRLAN
+Ülkeyi ve ayı seç; o iklime ve o mevsime göre kurulmuş bir bavul listesi al,
+genel geçer bir liste değil. Güney yarımkürede mevsimler doğru şekilde ters
+çevriliyor.
+
+STİL REÇETESİ
+Birkaç soru — sevdiğin kesimler, sana yakışan renkler, nasıl görünmek
+istediğin — ve telefonunda duran bir stil profili. Bir gezi ekle, gideceğin
+ülkenin bavul listesinden her güne bir kombin kursun.
+
+İŞE YARAYAN GÖRGÜ NOTLARI
+Her ülke aynı üçüyle açılıyor: ne giyilir, nasıl selamlaşılır, hesap ve
+bahşiş nasıl olur. Sonrası yerel âdet.
+
+MODA PASAPORTU
+Gittiğin ülkeleri damgala. Damga bulunduğun yerden telefonunda hesaplanıyor;
+koordinat cihazdan çıkmıyor.
+
+ALTI DİLDE
+Türkçe, İngilizce, Çince, Hintçe, İspanyolca ve Arapça — Arapça için sağdan
+sola yerleşim dahil.
+
+HESAPSIZ, ÜCRETSİZ
+Yirmi beş ülkenin stil hikâyesi, imzaları, görgü notları, yemekleri ve
+durakları. Dönem çizelgesi, harita ve pasaport. Bir şehrin tam sayfası ve
+bir ülkenin tam bavul listesi.
+
+PREMIUM — AYLIK 6 ABD DOLARI
+Her ülkenin bavul listesi. Stil Reçetesi ve gün gün kombin planı. Yirmi üç
+şehrin tamamı ve şehir rotaları. Sınırsız günlük ve favori.
+
+Ödeme onayla birlikte Apple Kimliğinizden tahsil edilir. Abonelik, dönem
+bitmeden en az 24 saat önce kapatılmazsa kendiliğinden yenilenir. Ayarlar →
+Apple Kimliği → Abonelikler bölümünden yönetilir ya da iptal edilir.
+```
+
+---
+
+## 4 · Abonelik ürünü (App Store Connect)
+
+| Alan | Değer |
+| --- | --- |
+| Referans adı | `Atlas of Style Premium Monthly` |
+| Ürün kimliği | `com.atlasofstyle.app.premium.monthly` |
+| Abonelik grubu | `Atlas of Style Premium` |
+| Süre | 1 ay, otomatik yenilenen |
+| Fiyat | 6,00 USD (Apple diğer ülkeleri kendi çeviriyor) |
+| Ücretsiz deneme | **yok** |
+
+**Görünen ad (EN)** · `Premium`
+**Açıklama (EN, 45'e sığdır)**
+```
+Packing lists, outfit plans and 23 city guides.
+```
+**Görünen ad (TR)** · `Premium`
+**Açıklama (TR)**
+```
+Bavul listeleri, kombin planı ve 23 şehir rehberi.
+```
+
+> **Yetki (entitlement) kimliği RevenueCat'te tam olarak `premium` olmalı.**
+> Kod bu dizgiyi arıyor; farklı yazılırsa satın alma başarılı olur ama
+> kilit açılmaz. Offering'in **ilk paketi** aylık abonelik olacak.
+
+---
+
+## 5 · Ekran görüntüleri
+
+iPhone-only olduğu için **iPad görüntüsü istenmiyor.**
+
+| Boyut | Çözünürlük | Zorunlu mu |
+| --- | --- | --- |
+| 6.9" (iPhone 17 Pro Max / 16 Pro Max) | 1320 × 2868 | **Evet** |
+| 6.5" (iPhone 11 Pro Max / XS Max) | 1242 × 2688 | 6.9" verilince gerekmiyor |
+
+En az 3, en çok 10 görüntü. Önerilen altı ekran, bu sırayla:
+
+1. **Ana sayfa** — haftanın ülkesi ve şehri (uygulamanın vaadi tek ekranda)
+2. **Ülke sayfası → Yemek sekmesi** — kare ızgara, yeni fotoğraflar
+3. **Bavul listesi** — Türkiye, kış (ücretsiz olan, en çok kullanılan araç)
+4. **Stil Reçetesi sonucu** — profil + gün gün kombin planı
+5. **Şehir sayfası → Duraklar** — İstanbul (ücretsiz örnek)
+6. **Moda Pasaportu** — damgalar
+
+**Nasıl alınır:** Xcode → Simulator → iPhone 17 Pro Max → uygulamayı çalıştır
+→ `Cmd+S` (Device → Screenshot). Simülatör zaten 1320 × 2868 üretir.
+
+Paywall ekranının görüntüsünü koyma: Apple satın alma ekranını mağaza
+görselinde görmeyi sevmiyor ve zaten abonelik bilgisi ayrı alanda yazılı.
+
+---
+
+## 6 · App Store Connect'te doldurulacak diğer alanlar
+
+- **Kategori:** Birincil `Travel`, ikincil `Lifestyle`
+- **Yaş sınırı:** 4+ (şiddet/küfür/kullanıcı içeriği paylaşımı yok)
+- **Telif hakkı:** `2026 Eray Ulusoy`
+- **Destek URL'si** ve **Pazarlama URL'si:** gerekli — en az bir sayfa lazım
+- **Gizlilik politikası URL'si:** zorunlu, uygulama içi sayfa yetmiyor.
+  `atlas-of-style.onrender.com/privacy` deploy sonrası çalışır.
+- **App Privacy cevapları:** aşağıdakiler toplanıyor, hepsi "hesaba bağlı":
+  e-posta adresi, kullanıcı adı, kullanıcı içeriği (günlük, favori, damga),
+  satın alma geçmişi (RevenueCat). **Konum toplanmıyor** — cihazdan
+  çıkmıyor, "Data Not Collected" olarak işaretlenmeli.
+  Takip (tracking) yok, reklam yok, analitik yok.
+- **Şifreleme:** `ITSAppUsesNonExemptEncryption = false` zaten Info.plist'te,
+  ek soru çıkmayacak.

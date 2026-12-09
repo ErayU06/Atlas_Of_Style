@@ -518,6 +518,76 @@ DerivedData, kişisel Xcode durumu dışarıda). Kullanıcı kendi Mac'inde
 Kullanıcı Xcode'dan telefona kurdu; giriş, kayıt ve Gmail ile şifre
 sıfırlama uçtan uca çalıştı.
 
+## 2g. Yayın öncesi tam tarama (2026-12-09)
+
+`ios/` klasörü kullanıcı tarafından depoya alındı (`84dce84`): 24 dosya,
+sertifika/anahtar yok, `public/` ve `Pods/` sızmamış.
+
+### Temiz çıkanlar
+| Alan | Sonuç |
+| --- | --- |
+| `tsc`, 80 test, `npm run build` | geçiyor |
+| 25 rota taraması (Playwright) | konsol hatası 0, 4xx 0, kırık görsel 0 |
+| i18n | **367 anahtarın hepsi altı dilde tam** |
+| İçerik verisi (ülke, şehir, gezi, imza, şehir programı) | çalışma anında taranınca **eksik dilli tek metin yok** |
+| Görsel bağlantıları | 325 + 276 referansın hepsinin dosyası var, kullanılmayan dosya yok |
+| 25 ülke | kapak, levha, gezi, imza, bavul — hepsi tam |
+| 23 şehir | kapak + program tam |
+| Bavul | 25 ülke × 4 mevsim × 6 dil, eksik yok |
+| Gizlilik politikası | 41 anahtarın hepsi ekranda bağlı; RevenueCat, Apple, Resend, Frankfurt sunucuları ve konum somut yazılı |
+| Paywall | fiyat, süre, yenileme notu, Apple standart EULA, gizlilik bağlantısı, "geri yükle" — hepsi var |
+| Hesap silme | Profil'de, onay penceresiyle; aboneliğin ayrıca iptal edilmesi gerektiği de yazıyor |
+| Hesapsız satın alma | `canBuy` kimlik kontrolü yapmıyor — Apple'ın istediği gibi |
+| `/demo` rotaları | yayın sürümünde yok |
+
+### Düzeltilen üç şey
+1. **Bavul sayfası şehir seçilmeden boştu** (`1fe2230`). Şehri olan
+   ülkelerde — Türkiye dahil — liste ancak bir şehre dokununca çıkıyordu.
+   `/packing` varsayılan olarak Türkiye'yi açtığı için uygulamanın ücretsiz
+   ana aracı boş ekranla karşılıyordu. Ülke listesi zaten hesaplanıyordu,
+   yalnızca gösterilmiyordu; koşul kaldırıldı.
+2. **Asgari iOS sürümü Xcode'un önerisine bırakılmıştı** (`706f226`).
+   `IPHONEOS_DEPLOYMENT_TARGET = $(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`
+   App hedefinde **proje seviyesindeki 15.0'ı eziyordu**; Xcode 16'da bu
+   iOS 18 demek, yani iOS 15-17'deki herkes uygulamayı kuramazdı. İki
+   yapılandırmada da 15.0'a sabitlendi (Capacitor 8'in asgarisi).
+3. **Konum izni metni tek dildeydi** (`a2b743c`) — aşağıda.
+
+### Konum izni artık altı dilde
+- `Info.plist` → İngilizce (temel dil `en` olduğu için yedek metin bu).
+- `{en,tr,zh-Hans,hi,es,ar}.lproj/InfoPlist.strings`, UTF-16LE + BOM.
+- `project.pbxproj`: altı `PBXFileReference`, bir `PBXVariantGroup`, bir
+  `PBXBuildFile`, Resources aşamasına ve App grubuna ekleme,
+  `knownRegions` genişletildi.
+- Doğrulandı: tüm kimlik referansları çözülüyor, parantezler dengeli,
+  altı dosya diskte, `Info.plist` geçerli XML.
+- Geri alma tek komut: `git checkout ios/App/App.xcodeproj/project.pbxproj`
+
+### npm audit: 34 → 30
+`npm audit fix` çalışmıyor (`Cannot read properties of null (edgesOut)`),
+`--force` zaten yasak. Tek tek, semver içinde kalarak yükseltildi:
+`zod 4.3→4.6.7`, `@capacitor/android 8.5→8.6.3`, `hono 4.8→4.13.24`,
+`@hono/node-server 1.x→1.19.19`. Her birinden sonra tsc + 80 test + build +
+14 sayfalık tarama tekrar koştu.
+
+**`react-router` geri alındı:** `npm install react-router@latest` 7.6 → **8.5**
+yapıyordu, ana sürüm sıçraması. Gönderim gününde göze alınmaz; `^7.18.7`de
+tutuldu.
+
+**Kalan 30 açığın 29'u geliştirme bağımlılığında** (vite, vitest, eslint,
+drizzle-kit, sharp, xcode, trapeze) — uygulama paketine girmiyorlar.
+Uygulamaya/sunucuya giren tek kalan: `@hono/node-server` (orta), düzeltmesi
+ana sürüm gerektiriyor, sunucu tarafı.
+
+### Gönderim paketi hazır
+`docs/app-store-submission.md`: inceleme hesabı önerisi, İngilizce App
+Review notu (olduğu gibi yapıştırılacak), TR+EN uygulama adı/alt
+başlık/anahtar kelime/açıklama, abonelik ürün alanları, ekran görüntüsü
+boyutları ve çekilecek altı ekran, App Privacy cevapları.
+
+**iPhone-only** (`TARGETED_DEVICE_FAMILY = 1`) → iPad ekran görüntüsü
+istenmiyor. Tek zorunlu boyut **6.9" / 1320 × 2868**.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
 1. **Gemini anahtarı çalışmıyor — görsel üretimi durdu.** Ayrıntı
