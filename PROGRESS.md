@@ -631,12 +631,89 @@ gönderimden önce yetişmez; **1.3 için ilk sıraya yazıldı.**
 Ekran görüntüsünde Fransa · temmuz seçildi, çünkü üç farklı kombin veren
 birkaç kombinasyondan biri — uygulamanın gerçek çıktısı, kurgu değil.
 
+### Fiyat değişti: aylık 4,99 $ + 7 gün ücretsiz deneme (2026-12-09)
+Eskiden 6 $, denemesiz. Uygulamada **sabit fiyat yok** — RevenueCat'ten
+geliyor, o yüzden kodda değişen tek şey deneme metinleri:
+
+- `premiumRenewalNote` altı dilde yeniden yazıldı. Apple 3.1.2'nin istediği
+  dördü de satın alma ekranında: **deneme süresi**, **sonrasındaki ücret**,
+  **otomatik yenileme**, **iptal yolu**.
+- `premiumTrialBadge` ("7 gün ücretsiz") plan satırının içinde.
+- `premiumTrialAfter` fiyatı yerine koyup "deneme bitince aylık X" diyor.
+  **Fiyat gelmezse satır hiç çıkmıyor** — yanlış tutar göstermektense
+  hiç göstermemek.
+- `docs/app-store-submission.md` baştan sona güncellendi (ürün alanları,
+  mağaza metinleri, inceleme notu).
+
+App Store Connect'te: Introductory Offer → **Free Trial, 1 hafta**.
+
+### İletişim adresi tek oldu
+Gizlilik politikası ve destek sayfası artık ikisi de
+`wiplear.ulusoy@gmail.com`. `hesap@erayulusoy.com` yalnızca şifre sıfırlama
+e-postalarının **göndereni** olarak kaldı (`RESET_SENDER`), ve metinlerde
+"bağlantı şu adresten gelir" cümlesinde geçiyor — oraya yazılan cevaplar
+okunmuyor.
+
+### Gün gün kombin planı yeniden yazıldı — `claude/outfit-plan-v2`
+**Birleştirme kararı kullanıcıda.** Dal push'landı, ana dala karışmadı.
+
+Sorun şuydu: her bavul listesi 5 madde olduğu için plan 100 ülke-mevsimin
+**72'sinde** beş gün boyunca aynı kombini veriyordu.
+
+**Yapılanlar**
+
+1. **`src/data/packing-extended.ts`** — 10 ülke × 4 mevsim × 5 yeni parça,
+   **altı dil birlikte** (200 parça). Ayrı dosya olmasının sebebi
+   `CLAUDE.md` → İçerik: `packing.ts` yalnızca tr/en tutuyor, diğer dört
+   dil kardeş dosyalarda ve **sıra birebir eşleşmek zorunda**. Üç dosyada
+   aynı anda sıra bozmadan madde eklemek yerine, yeni katman her parçanın
+   altı dilini tek yerde taşıyor. Temel listenin yerine geçmiyor, ekleniyor.
+   Ülkeler: Türkiye, İtalya, Fransa, İspanya, Yunanistan, Birleşik Krallık,
+   Almanya, Japonya, ABD, Portekiz.
+2. **Parçalara ortam ve kesim etiketi** (`settings`, `cuts`). Boş bırakılan
+   parça her ortama ve her kesime uygun sayılıyor.
+3. **`garments.ts`'e iki kural**: `roll-neck` → üst, `folding fan` → aksesuar.
+   Yeni etiketlerin ikisi sınıflanmıyordu; etiketi değiştirmek yerine
+   kuralı tamamlamak doğrusu.
+4. **Seçim artık cevaplara bağlı.** Kritik ayrım: **ortam sert, kesim
+   yumuşak.** Akşam yemeğine spor ayakkabı uygun değil — bu uygunluk, o
+   yüzden eliyor. Kesim ise tercih: sevilen kesim öne alınıyor, sevilmeyen
+   elenmiyor. İkisi de eleyici olduğunda akşama özgü parçalar kullanıcının
+   kesimine uymadığı an havuzdan düşüyor ve "gündelik" ile "akşam" birebir
+   aynı kombini veriyordu.
+5. **Renk kişinin paletinden.** Gün ve yuva numarasına göre kayıyor:
+   aynı gömlek iki ayrı günde iki ayrı renkte, aynı gün iki parça aynı
+   rengi almıyor. Ayakkabı ve içlik renklendirilmiyor. **Palet yoksa
+   (alt ton/kontrast atlandıysa) renk uydurulmuyor.**
+6. **Tekrar önleyici**: aday ancak **hiç görülmemiş** bir kombin veriyorsa
+   kabul ediliyor. Kapsül gerçekten tükendiyse en azından bir önceki günün
+   aynısı olmuyor.
+
+**Ölçüm — 5 günlük plan, 100 ülke-mevsim**
+
+| | Önce | Sonra |
+| --- | --- | --- |
+| Beş günün tamamı aynı | **72 / 100** | **0 / 100** |
+| Ort. farklı kombin (genişletilen 10 ülke) | 1,3 / 5 | **5,00 / 5** |
+| Ort. farklı **parça dizilimi** (renk sayılmadan) | — | **4,88 / 5** |
+| Dokunulmayan 15 ülke, parça dizilimi | — | 4,47 / 5 |
+| Sıcak+bohem ile soğuk+klasik farklı parça seçiyor | — | **40 / 40** |
+
+Renk tek başına "yeni kombin" sayılmasın diye **parça düzeyinde ayrı
+ölçüldü**; test de bunu kontrol ediyor.
+
+**Testler:** `src/lib/outfit-plan-v2.test.ts`, 7 test — tekrar, 14 günlük
+plan, profil ayrımı, ortam ayrımı, paletsiz durum, belirlenimcilik.
+Toplam **87 test geçiyor**.
+
+**Kalan:** 15 ülkenin listesi hâlâ 5 maddelik. Plan orada da tekrar
+etmiyor ama çeşitlilik daha dar (4,47 vs 4,88). Sıradaki iş onlar.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
-1. **Bavul listelerini genişlet (1.3).** Her mevsim 5 madde; gün gün
-   kombin planı bu yüzden 100 ülke-mevsimin 72'sinde beş gün boyunca aynı
-   kombini veriyor. ~10 maddeye çıkınca plan gerçekten değişir.
-   25 ülke × 4 mevsim × 6 dil.
+1. **Kalan 15 ülkenin bavul listesini genişlet.** 10'u bitti
+   (`packing-extended.ts`); kalanlar hâlâ 5 maddelik ve kombin planı
+   orada daha dar çeşitleniyor. Aynı dosyaya, aynı kalıpla eklenir.
 2. **Kalan 258 gezi görseli** (142 yemek + 168 durak) — bütçe gerekiyor,
    aşağıya bak. Yaymaya karar verilirse 560 yerine **420 piksel** üret
    (uygulama ağırlığı 20 MB yerine ~11 MB artar).
