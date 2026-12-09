@@ -73,7 +73,9 @@ export default function ToolsPage() {
       </header>
 
       <div className="mt-9">
-        <SectionHeading kicker={`${items.length}`} title={t('explore', lang)} />
+        {/* Kicker yok: başlığın üstünde tek başına duran sayı, bölümün
+            adı sanılıyordu. */}
+        <SectionHeading title={t('explore', lang)} />
         <div className="space-y-3">
           {items.map(({ to, icon: Icon, title, desc }, i) => (
             <Link

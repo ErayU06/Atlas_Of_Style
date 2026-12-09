@@ -148,10 +148,9 @@ function JournalBody() {
       </div>
 
       <section className="mt-9">
-        <SectionHeading
-          kicker={`${entries.length}`}
-          title={t("journalEntries", lang)}
-        />
+        {/* Kicker yok — Araçlar sayfasındaki ile aynı sebep: çıplak
+            sayı başlığın üstünde anlamsız duruyor. */}
+        <SectionHeading title={t("journalEntries", lang)} />
         {entries.length === 0 ? (
           <EmptyState
             illustration="passport"

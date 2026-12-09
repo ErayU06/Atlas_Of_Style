@@ -117,7 +117,7 @@ export default function FashionCard({
     <div
       className={cn(
         "animate-fade-up",
-        overhang && (small ? "relative" : "relative pb-7 dark:pb-6"),
+        overhang && "relative",
         className
       )}
       style={{ animationDelay: delay }}
@@ -227,30 +227,41 @@ export default function FashionCard({
         </div>
       </Link>
 
-      {/* Taşan başlık. Büyük kartta fotoğrafın alt kenarını keserek zemine
-          iniyor. İki sütunlu küçük kartta akışta duruyor ve iki satıra
-          sarıyor: "Amerika Birleşik Devletleri" hiçbir puntoda tek satıra
-          sığmıyor, kısaltmak da ülke adını okunmaz hâle getiriyor. */}
-      {overhang &&
-        (small ? (
-          <h3 className="mt-2 flex items-start gap-1.5 px-0.5 font-serif text-lead font-semibold leading-[1.18] text-atlas-ink">
-            {emblem && (
-              <span className="mt-0.5 shrink-0 text-xs">{emblem}</span>
-            )}
-            <span className="line-clamp-2 min-w-0">{title}</span>
-          </h3>
-        ) : (
-          <h3
-            className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-2 px-3 font-serif text-display font-semibold leading-none text-atlas-ink"
-            style={{
-              textShadow:
-                "0 2px 14px hsl(var(--atlas-paper) / .85), 0 0 34px hsl(var(--atlas-paper) / .6)",
-            }}
-          >
-            {emblem && <span className="text-xl">{emblem}</span>}
-            <span className="min-w-0 truncate">{title}</span>
-          </h3>
-        ))}
+      {/* Kartın altındaki başlık, iki boyda da **akışta** duruyor.
+          Eskiden büyük kartta `absolute bottom-0` ile fotoğrafın alt
+          kenarına oturuyordu: ölçüldüğünde metin, fotoğrafın alt
+          kenarının altı piksel üstünden başlıyordu — yani "taşma" değil
+          binme oluyordu, ve `truncate` yüzünden uzun ülke adları
+          kırpılıyordu.
+
+          İki satıra sarmasına izin veriliyor: "Amerika Birleşik
+          Devletleri" hiçbir puntoda tek satıra sığmıyor ve kısaltmak
+          ülke adını okunmaz hâle getiriyor. `items-start` ile bayrak,
+          ikinci satıra sarkan adın ortasına değil ilk satırın hizasına
+          oturuyor; mantıksal `gap` sayesinde Arapça'da sağdan sola da
+          doğru diziliyor. */}
+      {overhang && (
+        <h3
+          className={cn(
+            "flex items-start font-serif font-semibold text-atlas-ink",
+            small
+              ? "mt-2 gap-1.5 px-0.5 text-lead leading-[1.18]"
+              : "mt-3.5 gap-2.5 px-0.5 text-title leading-[1.15]",
+          )}
+        >
+          {emblem && (
+            <span
+              className={cn(
+                "shrink-0",
+                small ? "mt-0.5 text-xs" : "mt-[0.15em] text-lg",
+              )}
+            >
+              {emblem}
+            </span>
+          )}
+          <span className="line-clamp-2 min-w-0">{title}</span>
+        </h3>
+      )}
     </div>
   );
 }
