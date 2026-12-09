@@ -70,7 +70,7 @@ const RULES: [RegExp, GarmentCategory][] = [
 
   // --- aksesuar ---
   [
-    /\b(sunglasses|shades|scarf|shawl|wrap|gloves?|umbrella|bag|watch|socks?|neck warmer|tights|backpack)\b/i,
+    /\b(sunglasses|shades|scarf|shawl|wrap|gloves?|umbrella|bag|watch|socks?|neck warmer|tights|backpack|folding fans?|fans?)\b/i,
     "accessory",
   ],
 
@@ -94,7 +94,7 @@ const RULES: [RegExp, GarmentCategory][] = [
 
   // --- üst beden ---
   [
-    /\b(tees?|t-shirts?|shirts?|tops?|knits?|knitwear|sweaters?|jumper|polo|turtleneck|guayabera|blouse|cottons?|linen|sleeves?|long-sleeve)\b/i,
+    /\b(tees?|t-shirts?|shirts?|tops?|knits?|knitwear|sweaters?|jumper|polo|turtleneck|roll-necks?|guayabera|blouse|cottons?|linen|sleeves?|long-sleeve)\b/i,
     "top",
   ],
 
