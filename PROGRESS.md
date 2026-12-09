@@ -709,11 +709,64 @@ Toplam **87 test geçiyor**.
 **Kalan:** 15 ülkenin listesi hâlâ 5 maddelik. Plan orada da tekrar
 etmiyor ama çeşitlilik daha dar (4,47 vs 4,88). Sıradaki iş onlar.
 
+### Arayüz: iki düzeltme (2026-12-09, ana dalda)
+
+**1 · Kart başlığı fotoğrafa biniyordu.** Ana sayfadaki "Günün moda
+hikâyesi" kartının altındaki ülke adı `absolute bottom-0` ile
+konumlanıyordu. Ölçüldü: metnin üst kenarı, fotoğrafın alt kenarının
+**6 piksel üstünden** başlıyordu — tasarımdaki "taşma" niyeti pratikte
+binmeye dönüşmüştü, ve `truncate` uzun ülke adlarını kırpıyordu.
+
+Başlık akışa alındı, punto `display`'den `title`'a indi, iki satıra
+sarmasına izin verildi. Sonuç: **altı dilde de 14 piksel boşluk**, Arapça
+dahil (`dir=rtl` doğrulandı), kırpılma yok, "Amerika Birleşik Devletleri"
+sığıyor.
+
+Bu büyük taşan başlığı **tek bir kart** kullanıyordu, o yüzden değişiklik
+dar kapsamlı: diğer dört taşan kart `size="sm"` ve zaten akıştaydı.
+
+**2 · Başlık üstündeki çıplak sayılar kaldırıldı.** Araçlar sayfasında
+"Keşfet" başlığının üstünde yalnız bir **"6"** duruyordu (bölüm adı
+sanılıyordu). Aynı kalıp Günlük sayfasında da vardı — ikisi de kaldırıldı.
+
+Kalan sayı içeren kicker'lar bilerek bırakıldı, çünkü çıplak değiller:
+Favoriler "3 ülke", Harita "12 / 25" (ziyaret oranı).
+
+Ekran görüntüleri (`docs/screenshots/`) yeniden üretildi: ana sayfa bu
+düzeltmeden, kombin planı v2'den etkilendi.
+
+### Bavul listeleri 25 ülkenin hepsinde genişledi — `claude/packing-rest-15`
+**Birleştirme kararı kullanıcıda.** Dal push'landı, ana dala karışmadı.
+
+Kalan 15 ülke de `packing-extended.ts`'e eklendi: **25 ülke × 4 mevsim,
+506 parça, altı dil.** Aynı kalıp, aynı ortam/kesim etiketleri.
+
+**Yakalanan hata: hemisfer.** Ölçüm testi ay → mevsim eşlemesini sabit
+yazıyordu (`['summer', 6]`). Oysa `seasonForMonth` güney yarımkürede
+mevsimi ters çeviriyor: Avustralya ve Güney Afrika için haziran **kış**.
+Yani o iki ülkenin gerçek yazı hiç test edilmiyor, kışı iki kez test
+ediliyordu — ve "yaza" eklenen akşam parçası hiçbir zaman kadraja
+girmiyordu. Test artık mevsimi aydan **ülkeye göre** hesaplıyor
+(`seasonsOf`), eksik akşam parçaları doğru mevsimlere eklendi.
+
+**Ölçüm — 5 günlük plan, 100 ülke-mevsim**
+
+| | Başlangıç | 10 ülke sonrası | **25 ülke sonrası** |
+| --- | --- | --- | --- |
+| Beş günün tamamı aynı | 72 / 100 | 0 / 100 | **0 / 100** |
+| Ort. farklı kombin | 1,3 / 5 | 5,00 / 5 | **5,00 / 5** |
+| Ort. farklı **parça dizilimi** | — | 4,61 / 5 | **4,90 / 5** |
+| Yalnızca renkle ayrışan | — | — | **0** |
+| Profil ayrımı (sıcak+bohem ≠ soğuk+klasik) | — | 40 / 40 | **100 / 100** |
+| Ortam ayrımı (gündelik ≠ akşam) | — | — | **100 / 100** |
+
+**Testler:** `outfit-plan-v2.test.ts` 8 teste çıktı; 25 ülkeyi, hemisfer
+eşlemesini ve ortam ayrımını kapsıyor. Toplam **88 test geçiyor**.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
-1. **Kalan 15 ülkenin bavul listesini genişlet.** 10'u bitti
-   (`packing-extended.ts`); kalanlar hâlâ 5 maddelik ve kombin planı
-   orada daha dar çeşitleniyor. Aynı dosyaya, aynı kalıpla eklenir.
+1. ~~Kalan 15 ülkenin bavul listesini genişlet~~ — **bitti**, 25 ülkenin
+   hepsi genişledi (`claude/packing-rest-15`, birleştirme bekliyor).
 2. **Kalan 258 gezi görseli** (142 yemek + 168 durak) — bütçe gerekiyor,
    aşağıya bak. Yaymaya karar verilirse 560 yerine **420 piksel** üret
    (uygulama ağırlığı 20 MB yerine ~11 MB artar).
