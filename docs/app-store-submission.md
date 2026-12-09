@@ -1,6 +1,6 @@
 # App Store gönderim paketi
 
-Hazırlandı: 2026-12-09 · Sürüm `1.1` (build 4) · `com.atlasofstyle.app`
+Hazırlandı: 2026-12-09 · Sürüm **`1.2` (build 5)** · `com.atlasofstyle.app`
 iPhone-only (`TARGETED_DEVICE_FAMILY = 1`) · Asgari iOS **15.0**
 Diller: Türkçe, İngilizce, Çince (Basitleştirilmiş), Hintçe, İspanyolca, Arapça
 
@@ -255,8 +255,13 @@ En az 3, en çok 10 görüntü. Önerilen altı ekran, bu sırayla:
 5. **Şehir sayfası → Duraklar** — İstanbul (ücretsiz örnek)
 6. **Moda Pasaportu** — damgalar
 
-**Nasıl alınır:** Xcode → Simulator → iPhone 17 Pro Max → uygulamayı çalıştır
-→ `Cmd+S` (Device → Screenshot). Simülatör zaten 1320 × 2868 üretir.
+**Görüntüler hazır:** `docs/screenshots/` — yedi dosya, tam 1320 × 2868,
+gerçek uygulamadan alındı. Ayrıntı ve yükleme sırası o klasördeki
+`README.md`'de.
+
+Yeniden çekmek gerekirse: Xcode → Simulator → iPhone 17 Pro Max →
+uygulamayı çalıştır → `Cmd+S` (Device → Screenshot). Simülatör zaten
+1320 × 2868 üretir.
 
 Paywall ekranının görüntüsünü koyma: Apple satın alma ekranını mağaza
 görselinde görmeyi sevmiyor ve zaten abonelik bilgisi ayrı alanda yazılı.
@@ -268,9 +273,12 @@ görselinde görmeyi sevmiyor ve zaten abonelik bilgisi ayrı alanda yazılı.
 - **Kategori:** Birincil `Travel`, ikincil `Lifestyle`
 - **Yaş sınırı:** 4+ (şiddet/küfür/kullanıcı içeriği paylaşımı yok)
 - **Telif hakkı:** `2026 Eray Ulusoy`
-- **Destek URL'si** ve **Pazarlama URL'si:** gerekli — en az bir sayfa lazım
+- **Destek URL'si:** `https://atlas-of-style.onrender.com/support` — altı
+  dilde SSS ve iletişim adresi. Hesapsız açılıyor. **Deploy sonrası
+  çalışır.**
+- **Pazarlama URL'si:** zorunlu değil, boş bırakılabilir
 - **Gizlilik politikası URL'si:** zorunlu, uygulama içi sayfa yetmiyor.
-  `atlas-of-style.onrender.com/privacy` deploy sonrası çalışır.
+  `https://atlas-of-style.onrender.com/privacy` — deploy sonrası çalışır.
 - **App Privacy cevapları:** aşağıdakiler toplanıyor, hepsi "hesaba bağlı":
   e-posta adresi, kullanıcı adı, kullanıcı içeriği (günlük, favori, damga),
   satın alma geçmişi (RevenueCat). **Konum toplanmıyor** — cihazdan

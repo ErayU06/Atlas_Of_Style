@@ -29,6 +29,7 @@ const ProfilePage = lazy(() => import("@/pages/Profile"));
 const Login = lazy(() => import("@/pages/Login"));
 const ResetPasswordPage = lazy(() => import("@/pages/ResetPassword"));
 const PrivacyPolicyPage = lazy(() => import("@/pages/PrivacyPolicy"));
+const SupportPage = lazy(() => import("@/pages/Support"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
 
 
@@ -82,6 +83,9 @@ export default function App() {
               <Route path="/guides/:slug" element={<GuideDetailPage />} />
               <Route path="/profile" element={<ProfilePage />} />
               <Route path="/privacy" element={<PrivacyPolicyPage />} />
+              {/* Apple'ın zorunlu tuttuğu Support URL buraya bakıyor;
+                  hesapsız ve abonesiz açılması şart. */}
+              <Route path="/support" element={<SupportPage />} />
               <Route path="/login" element={<Login />} />
               {/* E-postadaki bağlantının düştüğü yer; token'sız açılırsa
                   bağlantı isteme ekranı oluyor. */}

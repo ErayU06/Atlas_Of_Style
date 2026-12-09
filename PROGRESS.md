@@ -588,10 +588,55 @@ boyutları ve çekilecek altı ekran, App Privacy cevapları.
 **iPhone-only** (`TARGETED_DEVICE_FAMILY = 1`) → iPad ekran görüntüsü
 istenmiyor. Tek zorunlu boyut **6.9" / 1320 × 2868**.
 
+### Gönderim öncesi son üç iş (2026-12-09)
+
+**Sürüm 1.1 (build 4) → 1.2 (build 5).** App Store'da yayında olan sürümün
+numarası hiçbir yerde kayıtlı değildi; 1.2 varsayıldı. Kullanıcı
+App Store Connect → My Apps → Atlas of Style → sol sütun "iOS App"
+altındaki en üstteki sürümden doğrulayacak. Yayındaki 1.2 ya da daha
+yüksekse daha da artırılmalı.
+
+**Destek sayfası eklendi** — `/support`, Apple'ın zorunlu tuttuğu
+Support URL buraya bakıyor. Hesapsız ve abonesiz açılıyor, altı dilde,
+16 yeni i18n anahtarı. SSS: abonelik iptali, satın alma geri yükleme,
+hesap silme, şifre sıfırlama. İletişim: `hesap@erayulusoy.com`.
+Profil ekranından da bağlantı var.
+
+> **Tutarsızlık — kullanıcıya bildirildi:** gizlilik politikası iletişim
+> adresi olarak `wiplear.ulusoy@gmail.com` yazıyor
+> (`src/pages/PrivacyPolicy.tsx`), destek sayfası `hesap@erayulusoy.com`.
+> İkisi de gerçek posta kutusu olmalı; tek adrese indirmek daha temiz.
+> Karar kullanıcıya ait, politika metni olduğu gibi bırakıldı.
+
+**Ekran görüntüleri üretildi** — `docs/screenshots/`, yedi dosya, tam
+**1320 × 2868**. Gerçek uygulamadan Playwright ile alındı (440 × 956 × 3),
+uydurma veri yok. Ayrıntı o klasördeki `README.md`'de.
+
+### ⚠ Bulgu: gün gün kombin planı kendini tekrar ediyor
+Ekran görüntüsü alırken çıktı. **Her bavul listesi tam 5 madde**, yani çoğu
+mevsimde bir üst, bir alt, bir ayakkabı var. Sonuç:
+
+| | |
+| --- | --- |
+| Ölçülen | 100 ülke-mevsim kombinasyonu, 5 günlük plan |
+| **Beş günün tamamı birebir aynı** | **72 / 100** |
+| En çeşitli durum | 3 farklı kombin (france/summer, spain/summer, brazil/autumn, india/spring) |
+
+**Kod hatası değil** — `buildOutfitPlan` eldeki parçadan fazlasını
+üretemiyor. Premium'un satış noktalarından biri bu özellik, ve şu hâliyle
+vaat ettiğini tam vermiyor. Çözümü veri: her mevsim listesini 5'ten ~10
+maddeye çıkarmak (25 ülke × 4 mevsim × 6 dil). Yayını engellemiyor,
+gönderimden önce yetişmez; **1.3 için ilk sıraya yazıldı.**
+
+Ekran görüntüsünde Fransa · temmuz seçildi, çünkü üç farklı kombin veren
+birkaç kombinasyondan biri — uygulamanın gerçek çıktısı, kurgu değil.
+
 ## 3. Kalan işler (öncelik sırasıyla)
 
-1. **Gemini anahtarı çalışmıyor — görsel üretimi durdu.** Ayrıntı
-   Maliyet bölümünde. Çözülmeden tek görsel üretilemiyor.
+1. **Bavul listelerini genişlet (1.3).** Her mevsim 5 madde; gün gün
+   kombin planı bu yüzden 100 ülke-mevsimin 72'sinde beş gün boyunca aynı
+   kombini veriyor. ~10 maddeye çıkınca plan gerçekten değişir.
+   25 ülke × 4 mevsim × 6 dil.
 2. **Kalan 258 gezi görseli** (142 yemek + 168 durak) — bütçe gerekiyor,
    aşağıya bak. Yaymaya karar verilirse 560 yerine **420 piksel** üret
    (uygulama ağırlığı 20 MB yerine ~11 MB artar).

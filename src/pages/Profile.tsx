@@ -11,8 +11,7 @@ import {
   Crown,
   Monitor,
   Moon,
-  Sun,
-} from 'lucide-react'
+  Sun, LifeBuoy} from 'lucide-react'
 import { useApp } from '@/context/AppContext'
 import { useAuth } from '@/hooks/useAuth'
 import { trpc } from '@/providers/trpc'
@@ -380,6 +379,13 @@ export default function ProfilePage() {
           <Link to="/privacy">
             <ShieldCheck size={16} />
             {t('privacyPolicy', lang)}
+          </Link>
+        </Button>
+
+        <Button asChild variant="atlasOutline" size="pill" className="mt-3 w-full">
+          <Link to="/support">
+            <LifeBuoy size={16} />
+            {t('supportTitle', lang)}
           </Link>
         </Button>
 
