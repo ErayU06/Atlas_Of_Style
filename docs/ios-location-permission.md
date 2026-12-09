@@ -5,8 +5,10 @@ Coğrafi damga (`src/components/GeoStampButton.tsx`) tarayıcının
 ancak Info.plist'te bir amaç metni varsa karşılar; metin yoksa izin
 penceresi hiç açılmaz ve çağrı sessizce başarısız olur.
 
-`ios/` klasörü depoda değil (`.gitignore`), bu yüzden aşağıdakileri Xcode
-tarafında bir kez yapman gerekiyor.
+> **BİTTİ (2026-12-09).** `ios/` artık depoda. Amaç metni `Info.plist`'e
+> (İngilizce, temel dil) ve altı dilin `InfoPlist.strings` dosyalarına
+> yazıldı, Xcode projesine bağlandı. Aşağısı ne yapıldığının kaydı;
+> Xcode'da elle yapılacak bir şey kalmadı.
 
 ## 1. Info.plist'e amaç metni
 
@@ -59,3 +61,25 @@ uygulamanın geri kalanının çalıştığını altı dilde anlatıyor.
 `ACCESS_FINE_LOCATION` gerekmiyor: eşleştirme ülke düzeyinde yapılıyor ve
 `enableHighAccuracy: false` ile isteniyor. Dar olanı istemek hem incelemede
 hem kullanıcıda daha az soru doğurur.
+
+
+## 3. Yapılanlar (2026-12-09)
+
+- `ios/App/App/Info.plist` → `NSLocationWhenInUseUsageDescription`,
+  **İngilizce** (`CFBundleDevelopmentRegion` = `en`, yani yedek metin bu).
+- `ios/App/App/{en,tr,zh-Hans,hi,es,ar}.lproj/InfoPlist.strings` —
+  UTF-16LE + BOM, Xcode'un `.strings` için beklediği kodlama.
+- `project.pbxproj`: altı dosya için `PBXFileReference`, bunları toplayan
+  bir `PBXVariantGroup`, `PBXBuildFile` kaydı, Resources derleme aşamasına
+  ekleme, App grubunun children listesine ekleme ve
+  `knownRegions = (en, Base, tr, zh-Hans, hi, es, ar)`.
+- Doğrulama: pbxproj'daki tüm kimlik referansları çözülüyor, süslü
+  parantez ve parantez dengeli, altı dosya diskte, `Info.plist` geçerli XML.
+
+**Yan etki (istenen):** `.lproj` klasörleri uygulamayı iOS'a altı dilde
+yerelleşmiş gösterir; App Store sayfasında da diller bu listeden okunur.
+
+**Bir şey ters giderse tek komutla geri alınır:**
+```bash
+git checkout ios/App/App.xcodeproj/project.pbxproj
+```

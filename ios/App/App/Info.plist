@@ -27,7 +27,7 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Bulunduğun ülkeyi Moda Pasaportu'na damgalamak için konumun yalnızca sen "Buradayım" dediğinde okunur. Konumun telefonundan dışarı çıkmaz.</string>
+	<string>Your location is read only when you tap &quot;I am here&quot;, to stamp the country you are in into your Fashion Passport. It never leaves your phone.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
