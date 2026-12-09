@@ -128,8 +128,11 @@ export default function PackingPage() {
       )}
 
       {/* ---- Month + result — Premium ----------------------------------- */}
+      {/* Şehir seçimi zorunlu değil: seçilmediği sürece ülke listesi
+          gösteriliyor. Eskiden şehri olan ülkelerde (Türkiye dahil) şehre
+          dokunulana kadar hiçbir şey çıkmıyordu — sayfanın varsayılan hâli
+          boştu. Liste zaten hazırdı, yalnızca gösterilmiyordu. */}
       <Gate>
-        {(!needsCity || city) && (
           <>
             <div className="mb-2.5 mt-5 flex items-center gap-2">
               <p className="kicker">{t('selectMonth', lang)}</p>
@@ -200,7 +203,6 @@ export default function PackingPage() {
               )}
             </div>
           </>
-        )}
       </Gate>
 
       <Link
