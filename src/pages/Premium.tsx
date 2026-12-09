@@ -159,8 +159,15 @@ export default function PremiumPage() {
             <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-atlas-gold text-white">
               <Check size={14} strokeWidth={3} />
             </span>
-            <span className="min-w-0 flex-1 font-serif text-title font-semibold text-atlas-ink">
-              {t("premiumPlanMonthly", lang)}
+            <span className="min-w-0 flex-1">
+              <span className="block font-serif text-title font-semibold text-atlas-ink">
+                {t("premiumPlanMonthly", lang)}
+              </span>
+              {/* Deneme süresi fiyatın yanında duruyor: Apple ücretsiz
+                  denemenin satın alma ekranında açıkça görünmesini istiyor. */}
+              <span className="mt-0.5 block text-small font-semibold text-atlas-gold">
+                {t("premiumTrialBadge", lang)}
+              </span>
             </span>
             <span className="shrink-0 text-end">
               {offer ? (
@@ -177,6 +184,15 @@ export default function PremiumPage() {
               )}
             </span>
           </div>
+
+          {/* Denemeden sonra ne olacağı, fiyatıyla birlikte. Fiyat
+              RevenueCat'ten geliyor; gelmediyse satır hiç çıkmıyor ki
+              yanlış bir tutar gösterilmesin. */}
+          {offer && (
+            <p className="mt-3 text-small leading-relaxed text-atlas-body">
+              {t("premiumTrialAfter", lang).replace("{price}", offer.priceString)}
+            </p>
+          )}
         </div>
       )}
 

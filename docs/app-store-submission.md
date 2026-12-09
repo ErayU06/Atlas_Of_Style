@@ -14,7 +14,7 @@ abonelik ekranını ve satın almayı kendi sandbox hesabıyla görmesi gerekiyo
 | Alan | Değer |
 | --- | --- |
 | Kullanıcı adı | `appreview` |
-| E-posta | `appreview@atlasofstyle.app` (ya da ulaşabildiğin gerçek bir adres) |
+| E-posta | ulaşabildiğin gerçek bir adres (örn. Gmail'de `+appreview` takma kutusu) |
 | Şifre | güçlü bir şifre üret, App Store Connect'e **tam olarak** yaz |
 
 **Nasıl açılır:** uygulamada Profil → Kayıt ol. Premium satın alma.
@@ -54,8 +54,9 @@ WHAT THE SUBSCRIPTION UNLOCKS:
   • Unlimited journal entries and favourites
 
 SUBSCRIPTION:
-  • Atlas of Style Premium — USD 6.00 / month, auto-renewing
-  • No free trial
+  • Atlas of Style Premium — USD 4.99 / month, auto-renewing
+  • 7-day free trial; the Apple ID is charged within 24 hours before the
+    trial ends unless the subscription is cancelled
   • Price, duration, renewal terms, Terms of Use (Apple standard EULA) and
     the Privacy Policy are all shown on the purchase screen before buying
   • "Restore purchases" is on the same screen
@@ -90,8 +91,7 @@ travel,style,fashion,packing,list,city,guide,outfit,capsule,wardrobe,etiquette,c
 **Promotional Text (170)**
 ```
 Every country's packing list, a day-by-day outfit plan for your trip, and
-the style pages of 23 cities. Now with photographs for every dish and every
-stop.
+the style pages of 23 cities. Try it free for 7 days.
 ```
 
 **Description**
@@ -132,15 +132,16 @@ The style story, signatures, etiquette, dishes and places of all twenty-five
 countries. The era timeline, the map and the passport. One full city page
 and one full packing list.
 
-PREMIUM — USD 6.00 / MONTH
+PREMIUM — USD 4.99 / MONTH, 7 DAYS FREE
 Packing lists for every country. The Style Prescription and the day-by-day
 outfit plan. All twenty-three city pages and the city routes. Unlimited
 journal entries and favourites.
 
-Payment is charged to your Apple ID at confirmation. The subscription
-renews automatically unless it is turned off at least 24 hours before the
-end of the period. Manage or cancel it in Settings → Apple ID →
-Subscriptions.
+The first 7 days are free. Payment is charged to your Apple ID within 24
+hours before the trial ends, unless the subscription is cancelled before
+then. It renews automatically every month unless it is turned off at least
+24 hours before the end of the period. Manage or cancel it in Settings →
+Apple ID → Subscriptions.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: in the app, Profile → Privacy Policy.
@@ -159,7 +160,7 @@ seyahat,stil,moda,bavul,liste,şehir,rehber,kombin,kapsül,gardırop,görgü,kü
 **Tanıtım metni (170)**
 ```
 Her ülkenin bavul listesi, geziniz için gün gün kombin planı ve 23 şehrin
-stil sayfası. Artık her yemeğin ve her durağın fotoğrafıyla.
+stil sayfası. İlk 7 gün ücretsiz deneyin.
 ```
 
 **Açıklama**
@@ -198,13 +199,15 @@ Yirmi beş ülkenin stil hikâyesi, imzaları, görgü notları, yemekleri ve
 durakları. Dönem çizelgesi, harita ve pasaport. Bir şehrin tam sayfası ve
 bir ülkenin tam bavul listesi.
 
-PREMIUM — AYLIK 6 ABD DOLARI
+PREMIUM — AYLIK 4,99 ABD DOLARI, İLK 7 GÜN ÜCRETSİZ
 Her ülkenin bavul listesi. Stil Reçetesi ve gün gün kombin planı. Yirmi üç
 şehrin tamamı ve şehir rotaları. Sınırsız günlük ve favori.
 
-Ödeme onayla birlikte Apple Kimliğinizden tahsil edilir. Abonelik, dönem
-bitmeden en az 24 saat önce kapatılmazsa kendiliğinden yenilenir. Ayarlar →
-Apple Kimliği → Abonelikler bölümünden yönetilir ya da iptal edilir.
+İlk 7 gün ücretsiz. Ücret, deneme süresi bitmeden 24 saat içinde Apple
+Kimliğinizden tahsil edilir; o zamana kadar iptal ederseniz hiçbir ücret
+alınmaz. Abonelik, dönem bitmeden en az 24 saat önce kapatılmazsa her ay
+kendiliğinden yenilenir. Ayarlar → Apple Kimliği → Abonelikler bölümünden
+yönetilir ya da iptal edilir.
 ```
 
 ---
@@ -217,18 +220,18 @@ Apple Kimliği → Abonelikler bölümünden yönetilir ya da iptal edilir.
 | Ürün kimliği | `com.atlasofstyle.app.premium.monthly` |
 | Abonelik grubu | `Atlas of Style Premium` |
 | Süre | 1 ay, otomatik yenilenen |
-| Fiyat | 6,00 USD (Apple diğer ülkeleri kendi çeviriyor) |
-| Ücretsiz deneme | **yok** |
+| Fiyat | **4,99 USD** (Apple diğer ülkeleri kendi çeviriyor) |
+| Ücretsiz deneme | **7 gün** (Introductory Offer → Free Trial, 1 hafta) |
 
 **Görünen ad (EN)** · `Premium`
 **Açıklama (EN, 45'e sığdır)**
 ```
-Packing lists, outfit plans and 23 city guides.
+Packing lists, outfit plans and 23 city guides. 7 days free.
 ```
 **Görünen ad (TR)** · `Premium`
 **Açıklama (TR)**
 ```
-Bavul listeleri, kombin planı ve 23 şehir rehberi.
+Bavul listeleri, kombin planı ve 23 şehir rehberi. İlk 7 gün ücretsiz.
 ```
 
 > **Yetki (entitlement) kimliği RevenueCat'te tam olarak `premium` olmalı.**

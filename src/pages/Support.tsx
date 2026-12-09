@@ -15,8 +15,13 @@ import { RESET_SENDER } from '@/config'
  *   Arapça seçen biri Türkçe destek sayfasıyla karşılaşmıyor.
  * - **Adres gerçek bir posta kutusu.** Çalışmayan bir iletişim adresi,
  *   adres olmamasıyla aynı şey — Apple da GDPR da buna bakıyor.
+ *
+ * Gizlilik politikasıyla **aynı** adres: kullanıcıya iki farklı kapı
+ * göstermenin anlamı yok, ve veri silme talebi hangisine giderse gitsin
+ * aynı kutuya düşmeli. `hesap@erayulusoy.com` yalnızca şifre sıfırlama
+ * e-postalarının **göndereni**; oraya yazılan cevaplar okunmuyor.
  */
-const SUPPORT_EMAIL = 'hesap@erayulusoy.com'
+const SUPPORT_EMAIL = 'wiplear.ulusoy@gmail.com'
 
 const faq: { title: UiKey; body: UiKey[] }[] = [
   { title: 'supportCancelT', body: ['supportCancel1', 'supportCancel2'] },

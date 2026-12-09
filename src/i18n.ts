@@ -374,12 +374,12 @@ export const ui = {
     ar: 'لا يمكن شراء الاشتراك إلا من تطبيق iPhone.',
   },
   premiumRenewalNote: {
-    tr: 'Abonelik aylık olarak kendiliğinden yenilenir. Ücret, dönemin bitmesine 24 saat kala Apple Kimliğinden tahsil edilir. Dönem bitiminden en az 24 saat önce iptal edilmezse yenilenir. Aboneliğini iPhone Ayarları → Apple Kimliği → Abonelikler bölümünden yönetebilir ve iptal edebilirsin.',
-    en: 'The subscription renews itself every month. Your Apple ID is charged within 24 hours before the period ends. It renews unless it is cancelled at least 24 hours before the period ends. You can manage and cancel it in iPhone Settings → Apple ID → Subscriptions.',
-    zh: '订阅按月自动续订。在周期结束前 24 小时内从你的 Apple ID 扣款。除非在周期结束前至少 24 小时取消，否则将自动续订。你可以在 iPhone 设置 → Apple ID → 订阅中管理或取消。',
-    hi: 'सदस्यता हर महीने अपने आप नवीनीकृत होती है। अवधि समाप्त होने से 24 घंटे के भीतर आपके Apple ID से शुल्क लिया जाता है। अवधि समाप्त होने से कम से कम 24 घंटे पहले रद्द न करने पर यह नवीनीकृत हो जाती है। आप इसे iPhone सेटिंग्स → Apple ID → सदस्यताएँ में प्रबंधित या रद्द कर सकते हैं।',
-    es: 'La suscripción se renueva sola cada mes. Se cobra a tu Apple ID dentro de las 24 horas previas al fin del periodo. Se renueva salvo que la canceles al menos 24 horas antes de que termine. Puedes gestionarla y cancelarla en Ajustes de iPhone → Apple ID → Suscripciones.',
-    ar: 'يتجدد الاشتراك تلقائياً كل شهر. ويُخصم المبلغ من معرّف Apple خلال 24 ساعة قبل انتهاء المدة. ويتجدد ما لم يُلغَ قبل 24 ساعة على الأقل من انتهاء المدة. يمكنك إدارته وإلغاؤه من إعدادات iPhone ← معرّف Apple ← الاشتراكات.',
+    tr: 'İlk 7 gün ücretsiz. Deneme süresi bitmeden iptal edersen hiçbir ücret alınmaz. İptal etmezsen abonelik aylık olarak kendiliğinden yenilenir ve ücret, 7 günlük denemenin bitmesine 24 saat kala Apple Kimliğinden tahsil edilir. Sonraki her dönemde de aynı şekilde yenilenir; dönem bitiminden en az 24 saat önce iptal edilmezse devam eder. Aboneliği iPhone Ayarları → Apple Kimliği → Abonelikler bölümünden yönetebilir ya da iptal edebilirsin.',
+    en: 'The first 7 days are free. Cancel before the trial ends and you are charged nothing. If you do not cancel, the subscription renews itself every month and your Apple ID is charged within 24 hours before the 7-day trial ends. Every period after that renews the same way unless it is cancelled at least 24 hours before the period ends. You can manage or cancel the subscription in Settings → Apple ID → Subscriptions on your iPhone.',
+    zh: '前 7 天免费。在试用结束前取消，不会收取任何费用。若不取消，订阅将按月自动续订，并在 7 天试用结束前 24 小时内从你的 Apple ID 扣款。此后每个周期同样自动续订，除非在周期结束前至少 24 小时取消。你可以在 iPhone 设置 → Apple ID → 订阅中管理或取消订阅。',
+    hi: 'पहले 7 दिन मुफ़्त हैं। ट्रायल ख़त्म होने से पहले रद्द करें तो कोई शुल्क नहीं लगेगा। रद्द न करने पर सदस्यता हर महीने अपने आप नवीनीकृत होती है और 7-दिन के ट्रायल के ख़त्म होने से 24 घंटे के भीतर आपके Apple ID से शुल्क लिया जाता है। उसके बाद हर अवधि इसी तरह नवीनीकृत होती है, जब तक अवधि समाप्त होने से कम से कम 24 घंटे पहले रद्द न किया जाए। आप सदस्यता को iPhone की सेटिंग्स → Apple ID → सदस्यताएँ में प्रबंधित या रद्द कर सकते हैं।',
+    es: 'Los primeros 7 días son gratis. Si cancelas antes de que termine la prueba, no se te cobra nada. Si no cancelas, la suscripción se renueva sola cada mes y se cobra a tu Apple ID dentro de las 24 horas previas al fin de la prueba de 7 días. Cada periodo posterior se renueva igual, salvo que lo canceles al menos 24 horas antes de que termine. Puedes gestionar o cancelar la suscripción en Ajustes → Apple ID → Suscripciones de tu iPhone.',
+    ar: 'الأيام السبعة الأولى مجانية. إن ألغيت قبل انتهاء الفترة التجريبية فلن يُخصم منك شيء. وإن لم تُلغِ، يتجدد الاشتراك تلقائياً كل شهر ويُخصم المبلغ من معرّف Apple خلال 24 ساعة قبل انتهاء التجربة المجانية البالغة 7 أيام. وتتجدد كل مدة بعد ذلك بالطريقة نفسها ما لم تُلغَ قبل انتهائها بـ 24 ساعة على الأقل. ويمكنك إدارة الاشتراك أو إلغاؤه من إعدادات iPhone ← معرّف Apple ← الاشتراكات.',
   },
   premiumTerms: { tr: 'Kullanım Koşulları', en: 'Terms of Use', zh: '使用条款', hi: 'उपयोग की शर्तें', es: 'Términos de uso', ar: 'شروط الاستخدام' },
   premiumManage: {
@@ -1504,6 +1504,18 @@ export const ui = {
 
   supportWriteT: { tr: 'Bize yaz', en: 'Write to us', zh: '联系我们', hi: 'हमें लिखें', es: 'Escríbenos', ar: 'راسلنا' },
   supportWrite1: { tr: 'Sorunu yazarken kullandığın telefonu, iOS sürümünü ve varsa kullanıcı adını eklersen daha hızlı çözeriz.', en: 'Tell us which phone and iOS version you are on, and your username if you have one — it gets the problem solved faster.', zh: '请告诉我们手机型号、iOS 版本以及用户名（若有），这样能更快解决问题。', hi: 'बताएँ कि आप कौन-सा फ़ोन और iOS संस्करण इस्तेमाल कर रहे हैं, और अगर है तो उपयोगकर्ता नाम — इससे समस्या जल्दी हल होती है।', es: 'Dinos qué teléfono y versión de iOS usas, y tu nombre de usuario si lo tienes: así se resuelve antes.', ar: 'أخبرنا بنوع هاتفك وإصدار iOS واسم المستخدم إن وُجد — فذلك يُسرّع الحل.' },
+  // ---- Ücretsiz deneme (7 gün) -------------------------------------------
+  // Apple 3.1.2: deneme süresi, sonrasındaki ücret ve iptal yolu satın alma
+  // ekranında görünmeli. Rozet kısa hâli, premiumRenewalNote tam hâli.
+  premiumTrialBadge: { tr: '7 gün ücretsiz', en: '7 days free', zh: '7 天免费', hi: '7 दिन मुफ़्त', es: '7 días gratis', ar: '7 أيام مجاناً' },
+  premiumTrialAfter: {
+    tr: 'Deneme bittikten sonra aylık {price} olarak devam eder. Deneme süresi içinde iptal edersen ücret alınmaz.',
+    en: 'After the trial it continues at {price} a month. Cancel during the trial and you are not charged.',
+    zh: '试用结束后按每月 {price} 继续。在试用期内取消则不收费。',
+    hi: 'ट्रायल के बाद यह {price} प्रति माह पर जारी रहती है। ट्रायल के दौरान रद्द करने पर शुल्क नहीं लगता।',
+    es: 'Tras la prueba continúa a {price} al mes. Si cancelas durante la prueba, no se te cobra.',
+    ar: 'بعد التجربة يستمر بسعر {price} شهرياً. وإن ألغيت خلالها فلن يُخصم منك شيء.',
+  },
 } as const
 
 export type UiKey = keyof typeof ui
