@@ -1,4 +1,5 @@
 import { packingData, seasonForMonth } from "@/data/packing";
+import { packingExtended } from "@/data/packing-extended";
 import { genderedSeasonalExtras } from "@/data/style-gender";
 import { categorise, type GarmentCategory } from "@/data/garments";
 import { getCountryTravel } from "@/data/country-travel";
@@ -7,6 +8,7 @@ import {
   seasonBasics,
   seasonPalettes,
   settingAdvice,
+  type CutPreference,
   type Setting,
 } from "@/data/style-prescription";
 import { pick, type Lang } from "@/types/country";
@@ -51,7 +53,50 @@ export function hasOutfitPlan(countrySlug: string): boolean {
 export const MIN_DAYS = 1;
 export const MAX_DAYS = 14;
 
-type Piece = { label: string; cats: GarmentCategory[] };
+/** Renk atanan türler: yüze ve silüete yakın olanlar. */
+const COLOURED: GarmentCategory[] = ["top", "dress", "bottom", "outer"];
+
+/**
+ * `toLocaleLowerCase` için dil etiketi. Türkçe'de şart: `I` harfi
+ * aksi hâlde `i` oluyor ve "İnce" → "ince" yerine "i̇nce" çıkıyor.
+ */
+const LOCALE: Partial<Record<Lang, string>> = { tr: "tr-TR" };
+
+type Piece = {
+  label: string;
+  cats: GarmentCategory[];
+  /** Hangi ortamlara uygun; boş = hepsi. */
+  settings: Setting[];
+  /** Hangi kesim tercihine yakın; boş = hepsi. */
+  cuts: CutPreference[];
+};
+
+/** Parça bu ortama uygun mu? Etiketi yoksa her ortama uygun sayılıyor. */
+function suits(p: Piece, setting: Setting) {
+  return !p.settings.length || p.settings.includes(setting);
+}
+
+/**
+ * Yuvanın o gün için sıraya dizilmiş seçenekleri.
+ *
+ * **Ortam sert, kesim yumuşak.** Akşam yemeğine spor ayakkabı uygun
+ * değildir; bu bir uygunluk meselesi, o yüzden ortama uymayan parça
+ * havuzdan düşüyor. Kesim ise tercih: sevdiğin kesim öne alınıyor ama
+ * sevmediğin tamamen elenmiyor.
+ *
+ * Bu ayrım şart. İkisi de eleyici olduğunda, akşama özgü parçalar
+ * kullanıcının kesim tercihine uymadığı an havuzdan çıkıyordu ve geriye
+ * yalnızca etiketsiz temel parçalar kalıyordu — yani "gündelik" ile
+ * "akşam" birebir aynı kombini veriyordu.
+ */
+function preferring(list: Piece[], setting: Setting, cut?: CutPreference) {
+  const pool = list.filter((p) => suits(p, setting));
+  const usable = pool.length ? pool : list;
+  if (!cut) return usable;
+  const liked = usable.filter((p) => !p.cuts.length || p.cuts.includes(cut));
+  const rest = usable.filter((p) => p.cuts.length && !p.cuts.includes(cut));
+  return [...liked, ...rest];
+}
 
 /**
  * Kapsül: o ülke ve mevsim için yazılmış her parça, kullanıcının dilinde
@@ -75,13 +120,30 @@ function capsule(countrySlug: string, month: number, a: Answers, lang: Lang) {
         (c) => c !== "advice" && c !== "care" && c !== "swim",
       );
       if (wearable.length === 0) return;
-      pieces.push({ label: labels?.[i] ?? en, cats: wearable });
+      pieces.push({ label: labels?.[i] ?? en, cats: wearable, settings: [], cuts: [] });
     });
   };
 
   const own = packingData[countrySlug]?.[season];
   add(own);
   if (a.gender) add(genderedSeasonalExtras[a.gender][season]);
+
+  /**
+   * Genişletme katmanı: altı dili birlikte taşıyor ve her parçada ortam /
+   * kesim etiketi var. Temel listeye ek geliyor, onun yerine geçmiyor.
+   */
+  for (const extra of packingExtended[countrySlug]?.[season] ?? []) {
+    const cats = categorise(extra.label.en).filter(
+      (c) => c !== "advice" && c !== "care" && c !== "swim",
+    );
+    if (!cats.length) continue;
+    pieces.push({
+      label: extra.label[lang] ?? extra.label.en,
+      cats,
+      settings: extra.settings,
+      cuts: extra.cuts,
+    });
+  }
 
   // Ülkenin kendi listesi hiç yoksa plan kurulmuyor: eksiği kapatmak,
   // olmayan bir listeyi var göstermek anlamına gelemez.
@@ -94,10 +156,10 @@ function capsule(countrySlug: string, month: number, a: Answers, lang: Lang) {
   const has = (c: GarmentCategory) => pieces.some((p) => p.cats.includes(c));
   const basics = seasonBasics[season];
   if (!has("top") && !has("dress")) {
-    pieces.push({ label: pick(basics.top, lang), cats: ["top"] });
+    pieces.push({ label: pick(basics.top, lang), cats: ["top"], settings: [], cuts: [] });
   }
   if (!has("bottom") && !has("dress")) {
-    pieces.push({ label: pick(basics.bottom, lang), cats: ["bottom"] });
+    pieces.push({ label: pick(basics.bottom, lang), cats: ["bottom"], settings: [], cuts: [] });
   }
 
   return { season, pieces };
@@ -153,6 +215,24 @@ export function buildOutfitPlan(
     const pick_: string[] = [];
 
     /**
+     * Parçaya kişinin paletinden bir renk iliştiriyor.
+     *
+     * Renk gün ve yuva numarasına göre kayıyor, böylece aynı gömlek iki
+     * ayrı günde iki ayrı renkte çıkıyor ve aynı gün içinde iki parça
+     * aynı rengi almıyor. Palet yoksa (alt ton ya da kontrast atlandıysa)
+     * etiket olduğu gibi kalıyor — uydurma renk yazılmıyor.
+     *
+     * Ayakkabı ve içlik renklendirilmiyor: paletin işi yüze yakın
+     * parçalar, ve her ayakkabıyı boyamak listeyi gürültüye çeviriyor.
+     */
+    const colourOf = (p: Piece, slotIndex: number) => {
+      const tones = palette?.wear[lang];
+      if (!tones || !tones.length) return p.label;
+      if (!p.cats.some((c) => COLOURED.includes(c))) return p.label;
+      return `${tones[(i + slotIndex * 2) % tones.length]} ${p.label.toLocaleLowerCase(LOCALE[lang] ?? lang)}`;
+    };
+
+    /**
      * Her yuva farklı adımla ilerliyor. Hepsi `i % n` olsaydı listeler
      * birlikte dönerdi ve ikinci turda aynı kombin aynen tekrar ederdi;
      * farklı adımlar aynı parçaları başka başka eşleştiriyor.
@@ -160,44 +240,110 @@ export function buildOutfitPlan(
     const at = <T,>(list: T[], stride: number, offset = 0) =>
       list.length ? list[(i * stride + offset) % list.length] : undefined;
 
+    /**
+     * Yuva doldurma: önce o günün ortamına ve kişinin kesim tercihine
+     * uyanlar süzülüyor, sonra o alt kümede gün numarasına göre
+     * ilerleniyor. Yuvaların adımları asal seçildi (1, 2, 3, 5) — hepsi
+     * aynı adımla dönseydi listeler birlikte döner ve ikinci turda aynı
+     * kombin aynen tekrarlardı.
+     */
+    const slot = (
+      list: Piece[],
+      stride: number,
+      offset = 0,
+    ): Piece | undefined => at(preferring(list, setting, a.cut), stride, offset);
+
     // Elbise varsa gün aşırı elbiseye düşüyor: tek parça, üst+alt yerine.
     const useDress = dresses.length > 0 && i % 3 === 1;
     if (useDress) {
-      pick_.push(at(dresses, 1)!.label);
+      pick_.push(colourOf(slot(dresses, 1)!, 0));
     } else {
-      const top = at(tops, 1);
-      const bottom = at(bottoms, 2, 1);
-      if (top) pick_.push(top.label);
-      if (bottom) pick_.push(bottom.label);
+      const top = slot(tops, 1);
+      const bottom = slot(bottoms, 2, 1);
+      if (top) pick_.push(colourOf(top, 0));
+      if (bottom) pick_.push(colourOf(bottom, 1));
     }
 
     if (season === "winter") {
-      const base = at(bases, 1);
+      const base = slot(bases, 1);
       if (base) pick_.push(base.label);
     }
     if (needsOuter(season, setting)) {
-      const outer = at(outers, 1);
-      if (outer) pick_.push(outer.label);
+      const outer = slot(outers, 3);
+      if (outer) pick_.push(colourOf(outer, 2));
     }
-    const shoe = at(shoes, 1);
+    const shoe = slot(shoes, 5, 1);
     if (shoe) pick_.push(shoe.label);
-    const extra = at(extras, 3, 2);
-    if (extra) pick_.push(extra.label);
+    const extra = slot(extras, 3, 2);
+    if (extra) pick_.push(colourOf(extra, 3));
 
     /**
      * Aynı kombin iki kez çıkmasın. Kapsül küçükse (üç parça, on gün)
      * kaçınılmaz bir noktada tekrar olur; o zaman tekrar etmek, uydurma
      * bir parça eklemekten dürüst.
      */
+    /**
+     * Aynı kombin iki kez çıkmasın.
+     *
+     * Tekrar görülürse sırayla üst, alt ve dış katman yuvaları bir sonraki
+     * seçeneğe kaydırılıyor; her kaydırmadan sonra imza yeniden
+     * bakılıyor. Kapsül gerçekten tükendiyse (üç parça, on dört gün)
+     * tekrar kaçınılmaz — o noktada tekrar etmek, uydurma bir parça
+     * eklemekten dürüst.
+     */
     let signature = pick_.join("|");
-    if (seen.has(signature) && bottoms.length > 1) {
-      const alt = bottoms[(i * 2 + 2) % bottoms.length];
-      const idx = pick_.findIndex((p) =>
-        bottoms.some((b) => b.label === p),
-      );
-      if (idx >= 0 && alt.label !== pick_[idx]) {
-        pick_[idx] = alt.label;
-        signature = pick_.join("|");
+    if (seen.has(signature)) {
+      const rotate: [Piece[], number][] = [
+        [tops, 0],
+        [bottoms, 1],
+        [outers, 2],
+      ];
+      const previous = plan[plan.length - 1]?.pieces.join("|");
+      for (const [list, slotIndex] of rotate) {
+        if (!seen.has(signature)) break;
+        const options = preferring(list, setting, a.cut);
+        if (options.length < 2) continue;
+        const idx = pick_.findIndex((label) =>
+          options.some((o) => colourOf(o, slotIndex) === label),
+        );
+        if (idx < 0) continue;
+        const original = pick_[idx];
+        /**
+         * Aday ancak **hiç görülmemiş** bir kombin veriyorsa kabul
+         * ediliyor. Eskiden yalnızca "bir öncekinden farklı" aranıyordu;
+         * iki seçenek arasında gidip gelen plan, bir önceki değil ama
+         * iki önceki günün aynısı çıkıyordu.
+         */
+        let settled = false;
+        for (let k = 1; k < options.length; k++) {
+          const next = colourOf(options[(i + k) % options.length], slotIndex);
+          if (next === original) continue;
+          pick_[idx] = next;
+          const candidate = pick_.join("|");
+          if (!seen.has(candidate)) {
+            signature = candidate;
+            settled = true;
+            break;
+          }
+        }
+        if (settled) break;
+        /**
+         * Kapsül gerçekten tükendi: her kombin daha önce çıkmış. O zaman
+         * en azından **bir önceki günün** aynısı olmasın — arka arkaya
+         * tekrar, araya gün girmiş tekrardan çok daha göze batıyor.
+         */
+        pick_[idx] = original;
+        for (let k = 1; k < options.length; k++) {
+          const next = colourOf(options[(i + k) % options.length], slotIndex);
+          if (next === original) continue;
+          pick_[idx] = next;
+          const candidate = pick_.join("|");
+          if (candidate !== previous) {
+            signature = candidate;
+            break;
+          }
+          pick_[idx] = original;
+        }
       }
     }
     seen.add(signature);
