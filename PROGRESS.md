@@ -1,6 +1,6 @@
 # Durum — Atlas of Style 1.2
 
-Son güncelleme: 2026-12-08 (sekizinci tur) · Dal: `claude/redesign-dark-demo`
+Son güncelleme: 2026-12-09 (onuncu tur) · Dal: `claude/redesign-dark-demo`
 `origin/main` hâlâ `56a3085` — **hiç dokunulmadı.**
 
 > ## ⚠️ BU DAL CANLININ KAYNAĞI — AMA PUSH ≠ DEPLOY (2026-12-08'de netleşti)
@@ -624,6 +624,9 @@ istenmiyor. Tek zorunlu boyut **6.9" / 1320 × 2868**.
 `.gitignore` hazırlandı (`ios/.gitignore` commit'li). Komutlar aşağıda
 "iOS klasörü" başlığında. Bunu önce yap: Mac değişirse `Info.plist`'teki
 konum izni metni ve imzalama ayarları kaybolur.
+
+> **Durum 2026-12-09: 2-7 arası maddelerin HİÇBİRİ yapılmadı.** Yalnızca
+> 1. madde (`ios/` klasörü) bitti.
 
 **2 · Ters görsel arama** (2-3 saat)
 `docs/reverse-image-check.md` → **A grubu (82 görsel)** şart. B grubu (7)
