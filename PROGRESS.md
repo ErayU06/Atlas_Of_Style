@@ -709,6 +709,33 @@ Toplam **87 test geçiyor**.
 **Kalan:** 15 ülkenin listesi hâlâ 5 maddelik. Plan orada da tekrar
 etmiyor ama çeşitlilik daha dar (4,47 vs 4,88). Sıradaki iş onlar.
 
+### Capacitor paketleri eşitlendi (2026-12-10)
+`npx cap sync ios` uyarı veriyordu: *"@capacitor/core 8.6.3 version
+doesn't match @capacitor/ios 8.5.2"*.
+
+**Sebep bendeydi.** `npm audit` turunda `@capacitor/android@^8` kurarken
+caret `core`'u da 8.6.3'e çekti; `ios` ve `cli` 8.5'te kaldı. Capacitor
+dört paketin **aynı** sürümde olmasını istiyor.
+
+Dördü de **8.6.3**'e, caret'siz (`--save-exact`) sabitlendi:
+
+```
+@capacitor/core 8.5.0 → 8.6.3    @capacitor/ios     8.5.2 → 8.6.3
+@capacitor/cli  8.5.0 → 8.6.3    @capacitor/android 8.6.3 → 8.6.3
+```
+
+**Caret bilerek kaldırıldı:** uyumsuzluk tam da caret'in dört paketi
+birbirinden bağımsız sürüklemesinden çıktı. Artık biri yükseltilirken
+diğerleri sessizce geride kalamaz.
+
+**8.x'te kalındı.** npm'de 9.1.1 var ama ana sürüm atlaması gönderim
+öncesi göze alınmaz; `cap doctor` o numarayı "Latest Dependencies"
+başlığı altında gösteriyor, kurulu olan değil.
+
+Doğrulama: `cap doctor` → Installed Dependencies dördü de 8.6.3.
+`tsc` temiz, 88 test geçiyor, build çalışıyor. Eklentilerin beklentisi
+karşılanıyor (`@revenuecat/purchases-capacitor` 15.1.0 → core >= 8.0.0).
+
 ### Arayüz: iki düzeltme (2026-12-09, ana dalda)
 
 **1 · Kart başlığı fotoğrafa biniyordu.** Ana sayfadaki "Günün moda
