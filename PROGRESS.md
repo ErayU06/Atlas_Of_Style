@@ -795,37 +795,60 @@ eşlemesini ve ortam ayrımını kapsıyor. Toplam **88 test geçiyor**.
 
 ### Kullanıcının kendi yapması gerekenler — yayına kadar, sırayla
 
-**1 · `ios/` klasörünü git'e al** (10 dk, Mac'te)
-`.gitignore` hazırlandı (`ios/.gitignore` commit'li). Komutlar aşağıda
-"iOS klasörü" başlığında. Bunu önce yap: Mac değişirse `Info.plist`'teki
-konum izni metni ve imzalama ayarları kaybolur.
+> **Durum 2026-12-10.** 1. madde (`ios/` klasörü) bitti. **2-7 arası
+> maddelerin hiçbiri yapılmadı.** Kod tarafında yayını engelleyen bir şey
+> kalmadı: 88 test geçiyor, `tsc` temiz, build çalışıyor, 25 rota konsol
+> hatasız, görsel borcu kapandı.
 
-> **Durum 2026-12-09: 2-7 arası maddelerin HİÇBİRİ yapılmadı.** Yalnızca
-> 1. madde (`ios/` klasörü) bitti.
+**1 · `ios/` klasörünü git'e al** — ✅ **BİTTİ** (`84dce84`, 24 dosya,
+gizli dosya yok). Aşağıdaki komut bloğu kayıt olarak duruyor.
 
-**2 · Ters görsel arama** (2-3 saat)
-`docs/reverse-image-check.md` → **A grubu (82 görsel)** şart. B grubu (7)
-iyi olur. C grubu (16) isteğe bağlı.
+**2 · Ters görsel arama** (2-3 saat) — ⏳
+`docs/reverse-image-check.md` → **A grubu (82 görsel) şart.** B grubu (7)
+iyi olur, C grubu (16) isteğe bağlı. Zaman darsa önce şu 15'e bak:
+`eras/atlas-hero`, beş ülke kapağı (`turkiye-1`, `italy-1`, `france-1`,
+`japan-1`, `united-states-1`), üç şehir kapağı (`city-istanbul`,
+`city-paris`, `city-tokyo`) ve altı dönem görseli — hepsi en çok görünen
+ekranlarda.
 
-**3 · App Store Connect** (`docs/premium-setup.md` → bölüm 1)
-Abonelik grubu + aylık 6 $ ürün, yetki kimliği **tam olarak `premium`**,
-yerelleştirme, gizlilik politikası bağlantısı, test hesabı.
-**App Privacy cevapları** da burada güncellenecek.
+**3 · App Store Connect** (`docs/app-store-submission.md`) — ⏳
+- Abonelik grubu `Atlas of Style Premium`, ürün
+  `com.atlasofstyle.app.premium.monthly`
+- **Aylık 4,99 USD** · **Introductory Offer → Free Trial, 1 hafta**
+- Yetki (entitlement) kimliği **tam olarak `premium`** — kod bu dizgiyi
+  arıyor, farklı yazılırsa satın alma başarılı olur ama kilit açılmaz
+- Sürüm **1.2 (build 5)**. Yayındaki sürümü App Store Connect → My Apps →
+  Atlas of Style → sol sütun "iOS App" altından doğrula; 1.2 ya da daha
+  yüksekse daha da artır
+- **Destek URL'si:** `https://atlas-of-style.onrender.com/support`
+- **Gizlilik URL'si:** `https://atlas-of-style.onrender.com/privacy`
+  (ikisi de **deploy'dan sonra** çalışır — yani 6. madde 3'ten önce
+  bitmeli ya da URL'ler gönderimden hemen önce girilmeli)
+- **App Privacy cevapları:** e-posta, kullanıcı adı, kullanıcı içeriği
+  (günlük/favori/damga), satın alma geçmişi — hepsi "hesaba bağlı".
+  **Konum "Data Not Collected"** (cihazdan çıkmıyor). Takip yok, reklam
+  yok, analitik yok
+- İnceleme hesabı: kayıtlı, **premium olmayan** bir hesap aç; kullanıcı
+  adını ve şifresini inceleme notuna yaz
 
-**4 · RevenueCat** (`docs/yayin-adimlari.md` → bölüm 4)
-Proje + uygulama + ürün eşleme, `premium` yetkisi, offering'in **ilk
-paketi** aylık abonelik olacak (kod ilk paketi okuyor), API anahtarı
-uygulamaya, webhook.
+**4 · RevenueCat** (`docs/yayin-adimlari.md` → bölüm 4) — ⏳
+Proje, uygulama, ürün eşleme, `premium` yetkisi, API anahtarı, webhook.
+**Offering'in ilk paketi aylık abonelik olmalı** — kod ilk paketi okuyor.
 
-**5 · Telefonda uçtan uca dene**
-`git pull` → `npm install` → `npx cap sync ios` → Xcode. Sandbox hesabıyla
-satın alma, geri yükleme, kilidin açılması.
+**5 · Telefonda uçtan uca dene** — ⏳
+`git pull` → `npm install` → `npx cap sync ios` → Xcode.
+Sandbox hesabıyla: satın alma, **7 günlük denemenin görünmesi**, geri
+yükleme, kilidin açılması, hesap silme.
 
-**6 · Deploy** — Render'da elle. (Sen yapıyorsun, ben hiçbir koşulda
-yapmıyorum.) Göçler zaten canlıda uygulandı.
+**6 · Deploy** — Render'da elle. ⏳ Sen yapıyorsun; ben hiçbir koşulda
+deploy etmiyorum. Göçler zaten canlıda uygulandı; bu deploy arayüz, veri
+ve `/support` sayfasını canlıya taşıyor.
 
-**7 · App Store'a gönder** — ekran görüntüleri, açıklama, abonelik
-açıklaması, inceleme notu (test hesabı bilgisi).
+**7 · App Store'a gönder** — ⏳
+Ekran görüntüleri hazır: `docs/screenshots/`, yedi dosya, 1320 × 2868,
+yükleme sırası o klasördeki `README.md`'de. Mağaza metinleri (TR + EN) ve
+İngilizce inceleme notu `docs/app-store-submission.md`'de, yapıştırmaya
+hazır.
 
 ### iOS klasörü — çalıştırılacak komutlar
 ```bash
