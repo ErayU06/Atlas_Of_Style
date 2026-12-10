@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { buildOutfitPlan } from '@/lib/outfit-plan'
 import { packingExtended } from '@/data/packing-extended'
+import { seasonForMonth } from '@/data/packing'
 import type { Answers } from '@/lib/prescription'
 
 /**
@@ -9,12 +10,15 @@ import type { Answers } from '@/lib/prescription'
  * veriyordu. Bu dosya o ölçümü sabitliyor ki bir daha sessizce bozulmasın.
  */
 
-const SEASONS = [
-  ['spring', 4],
-  ['summer', 6],
-  ['autumn', 9],
-  ['winter', 0],
-] as const
+/**
+ * Ay → mevsim eşlemesi ülkeye bağlı: güney yarımkürede ters çevriliyor
+ * (`seasonForMonth`). Test bu yüzden mevsim adını sabit yazmıyor, aydan
+ * hesaplıyor. Sabit yazıldığında Avustralya ve Güney Afrika'nın gerçek
+ * yazı hiç test edilmiyor, kışı iki kez test ediliyordu.
+ */
+const MONTHS = [4, 6, 9, 0] as const
+const seasonsOf = (slug: string) =>
+  MONTHS.map(m => [seasonForMonth(m, slug), m] as const)
 
 const base = (over: Partial<Answers> = {}): Answers =>
   ({
@@ -35,12 +39,12 @@ const garmentsOnly = (pieces: string[]) =>
     .join('|')
 
 describe('kombin planı — tekrar', () => {
-  it('genişletilmiş on ülkede beş gün beş ayrı kombin veriyor', () => {
+  it('yirmi beş ülkenin hepsinde beş gün beş ayrı kombin veriyor', () => {
     const slugs = Object.keys(packingExtended)
-    expect(slugs.length).toBe(10)
+    expect(slugs.length).toBe(25)
     const same: string[] = []
     for (const slug of slugs)
-      for (const [season, month] of SEASONS) {
+      for (const [season, month] of seasonsOf(slug)) {
         const plan = buildOutfitPlan(base({ countrySlug: slug, month }), 5, 'en')
         expect(plan.length, `${slug}/${season} planı boş`).toBe(5)
         const uniq = new Set(plan.map(d => d.pieces.join('|'))).size
@@ -54,7 +58,7 @@ describe('kombin planı — tekrar', () => {
     // değiştirip "yeni kombin" demek kullanıcıyı kandırmak olur.
     const thin: string[] = []
     for (const slug of Object.keys(packingExtended))
-      for (const [season, month] of SEASONS) {
+      for (const [season, month] of seasonsOf(slug)) {
         const plan = buildOutfitPlan(base({ countrySlug: slug, month }), 5, 'en')
         const uniq = new Set(plan.map(d => garmentsOnly(d.pieces))).size
         if (uniq < 2) thin.push(`${slug}/${season}`)
@@ -99,6 +103,21 @@ describe('kombin planı — cevaplara göre değişiyor', () => {
     expect(casual.map(d => d.pieces.join('|')).join()).not.toBe(
       evening.map(d => d.pieces.join('|')).join(),
     )
+  })
+
+  it('ortam değişince parçalar her ülke-mevsimde değişiyor', () => {
+    // Akşam yemeğiyle gündelik gezinti aynı kombini vermemeli. Bunu her
+    // ülke-mevsim için ölçüyoruz: beş vakada ek listede akşama özgü hiçbir
+    // parça olmadığı için ikisi aynı çıkıyordu, o yüzden teste girdi.
+    const flat: string[] = []
+    for (const slug of Object.keys(packingExtended))
+      for (const [season, month] of seasonsOf(slug)) {
+        const c = buildOutfitPlan(base({ countrySlug: slug, month, settings: ['casual'] }), 3, 'en')
+        const e = buildOutfitPlan(base({ countrySlug: slug, month, settings: ['evening'] }), 3, 'en')
+        if (garmentsOnly(c.flatMap(d => d.pieces)) === garmentsOnly(e.flatMap(d => d.pieces)))
+          flat.push(`${slug}/${season}`)
+      }
+    expect(flat, `gündelik ile akşam aynı: ${flat.join(', ')}`).toEqual([])
   })
 
   it('palet yoksa renk uydurulmuyor', () => {
