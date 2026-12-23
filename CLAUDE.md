@@ -11,38 +11,39 @@ Bu dosya Claude Code için. Her oturumun başında okunur.
 
 ## Canlıya dokunma
 
-> **NETLEŞTİ (Aralık 2026): push ≠ deploy.**
-> Render servisi `claude/redesign-dark-demo` dalına bağlı ama
-> **Auto-Deploy kapalı.** Yani bu dala atılan commit canlıyı
-> **değiştirmiyor**; canlıya ancak Eray Render'dan elle deploy edince
-> çıkıyor.
+> **GÜNCELLENDİ (2026-12-23): canlı kaynağı artık `main`.**
+> `main`, `claude/redesign-dark-demo`'nun bulunduğu noktaya (`eb33a75`)
+> fast-forward edildi. Canlıya `main`'den çıkılır; deploy'u Eray
+> Render'dan elle yapar (Auto-Deploy kapalı, push ≠ deploy).
 
 - **`claude/redesign-dark-demo`'ya push serbest.** İzin istemeye gerek yok,
-  haber vermeye de: push canlıyı değiştirmiyor.
+  haber vermeye de: burası çalışma dalı, canlının kaynağı değil.
 - **Deploy'u yalnızca Eray yapar.** Sen hiçbir koşulda deploy etmezsin.
-- **`main`'e push etme, `main`'e birleştirme yapma.** Uygulama App Store'da
-  canlı; `main`'e hiçbir koşulda dokunulmaz.
+- **`main`'e yalnızca Eray o iş için açıkça isteyince push edilir.** Bir
+  kez verilen izin sonraki push'u kapsamaz. Push yalnızca fast-forward
+  olur; değilse durulur ve sorulur. `main`'e force-push yapılmaz.
 - Push serbest olması *ne yaptığını anlatmaktan* muaf tutmaz: deploy
   edildiğinde ne değişeceğini her zaman söyle. Özellikle API davranışı,
   veritabanı şeması, sunucu yapılandırması ve web arayüzü — Render aynı
   serviste `dist/public`'i de sunuyor, yani deploy sonrası
-  `atlas-of-style.onrender.com` bu daldaki arayüzü gösteriyor. iOS
+  `atlas-of-style.onrender.com` `main`'deki arayüzü gösteriyor. iOS
   uygulaması kendi paketini taşıdığı için ondan etkilenmiyor.
 
 ## Dal düzeni
 
-- **`claude/redesign-dark-demo` canlının ve App Store gönderiminin dalı.**
-  Buraya **doğrudan yeni özellik push'lanmaz.**
-- Yeni her özellik, bu daldan açılan **ayrı bir dalda** geliştirilir
+- **`main` canlının kaynağı.** Oraya yalnızca kullanıcının açık isteğiyle,
+  `claude/redesign-dark-demo`'dan fast-forward ile geçilir.
+- **`claude/redesign-dark-demo` çalışma (birleştirme) dalı.** Buraya
+  **doğrudan yeni özellik push'lanmaz.**
+- Yeni her özellik, çalışma dalından açılan **ayrı bir dalda** geliştirilir
   (`claude/daily-outfit` gibi). Geliştirme boyunca push oraya yapılır.
 - Özellik bitince: ne değiştiği, **web'i ve uygulamayı nasıl etkileyeceği**
   anlatılır. **Birleştirme kararını kullanıcı verir**; birleştirmeyi sen
   kendiliğinden yapmazsın.
-- Ana dala yalnızca şunlar doğrudan gidebilir: belge güncellemesi
+- Çalışma dalına yalnızca şunlar doğrudan gidebilir: belge güncellemesi
   (`PROGRESS.md`, `CLAUDE.md`, `docs/`), görsel/veri tamamlama, ve
   kullanıcının açıkça o dalda istediği düzeltmeler. Bunlar için izin
   beklenmez; ne yapıldığı anlatılır.
-- `main`'e hiçbir koşulda dokunulmaz.
 - Canlıya geçiş **yalnızca kullanıcının açık onayıyla** olur. "Bitti, yayına
   alabilir miyim?" diye sormak bile onay değildir; onayı kullanıcı verir.
 - Canlı veritabanına ve Render ayarlarına dokunma, orada komut çalıştırma.

@@ -1,37 +1,40 @@
 # Durum — Atlas of Style 1.2
 
-Son güncelleme: 2026-12-09 (onuncu tur) · Dal: `claude/redesign-dark-demo`
-`origin/main` hâlâ `56a3085` — **hiç dokunulmadı.**
+Son güncelleme: 2026-12-23 · Çalışma dalı: `claude/redesign-dark-demo`
 
-> ## ⚠️ BU DAL CANLININ KAYNAĞI — AMA PUSH ≠ DEPLOY (2026-12-08'de netleşti)
+> ## ⚠️ CANLI KAYNAĞI ARTIK `main` (2026-12-23)
 >
-> Render servisi `main`'den `claude/redesign-dark-demo`'ya alındı,
-> `6d49738` deploy edildi. **Auto-Deploy kapalı**, deploy'u kullanıcı
-> elle yapıyor.
+> `main`, `56a3085`'ten `eb33a75`'e **fast-forward** edildi (99 commit,
+> `main`'de ayrışan commit yoktu). **Auto-Deploy kapalı**, deploy'u
+> kullanıcı elle yapıyor.
+>
+> **Kontrol edilecek:** Render servisi en son `claude/redesign-dark-demo`
+> dalına bağlıydı. Servisin dal ayarının `main` olduğu buradan
+> görülemiyor; Eray Render panelinden doğrulamalı.
 >
 > Sonuçları:
-> - **Bu dala push canlıyı değiştirmiyor.** Canlıya ancak Eray Render'dan
->   elle deploy edince çıkıyor. Push serbest, izin istenmez; ne yapıldığı
->   ve deploy edilince ne değişeceği anlatılır.
-> - `.claude/settings.json` bu dala push'u önizin olarak tanımlıyor
+> - **`claude/redesign-dark-demo` çalışma dalı.** Oraya push serbest, izin
+>   istenmez; ne yapıldığı ve canlıya çıkınca ne değişeceği anlatılır.
+> - **`main`'e yalnızca Eray açıkça isteyince**, çalışma dalından
+>   fast-forward ile push edilir.
+> - `.claude/settings.json` çalışma dalına push'u önizin olarak tanımlıyor
 >   (`Bash(git push origin claude/redesign-dark-demo)`). `main` ve genel
 >   `git push:*` izni **yok**, eklenmeyecek.
 > - Render aynı serviste **web arayüzünü de** sunuyor (`dist/public`).
->   Yani `atlas-of-style.onrender.com` artık bu daldaki arayüzü
+>   Yani `atlas-of-style.onrender.com` deploy edilen daldaki arayüzü
 >   gösteriyor — premium duvarı dahil.
 > - **App Store'daki iOS sürümü kendi paketini taşıyor**, arayüzü
 >   değişmedi; ama artık **yeni sunucuyla** konuşuyor. Sözleşme
 >   `api/legacy-contract.test.ts` ile korunuyor.
 > - **Yeni özellikler ayrı dalda geliştiriliyor** (`CLAUDE.md` → Dal
->   düzeni). Bu dala doğrudan özellik push'lanmaz; birleştirme kararı
+>   düzeni). Çalışma dalına doğrudan özellik push'lanmaz; birleştirme kararı
 >   kullanıcınındır.
 > - Göçler `0005`–`0008` canlıda uygulandı. `0005` (journal_entries) o
 >   zamana kadar uygulanmamıştı; günlük özelliği artık canlıda çalışıyor.
 
 > **Dal karışıklığı — bir daha yaşanmasın.** `claude/zealous-gauss-48qkvu`
-> eski ve ayrışmış bir dal: `main`'den 45 commit geride ve bu oturumların
-> 87 commit'i orada yok. Çalışılan dal `claude/redesign-dark-demo`
-> (= `main` + 42 commit). Oturum ayarı zealous diyorsa yanlış diyor.
+> eski ve ayrışmış bir dal; bu oturumların commit'leri orada yok.
+> Çalışılan dal `claude/redesign-dark-demo`. Oturum ayarı zealous diyorsa yanlış diyor.
 
 > **Commit mesajları tek satır.** Bu oturumda çok paragraflı commit
 > gövdeleri ve `--amend` geçmedi; konu satırı geçti. Ayrıntıyı commit
@@ -1083,9 +1086,9 @@ sonra şehri olmayan ülkeler, sonra kalanlar.
   uygulanacakları ve sonucu yazıyor. Kayıt tutma biçimi aynı — drizzle-orm'un
   kendi `migrate()` fonksiyonunu çağırıyor, `drizzle.__drizzle_migrations`
   bozulmuyor. Yalnızca teşhis için: `npm run db:check`.
-- **Render eskiden `main`'den yayındaydı** ve `main`'de yalnızca
+- **Render 2026-12-07'ye kadar `main`'den yayındaydı** ve o günkü `main`'de yalnızca
   `0000`–`0004` vardı; sunucunun "[migrate] up to date" demesi bu yüzdendi,
-  doğru söylüyordu. 2026-12-07'de servis bu dala alındı ve göçler uygulandı.
+  doğru söylüyordu. 2026-12-07'de servis `claude/redesign-dark-demo`'ya alındı ve göçler uygulandı.
   Ders: *sunucunun göç klasörü, deploy edilen dalın klasörüdür.*
 - **İç (Internal) Render adresi dışarıdan çözülmez** ve bağlantı sessizce
   asılı kalır. Dışarıdan her zaman External Database URL.
